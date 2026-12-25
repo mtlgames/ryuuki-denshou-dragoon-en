@@ -1612,15 +1612,13 @@
   },
   {
    "id": "392043:2D17",
-   "speaker": "マリア",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　　海の見える丘　　　",
    "en": "",
+   "max": 24,
    "at": [
     "2D17"
-   ],
-   "styles": [
-    ""
    ]
   }
  ]

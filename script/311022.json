@@ -148,15 +148,13 @@
   },
   {
    "id": "311022:097E",
-   "speaker": "リリス",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　　古の洞窟２　　　　",
    "en": "",
+   "max": 24,
    "at": [
     "097E"
-   ],
-   "styles": [
-    ""
    ]
   }
  ]

@@ -1,7 +1,7 @@
 -- String viewer (after warp.lua, needs --debugger): each dialogue box the warped scene opens shows the next VIEW
 -- string instead of its own. VIEW = { {"<file id>:<hex offset>", "<hex bytes>"}, ... } (tools/debug/view.py).
 -- shortcut: one string per box the scene opens; pick a longer scene (view.py --scene) for more per boot.
-local SCRATCH = 0x1129A8 + 0xF000 -- script RAM; scripts are all < 0xF000 bytes
+local SCRATCH = 0x073000 -- glyphs of kanji the game never uses, past the English font (docs/re/font.md)
 local ram = PCSX.getMemPtr()
 local i, last = 0, nil
 
@@ -23,7 +23,8 @@ L.on_exec(0x8001C27C, function() -- textInterpreter(start, end)
 end)
 
 L.on_frame(function(n)
-  if n > 2700 and n % 200 == 0 and i > 0 then
+  local idle = ram[0x0A1F62] == ram[0x0A1F66] -- glyph queue drawn out: write index gp+0x12, read index gp+0x16
+  if n > 2700 and n % 200 == 0 and i > 0 and idle then
     shoot()
     if i >= #VIEW then L.stop() else L.press("circle", 6) end
   end

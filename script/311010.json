@@ -61,15 +61,13 @@
   },
   {
    "id": "311010:078E",
-   "speaker": "セディ",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　エストリアの盗賊団　　",
    "en": "",
+   "max": 24,
    "at": [
     "078E"
-   ],
-   "styles": [
-    ""
    ]
   }
  ]

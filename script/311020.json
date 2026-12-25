@@ -177,28 +177,24 @@
   },
   {
    "id": "311020:1061",
-   "speaker": "レイン",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　　山賊との戦い　　　",
    "en": "",
+   "max": 24,
    "at": [
     "1061"
-   ],
-   "styles": [
-    ""
    ]
   },
   {
    "id": "311020:1081",
-   "speaker": "レイン",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　獣を操りしもの　　　",
    "en": "",
+   "max": 24,
    "at": [
     "1081"
-   ],
-   "styles": [
-    ""
    ]
   }
  ]

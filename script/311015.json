@@ -64,15 +64,13 @@
   },
   {
    "id": "311015:06D6",
-   "speaker": "レイン",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　　闇に巣くう獣　　　",
    "en": "",
+   "max": 24,
    "at": [
     "06D6"
-   ],
-   "styles": [
-    ""
    ]
   }
  ]

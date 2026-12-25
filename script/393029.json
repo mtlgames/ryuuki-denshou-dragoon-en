@@ -1157,16 +1157,15 @@
   },
   {
    "id": "393029:2ED8",
-   "speaker": "シルバ",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　　湖底の洞窟　　　　",
    "en": "",
+   "max": 24,
    "at": [
     "2ED8"
    ],
-   "styles": [
-    ""
-   ]
+   "same": "393027:13EB"
   }
  ]
 }

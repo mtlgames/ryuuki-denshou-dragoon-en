@@ -175,15 +175,13 @@
   },
   {
    "id": "311001:09CF",
-   "speaker": "ミリィ",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　　雪原の戦い　　　　",
    "en": "",
+   "max": 24,
    "at": [
     "09CF"
-   ],
-   "styles": [
-    ""
    ]
   }
  ]

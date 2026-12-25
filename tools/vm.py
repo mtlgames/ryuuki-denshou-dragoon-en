@@ -136,10 +136,11 @@ def _runs_to(d, at, end):
     return at == end
 
 
-def walk(d):
+def walk(d, table=None):
     """{offset: Ins} of every instruction reachable from the entry table, plus unreferenced code: a chain that starts
-    where reached code stops and runs cleanly into a jump, a return or reached code (dead or externally entered)."""
-    table = entries(d)
+    where reached code stops and runs cleanly into a jump, a return or reached code (dead or externally entered).
+    table: entries() of the original, for a rebuilt script (new offsets can look like code and end the table early)."""
+    table = table or entries(d)
     todo = [u16(d, r) for r in table]
     if table:
         todo.append(table[-1] + 2)  # code before the lowest entry, when there is any

@@ -3223,15 +3223,13 @@
   },
   {
    "id": "392012:6CFF",
-   "speaker": "バブレート",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　フェアルード城下　　",
    "en": "",
+   "max": 24,
    "at": [
     "6CFF"
-   ],
-   "styles": [
-    ""
    ]
   }
  ]

@@ -233,15 +233,13 @@
   },
   {
    "id": "311046:0A5B",
-   "speaker": "帝王ジェダイ",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　　悲しき帝王　　　　",
    "en": "",
+   "max": 24,
    "at": [
     "0A5B"
-   ],
-   "styles": [
-    ""
    ]
   }
  ]

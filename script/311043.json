@@ -150,15 +150,13 @@
   },
   {
    "id": "311043:0A46",
-   "speaker": "ドゥフト",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　魔性の女ドゥフト　　",
    "en": "",
+   "max": 24,
    "at": [
     "0A46"
-   ],
-   "styles": [
-    ""
    ]
   }
  ]

@@ -3,14 +3,12 @@
   {
    "id": "311050:05AD",
    "speaker": "",
-   "box": "dialogue",
+   "box": "title",
    "jp": "　　　　闘技場　　　　　",
    "en": "",
+   "max": 24,
    "at": [
     "05AD"
-   ],
-   "styles": [
-    ""
    ]
   }
  ]

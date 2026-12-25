@@ -4836,15 +4836,13 @@
   },
   {
    "id": "395010:B20E",
-   "speaker": "セディ",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　ガルバード帝国城下　　",
    "en": "",
+   "max": 24,
    "at": [
     "B20E"
-   ],
-   "styles": [
-    ""
    ]
   },
   {

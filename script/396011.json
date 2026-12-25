@@ -687,15 +687,13 @@
   },
   {
    "id": "396011:20CD",
-   "speaker": "ミリィ",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　　天地の塔内部　　　",
    "en": "",
+   "max": 24,
    "at": [
     "20CD"
-   ],
-   "styles": [
-    ""
    ]
   }
  ]

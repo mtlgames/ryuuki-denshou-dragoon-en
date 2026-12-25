@@ -60,15 +60,13 @@
   },
   {
    "id": "311005:06E0",
-   "speaker": "シルバ",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　　山賊を追え！　　　",
    "en": "",
+   "max": 24,
    "at": [
     "06E0"
-   ],
-   "styles": [
-    ""
    ]
   }
  ]

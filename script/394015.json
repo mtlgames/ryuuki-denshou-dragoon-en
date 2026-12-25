@@ -7391,29 +7391,27 @@
   },
   {
    "id": "394015:DE19",
-   "speaker": "解放軍兵士バディ",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　産業都市　ハイラッド　",
    "en": "",
+   "max": 24,
    "at": [
     "DE19"
    ],
-   "styles": [
-    ""
-   ]
+   "same": "394014:6070"
   },
   {
    "id": "394015:DE39",
-   "speaker": "解放軍兵士バディ",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　ハイラッド産業区域　　",
    "en": "",
+   "max": 24,
    "at": [
     "DE39"
    ],
-   "styles": [
-    ""
-   ]
+   "same": "394014:6090"
   }
  ]
 }

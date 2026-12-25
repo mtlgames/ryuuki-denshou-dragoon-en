@@ -1905,16 +1905,15 @@
   },
   {
    "id": "393018:4CA6",
-   "speaker": "セディ",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　王都ラファール　　　",
    "en": "",
+   "max": 24,
    "at": [
     "4CA6"
    ],
-   "styles": [
-    ""
-   ]
+   "same": "393017:3B09"
   }
  ]
 }

@@ -62,15 +62,13 @@
   },
   {
    "id": "311030:07C5",
-   "speaker": "ジェノア",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　　山岳の兵士達　　　",
    "en": "",
+   "max": 24,
    "at": [
     "07C5"
-   ],
-   "styles": [
-    ""
    ]
   }
  ]

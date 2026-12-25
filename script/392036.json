@@ -132,15 +132,13 @@
   },
   {
    "id": "392036:076D",
-   "speaker": "セディ",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　ノーストン雪原　　　",
    "en": "",
+   "max": 24,
    "at": [
     "076D"
-   ],
-   "styles": [
-    ""
    ]
   }
  ]

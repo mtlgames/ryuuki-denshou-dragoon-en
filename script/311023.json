@@ -62,15 +62,13 @@
   },
   {
    "id": "311023:07B8",
-   "speaker": "リリス",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "呪われし都ウェルディーン",
    "en": "",
+   "max": 24,
    "at": [
     "07B8"
-   ],
-   "styles": [
-    ""
    ]
   }
  ]

@@ -119,15 +119,13 @@
   },
   {
    "id": "311002:0ADE",
-   "speaker": "セディ",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　　　森の魔獣　　　　",
    "en": "",
+   "max": 24,
    "at": [
     "0ADE"
-   ],
-   "styles": [
-    ""
    ]
   }
  ]

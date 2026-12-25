@@ -960,15 +960,13 @@
   },
   {
    "id": "392022:18E2",
-   "speaker": "セディ",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　ノーストンの村はずれ　",
    "en": "",
+   "max": 24,
    "at": [
     "18E2"
-   ],
-   "styles": [
-    ""
    ]
   }
  ]

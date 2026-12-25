@@ -894,15 +894,13 @@
   },
   {
    "id": "392042:2BAF",
-   "speaker": "セディ",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　海岸にたたずむ家　　",
    "en": "",
+   "max": 24,
    "at": [
     "2BAF"
-   ],
-   "styles": [
-    ""
    ],
    "same": "392041:1D9A"
   }

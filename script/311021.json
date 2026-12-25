@@ -86,15 +86,13 @@
   },
   {
    "id": "311021:07E5",
-   "speaker": "マール",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　　　古の洞窟　　　　",
    "en": "",
+   "max": 24,
    "at": [
     "07E5"
-   ],
-   "styles": [
-    ""
    ]
   },
   {

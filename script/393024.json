@@ -2155,16 +2155,15 @@
   },
   {
    "id": "393024:4E8B",
-   "speaker": "魔導師ピューリン",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　ラファール宮殿　　　",
    "en": "",
+   "max": 24,
    "at": [
     "4E8B"
    ],
-   "styles": [
-    ""
-   ]
+   "same": "393023:17BA"
   }
  ]
 }

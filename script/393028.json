@@ -17,15 +17,14 @@
   {
    "id": "393028:045C",
    "speaker": "",
-   "box": "dialogue",
+   "box": "title",
    "jp": "　　　湖底の洞窟　　　　",
    "en": "",
+   "max": 24,
    "at": [
     "045C"
    ],
-   "styles": [
-    ""
-   ]
+   "same": "393027:13EB"
   }
  ]
 }

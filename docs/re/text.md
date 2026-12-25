@@ -15,10 +15,19 @@ Script RAM 0x801129A8, PC in `gp+0x190`.
 - **Data in code:** colour tables after 0x96 and 0xD8, record lists (0x98, 0x9D), jump tables (0xB3, 0xB4), tables
   after `return` (0x68). Code is found by following control flow.
 - **Strings:** `95 <u16 end> <text>` and `A1 <E> <u16 end> <text>` (titles).
-- **Offsets to fix when a string grows** (phase 7): every `A` operand, each string's `end`, the entry table.
-  16-bit, so a script caps at 64 KiB (largest today 60,987 B); the RAM buffer limit is not measured.
-- **Box layout (guess from the bytecode; confirm in phase 5):** a line is `[95 codes] 95 text`, `0x8B` ends it; the
-  speaker's name plate is its own line starting `!0#50`.
+- **Offsets fixed when a string grows** (`tools/insert.py`): every `A` operand, each string's `end`, the entry table.
+  A script caps at 64 KiB: its RAM buffer is 0x801129A8-0x801229A8 (verified: the EXE's next variables start there).
+  Tightest: 394015 (4,549 B free), 393551, 393051, 392016. The build fails when one is over.
+- **Box layout (verified in game):** a line is `[95 codes] 95 text`, `0x8B` ends it; the speaker's name plate is its own
+  line starting `!0#50`. A plain box may get more or fewer lines than the Japanese; one with other ops between its
+  lines needs the same count (`insert.py` says so).
+- **Titles** (`A1`): place and chapter names, copied to one of 8 slots at 0x8012ABB8 (28 bytes: u16 id, text, FF), so
+  24 bytes at most; `[C042]` and the like draw them.
+
+## Windows (verified: `tools/debug/boxreport.py` against a tour)
+Ops 0x90/0x91 (id, x*2, y*2, width px, height px), 0x93 (select), C3 6D (picture caption, 552 px at double width).
+`tools/windows.py` reads each string's window from the bytecode; `tools/boxtext.py` turns it into px and lines, and is
+the width gate with `docs/boxes.tsv`. Common boxes: 168x60 beside a portrait, 264x60 without, both name plate + 4 lines.
 
 ## EXE strings (`tools/extract.py` EXE_RECORDS / EXE_AREAS)
 NUL-terminated cp932. Fixed records: party names 0x6AF3D (stride 76), enemy names 0x6BC4C (stride 76, byte 0 is a
@@ -29,6 +38,6 @@ letter flag), terrain 0x78D88 (stride 38). Scanned areas: classes/items/ships 0x
 `python -X utf8 tools/extract.py` -> `script/<file id>.json` + `script/exe.json`; keeps `en`.
 Entry: `id` (`<file>:<text offset>` or `exe:<offset>`), `speaker`, `box` (dialogue, plate, debug, party, enemy, ...),
 `jp` (a box's lines joined by `[n]`), `en`, `at` (text offset per line), `styles` (codes-only string before each line),
-`max` (EXE: bytes the field can take), `same` (id of the first entry with the same box, speaker and text: translate
+`max` (EXE names and titles: bytes the field can take; the zeros after the messages at 0x92750 are live variables), `same` (id of the first entry with the same box, speaker and text: translate
 once). 21,640 entries, 11,419 distinct outside debug menus (files 390000, 390096), about 303k characters.
 Roundtrip and coverage: `tests/test_extract.py`.

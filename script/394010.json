@@ -1293,15 +1293,13 @@
   },
   {
    "id": "394010:2C74",
-   "speaker": "ミワーズ",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　　ブルックの町　　　",
    "en": "",
+   "max": 24,
    "at": [
     "2C74"
-   ],
-   "styles": [
-    ""
    ]
   },
   {

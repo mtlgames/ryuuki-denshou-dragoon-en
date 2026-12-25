@@ -167,15 +167,13 @@
   },
   {
    "id": "311045:05CD",
-   "speaker": "セディ",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　　竜と機の戦い　　　",
    "en": "",
+   "max": 24,
    "at": [
     "05CD"
-   ],
-   "styles": [
-    ""
    ]
   },
   {

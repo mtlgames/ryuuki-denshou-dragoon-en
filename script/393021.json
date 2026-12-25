@@ -1250,16 +1250,15 @@
   },
   {
    "id": "393021:2AE9",
-   "speaker": "カリン",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　王都ラファール　　　",
    "en": "",
+   "max": 24,
    "at": [
     "2AE9"
    ],
-   "styles": [
-    ""
-   ]
+   "same": "393017:3B09"
   }
  ]
 }

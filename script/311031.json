@@ -89,15 +89,13 @@
   },
   {
    "id": "311031:0E3C",
-   "speaker": "リリス",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　　魔獣を倒せ！　　　",
    "en": "",
+   "max": 24,
    "at": [
     "0E3C"
-   ],
-   "styles": [
-    ""
    ]
   }
  ]

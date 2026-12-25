@@ -5425,15 +5425,13 @@
   },
   {
    "id": "392016:CB84",
-   "speaker": "レイン",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　フェアルード城内　　",
    "en": "",
+   "max": 24,
    "at": [
     "CB84"
-   ],
-   "styles": [
-    ""
    ]
   }
  ]

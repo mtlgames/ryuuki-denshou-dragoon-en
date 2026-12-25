@@ -62,15 +62,13 @@
   },
   {
    "id": "311014:070A",
-   "speaker": "バブレート",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　暗黒の洞窟に潜む影　　",
    "en": "",
+   "max": 24,
    "at": [
     "070A"
-   ],
-   "styles": [
-    ""
    ]
   }
  ]

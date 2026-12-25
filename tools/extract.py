@@ -13,7 +13,9 @@ import vm
 SCRIPT = disc.ROOT / "script"
 GROUPS = (311, 390, 391, 392, 393, 394, 395, 396, 398)  # file id // 1000
 DEBUG_FILES = (390000, 390096)  # developer menus
-PLATE = "[!0][#50]"  # a speaker's name line
+PLATE = re.compile(r"\[!0\]\[#50\][^　\[][^！。…\[]{0,11}(\[|$)")  # a speaker's name line (choices and notices share the colour)
+TITLE_OP, TITLE_FIELD = 0xA1, 24  # place and chapter names, copied to a 28-byte slot (u16 id, text, FF)
+NAME_FIELD = 20  # bytes of a name in the EXE's tables (the readers at 0x8001C968.. loop 10 times)
 NEWLINE_OP = 0x8B  # ends a line of the dialogue box
 
 # EXE record tables: (box, start, end, stride, offset of the name in the record)
@@ -70,6 +72,7 @@ def script_entries(fid, d):
     """A box of dialogue is one entry: its lines joined by [n]. `at` and `styles` (the code-only string drawn before
     each line, or "") are per line."""
     entries, style, style_joins, speaker = [], "", False, ""
+    titles = {i.text[0] for i in vm.walk(d).values() if i.op == TITLE_OP}
     for off, raw, joins in lines(d):
         text = codec.decode(raw)
         if is_codes(text):
@@ -77,7 +80,11 @@ def script_entries(fid, d):
                 style_joins = joins
             style += text
             continue
-        plate = text.startswith(PLATE)
+        if off in titles:
+            entries.append({"id": f"{fid}:{off:04X}", "speaker": "", "box": "title", "jp": text, "en": "",
+                            "max": TITLE_FIELD, "at": [f"{off:04X}"]})
+            continue
+        plate = bool(PLATE.match(text))
         if plate:
             speaker = codec.TOKEN.sub("", text)
         if (style_joins if style else joins) and not plate and entries and entries[-1]["box"] == "dialogue":
@@ -94,20 +101,19 @@ def script_entries(fid, d):
 
 
 def exe_entry(exe, box, off):
-    """The NUL-terminated name at off; max = bytes it can use (to the next non-zero byte, less the NUL)."""
+    """The NUL-terminated name at off; max = bytes it can use. Name readers take 20 bytes; a system message only has
+    its own 4-byte slot: the zeros after 0x92750 are live variables (gp+0), and filling them hung the boot."""
     end = exe.index(0, off)
-    room = end
-    while exe[room] == 0:
-        room += 1
+    room = {"system": (end | 3) - off, "save-title": 63}.get(box, NAME_FIELD)
     return {"id": f"exe:{off:06X}", "speaker": "", "box": box, "jp": codec.decode(exe[off:end]), "en": "",
-            "max": room - off - 1, "at": [f"{off:06X}"]}
+            "max": room, "at": [f"{off:06X}"]}
 
 
 def exe_entries(exe):
     out = []
     for box, start, end, stride, at in EXE_RECORDS:
         for off in range(start + at, end, stride):
-            if exe[off] >= 0x81:
+            if 0x81 <= exe[off] <= 0x9F or 0xE0 <= exe[off] <= 0xEA:
                 out.append(exe_entry(exe, box, off))
     for box, start, end in EXE_AREAS:
         for m in SJIS_RUN.finditer(exe, start, end):

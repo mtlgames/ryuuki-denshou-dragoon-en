@@ -392,15 +392,13 @@
   },
   {
    "id": "392021:0A46",
-   "speaker": "セディ",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　　　静寂の森　　　　",
    "en": "",
+   "max": 24,
    "at": [
     "0A46"
-   ],
-   "styles": [
-    ""
    ],
    "same": "392020:185F"
   }

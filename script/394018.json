@@ -619,29 +619,27 @@
   },
   {
    "id": "394018:135A",
-   "speaker": "ジェノア",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　産業都市　ハイラッド　",
    "en": "",
+   "max": 24,
    "at": [
     "135A"
    ],
-   "styles": [
-    ""
-   ]
+   "same": "394014:6070"
   },
   {
    "id": "394018:137A",
-   "speaker": "ジェノア",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　ハイラッド産業区域　　",
    "en": "",
+   "max": 24,
    "at": [
     "137A"
    ],
-   "styles": [
-    ""
-   ]
+   "same": "394014:6090"
   }
  ]
 }

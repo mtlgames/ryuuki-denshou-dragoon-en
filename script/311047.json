@@ -186,29 +186,25 @@
   },
   {
    "id": "311047:10CB",
-   "speaker": "リリス",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　　　不穏な影　　　　",
    "en": "",
+   "max": 24,
    "at": [
     "10CB"
-   ],
-   "styles": [
-    ""
    ],
    "same": "311017:10CB"
   },
   {
    "id": "311047:10EB",
-   "speaker": "リリス",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "対決！　暗黒の男バシュア",
    "en": "",
+   "max": 24,
    "at": [
     "10EB"
-   ],
-   "styles": [
-    ""
    ],
    "same": "311017:10EB"
   }

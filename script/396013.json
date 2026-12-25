@@ -1510,15 +1510,13 @@
   },
   {
    "id": "396013:47A3",
-   "speaker": "メル",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　　　星降る町　　　　",
    "en": "",
+   "max": 24,
    "at": [
     "47A3"
-   ],
-   "styles": [
-    ""
    ]
   }
  ]

@@ -3,15 +3,14 @@
   {
    "id": "394022:00AA",
    "speaker": "",
-   "box": "dialogue",
+   "box": "title",
    "jp": "　　　　古の洞窟　　　　",
    "en": "",
+   "max": 24,
    "at": [
     "00AA"
    ],
-   "styles": [
-    ""
-   ]
+   "same": "311021:07E5"
   }
  ]
 }

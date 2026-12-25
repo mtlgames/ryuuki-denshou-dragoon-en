@@ -60,15 +60,13 @@
   },
   {
    "id": "311040:08B7",
-   "speaker": "レイン",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　　甲板上の死闘　　　",
    "en": "",
+   "max": 24,
    "at": [
     "08B7"
-   ],
-   "styles": [
-    ""
    ]
   }
  ]

@@ -503,15 +503,13 @@
   },
   {
    "id": "392000:27B2",
-   "speaker": "セディ",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　　レムリア大陸　　　",
    "en": "",
+   "max": 24,
    "at": [
     "27B2"
-   ],
-   "styles": [
-    ""
    ]
   }
  ]

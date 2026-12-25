@@ -3365,15 +3365,13 @@
   },
   {
    "id": "393033:871E",
-   "speaker": "セディ",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　ガーナの大釣り橋　　",
    "en": "",
+   "max": 24,
    "at": [
     "871E"
-   ],
-   "styles": [
-    ""
    ]
   }
  ]

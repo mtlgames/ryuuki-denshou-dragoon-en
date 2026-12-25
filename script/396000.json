@@ -971,15 +971,13 @@
   },
   {
    "id": "396000:492C",
-   "speaker": "セディ",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　　　三日月島　　　　",
    "en": "",
+   "max": 24,
    "at": [
     "492C"
-   ],
-   "styles": [
-    ""
    ]
   }
  ]

@@ -1270,16 +1270,15 @@
   },
   {
    "id": "392046:2AA9",
-   "speaker": "船員ガーダ",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　港町ブーイッド　　　",
    "en": "",
+   "max": 24,
    "at": [
     "2AA9"
    ],
-   "styles": [
-    ""
-   ]
+   "same": "392017:A1EE"
   }
  ]
 }

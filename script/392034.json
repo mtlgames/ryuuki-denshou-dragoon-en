@@ -582,15 +582,13 @@
   },
   {
    "id": "392034:178A",
-   "speaker": "リバ",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　ベスティーンの村　　",
    "en": "",
+   "max": 24,
    "at": [
     "178A"
-   ],
-   "styles": [
-    ""
    ]
   }
  ]

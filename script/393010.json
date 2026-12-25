@@ -3828,15 +3828,13 @@
   },
   {
    "id": "393010:818A",
-   "speaker": "セディ",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　　港町ノベール　　　",
    "en": "",
+   "max": 24,
    "at": [
     "818A"
-   ],
-   "styles": [
-    ""
    ]
   },
   {

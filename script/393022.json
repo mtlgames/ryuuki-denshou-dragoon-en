@@ -692,16 +692,15 @@
   },
   {
    "id": "393022:18DA",
-   "speaker": "ビビディ",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　王都ラファール　　　",
    "en": "",
+   "max": 24,
    "at": [
     "18DA"
    ],
-   "styles": [
-    ""
-   ]
+   "same": "393017:3B09"
   }
  ]
 }

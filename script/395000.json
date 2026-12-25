@@ -663,15 +663,13 @@
   },
   {
    "id": "395000:37E9",
-   "speaker": "リリス",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　アザンドラ大陸　　　",
    "en": "",
+   "max": 24,
    "at": [
     "37E9"
-   ],
-   "styles": [
-    ""
    ]
   },
   {

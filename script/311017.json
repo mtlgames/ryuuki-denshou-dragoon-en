@@ -178,28 +178,24 @@
   },
   {
    "id": "311017:10CB",
-   "speaker": "リリス",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　　　不穏な影　　　　",
    "en": "",
+   "max": 24,
    "at": [
     "10CB"
-   ],
-   "styles": [
-    ""
    ]
   },
   {
    "id": "311017:10EB",
-   "speaker": "リリス",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "対決！　暗黒の男バシュア",
    "en": "",
+   "max": 24,
    "at": [
     "10EB"
-   ],
-   "styles": [
-    ""
    ]
   }
  ]

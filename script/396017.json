@@ -341,15 +341,13 @@
   },
   {
    "id": "396017:10B9",
-   "speaker": "セディ",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　浮遊城塞ドラグーン　　",
    "en": "",
+   "max": 24,
    "at": [
     "10B9"
-   ],
-   "styles": [
-    ""
    ]
   }
  ]

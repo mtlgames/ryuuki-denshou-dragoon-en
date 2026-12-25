@@ -165,15 +165,13 @@
   },
   {
    "id": "392039:07B3",
-   "speaker": "少女",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　　どこかの海岸　　　",
    "en": "",
+   "max": 24,
    "at": [
     "07B3"
-   ],
-   "styles": [
-    ""
    ]
   },
   {

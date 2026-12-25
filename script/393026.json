@@ -466,15 +466,13 @@
   },
   {
    "id": "393026:13CA",
-   "speaker": "シルバ",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　マナの村はずれ　　　",
    "en": "",
+   "max": 24,
    "at": [
     "13CA"
-   ],
-   "styles": [
-    ""
    ]
   }
  ]

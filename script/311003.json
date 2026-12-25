@@ -233,28 +233,24 @@
   },
   {
    "id": "311003:115B",
-   "speaker": "シルバ",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "フェアルードからの逃亡　",
    "en": "",
+   "max": 24,
    "at": [
     "115B"
-   ],
-   "styles": [
-    ""
    ]
   },
   {
    "id": "311003:117B",
-   "speaker": "シルバ",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　新たなる戦いの序曲　　",
    "en": "",
+   "max": 24,
    "at": [
     "117B"
-   ],
-   "styles": [
-    ""
    ]
   }
  ]

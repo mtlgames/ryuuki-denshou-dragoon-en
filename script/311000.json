@@ -86,15 +86,13 @@
   },
   {
    "id": "311000:06B2",
-   "speaker": "セディ",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　謎の兵士との戦い　　",
    "en": "",
+   "max": 24,
    "at": [
     "06B2"
-   ],
-   "styles": [
-    ""
    ]
   }
  ]

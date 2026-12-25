@@ -5,5 +5,4 @@ per file; a font with no known licence doesn't go into a release.
 
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
-| <fonts/vwf_8px.png> | <drawn for this project> | <MIT, same as repo> | yes | <dialogue VWF> | <-> |
-| <fonts/Title.ttf> | <url, v1.2> | <OFL 1.1> | <yes, as rendered glyphs> | <typeset.py title cards> | <-> |
+| fonts/6x12.bdf | X.Org misc-fixed 6x12, https://gitlab.freedesktop.org/xorg/font/misc-misc (ucs-fonts 1.32) | Public domain (COPYRIGHT line in the file) | yes | all game text | ASCII, em dash and ellipsis only; em dash cut from 6 to 5 px; spacing made proportional by tools/font.py |

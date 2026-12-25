@@ -27,7 +27,23 @@ def records(archive):
     return [struct.unpack_from("<III", archive, TABLE + 12 * i) for i in range(count - 1)]
 
 
-def entries():
+def entries(archive=None):
     """[(file id, raw bytes)] of RYUKI.BIN, in archive order."""
-    b = (unpack() / "RYUKI.BIN").read_bytes()
+    b = archive or (unpack() / "RYUKI.BIN").read_bytes()
     return [(i, b[s * 2048:s * 2048 + n]) for i, s, n in records(b)]
+
+
+def replace(archive, changed):
+    """The archive with the files in changed {file id: bytes}, the table's sectors and sizes updated."""
+    table = records(archive)
+    first = min(s for _, s, _ in table)
+    out, body = bytearray(archive[:first * 2048]), []
+    sector = first
+    assert [s for _, s, _ in table] == sorted(s for _, s, _ in table), "files are not in table order"
+    for k, (fid, old, size) in enumerate(table):
+        data = changed.get(fid, archive[old * 2048:old * 2048 + size])
+        struct.pack_into("<III", out, TABLE + 12 * k, fid, sector, len(data))
+        count = -(-len(data) // 2048)
+        body.append(data.ljust(count * 2048, b"\0") if fid in changed else archive[old * 2048:(old + count) * 2048])
+        sector += count
+    return bytes(out) + b"".join(body)

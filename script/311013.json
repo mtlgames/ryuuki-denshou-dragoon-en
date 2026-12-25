@@ -123,28 +123,24 @@
   },
   {
    "id": "311013:0FA0",
-   "speaker": "シルバ",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　　樹海での戦い　　　",
    "en": "",
+   "max": 24,
    "at": [
     "0FA0"
-   ],
-   "styles": [
-    ""
    ]
   },
   {
    "id": "311013:0FC0",
-   "speaker": "シルバ",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　　　闇に潜む魔獣　　　",
    "en": "",
+   "max": 24,
    "at": [
     "0FC0"
-   ],
-   "styles": [
-    ""
    ]
   }
  ]

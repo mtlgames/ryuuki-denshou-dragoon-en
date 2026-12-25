@@ -4,6 +4,9 @@ Control codes become [tokens] (`[!4][#70]`, `[;]` line break, `[%-5H024]` number
 bytes cp932 can't round-trip become [$XXXX]. encode(decode(b)) == b.
 """
 import re
+from itertools import groupby
+
+import font
 
 CODE = re.compile(r"%(?:-\d)?[A-Za-z]\d{3}|%\d\d|![0-9]|#[0-9A-F]{2}|[A-Za-z]\d{3}|[+-]\d|[\x20-\x7e]")
 TOKEN = re.compile(r"\[(\$(?:[0-9A-F]{2})+|[^\[\]]+)\]")
@@ -47,12 +50,15 @@ def decode(data):
     return "".join(out)
 
 
-def encode(text):
-    """Bytes of a script string. Text outside [tokens] is cp932 (English needs the phase-5 font encoder)."""
+def encode(text, english=False):
+    """Bytes of a script string. Text outside [tokens] is cp932; with english, characters of the English font
+    become its letter pairs (a full-width space stays: it is the column tab)."""
     out = bytearray()
     for i, part in enumerate(TOKEN.split(text)):
         if i % 2 == 0:
-            out += part.encode("cp932")
+            for letters, run in groupby(part, lambda c: english and font.is_english(c)):
+                run = "".join(run)
+                out += font.encode(run) if letters else run.encode("cp932")
         elif part.startswith("$"):
             out += bytes.fromhex(part[1:])
         else:

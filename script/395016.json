@@ -2557,16 +2557,15 @@
   },
   {
    "id": "395016:4FD3",
-   "speaker": "なるみ",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　ガルバード城塞内部　　",
    "en": "",
+   "max": 24,
    "at": [
     "4FD3"
    ],
-   "styles": [
-    ""
-   ]
+   "same": "395014:BFE9"
   }
  ]
 }

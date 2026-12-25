@@ -2686,15 +2686,13 @@
   },
   {
    "id": "392031:62EC",
-   "speaker": "レイン",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　サンライズ号　室内　　",
    "en": "",
+   "max": 24,
    "at": [
     "62EC"
-   ],
-   "styles": [
-    ""
    ]
   }
  ]

@@ -971,30 +971,26 @@
   },
   {
    "id": "394019:1E95",
-   "speaker": "ジェノア",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　ベンディ博士の研究室　",
    "en": "",
+   "max": 24,
    "at": [
     "1E95"
-   ],
-   "styles": [
-    ""
    ]
   },
   {
    "id": "394019:1EB5",
-   "speaker": "ジェノア",
-   "box": "dialogue",
+   "speaker": "",
+   "box": "title",
    "jp": "　ハイラッド産業区域　　",
    "en": "",
+   "max": 24,
    "at": [
     "1EB5"
    ],
-   "styles": [
-    ""
-   ],
-   "same": "394018:137A"
+   "same": "394014:6090"
   }
  ]
 }
