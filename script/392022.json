@@ -18,7 +18,7 @@
    "speaker": "ベストン",
    "box": "dialogue",
    "jp": "よう、セディ、[n]今日もこんな朝早くから稽古か？",
-   "en": "",
+   "en": "Hey there, Sedon! Up this early to train[n]again today?",
    "at": [
     "01AC",
     "01C6"
@@ -47,7 +47,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うん、そうだよ。[n]ところでベストンさんは？",
-   "en": "",
+   "en": "Yep, that's right. What about[n]you, Weston-san?",
    "at": [
     "0253",
     "026F"
@@ -76,7 +76,7 @@
    "speaker": "ベストン",
    "box": "dialogue",
    "jp": "朝飯の準備の為に水くみさ。[n]しかしこの寒さだろ？[n]泉に手を入れるのも辛くて辛くて…。",
-   "en": "",
+   "en": "Fetching water for breakfast. But in this cold?[n]Sticking my hands in that spring is pure[n]misery...",
    "at": [
     "031A",
     "0340",
@@ -107,7 +107,7 @@
    "speaker": "ベストン",
    "box": "dialogue",
    "jp": "…なあ、セディ、[n]俺の代わりに水くみやってくんねぇか？",
-   "en": "",
+   "en": "Say, Sedon, how about you fetch the[n]water for me?",
    "at": [
     "0415",
     "0431"
@@ -136,7 +136,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…え、遠慮しとくよ……。",
-   "en": "",
+   "en": "Uh, I-I'll pass...",
    "at": [
     "0492"
    ],
@@ -163,7 +163,7 @@
    "speaker": "ベストン",
    "box": "dialogue",
    "jp": "うううっ…寒い、寒い…。[n]毎年のことながらこの季節の水くみは[n]骨が折れるよ…。",
-   "en": "",
+   "en": "Brrr... Cold, cold... It's the same every year,[n]but fetching water this time of year is[n]backbreaking work...",
    "at": [
     "054D",
     "0571",
@@ -194,7 +194,7 @@
    "speaker": "ベストン",
    "box": "dialogue",
    "jp": "おおセディ、やっと帰ってきたか。[n]でもまぁ、よくこんな寒いなかを[n]一晩も村に戻ってこずに我慢したもんだ。",
-   "en": "",
+   "en": "Hey, Sedon, back at last! Gotta say, I'm impressed[n]you stuck it out a whole night away from the[n]village in this cold.",
    "at": [
     "064F",
     "067B",
@@ -225,7 +225,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "森には小屋があるんだよ。[n]暖炉もついてて[n]暖かいんだ！",
-   "en": "",
+   "en": "There's a cabin in the forest.[n]It's even got a fireplace, so[n]it's nice and warm!",
    "at": [
     "073A",
     "075E",
@@ -256,7 +256,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "それよりベストンさん、[n]今日は？",
-   "en": "",
+   "en": "Anyway, Weston-san, what are[n]you up to today?",
    "at": [
     "07C1",
     "07E3"
@@ -285,7 +285,7 @@
    "speaker": "ベストン",
    "box": "dialogue",
    "jp": "見てわからんか？",
-   "en": "",
+   "en": "Can't you tell by looking?",
    "at": [
     "087E"
    ],
@@ -298,7 +298,7 @@
    "speaker": "ベストン",
    "box": "dialogue",
    "jp": "昼飯の準備の為に水くみさ…",
-   "en": "",
+   "en": "Fetching water for lunch...",
    "at": [
     "089F"
    ],
@@ -325,7 +325,7 @@
    "speaker": "ベストン",
    "box": "dialogue",
    "jp": "水くみ一筋３００ねぇ～ん…[n]昼飯のためならエンヤコ～ラ、[n]エンヤコ～ラ…[;]",
-   "en": "",
+   "en": "Three hundred yeeears of fetching water...[n]All to get my lunch, so heeeave-ho,[n]heeeave-ho... [;]",
    "at": [
     "095C",
     "0982",
@@ -342,7 +342,7 @@
    "speaker": "ベストン",
    "box": "dialogue",
    "jp": "とくらぁ！",
-   "en": "",
+   "en": "and so it goes!",
    "at": [
     "09CA"
    ],
@@ -369,7 +369,7 @@
    "speaker": "ベストン",
    "box": "dialogue",
    "jp": "…言わなくてもわかると思うが、[n]朝飯の為の水くみをしている。",
-   "en": "",
+   "en": "I'm sure I don't need to tell you, but I'm[n]fetching water for breakfast.",
    "at": [
     "0A74",
     "0A9E"
@@ -398,7 +398,7 @@
    "speaker": "ベストン",
    "box": "dialogue",
    "jp": "いや、どうもここの小川の水じゃないと、[n]うまい料理ができなくてねぇ。",
-   "en": "",
+   "en": "See, the food just doesn't come out right[n]unless I use the water from this stream.",
    "at": [
     "0B4D",
     "0B7F"
@@ -427,7 +427,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そ、そうなの…？",
-   "en": "",
+   "en": "I-is that so...?",
    "at": [
     "0C0A"
    ],
@@ -454,7 +454,7 @@
    "speaker": "ベストン",
    "box": "dialogue",
    "jp": "ここの水は世界中で一番うまい！[n]なんたって村を守ってくださっている、[n]バレンシア山脈の雪どけ水だからな。",
-   "en": "",
+   "en": "This water's the best in the world! After all,[n]it's snowmelt from the Valencia Mountains, and[n]they watch over our village.",
    "at": [
     "0CBD",
     "0CE7",
@@ -485,7 +485,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ベストンさん、[n]今日も水くみかい？",
-   "en": "",
+   "en": "Fetching water again today,[n]Weston-san?",
    "at": [
     "0DB5",
     "0DCF"
@@ -514,7 +514,7 @@
    "speaker": "ベストン",
    "box": "dialogue",
    "jp": "その声はセディ！！？[n]お前、村に戻って来ていたのか…！？",
-   "en": "",
+   "en": "That voice... Sedon!? You came back to the[n]village...!?",
    "at": [
     "0E74",
     "0E94"
@@ -543,7 +543,7 @@
    "speaker": "ベストン",
    "box": "dialogue",
    "jp": "…そうか、よく帰って来てくれた。[n]ホントにみんな、心配したんだぞ…。",
-   "en": "",
+   "en": "I see... I'm so glad you're back. Everybody was[n]really worried about you, you know...",
    "at": [
     "0F49",
     "0F75"
@@ -572,7 +572,7 @@
    "speaker": "ベストン",
    "box": "dialogue",
    "jp": "…あっ、そうだセディ、[n]レイモンドさんに会いにいったか…？",
-   "en": "",
+   "en": "Oh, right, Sedon... Have you been to see[n]Raymond-san yet...?",
    "at": [
     "102A",
     "104C"
@@ -601,7 +601,7 @@
    "speaker": "ベストン",
    "box": "dialogue",
    "jp": "もしまだだったら、[n]早く見せにいってあげな…。",
-   "en": "",
+   "en": "If you haven't, go and let him see you, soon...",
    "at": [
     "1101",
     "111F"
@@ -658,7 +658,7 @@
    "speaker": "ベストン",
    "box": "dialogue",
    "jp": "はやくレイモンドさんに[n]その元気な姿を見せに行ってやりな。",
-   "en": "",
+   "en": "Hurry and go let Raymond-san see you alive[n]and well.",
    "at": [
     "1229",
     "124B"
@@ -687,7 +687,7 @@
    "speaker": "ベストン",
    "box": "dialogue",
    "jp": "お前の顔を見ればレイモンドさん、[n]きっと喜ぶぜ…。",
-   "en": "",
+   "en": "One look at your face, and Raymond-san's sure to[n]be happy...",
    "at": [
     "1300",
     "132C"
@@ -716,7 +716,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "あれ、こんな所にお墓が…。[n]いったい誰のお墓だろう。",
-   "en": "",
+   "en": "Huh? There's a grave here...[n]Whose could it be?",
    "at": [
     "13B8",
     "13DE"
@@ -745,7 +745,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…これが、父さんのお墓……",
-   "en": "",
+   "en": "So this is... Father's grave...",
    "at": [
     "1485"
    ],
@@ -772,7 +772,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…父さん……",
-   "en": "",
+   "en": "Father...",
    "at": [
     "1513"
    ],
@@ -799,7 +799,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "俺がここまで生きて[n]こられたのは、みんな父さんの[n]おかげです…。",
-   "en": "",
+   "en": "It's all thanks to you that I've[n]made it this far alive,[n]Father...",
    "at": [
     "1561",
     "157F",
@@ -830,7 +830,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…父さんの厳しさがあったから[n]どんな苦難にも乗り越えて[n]こられた。",
-   "en": "",
+   "en": "Because you were so strict[n]with me, I could get through[n]any hardship.",
    "at": [
     "15F7",
     "161F",
@@ -861,7 +861,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "父さん、俺、[n]自分の生き方に責任を持つよ！",
-   "en": "",
+   "en": "Father, I'll take responsibility[n]for the way I live!",
    "at": [
     "16C1",
     "16D9"
@@ -890,7 +890,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そして、絶対に取り戻して[n]みせる！[n]俺たちのこの大地を！！",
-   "en": "",
+   "en": "And I swear I'll take it back![n]This land of ours!!",
    "at": [
     "1737",
     "175B",
@@ -921,7 +921,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…兄さん…。",
-   "en": "",
+   "en": "Brother...",
    "at": [
     "17F9"
    ],
@@ -948,7 +948,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…安らかに…、[n]父さん…。",
-   "en": "",
+   "en": "Rest in peace... Father...",
    "at": [
     "1892",
     "18AC"

@@ -17,6 +17,7 @@ import codec
 import disc
 import extract
 import font
+import vm
 import windows
 
 CELL = 12
@@ -30,6 +31,7 @@ MEASURED = (48, 72, 96, 108, 144, 168, 192, 216, 240, 264, 276, 288, 360, 552, 5
 
 NAMES = {"C": ("title",), "L": ("terrain",), "M": ("spell",), "N": ("party", "enemy"), "I": ("class-item",), "c": ("class-item",)}
 FIRST_ITEM = "exe:075B10"  # Copper Sword
+CLEARS = {0x90, 0x91, 0x92, 0x94}  # ops that open, define, empty or close a window
 
 
 @lru_cache
@@ -120,10 +122,49 @@ def found_windows(entries_by_file):
         return dict(zip(names, pool.map(windows.windows, (scripts[int(n)] for n in names), chunksize=4)))
 
 
-def limits(entries_by_file):
+def _clears(code, d, at):
+    """Does the subroutine at `at` empty or change the window before its return?"""
+    while at in code and code[at].op not in (0x68, 0x64):
+        i = code[at]
+        if i.op in CLEARS or i.op == 0x66 and _clears(code, d, vm.u16(d, at + 1)):
+            return True
+        at = i.end
+    return False
+
+
+def pages(d, entries, sizes):
+    """[(rows of the window, [entry, ..])]: the texts, name plate too, that stand in one box together."""
+    code, at, out, page = vm.walk(d), {int(a, 16): e for e in entries for a in e["at"]}, [], []
+    for a, i in sorted(code.items()):
+        if i.text:
+            e = at.get(i.text[0])
+            if e and (not page or page[-1] is not e):
+                page.append(e)
+        elif i.op in CLEARS or i.op in (0x64, 0x65, 0x68) or i.op == 0xC3 and d[a + 1] in (0x6D, 0x6E) \
+                or i.op == 0x66 and _clears(code, d, vm.u16(d, a + 1)):
+            out.append(page)
+            page = []
+    heights = lambda p: [s[1] for e in p for s in sizes[int(e["at"][0], 16)] if s]  # noqa: E731
+    return [(min(heights(p)) // CELL, p) for p in [*out, page] if len(p) > 1 and heights(p)]
+
+
+def used(texts):
+    """Rows that texts drawn after each other in one box take."""
+    return sum(t.replace("[@][n]", "[n]").count("[n]") + t.replace("[@][n]", "[n]").count("[@]") for t in texts) \
+        + sum(not t.endswith(("[;]", "[@]")) for t in texts[:-1]) + 1
+
+
+def shared(entries_by_file, found=None):
+    """{file: pages with more than a name plate and one text}"""
+    scripts, found = extract.scripts(), found or found_windows(entries_by_file)
+    return {n: [(rows, p) for rows, p in pages(scripts[int(n)], es, found[n]) if sum(e["box"] != "plate" for e in p) > 1]
+            for n, es in entries_by_file.items() if n != "exe"}
+
+
+def limits(entries_by_file, found=None, together=None):
     """{entry id: (px, rows)} for script text: the rows a window holds under its name plate before it scrolls without
     waiting for a button. A text the script repeats (`same`) gets the tightest of its places."""
-    found = found_windows(entries_by_file)
+    found = found or found_windows(entries_by_file)
     where, out = boxes(entries_by_file, found), {}
     for name, entries in entries_by_file.items():
         before = None
@@ -139,6 +180,13 @@ def limits(entries_by_file):
                 old = out.get(key, (px, 99))
                 out[key] = min(px, old[0]), min(max(rows, japanese), old[1])
             before = e
+    for in_file in (together or shared(entries_by_file, found)).values():
+        for rows, page in in_file:
+            spare = max(0, rows - used([e["jp"] for e in page]))
+            for e in page:
+                key, own = e.get("same") or e["id"], used([e["jp"]])
+                if e["box"] != "plate" and key in out:
+                    out[key] = out[key][0], min(out[key][1], own + spare)
     return out
 
 

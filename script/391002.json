@@ -19,7 +19,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "森の先に何かいますわ…。",
-   "en": "",
+   "en": "There is something up ahead in[n]the forest...",
    "at": [
     "0115"
    ],
@@ -46,7 +46,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…あっ、あれは！！",
-   "en": "",
+   "en": "Ah! That's...!!",
    "at": [
     "01E1"
    ],
@@ -73,7 +73,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "うわ～っ、[n]魔獣がいっぱいいる！",
-   "en": "",
+   "en": "Whoa, there's a whole bunch[n]of beasts!",
    "at": [
     "0478",
     "048E"
@@ -102,7 +102,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "どうしよう、お兄ちゃん！？",
-   "en": "",
+   "en": "What do we do, Big Brother!?",
    "at": [
     "04DF"
    ],
@@ -115,7 +115,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "[!0][#70]　戦　　う[@]",
-   "en": "",
+   "en": "[!0][#70]　Fight[@]",
    "at": [
     "0522"
    ],
@@ -128,7 +128,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "[!0][#50]　退　　却[!4]",
-   "en": "",
+   "en": "[!0][#50]　Retreat[!4]",
    "at": [
     "0535"
    ],
@@ -155,7 +155,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "この先に[n]何かあるかも知れない！",
-   "en": "",
+   "en": "There might be something[n]up ahead!",
    "at": [
     "061B",
     "062F"
@@ -184,7 +184,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "じゃあ、戦うんだねっ！？",
-   "en": "",
+   "en": "Then we're gonna[n]fight, right!?",
    "at": [
     "06B4"
    ],
@@ -211,7 +211,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うん！[n]いくぞ、ミリィ！！",
-   "en": "",
+   "en": "Yeah! Let's go, Millie!!",
    "at": [
     "074A",
     "075C"
@@ -240,7 +240,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "意味のない戦いは[n]やめようよ、ミリィ。",
-   "en": "",
+   "en": "Let's not get into a pointless[n]fight, Millie.",
    "at": [
     "0C10",
     "0C2C"
@@ -269,7 +269,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "そうだね、お兄ちゃん。[n]それじゃ戻ろうか。",
-   "en": "",
+   "en": "You're right, Big Brother.[n]Let's go back, then.",
    "at": [
     "0CAF",
     "0CD1"
@@ -297,7 +297,7 @@
    "speaker": "バブ",
    "box": "dialogue",
    "jp": "おいセディ！[n]向こうになんかいるぜ。",
-   "en": "",
+   "en": "Hey, Sedon! There's somethin'[n]over there.",
    "at": [
     "0E0D",
     "0E25"
@@ -326,7 +326,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "あれは……！[n]魔獣の群れ！？",
-   "en": "",
+   "en": "Is that...! A pack of beasts!?",
    "at": [
     "10B6",
     "10CE"
@@ -355,7 +355,7 @@
    "speaker": "バブ",
    "box": "dialogue",
    "jp": "どうする、セディ？",
-   "en": "",
+   "en": "What're we gonna do, Sedon?",
    "at": [
     "1149"
    ],
@@ -368,7 +368,7 @@
    "speaker": "バブ",
    "box": "dialogue",
    "jp": "[!0][#70]　戦　　う[@]",
-   "en": "",
+   "en": "[!0][#70]　Fight[@]",
    "at": [
     "1189"
    ],
@@ -381,7 +381,7 @@
    "speaker": "バブ",
    "box": "dialogue",
    "jp": "[!0][#50]　退　　却[!4]",
-   "en": "",
+   "en": "[!0][#50]　Retreat[!4]",
    "at": [
     "119C"
    ],
@@ -438,7 +438,7 @@
    "speaker": "バブ",
    "box": "dialogue",
    "jp": "よーし、[n]いっちょやってやるか！",
-   "en": "",
+   "en": "All right, let's give 'em[n]what for!",
    "at": [
     "1319",
     "132D"
@@ -467,7 +467,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "今は先を急ごう！",
-   "en": "",
+   "en": "Let's keep moving for now!",
    "at": [
     "17EA"
    ],

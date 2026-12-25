@@ -133,14 +133,35 @@ def limits():
     global _limits
     if _limits is None:
         path = ROOT / "work/limits.json"
-        key = hashlib.sha1(b"".join((ROOT / "tools" / f"{n}.py").read_bytes() for n in ("boxtext", "windows", "vm", "batches"))
+        key = hashlib.sha1(b"".join((ROOT / "tools" / f"{n}.py").read_bytes() for n in ("boxtext", "windows", "vm"))
                            + "".join(e["id"] + e["jp"] for _, _, es in docs() for e in es).encode("utf-8")).hexdigest()
         saved = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
         if saved.get("key") != key:
-            saved = {"key": key, "limits": boxtext.limits({p.stem: es for p, _, es in docs()})}
+            entries = {p.stem: es for p, _, es in docs()}
+            found = boxtext.found_windows(entries)
+            together = boxtext.shared(entries, found)
+            saved = {"key": key, "limits": boxtext.limits(entries, found, together),
+                     "pages": [(rows, [(e["id"], e.get("same") or e["id"]) for e in page])
+                               for in_file in together.values() for rows, page in in_file]}
             path.write_text(json.dumps(saved), encoding="utf-8")
         _limits = saved["limits"]
+        _pages.extend(saved["pages"])
     return _limits
+
+
+_pages = []
+
+
+def page_problems(english, entries, only=None):
+    """Texts that stand in one box together must fit it together: the game scrolls the first rows away. english: {id: en}
+    of new lines, else the script's; only: check just the boxes that show one of these ids."""
+    limits()
+    for rows, page in _pages:
+        texts = [english.get(i) or entries[i]["en"] for _, i in page]
+        if all(texts) and (only is None or any(i in only for _, i in page)):
+            most = max(rows, boxtext.used([entries[i]["jp"] for _, i in page]))
+            if boxtext.used(texts) > most:
+                yield f"{' + '.join(i for i, _ in page)}: {boxtext.used(texts)} rows in one box of {most}"
 
 
 def arrange(entry, en):
@@ -194,7 +215,8 @@ def limit_label(entry):
         return ""
     px, rows = limits()[entry["id"]]
     letters = px // 6 // (2 if px >= boxtext.PICTURE else 1)
-    return f"{rows * letters * 9 // 10 if rows > 1 else letters} ({rows}x{letters})"
+    before = next((page[k - 1][0] for _, page in _pages for k in range(1, len(page)) if page[k][0] == entry["id"]), "")
+    return f"{rows * letters * 9 // 10 if rows > 1 else letters} ({rows}x{letters})" + (before and f" under {before[-4:]}")
 
 
 def lines(en):
@@ -270,10 +292,12 @@ def kind(char):
 def has_term(jp, term):
     """term occurs as a whole kana or kanji run: ミン isn't in タイミング, くも isn't in ぼくも."""
     jp = jp.replace(" / ", "")
-    for m in re.finditer(re.escape(term), jp):
-        a, b = m.start(), m.end()
+    a = jp.find(term)  # no regex: a thousand terms overflow re's cache of compiled patterns
+    while a >= 0:
+        b = a + len(term)
         if (a == 0 or kind(jp[a - 1]) != kind(term[0])) and (b == len(jp) or kind(jp[b]) != kind(term[-1])):
             return True
+        a = jp.find(term, a + 1)
     return False
 
 
@@ -302,7 +326,7 @@ def glossary():
 
 
 NAME = re.compile(r"[ァ-ヺ][ァ-ヺー]+")
-COMMON = {"ボール", "ベル", "ベット", "マッチ", "ダック", "エル", "グラス", "パープル", "ティーン", "アーミィ", "スターム", "バーン", "ダディ",
+COMMON = {"ボール", "ベル", "ベット", "マッチ", "ダック", "エル", "グラス", "パープル", "ティーン", "アーミィ", "スターム", "バーン", "ダディ", "パン",
           "キャロット", "マリン", "パーム", "カプル", "クック", "モニュメント", "メリー", "ビースト", "アイス", "ダミー", "スタッフ", "ランボー"}
 # also ordinary words: the terms file shows no name for them
 
@@ -368,12 +392,13 @@ def problems(entry, en, terms):
             out += [f"phrasing Avoid: {a}" + (f" (prefer {ens[0]})" if ens else "") for a in avoid
                     if re.search(rf"(?<!\w){re.escape(a)}(?!\w)", en, re.I)]
             continue
-        out += [f"glossary Avoid: {a}" for a in avoid if (hit or not any(jps)) and re.search(rf"\b{re.escape(a)}\b", en)]
+        out += [f"glossary Avoid: {a}" for a in avoid if (hit or not any(jps)) and a in en
+                and re.search(rf"\b{re.escape(a)}\b", en)]
     # only right after a glossary name: お疲れさん, みなさん, 許さん are no honorifics (52 false hits on guardian);
     # a glossary row for name + honorific (a title: 海賊王様 | Pirate King) rules that pair itself
     names = [j for jps, _, _ in terms for j in jps]
     for jp_form, en_form in HONORIFICS.items():
-        if any(n + jp_form in jp_plain and n + jp_form not in names for n in names) and en_form.lower() not in en.lower():
+        if any(n + jp_form in jp_plain.replace("さまさま", "") and n + jp_form not in names for n in names) and en_form.lower() not in en.lower():
             out.append(f"honorific {jp_form} needs {en_form}")
     if entry.get("box") in LISTS and len(lines(en)) != len(lines(jp)):  # a reflow joined records: blank rows in game
         out.append(f"list has {len(lines(en))} lines, JP {len(lines(jp))}")
@@ -488,7 +513,7 @@ def check_batch(batch, entries, terms):
     for eid, en in rows:
         if eid in entries:
             bad += [f"{eid}: {p}: {en!r}" for p in problems(entries[eid], en, terms)]
-    return bad, dict(rows)
+    return bad + list(page_problems(dict(rows), entries, dict(rows))), dict(rows)
 
 
 def merge(new, overwrite):
@@ -519,6 +544,7 @@ def merge(new, overwrite):
 def check_all(entries, terms, strict):
     """All shipped English; strict (lint) also fails JP with no English unless script/keep_jp.txt lists it."""
     bad = [f"{i}: {p}: {e['en']!r}" for i, e in entries.items() if e.get("en") for p in problems(e, e["en"], terms)]
+    bad += page_problems({}, entries)
     if strict:
         path = SCRIPT / "keep_jp.txt"
         rows = [line.split(None, 1) for line in path.read_text(encoding="utf-8").splitlines()] if path.exists() else []
@@ -707,6 +733,7 @@ def main(argv):
         rows = [(i, arrange(entries[i], en) if i in entries else en) for i, en in rows]
         bad = [f"{i}: {p}: {en!r}" for i, en in rows
                for p in (problems(entries[i], en, terms_) if i in entries else ["unknown id"])]
+        bad += page_problems(dict(rows), entries, dict(rows))
         print(f"{names[0]}: " + ("OK" if not bad else f"{len(bad)} problems"))
         for line in bad:
             print("  " + line)

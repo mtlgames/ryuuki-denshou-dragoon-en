@@ -18,7 +18,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "よし！[n]なんとか勝てたみたいだ！",
-   "en": "",
+   "en": "All right! Looks like I[n]managed to win!",
    "at": [
     "050F",
     "0521"
@@ -47,7 +47,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "僕はここで死んじゃうの…？",
-   "en": "",
+   "en": "Am I going to die here...?",
    "at": [
     "05EC"
    ],
@@ -74,7 +74,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "嫌だよ、そんなの嫌だよ…！[n]……母さん…！！",
-   "en": "",
+   "en": "No... I don't want to die![n]Mother...!!",
    "at": [
     "0643",
     "0669"

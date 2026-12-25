@@ -19,7 +19,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "わ～っ、[n]すごい険しい山道でしゅ！",
-   "en": "",
+   "en": "Wow, what a shteep[n]mountain path!",
    "at": [
     "02AE",
     "02C2"
@@ -48,7 +48,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "どうやらここを登らないと[n]どこにも行けないみたいだな。",
-   "en": "",
+   "en": "Looks like we can't get[n]anywhere without climbing[n]up here.",
    "at": [
     "034E",
     "0372"
@@ -77,7 +77,7 @@
    "speaker": "男の声",
    "box": "dialogue",
    "jp": "なんだ、奴らは！！",
-   "en": "",
+   "en": "Who are they!!",
    "at": [
     "0436"
    ],
@@ -130,7 +130,7 @@
    "speaker": "謎の兵士１",
    "box": "dialogue",
    "jp": "こんな所をうろうろしているとは[n]不審な奴らだ…。",
-   "en": "",
+   "en": "Loitering in a place like this... A[n]suspicious lot.",
    "at": [
     "0A49",
     "0A73"
@@ -158,7 +158,7 @@
    "speaker": "謎の兵士２",
    "box": "dialogue",
    "jp": "今、帝国領内にあのような者を[n]入れるわけにはいかん！",
-   "en": "",
+   "en": "We can't let the likes of them into Imperial[n]territory now!",
    "at": [
     "0B12",
     "0B3A"
@@ -187,7 +187,7 @@
    "speaker": "謎の兵士２",
    "box": "dialogue",
    "jp": "我々の姿を見られた以上、生きては還すな！[n]確実にしとめるぞっ！",
-   "en": "",
+   "en": "They've seen us, so they can't be allowed to live![n]Make sure you finish them off!",
    "at": [
     "0BDF",
     "0C13"
@@ -216,7 +216,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "うひゃ～っ！[n]兵隊しゃんたち、[n]こっちに向かってきましゅよ！",
-   "en": "",
+   "en": "Eeek! The sholdiersh are[n]coming right at ush!",
    "at": [
     "0D7A",
     "0D92",
@@ -233,7 +233,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "[!0][#50][ ]シルバ",
-   "en": "",
+   "en": "[!0][#50][ ]Silva",
    "at": [
     "0E22"
    ],
@@ -246,7 +246,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "剣を抜いているぞ！[n]私たちを攻撃する気か！？",
-   "en": "",
+   "en": "They've drawn their swords! Do[n]they mean to attack us!?",
    "at": [
     "0E3F",
     "0E5D"
@@ -275,7 +275,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…どうしよう、[n]リリス？",
-   "en": "",
+   "en": "What do we do, Lilith?",
    "at": [
     "0EF8",
     "0F12"
@@ -304,7 +304,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…少なくとも奴ら、[n]話し合いをしようっていう[n]感じじゃないな…。",
-   "en": "",
+   "en": "Well, they don't look like they[n]want to talk things over...",
    "at": [
     "0F8E",
     "0FAC",
@@ -335,7 +335,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…どうやら一戦[n]交えなきゃいけないらしい。",
-   "en": "",
+   "en": "Looks like we've got to[n]fight them.",
    "at": [
     "1024",
     "103E"
@@ -364,7 +364,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "いくよっ、みんな！[n]死にたくなかったら[n]戦うんだ！",
-   "en": "",
+   "en": "Let's go, everyone! If you[n]don't want to die, fight!",
    "at": [
     "10CC",
     "10EA",
@@ -395,7 +395,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…うんっ！！",
-   "en": "",
+   "en": "Right!!",
    "at": [
     "1186"
    ],
@@ -422,7 +422,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ふ～ぅ、なんとか[n]勝てたけど……",
-   "en": "",
+   "en": "Phew... We beat them[n]somehow, but...",
    "at": [
     "1B5A",
     "1B76"
@@ -451,7 +451,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…でもあいつら[n]何者なんだろ…？",
-   "en": "",
+   "en": "But who were those[n]guys, anyway?",
    "at": [
     "1BC6",
     "1BE0"
@@ -480,7 +480,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…確かこの[n]アザンドラ大陸には[n]国や町はひとつしかない…。",
-   "en": "",
+   "en": "If I remember right, there's[n]only one nation and one town[n]in all of Azandra...",
    "at": [
     "1C6E",
     "1C84",
@@ -511,7 +511,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "かつて軍事帝国として[n]恐れられたガルバード…",
-   "en": "",
+   "en": "Galbard, once feared as a[n]military empire...",
    "at": [
     "1D32",
     "1D52"
@@ -540,7 +540,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "でもそれはおかしいよ！[n]だってガルバードは１０年前の[n]戦争で破れてすべての戦いを[n]放棄したんだろ？",
-   "en": "",
+   "en": "But that's strange! Galbard[n]lost the war 10 years ago and[n]gave up all fighting, right?",
    "at": [
     "1DDC",
     "1DFE",
@@ -573,7 +573,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…しかし自らしたんじゃない。[n]それはラファールの力に[n]よるものだ。",
-   "en": "",
+   "en": "Not by choice, though. It[n]was the power of Rafale that[n]made them.",
    "at": [
     "1ED0",
     "1EF8",
@@ -604,7 +604,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…それって[n]どういうこと…？",
-   "en": "",
+   "en": "What does that mean...?",
    "at": [
     "1F9A",
     "1FB0"
@@ -633,7 +633,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…さあね。",
-   "en": "",
+   "en": "Who knows.",
    "at": [
     "2002"
    ],
@@ -646,7 +646,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ただ他人のお仕着せは、[n]いつかは嫌になるってことさ。",
-   "en": "",
+   "en": "I'm just saying, when others[n]force something on you, sooner[n]or later you get sick of it.",
    "at": [
     "201D",
     "203F"
@@ -675,7 +675,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "それより先を急ごう、[n]どうにかして魔法石を手に[n]入れないと一生ここで[n]足止めだよ。",
-   "en": "",
+   "en": "Never mind that, let's move.[n]If we can't get a magic[n]stone somehow, we're stuck[n]here for life.",
    "at": [
     "20DE",
     "20FE",
@@ -708,7 +708,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うん、[n]行こうみんな！",
-   "en": "",
+   "en": "Yeah. Let's go, everyone!",
    "at": [
     "21C2",
     "21D4"
@@ -737,7 +737,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "ふっ、私も所詮は人の子、[n]鬼にはなれんか……。",
-   "en": "",
+   "en": "Hmph. So I too am only human. I[n]cannot become a demon...",
    "at": [
     "2D23",
     "2D47"
@@ -766,7 +766,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "さらば、我が子リリス…。",
-   "en": "",
+   "en": "Farewell, Lilith, my child...",
    "at": [
     "2DD6"
    ],
@@ -793,7 +793,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "すべてはもう、戻らぬこと…。",
-   "en": "",
+   "en": "It is all gone, never to[n]return...",
    "at": [
     "2E32"
    ],
@@ -806,7 +806,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "[!4]　　　　　　でも、お互いの心が結ばれたとき、[n][!0]　[n][!4]　　その悲しみをも乗り越えられる強さを手に入れられる。",
-   "en": "",
+   "en": "[!4]　　　　　But when two hearts are joined as one,[n][!0]　[n][!4]　　they gain the strength to overcome even that sorrow.",
    "at": [
     "2F12",
     "2F4C",

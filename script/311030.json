@@ -19,7 +19,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "……うわぁ、[n]勝っちゃったよ！！",
-   "en": "",
+   "en": "Whoa... We actually won!!",
    "at": [
     "0676",
     "068E"
@@ -48,7 +48,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "……ボク、もっと…、[n]もっと研究したかった[n]のに…！！",
-   "en": "",
+   "en": "I wanted to do more... so much[n]more research...!!",
    "at": [
     "074C",
     "076C",

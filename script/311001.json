@@ -19,7 +19,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "よし！[n]雪オオカミを蹴散らしたぞ！",
-   "en": "",
+   "en": "All right! We drove off the[n]snow wolves!",
    "at": [
     "0550",
     "0562"
@@ -47,7 +47,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ミリィちゃんの力、[n]思い知ったかっ！",
-   "en": "",
+   "en": "Now you know how strong[n]Millie-chan is!",
    "at": [
     "05EB",
     "0609"
@@ -76,7 +76,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…僕たち、ここで…、[n]ここで死んじゃうんだ！！",
-   "en": "",
+   "en": "We're going to die... We're[n]going to die here!!",
    "at": [
     "06CD",
     "06ED"
@@ -105,7 +105,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ダメダメお兄ちゃん、[n]雪オオカミなんかに[n]手こずってちゃっ！！",
-   "en": "",
+   "en": "No, no, Big Brother! You can't[n]let some snow wolves give you[n]trouble!!",
    "at": [
     "079E",
     "07BE",
@@ -136,7 +136,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ミリィ！！",
-   "en": "",
+   "en": "Millie!!",
    "at": [
     "0864"
    ],
@@ -163,7 +163,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ミリィが助太刀[n]してあげるよっ！",
-   "en": "",
+   "en": "Millie's here to help you out!",
    "at": [
     "08B2",
     "08CC"

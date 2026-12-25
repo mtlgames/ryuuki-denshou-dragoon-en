@@ -33,7 +33,7 @@
    "speaker": "ベル",
    "box": "dialogue",
    "jp": "鍵がかかっている。",
-   "en": "",
+   "en": "It's locked.",
    "at": [
     "0230"
    ],
@@ -87,7 +87,7 @@
    "speaker": "移動処理暫定版",
    "box": "dialogue",
    "jp": "[!0]どこに移動しますか？[n][!0]　[n][!0]　静寂の森[n][!0]　フェアルード城下[n][!0]　レムルベリー[n][!0]　どこにも行かない",
-   "en": "",
+   "en": "[!0]Go where?[n][!0]　[n][!0]　Forest of[n]Silence[n][!0]　Fairoud Town[n][!0]　Lemurberry[n][!0]　Stay here",
    "at": [
     "06B6",
     "06D8",
@@ -110,7 +110,7 @@
    "speaker": "移動処理暫定版",
    "box": "dialogue",
    "jp": "まだ出来てないよん。",
-   "en": "",
+   "en": "Not finished yet, folks!",
    "at": [
     "07E2"
    ],
@@ -137,7 +137,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "この雪だ、さすがに真夜中に[n]村の外へと出るのは危険だな。",
-   "en": "",
+   "en": "In snow like this, it's too[n]dangerous to leave the village[n]in the middle of the night.",
    "at": [
     "0875",
     "089B"

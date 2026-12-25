@@ -19,7 +19,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…だいぶん顔色がよくなった。[n]さあ、彼女が目を覚ます前に[n]シチューをつくろうかな。",
-   "en": "",
+   "en": "She's got a lot more color[n]now. All right, I'll make the[n]stew before she wakes up.",
    "at": [
     "0188",
     "01B0",
@@ -50,7 +50,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!4]よいしょっと……",
-   "en": "",
+   "en": "[!4]There we go...",
    "at": [
     "06CA"
    ],
@@ -77,7 +77,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!4]とりあえずこれで体が[n]温まるだろう。",
-   "en": "",
+   "en": "[!4]That should warm her up[n]for now.",
    "at": [
     "0952",
     "0974"
@@ -106,7 +106,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!4]早く元気になってくれると[n]いいんだけど…。",
-   "en": "",
+   "en": "[!4]I hope she gets better soon...",
    "at": [
     "09BF",
     "09E5"
@@ -134,7 +134,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0]…やめて…！",
-   "en": "",
+   "en": "[!0]Stop...!",
    "at": [
     "0B5E"
    ],
@@ -188,7 +188,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0]…私は…世界を…！！",
-   "en": "",
+   "en": "[!0]I... the world...!!",
    "at": [
     "0C2C"
    ],
@@ -215,7 +215,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0]…いやぁぁ…！！",
-   "en": "",
+   "en": "[!0]Nooo...!!",
    "at": [
     "0C82"
    ],
@@ -242,7 +242,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!4]…ど、どうしたんだ！？",
-   "en": "",
+   "en": "[!4]Wh-what's wrong!?",
    "at": [
     "0CD6"
    ],
@@ -269,7 +269,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "…んん……",
-   "en": "",
+   "en": "Mmm...",
    "at": [
     "0D33"
    ],
@@ -296,7 +296,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!4]…なにかに[n][!4]うなされているみたいだ…。",
-   "en": "",
+   "en": "[!4]It looks like she's[n][!4]having a bad dream...",
    "at": [
     "0DB6",
     "0DCE"
@@ -353,7 +353,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!4]…今は少しでも多く[n][!4]休ませてあげなきゃ…。",
-   "en": "",
+   "en": "[!4]For now, I should let her[n][!4]rest as much as she can...",
    "at": [
     "0EA8",
     "0EC8"
@@ -368,7 +368,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0]セディは森の入り口で倒れた少女を山小屋へ連れ帰り、",
-   "en": "",
+   "en": "[!0]　Sedon took the girl who had collapsed at the",
    "at": [
     "0FA0"
    ],
@@ -381,7 +381,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0]　[n][!0]　　　　雪に埋もれ冷えきった彼女の身体を",
-   "en": "",
+   "en": "[!0]　[n][!0]　forest's edge to the cabin, and nursed her to",
    "at": [
     "0FE5",
     "0FF5"
@@ -396,7 +396,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0]　[n][!0]　　　　　　　暖めるべく看病した。",
-   "en": "",
+   "en": "[!0]　[n][!0]　warm her body, chilled through by the snow.",
    "at": [
     "1030",
     "1040"
@@ -411,7 +411,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0]しかし謎の少女は深い眠りに",
-   "en": "",
+   "en": "[!0]But the mysterious girl lay",
    "at": [
     "1116"
    ],
@@ -424,7 +424,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0]　[n][!0]ついたまま目覚めることなく、",
-   "en": "",
+   "en": "[!0]　[n][!0]in a deep sleep, not waking,",
    "at": [
     "1143",
     "1153"
@@ -439,7 +439,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0]　[n][!0]　やがて森には夜が訪れた…",
-   "en": "",
+   "en": "[!0]　[n][!0]and night came to the forest.",
    "at": [
     "1182",
     "1192"
@@ -468,7 +468,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…まだ寝てる。",
-   "en": "",
+   "en": "She's still asleep.",
    "at": [
     "147E"
    ],
@@ -523,7 +523,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…顔色がよくなってる。[n]これなら大丈夫そうだね…。",
-   "en": "",
+   "en": "She's got her color back. I[n]think she'll be all right now...",
    "at": [
     "19F9",
     "1A1B"
@@ -580,7 +580,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…この子いくつかな。[n]見た感じは僕と同じ[n]ぐらいだけど…。",
-   "en": "",
+   "en": "I wonder how old she is.[n]She looks about the same[n]age as me...",
    "at": [
     "1AC4",
     "1AE4",
@@ -611,7 +611,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0]…だめ！！",
-   "en": "",
+   "en": "[!0]No!!",
    "at": [
     "1B8E"
    ],
@@ -665,7 +665,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0]……だ、だめっ……！[n][!0]ドラグーンはっ！",
-   "en": "",
+   "en": "[!0]N-no...![n][!0]Not the Dragoon!",
    "at": [
     "1D86",
     "1DA8"
@@ -694,7 +694,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0]…お願い…！[n]使わないで…！！",
-   "en": "",
+   "en": "[!0]Please...! Don't use it...!!",
    "at": [
     "1DFA",
     "1E14"
@@ -723,7 +723,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "おい、君っ…[n]大丈夫かい！？",
-   "en": "",
+   "en": "Hey... Are you all right!?",
    "at": [
     "1EA2",
     "1EBA"
@@ -752,7 +752,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…また、何かに[n]うなされてたみたいだ…。",
-   "en": "",
+   "en": "She was having another bad[n]dream, I think...",
    "at": [
     "1F41",
     "1F5B"
@@ -781,7 +781,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…『ドラグーン』が[n]どうとか言ってたけど…。",
-   "en": "",
+   "en": "She said something about a[n]'Dragoon'...",
    "at": [
     "1FB5",
     "1FD3"
@@ -810,7 +810,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…『ドラグーン』か。[n]いったい何のことだろう？",
-   "en": "",
+   "en": "'Dragoon'... What in the world[n]could that be?",
    "at": [
     "202D",
     "204D"
@@ -825,7 +825,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0]　　…セディは夜を徹して少女を看病した。[n][!0]　",
-   "en": "",
+   "en": "[!0]　　Sedon sat up with the girl all night long.[n][!0]",
    "at": [
     "210D",
     "2143"
@@ -840,7 +840,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0]しかしその晩、少女が目を覚ますことはなかった…",
-   "en": "",
+   "en": "[!0]　　But she did not wake before the morning...",
    "at": [
     "2158"
    ],
@@ -853,7 +853,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0]…やがて漆黒の闇はゆっくりと消え、",
-   "en": "",
+   "en": "[!0]　In time the pitch dark faded,",
    "at": [
     "2240"
    ],
@@ -866,7 +866,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0]　[n][!0]東の空からは生命達に新たな息吹を",
-   "en": "",
+   "en": "[!0]　[n][!0]　and in the east rose a light",
    "at": [
     "2275",
     "2285"
@@ -881,7 +881,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0]　[n][!0]　吹き込む光が昇り始めていた…",
-   "en": "",
+   "en": "[!0]　[n][!0]　to breathe new life into all.",
    "at": [
     "22B8",
     "22C8"
@@ -910,7 +910,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ぶるぶるぶる…",
-   "en": "",
+   "en": "Brrrrr...",
    "at": [
     "2591"
    ],
@@ -937,7 +937,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "やっぱりいくら森の木々が[n]吹雪を遮ってくれてても[n]さすがに夜は寒いなぁ…。",
-   "en": "",
+   "en": "The trees keep the blizzard[n]out, but it sure is cold at[n]night...",
    "at": [
     "25DC",
     "2600",
@@ -968,7 +968,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "こんな時はなんか[n]あったかいものを食べて[n]体の芯から温まりたいよ…。",
-   "en": "",
+   "en": "At times like this, I want to[n]eat something hot and warm up[n]from the inside...",
    "at": [
     "2677",
     "2693",
@@ -1027,7 +1027,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そうだ！",
-   "en": "",
+   "en": "I know!",
    "at": [
     "280B"
    ],
@@ -1054,7 +1054,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "この子も目が覚めたらきっと[n]お腹がすいているだろうし、[n]シチューでも作っておこう！",
-   "en": "",
+   "en": "I bet she'll be hungry too[n]when she wakes up. I'll make us[n]some stew!",
    "at": [
     "2852",
     "2878",
@@ -1085,7 +1085,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "修行の後、お腹空くだろうと[n]思って家からもってきた肉や[n]野菜を山小屋の裏の雪の中に[n]埋めておいたっけ…。",
-   "en": "",
+   "en": "I brought meat and vegetables[n]from home for after training,[n]and buried them in the snow[n]behind the cabin...",
    "at": [
     "28F5",
     "291B",
@@ -1118,7 +1118,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…あっ、[n]鍋が吹いてる！",
-   "en": "",
+   "en": "Ah! The pot's boiling over!",
    "at": [
     "2C63",
     "2C77"
@@ -1147,7 +1147,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "あちっ…！",
-   "en": "",
+   "en": "Ow, hot...!",
    "at": [
     "2F13"
    ],
@@ -1174,7 +1174,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ふ～っ…[n]もう少しで鍋を吹かす[n]とこだった…。",
-   "en": "",
+   "en": "Phew... That pot almost boiled[n]over on me...",
    "at": [
     "2F5F",
     "2F73",
@@ -1205,7 +1205,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…う～ん、いい匂い。",
-   "en": "",
+   "en": "Mmm, smells good.",
    "at": [
     "301A"
    ],
@@ -1232,7 +1232,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ちょっと味見を…",
-   "en": "",
+   "en": "Maybe just a little taste...",
    "at": [
     "306B"
    ],
@@ -1259,7 +1259,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…むぐむぐ…。",
-   "en": "",
+   "en": "Munch, munch...",
    "at": [
     "30BF"
    ],
@@ -1286,7 +1286,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…んっ！！",
-   "en": "",
+   "en": "Mm!!",
    "at": [
     "313C"
    ],
@@ -1313,7 +1313,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…バッチシだ！",
-   "en": "",
+   "en": "It's perfect!",
    "at": [
     "32AB"
    ],
@@ -1340,7 +1340,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "んんんっ…",
-   "en": "",
+   "en": "Mmmm...",
    "at": [
     "3354"
    ],
@@ -1394,7 +1394,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]・・・・おはよう、[n]やっと目が覚めたみたいだね。[<]",
-   "en": "",
+   "en": "[>]Good morning. Looks like you're finally awake.[<]",
    "at": [
     "35D2",
     "35F1"
@@ -1423,7 +1423,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]ちょうどよかった。[n]今、温かいシチューができたところなんだ。[<]",
-   "en": "",
+   "en": "[>]You're just in time. I've made some nice hot stew.[<]",
    "at": [
     "3654",
     "3673"
@@ -1438,7 +1438,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>][!0][#50]少女[<][@]",
-   "en": "",
+   "en": "[>][!0][#50]Girl[<][@]",
    "at": [
     "36BA"
    ],
@@ -1478,7 +1478,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]・・・あ、あなたは・・・！？[<]",
-   "en": "",
+   "en": "[>]Wh-who are you...!?[<]",
    "at": [
     "3761"
    ],
@@ -1505,7 +1505,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]僕はセディ＝キャリバー。[<]",
-   "en": "",
+   "en": "[>]I'm Sedon Caliber.[<]",
    "at": [
     "37C5"
    ],
@@ -1532,7 +1532,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]・・・セディ・・・さん・・・？[<]",
-   "en": "",
+   "en": "[>]Sedon...-san...?[<]",
    "at": [
     "3823"
    ],
@@ -1559,7 +1559,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]うん、いつもはこの森の北にある小さな村で[n][ ]暮らしてるんだ。[<]",
-   "en": "",
+   "en": "[>]That's right. I live in a little village[n][ ]north of this forest.[<]",
    "at": [
     "3896",
     "38CB"
@@ -1588,7 +1588,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]ところで君は？[n]・・・名前はなんて言うの？[<]",
-   "en": "",
+   "en": "[>]What about you? What's your name?[<]",
    "at": [
     "3930",
     "394B"
@@ -1617,7 +1617,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]・・・わ、私の名前は、[;]",
-   "en": "",
+   "en": "[>]M-my name is... [;]",
    "at": [
     "39C4"
    ],
@@ -1630,7 +1630,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・ミュウ。[<]",
-   "en": "",
+   "en": "May.[<]",
    "at": [
     "39FC"
    ],
@@ -1657,7 +1657,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]へ～っ、ミュウって言うんだ、[n]変わった名前だね・・・。[<]",
-   "en": "",
+   "en": "[>]Oh, so you're May. That's an unusual name...[<]",
    "at": [
     "3A5E",
     "3A87"
@@ -1672,7 +1672,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>][!0][#50]ミュウ[<][@][n][>]・・・・・・・・・・・。[<]",
-   "en": "",
+   "en": "[>][!0][#50]May[<][@][n][>]......[<]",
    "at": [
     "3ABE",
     "3AD8"
@@ -1701,7 +1701,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]い、いや・・・、[n]ここら辺じゃ聞かない名前だってこと。[<]",
-   "en": "",
+   "en": "[>]N-no, I just mean it's not a name you hear[n]around here.[<]",
    "at": [
     "3B45",
     "3B62"
@@ -1730,7 +1730,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]そっか・・・ミュウか・・・、[n]よく聞くととってもいい名前だね。[<]",
-   "en": "",
+   "en": "[>]I see... May... You know, the more I hear it, the[n]nicer it sounds.[<]",
    "at": [
     "3BDA",
     "3C03"
@@ -1761,7 +1761,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>][!0][#50]ミュウ[<][@]",
-   "en": "",
+   "en": "[>][!0][#50]May[<][@]",
    "at": [
     "3CC8"
    ],
@@ -1774,7 +1774,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]・・・あ、あの、[n]セディ・・・さん・・・[<]",
-   "en": "",
+   "en": "[>]U-um, Sedon...-san...[<]",
    "at": [
     "3CF0",
     "3D0D"
@@ -1803,7 +1803,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]・・・なに、ミュウ？[<]",
-   "en": "",
+   "en": "[>]What is it, May?[<]",
    "at": [
     "3D6A"
    ],
@@ -1830,7 +1830,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]ここは・・・、",
-   "en": "",
+   "en": "[>]This place...",
    "at": [
     "3DC6"
    ],
@@ -1843,7 +1843,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "いったい、どこなんですか・・・？[<]",
-   "en": "",
+   "en": "Where exactly are we...?[<]",
    "at": [
     "3DF4"
    ],
@@ -1870,7 +1870,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]ここは静寂の森っていう、深い森の中。[<]",
-   "en": "",
+   "en": "[>]This is the Forest of Silence, a deep forest.[<]",
    "at": [
     "3E68"
    ],
@@ -1897,7 +1897,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]そして今僕たちがいるのは、[n]僕と父さんが山にこもって剣の修行をする時に[n]泊まる山小屋さ。[<]",
-   "en": "",
+   "en": "[>]And we're in the cabin where Father and I stay[n]when we go off into the mountains to train with[n]the sword.[<]",
    "at": [
     "3EE1",
     "3F08",
@@ -1928,7 +1928,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]どうだい、[n]見たとおり丸太を積み上げて作っただけの小屋[n]だけど・・・なかなかどうして、暖かいでしょ？[<]",
-   "en": "",
+   "en": "[>]What do you think? It's just a hut made of[n]stacked logs, as you can see, but it's[n]surprisingly warm, isn't it?[<]",
    "at": [
     "3FA2",
     "3FB9",
@@ -1959,7 +1959,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]えっ・・・ええ・・・[<]",
-   "en": "",
+   "en": "[>]Oh... yes...[<]",
    "at": [
     "407C"
    ],
@@ -1986,7 +1986,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]・・・あ、あの、[n]も、もうひとつお聞きしていいですか・・・？[<]",
-   "en": "",
+   "en": "[>]U-um, may I ask you one more thing...?[<]",
    "at": [
     "40D8",
     "40F5"
@@ -2015,7 +2015,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]・・・なに？[n]僕の知ってることならいいんだけど・・・[<]",
-   "en": "",
+   "en": "[>]What is it? I hope it's something I know...[<]",
    "at": [
     "4173",
     "418C"
@@ -2044,7 +2044,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]・・・私、",
-   "en": "",
+   "en": "[>]I...",
    "at": [
     "4213"
    ],
@@ -2057,7 +2057,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・私って、誰なんですか・・・？[<]",
-   "en": "",
+   "en": "Who am I...?[<]",
    "at": [
     "423D"
    ],
@@ -2084,7 +2084,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]・・・えっ？[n]・・・ミュウじゃないの？[<]",
-   "en": "",
+   "en": "[>]Huh? But... aren't you May?[<]",
    "at": [
     "42C0",
     "42D9"
@@ -2113,7 +2113,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]・・・わ、私、わからないんです・・・[<]",
-   "en": "",
+   "en": "[>]I... I do not know...[<]",
    "at": [
     "4338"
    ],
@@ -2140,7 +2140,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]自分が何なのか、どこから来たのか・・・",
-   "en": "",
+   "en": "[>]What I am, where I came from...",
    "at": [
     "43B1"
    ],
@@ -2153,7 +2153,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・どうしてここにいるのか・・・[<]",
-   "en": "",
+   "en": "Why I am here...[<]",
    "at": [
     "43E9"
    ],
@@ -2180,7 +2180,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]自分がミュウって名前だって以外・・・",
-   "en": "",
+   "en": "[>]Apart from my name, May...",
    "at": [
     "446C"
    ],
@@ -2193,7 +2193,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "それ以外のことはなにも覚えていないんです。[<]",
-   "en": "",
+   "en": "I do not remember anything at all.[<]",
    "at": [
     "44B5"
    ],
@@ -2220,7 +2220,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]・・・じゃあ、[n]甲冑の男達に襲われていたことも？[<]",
-   "en": "",
+   "en": "[>]Then... you don't remember being attacked by[n]those men in armor, either?[<]",
    "at": [
     "4533",
     "454E"
@@ -2249,7 +2249,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]・・・ご、ごめんなさい・・・",
-   "en": "",
+   "en": "[>]I... I am sorry...",
    "at": [
     "45C2"
    ],
@@ -2262,7 +2262,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "で、でも、本当になにもわからないの・・・[<]",
-   "en": "",
+   "en": "But truly, I do not know anything...[<]",
    "at": [
     "45F0"
    ],
@@ -2289,7 +2289,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]そうなんだ・・・[<]",
-   "en": "",
+   "en": "[>]I see...[<]",
    "at": [
     "4679"
    ],
@@ -2316,7 +2316,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]・・・い、いや、あやまる事なんかないよ。[n]たぶん倒れていた時に、[n]なにかのショックで記憶が飛んでしまったんだ。[<]",
-   "en": "",
+   "en": "[>]N-no, you don't have to apologize. I bet some[n]kind of shock knocked your memory out while you[n]were lying there.[<]",
    "at": [
     "46D1",
     "4706",
@@ -2374,7 +2374,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]でもよかった。[n]ミュウがちゃんと元気になってくれて。[<]",
-   "en": "",
+   "en": "[>]But I'm glad. You're well again, May, and that's[n]what matters.[<]",
    "at": [
     "4819",
     "4834"
@@ -2403,7 +2403,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]だって最初君をここに運んで来たときは、[n]体中雪のように冷たくて、ベッドに寝かしたあとも[n]夜通しうなされていてとても辛そうだったから・・[<]",
-   "en": "",
+   "en": "[>]When I first carried you here, you were as cold[n]as snow, and even in bed you had bad dreams all[n]night. You looked like you were in such pain...[<]",
    "at": [
     "48AC",
     "48DF",
@@ -2434,7 +2434,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]・・・セディさん、まさか一晩中私の為に・・・[<]",
-   "en": "",
+   "en": "[>]Sedon-san, were you up all night for me...?[<]",
    "at": [
     "499B"
    ],
@@ -2461,7 +2461,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]・・・いや、そんなたいしたことないよ。[n]体力だけには自信あるしね。[<]",
-   "en": "",
+   "en": "[>]Oh, it was nothing, really. If there's one thing[n]I've got, it's stamina.[<]",
    "at": [
     "4A1C",
     "4A4F"
@@ -2490,7 +2490,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]それよりミュウのこれからを考えないと・・・[<]",
-   "en": "",
+   "en": "[>]Anyway, May, let's think about what's next...[<]",
    "at": [
     "4ABD"
    ],
@@ -2517,7 +2517,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]そうだ、一度僕の家においでよ！[n]家に帰れば父さんが、きっとミュウの力に[n]なってくれる！[<]",
-   "en": "",
+   "en": "[>]I know, come to my house! Once we're home, I'm[n]sure my father will help you, May![<]",
    "at": [
     "4B3C",
     "4B67",
@@ -2548,7 +2548,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]僕の父さんは昔、王宮を守る騎士団の隊長を[n]していたスゴイ人なんだ。",
-   "en": "",
+   "en": "[>]My father used to be captain of the knights who[n]guarded the royal palace. He's amazing.",
    "at": [
     "4BFB",
     "4C30"
@@ -2563,7 +2563,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "父さんにできないことなんてないんだから！[<]",
-   "en": "",
+   "en": "There's nothing he can't do![<]",
    "at": [
     "4C59"
    ],
@@ -2590,7 +2590,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]だから心配するなって・・・ミュウ。[n]きっと君の記憶も故郷も、[n]アッという間に思い出せるよ！[<]",
-   "en": "",
+   "en": "[>]So don't you worry... May. You'll remember[n]everything in no time, your past and your[n]home too![<]",
    "at": [
     "4CE2",
     "4D11",
@@ -2621,7 +2621,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]・・・セディさん・・・[<]",
-   "en": "",
+   "en": "[>]Sedon-san...[<]",
    "at": [
     "4D98"
    ],
@@ -2648,7 +2648,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]・・・そうだ、君、ずっと眠ったままだったから、[n]おきたらお腹が空いてると思ってシチューを[n]作ってみたんだ！[<]",
-   "en": "",
+   "en": "[>]Oh, that's right! You've been asleep all this time,[n]so I figured you'd be hungry when you woke up,[n]and I made some stew![<]",
    "at": [
     "4E03",
     "4E3E",
@@ -2679,7 +2679,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]・・・料理なんてあんまりしないから、[n]美味しいかどうかわからないんだけど・・・[<]",
-   "en": "",
+   "en": "[>]I don't cook much, though, so I don't know if it's[n]any good...[<]",
    "at": [
     "4EE3",
     "4F14"
@@ -2708,7 +2708,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]よかったら、一緒に食べない？[<]",
-   "en": "",
+   "en": "[>]Would you like to eat with me?[<]",
    "at": [
     "4F83"
    ],
@@ -2735,7 +2735,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]・・・ありがとう、セディさん・・・[<]",
-   "en": "",
+   "en": "[>]Thank you, Sedon-san...[<]",
    "at": [
     "5001"
    ],
@@ -2762,7 +2762,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]・・・セディさんて・・・優しいのですね。[<]",
-   "en": "",
+   "en": "[>]Sedon-san... you are very kind.[<]",
    "at": [
     "506B"
    ],
@@ -2789,7 +2789,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]いや、そ、そんなことないよ！[n]ただ困っている人を見過ごすようなことをしたら、[n]父さんに何言われるか分かんないからさ・・・[<]",
-   "en": "",
+   "en": "[>]N-no, not really! It's just that if I walked past[n]someone in trouble, who knows what my father[n]would say to me...[<]",
    "at": [
     "50E8",
     "5111",
@@ -2820,7 +2820,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]・・・そ、そんなことより、早く食べようよ[n]シチュー！[<]",
-   "en": "",
+   "en": "[>]A-anyway, never mind that, let's hurry up and[n]eat! The stew![<]",
    "at": [
     "51B3",
     "51E8"
@@ -2849,7 +2849,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]・・・ふふふっ。[n]ええ、ではご馳走にならせて頂きますわ。[<]",
-   "en": "",
+   "en": "[>]Hee hee. Yes, then I will gladly accept your[n]invitation.[<]",
    "at": [
     "5230",
     "524D"
@@ -2878,7 +2878,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ぱくぱくぱく。",
-   "en": "",
+   "en": "Munch munch munch.",
    "at": [
     "5394"
    ],
@@ -2905,7 +2905,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…どう、ミュウ？[n]母さんが作ってるところを[n]思い出して、見よう見まねで[n]作ってみたんだけど。",
-   "en": "",
+   "en": "How is it, May? I tried to copy[n]how my mother makes it, as[n]best I could remember.",
    "at": [
     "53E1",
     "53FD",
@@ -2938,7 +2938,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…えっ…？[n]…そ、そうですね。",
-   "en": "",
+   "en": "Huh...? Oh... y-yes, well...",
    "at": [
     "54CA",
     "54E0"
@@ -2967,7 +2967,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…とっても、[n]美味しいです…。",
-   "en": "",
+   "en": "It is... very good...",
    "at": [
     "552F",
     "5547"
@@ -2996,7 +2996,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "わ～っ、よかった。[n]さあ、じゃんじゃん食べてよ！[n]おかわりもあるからさ！",
-   "en": "",
+   "en": "Oh, good! Go on, eat up! There's[n]plenty more!",
    "at": [
     "5594",
     "55B2",
@@ -3027,7 +3027,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…は、はい…。",
-   "en": "",
+   "en": "Y-yes...",
    "at": [
     "562D"
    ],
@@ -3082,7 +3082,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "あの…ミュウ、[n]ひとつ聞いていい？",
-   "en": "",
+   "en": "Um... May, can I ask you[n]something?",
    "at": [
     "5708",
     "5722"
@@ -3111,7 +3111,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…なんですか？",
-   "en": "",
+   "en": "What is it?",
    "at": [
     "57A3"
    ],
@@ -3138,7 +3138,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "『ドラグーン』って…[n]何のこと？",
-   "en": "",
+   "en": "This 'Dragoon'... What is it?",
    "at": [
     "57EE",
     "580E"
@@ -3167,7 +3167,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…えっ…？",
-   "en": "",
+   "en": "Huh...?",
    "at": [
     "5855"
    ],
@@ -3194,7 +3194,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ミュウ、うなされている時[n]そんな事を言っていたから…。",
-   "en": "",
+   "en": "You said it while you were[n]having a bad dream, May...",
    "at": [
     "589C",
     "58C2"
@@ -3251,7 +3251,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…ごめんなさい、[n]…全然覚えてないの…。",
-   "en": "",
+   "en": "I am sorry... I do not remember[n]it at all...",
    "at": [
     "599A",
     "59B6"
@@ -3280,7 +3280,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "べ、別に[n]謝る必要なんかないよ！",
-   "en": "",
+   "en": "Y-you don't have to apologize!",
    "at": [
     "5A09",
     "5A1D"
@@ -3309,7 +3309,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…君の記憶の手がかりに[n]って思っただけなんだ。",
-   "en": "",
+   "en": "I just thought it might be a[n]clue to your memory.",
    "at": [
     "5A70",
     "5A92"
@@ -3338,7 +3338,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…ご、ごめんなさい…。",
-   "en": "",
+   "en": "I-I am sorry...",
    "at": [
     "5AE5"
    ],
@@ -3351,7 +3351,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "私自身のことなのに[n]何も思い出せなくて…。",
-   "en": "",
+   "en": "This is about me, and yet I[n]cannot remember anything...",
    "at": [
     "5B0C",
     "5B2A"
@@ -3380,7 +3380,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "だからっ、[n]謝らないでよミュウ！",
-   "en": "",
+   "en": "Come on, May, stop apologizing!",
    "at": [
     "5B7D",
     "5B93"
@@ -3409,7 +3409,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "それよりシチュー、[n]じゃんじゃん食べて！",
-   "en": "",
+   "en": "Never mind that, have some[n]stew! Eat up!",
    "at": [
     "5BE4",
     "5C02"
@@ -3438,7 +3438,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…セディさん…。",
-   "en": "",
+   "en": "Sedon-san...",
    "at": [
     "5C85"
    ],
@@ -3465,7 +3465,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ひとりで歩ける、[n]ミュウ？",
-   "en": "",
+   "en": "Can you walk on your own, May?",
    "at": [
     "5D84",
     "5DA0"
@@ -3494,7 +3494,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "ええ、大丈夫です、[n]セディさん。",
-   "en": "",
+   "en": "Yes, I am fine, Sedon-san.",
    "at": [
     "5E1C",
     "5E3A"
@@ -3523,7 +3523,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "それじゃあ、行こうか、[n]ミュウ。",
-   "en": "",
+   "en": "Then let's go, May.",
    "at": [
     "5E88",
     "5EAA"
@@ -3552,7 +3552,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "はい…。",
-   "en": "",
+   "en": "Yes...",
    "at": [
     "5EF4"
    ],
@@ -3565,7 +3565,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "[!0]　[#50]ミュウ[#70]を連れて、家に戻ることにした…　",
-   "en": "",
+   "en": "[!0]　Sedon decided to take [#50]May[#70] home...",
    "at": [
     "608F"
    ],

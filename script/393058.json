@@ -19,7 +19,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…おい、セディ！[n]ラファールが見えてきたぞ！",
-   "en": "",
+   "en": "Hey, Sedon! Rafale's coming[n]into view!",
    "at": [
     "045A",
     "0476"
@@ -76,7 +76,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…ラファールが…[n]…燃えている……！",
-   "en": "",
+   "en": "Rafale... Rafale is burning...!",
    "at": [
     "0FD1",
     "0FED"
@@ -105,7 +105,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ちくしょう奴ら、[n]なんてことをするんだ！",
-   "en": "",
+   "en": "Damn them! How could they do[n]something like this!",
    "at": [
     "1073",
     "108F"
@@ -134,7 +134,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…あれじゃ、[n]手も足も出せないじゃない！",
-   "en": "",
+   "en": "We can't lay a finger on[n]that thing!",
    "at": [
     "10E7",
     "10FF"
@@ -163,7 +163,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…夢と……、[n]夢と同じだ……。",
-   "en": "",
+   "en": "It's the dream... It's just like[n]my dream...",
    "at": [
     "119C",
     "11B4"
@@ -192,7 +192,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "空飛ぶ船が町を[n]火の海に変えていく…",
-   "en": "",
+   "en": "A flying ship turning the town[n]into a sea of fire...",
    "at": [
     "1206",
     "1220"
@@ -221,7 +221,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そして町の人たちは[n]叫び苦しみながら[n]逃げまどう…。",
-   "en": "",
+   "en": "And the people scream and[n]suffer as they run for their[n]lives...",
    "at": [
     "1276",
     "1296",
@@ -252,7 +252,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…みんな、[n]あの夢と同じだ…。",
-   "en": "",
+   "en": "It's all just like that dream...",
    "at": [
     "1302",
     "1318"
@@ -281,7 +281,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…ここはいっかい[n]ハイラッドに戻ろう！",
-   "en": "",
+   "en": "Let's go back to Hailad[n]for now!",
    "at": [
     "13AA",
     "13C6"
@@ -310,7 +310,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "相手があんな化け物じゃ[n]手の出しようがないよ！",
-   "en": "",
+   "en": "We can't do a thing against a[n]monstrosity like that!",
    "at": [
     "141E",
     "1440"
@@ -339,7 +339,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "そうだな、ここは[n]奴らに見つからないうちに[n]この場を去った方が賢明だな。",
-   "en": "",
+   "en": "Yeah. Smart thing's to clear[n]outta here before they[n]spot us.",
    "at": [
     "14CA",
     "14E6",
@@ -370,7 +370,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ダメだ！！[n]このままラファールの[n]人たちを見殺しには[n]できないよ！",
-   "en": "",
+   "en": "No!! We can't just leave the[n]people of Rafale to die!",
    "at": [
     "159A",
     "15B2",
@@ -403,7 +403,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…セディの気持ちはわかるけど[n]あんなのが相手じゃ、私たちの[n]力じゃどうしようもないよ！",
-   "en": "",
+   "en": "I know how you feel, Sedon,[n]but against something like[n]that, we're powerless!",
    "at": [
     "1670",
     "1698",
@@ -434,7 +434,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "で、でも、ラファールが…！[n]あの、きれいだった[n]ラファールの国が…！",
-   "en": "",
+   "en": "B-but Rafale...! That[n]beautiful kingdom of[n]Rafale...!",
    "at": [
     "171C",
     "1742",
@@ -465,7 +465,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…今回ばかりはあんたの[n]わがままに付き合って[n]らんないわ。",
-   "en": "",
+   "en": "This is one time I can't go[n]along with your selfish whims.",
    "at": [
     "17B6",
     "17D8",
@@ -496,7 +496,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ジェノア、[n]セディのことはいいから、[n]はやくハイラッドに戻って！",
-   "en": "",
+   "en": "Genoa, never mind Sedon. Just[n]get us back to Hailad, fast!",
    "at": [
     "1846",
     "185E",
@@ -527,7 +527,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…ダ、ダメだ！！",
-   "en": "",
+   "en": "N-no, we can't!!",
    "at": [
     "1DD9"
    ],
@@ -554,7 +554,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ちょっと、ちょっと、[n]あんたまでなんてこと[n]言い出すの！",
-   "en": "",
+   "en": "Hey, hey, hold on! Don't you[n]start, too!",
    "at": [
     "1E5D",
     "1E7F",
@@ -585,7 +585,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "そうじゃなくて、[n]コイツの操縦がきかないんだ！",
-   "en": "",
+   "en": "That's not it! The controls[n]won't respond!",
    "at": [
     "1F21",
     "1F3D"
@@ -614,7 +614,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "さっきから必死でレバーを[n]引いてるんだけど、[n]うんともすんとも言わない！",
-   "en": "",
+   "en": "I've been pulling the lever as[n]hard as I can, but it won't do[n]a thing!",
    "at": [
     "1F9D",
     "1FC1",
@@ -645,7 +645,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "なんですって！！",
-   "en": "",
+   "en": "What did you say!!",
    "at": [
     "203B"
    ],
@@ -672,7 +672,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "ダメだ！[n]エンジンも止まらない！",
-   "en": "",
+   "en": "It's no good! The engine won't[n]stop, either!",
    "at": [
     "22BE",
     "22D2"
@@ -701,7 +701,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…このままじゃ[n]ガルバードの飛空機械の[n]中に突っ込んじまうぞ！",
-   "en": "",
+   "en": "At this rate we'll plow right[n]into that Galbard airship!",
    "at": [
     "285F",
     "2879",
@@ -732,7 +732,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…お、おいジェノア、[n]なんとかしろよ！",
-   "en": "",
+   "en": "H-hey, Genoa, do somethin'!",
    "at": [
     "2925",
     "2945"
@@ -761,7 +761,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…ダメだっ、[n]全然止まらない！",
-   "en": "",
+   "en": "It's no use! It won't[n]stop at all!",
    "at": [
     "2E99",
     "2EB1"
@@ -790,7 +790,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…お、おい！[n]どうにかしろよ！！",
-   "en": "",
+   "en": "H-hey! Ya gotta do somethin'!!",
    "at": [
     "2F39",
     "2F51"
@@ -819,7 +819,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "空飛ぶ船にぶつかるっ！！",
-   "en": "",
+   "en": "We're going to hit the[n]flying ship!!",
    "at": [
     "3441"
    ],

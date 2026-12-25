@@ -19,7 +19,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "そわそわ、そわそわ…",
-   "en": "",
+   "en": "Fidget, fidget...",
    "at": [
     "0138"
    ],
@@ -46,7 +46,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "どうしたんだろ、お兄ちゃん、[n]一晩中帰ってこないなんて…。",
-   "en": "",
+   "en": "What's happened to Big[n]Brother? He's been out all[n]night long...",
    "at": [
     "03FD",
     "0425"
@@ -75,7 +75,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "まさか、森の中で倒れて、[n]動けなくなっちゃったとか…",
-   "en": "",
+   "en": "What if he collapsed in the[n]forest and can't move...",
    "at": [
     "0483",
     "04A7"
@@ -132,7 +132,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ダメ！[n]もう、待ってるだけ[n]なんてイヤ！！",
-   "en": "",
+   "en": "No! Millie can't stand just[n]waiting around anymore!!",
    "at": [
     "0587",
     "0599",
@@ -163,7 +163,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "お母ちゃん！[n]やっぱりミリィ、森の方、[n]探しに行って来るっ！！",
-   "en": "",
+   "en": "Mommy! Millie's going to the[n]forest to look for him[n]after all!!",
    "at": [
     "069A",
     "06B2",
@@ -194,7 +194,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "駄目よ、ミリィ！[n]勝手に村の外に出ては…",
-   "en": "",
+   "en": "You mustn't, Millie! Don't[n]go leaving the village on[n]your own...",
    "at": [
     "0941",
     "095D"
@@ -223,7 +223,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "…セディ！？",
-   "en": "",
+   "en": "Sedon!?",
    "at": [
     "0B6A"
    ],
@@ -250,7 +250,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "えっ？",
-   "en": "",
+   "en": "Huh?",
    "at": [
     "0BEA"
    ],
@@ -277,7 +277,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "お兄ちゃんっ！！",
-   "en": "",
+   "en": "Big Brother!!",
    "at": [
     "0CE9"
    ],
@@ -304,7 +304,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "お兄ちゃん…いったい、",
-   "en": "",
+   "en": "Big Brother... where in the...",
    "at": [
     "1623"
    ],
@@ -317,7 +317,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "いったい[n]どこに行ってたのよっ！",
-   "en": "",
+   "en": "Where in the world have[n]you been!?",
    "at": [
     "164A",
     "165E"
@@ -346,7 +346,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "みんな…[n]お父ちゃんもお母ちゃんも、[n]そして村の人達も……",
-   "en": "",
+   "en": "Everyone... Daddy, and Mommy,[n]and all the people in the[n]village...",
    "at": [
     "16B6",
     "16CA",
@@ -377,7 +377,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "みんな、お兄ちゃんの事、[n]スッゴク、心配してたん[n]だからっ！！",
-   "en": "",
+   "en": "Everybody was sooo worried[n]about you, Big Brother!!",
    "at": [
     "1746",
     "176A",
@@ -408,7 +408,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ごめん、ミリィ。[n]迷惑かけちゃって。",
-   "en": "",
+   "en": "Sorry, Millie. I caused you all[n]a lot of trouble.",
    "at": [
     "180C",
     "182A"
@@ -437,7 +437,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…でも…",
-   "en": "",
+   "en": "But...",
    "at": [
     "18B5"
    ],
@@ -450,7 +450,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "でも、お兄ちゃんが[n]なんともなくて[n]ホント、よかった…。",
-   "en": "",
+   "en": "But Millie's really, really glad[n]you're okay, Big Brother...",
    "at": [
     "18CE",
     "18EC",
@@ -481,7 +481,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミリィ…。",
-   "en": "",
+   "en": "Millie...",
    "at": [
     "198E"
    ],
@@ -508,7 +508,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "ご、ごめんなさい…[n]セディさんが村に帰れなかった[n]のは、私のせいなんです…。",
-   "en": "",
+   "en": "I-I am sorry... It is my fault[n]that Sedon-san could not[n]return to the village...",
    "at": [
     "1B5E",
     "1B7C",
@@ -567,7 +567,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…お兄ちゃん、[n]この女の子、誰？",
-   "en": "",
+   "en": "Big Brother, who's this girl?",
    "at": [
     "1C7C",
     "1C96"
@@ -596,7 +596,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "い、いや、[n]静寂の森に行く途中に…",
-   "en": "",
+   "en": "W-well, on the way to the[n]Forest of Silence, I...",
    "at": [
     "1D1F",
     "1D35"
@@ -625,7 +625,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "なにぃ～っ！！[n]森に行く途中ナンパした[n]ですって～っ！！！",
-   "en": "",
+   "en": "Whaaat!! You picked up a girl on[n]the way to the forest!?",
    "at": [
     "1DBF",
     "1DD9",
@@ -656,7 +656,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "お、おい、誰もそんな事[n]言ってないだろ！",
-   "en": "",
+   "en": "H-hey, nobody said anything[n]like that!",
    "at": [
     "1E81",
     "1EA3"
@@ -685,7 +685,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…って事は、まさか一晩中[n]帰って来なかったのも…",
-   "en": "",
+   "en": "So don't tell me that's why you[n]didn't come home all night...",
    "at": [
     "1EF5",
     "1F19"
@@ -714,7 +714,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ち、違うって！[n]ま、待て、ミリィ！",
-   "en": "",
+   "en": "N-no, that's not it![n]W-wait, Millie!",
    "at": [
     "1F71",
     "1F8B"
@@ -729,7 +729,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "話は最後まで聞け！！",
-   "en": "",
+   "en": "Hear me out to the end!!",
    "at": [
     "1FAE"
    ],
@@ -756,7 +756,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "も、もうミリィ、怒った！[n]ミリィ、お兄ちゃんの事、[n]許してあげないんだからっ！[n][!0]　",
-   "en": "",
+   "en": "N-now Millie's mad! Millie won't[n]ever forgive you, Big Brother![n][!0]",
    "at": [
     "2004",
     "2028",
@@ -789,7 +789,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "やめないか、２人とも！",
-   "en": "",
+   "en": "Stop it, both of you!",
    "at": [
     "20FD"
    ],
@@ -816,7 +816,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "父さん…",
-   "en": "",
+   "en": "Father...",
    "at": [
     "2A13"
    ],
@@ -843,7 +843,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "セディ、私はお前のとった[n]行動をとがめるつもりはない。",
-   "en": "",
+   "en": "Sedon, I have no intention[n]of reproaching you for[n]what you did.",
    "at": [
     "2A9D",
     "2AC1"
@@ -872,7 +872,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "お前とて、もう１５。己の[n]生き方は自分で見つけねば[n]ならぬ歳だからな。",
-   "en": "",
+   "en": "You are fifteen now. You are[n]of an age when you must find[n]your own way to live.",
    "at": [
     "2B23",
     "2B47",
@@ -903,7 +903,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "だが、それは同時に[n]自分自身の行動について[n]責任をとらねばならないと[n]いう事だ。",
-   "en": "",
+   "en": "But that also means you must[n]take responsibility for your[n]own actions.",
    "at": [
     "2BC3",
     "2BE1",
@@ -936,7 +936,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "私はお前に…",
-   "en": "",
+   "en": "I want you to...",
    "at": [
     "2C77"
    ],
@@ -963,7 +963,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "おふっ……、[n]ごほっ、ごほっ！！",
-   "en": "",
+   "en": "Ugh... Cough, cough!!",
    "at": [
     "2D5F",
     "2D77"
@@ -992,7 +992,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "お父ちゃんっ、[n]大丈夫っ！？",
-   "en": "",
+   "en": "Daddy! Are you okay!?",
    "at": [
     "2FD8",
     "2FF2"
@@ -1021,7 +1021,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "父さん、大丈夫？",
-   "en": "",
+   "en": "Father, are you all right?",
    "at": [
     "3072"
    ],
@@ -1048,7 +1048,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "だ、大丈夫…[n]ちょっと咳込んだだけだ。",
-   "en": "",
+   "en": "I-I'm fine... It was only a[n]little cough.",
    "at": [
     "3163",
     "317B"
@@ -1077,7 +1077,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "…それより、セディ、[n]お前には私の持つ力、[n]技のすべてを教えたつもりだ。",
-   "en": "",
+   "en": "More to the point, Sedon, I[n]believe I have taught you all[n]my strength and all my skills.",
    "at": [
     "31D9",
     "31F9",
@@ -1108,7 +1108,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "しかしそれをどう使うかは[n]お前自身の心にしか解らん。",
-   "en": "",
+   "en": "But how to use them is[n]something only your own heart[n]can know.",
    "at": [
     "327B",
     "329F"
@@ -1137,7 +1137,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "私にはお前を束縛する権限も、[n]理由もない…。",
-   "en": "",
+   "en": "I have neither the right nor[n]any reason to bind you...",
    "at": [
     "32FF",
     "3327"
@@ -1166,7 +1166,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "しかしこれだけは[n]聞いておいてくれ。",
-   "en": "",
+   "en": "But hear me on this one thing.",
    "at": [
     "337B",
     "3397"
@@ -1195,7 +1195,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "“生きる”という事は、[n]尊く、そして儚いものだ。",
-   "en": "",
+   "en": "To \"live\" is a precious thing,[n]and a fleeting one.",
    "at": [
     "33EF",
     "3411"
@@ -1224,7 +1224,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "…たしかに自分だけが[n]楽しく生きられればいい、",
-   "en": "",
+   "en": "It is true that if I alone can[n]live happily, all is well...",
    "at": [
     "346F",
     "348F"
@@ -1239,7 +1239,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "そう考えるのは楽だ。",
-   "en": "",
+   "en": "That is an easy thing[n]to think.",
    "at": [
     "34B8"
    ],
@@ -1266,7 +1266,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "しかし、今を生きない者に[n]未来を切り開く資格は無い！",
-   "en": "",
+   "en": "But those who do not live in[n]the present have no right to[n]carve out a future!",
    "at": [
     "3512",
     "3536"
@@ -1295,7 +1295,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "いいかセディ、",
-   "en": "",
+   "en": "Listen well, Sedon.",
    "at": [
     "3596"
    ],
@@ -1308,7 +1308,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "つまらぬ生き方だけはするな。",
-   "en": "",
+   "en": "Never live a worthless life.",
    "at": [
     "35B5"
    ],
@@ -1335,7 +1335,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "それが、[n]お前の責任というものだ。",
-   "en": "",
+   "en": "That is what your[n]responsibility means.",
    "at": [
     "3617",
     "362B"

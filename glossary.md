@@ -105,8 +105,9 @@ translated entries in `script/` (`minor_names`), puts the ones a batch needs in 
 | 三日月島 | Crescent Isle | | | |
 | 星降る町 | Town of Falling Stars | | | |
 | ソルフォルス / ソルフォス | Solfors | | the resistance; Estorian for "sun" | Solforce |
-| 解放軍 | Liberation Army / Liberation | | the Solfors' soldiers; 解放組織 -> liberation movement | |
+| 解放軍 | Liberation Army / Liberation / Liberator | | the Solfors' soldiers; 解放組織 -> liberation movement | |
 | 帝国 | Empire / Imperial / Emperor | | | |
+| 帝王 / 皇帝 | Emperor / Imperial | | 帝王閣下 -> Your Majesty / the Emperor | |
 | 帝国兵 | Imperial | | Imperial soldier(s) | |
 | ハイラッドテクニクス | Hailad Technics | | arms company | |
 | スターダスト教会 | Stardust Church | | | |
@@ -127,6 +128,11 @@ translated entries in `script/` (`minor_names`), puts the ones a batch needs in 
 | 魔法石 | magic stone | | fuel of the flying machine | |
 | 飛行機械 | flying machine | | Genoa's | |
 | 飛行艇 / 飛空艇 / 飛空船 / 飛行挺 | airship | | | |
+| 飛空機械 | airship | | the enemy's, 393058 | |
+| 空飛ぶ箱船 | flying ark | | | |
+| 飛空技術 | flight technology | | | |
+| 城塞 | fortress / castle | | | |
+| 城下町 | castle town | | | |
 | 攻撃艇 / 飛空攻撃艇 / 攻撃挺 | gunship | | | |
 | 飛空巡洋艦 | cruiser | | imperial cruiser | |
 | 空飛ぶ船 | flying ship | | what people who know no airships say | |

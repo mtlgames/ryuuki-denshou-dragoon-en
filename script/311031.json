@@ -19,7 +19,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "魔獣退治なんて[n]ちょろい、ちょろい！！",
-   "en": "",
+   "en": "Slaying demon beasts?[n]Easy, easy!!",
    "at": [
     "085A",
     "0874"
@@ -48,7 +48,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "力が強いったって所詮は魔獣、[n]ちょろい、ちょろいっ！！",
-   "en": "",
+   "en": "Strong or not, a beast's just[n]a beast. Easy, easy!!",
    "at": [
     "0CF2",
     "0D1A"
@@ -77,7 +77,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…この私が魔獣ごときに[n]負けるなんてっ…！！",
-   "en": "",
+   "en": "Me, losing to some mere[n]beast...!!",
    "at": [
     "0DD7",
     "0DF9"

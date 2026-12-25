@@ -19,7 +19,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…あっ、あれは！！",
-   "en": "",
+   "en": "Ah! Is that...!!",
    "at": [
     "010B"
    ],
@@ -46,7 +46,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…雪オオカミの大群だ！",
-   "en": "",
+   "en": "It's a whole pack of[n]snow wolves!",
    "at": [
     "03AF"
    ],
@@ -73,7 +73,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…どうしよう、ここを[n]通るには雪オオカミと[n]戦わなきゃいけない！",
-   "en": "",
+   "en": "What do we do? To get through[n]here, we'll have to fight the[n]snow wolves!",
    "at": [
     "048F",
     "04AF",
@@ -103,7 +103,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "どうします、[n]セディさん…。",
-   "en": "",
+   "en": "What should we do,[n]Sedon-san...?",
    "at": [
     "0557",
     "056F"
@@ -118,7 +118,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "[!0][#70]　戦　　う[@]",
-   "en": "",
+   "en": "[!0][#70]　Fight[@]",
    "at": [
     "05AB"
    ],
@@ -131,7 +131,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "[!0][#50]　退　　却[!4]",
-   "en": "",
+   "en": "[!0][#50]　Retreat[!4]",
    "at": [
     "05BE"
    ],
@@ -158,7 +158,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…僕はもう、[n]後戻りはできないんだ！",
-   "en": "",
+   "en": "There's no turning back[n]for me now!",
    "at": [
     "06AE",
     "06C6"
@@ -187,7 +187,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "行こう、ミュウ！",
-   "en": "",
+   "en": "Let's go, May!",
    "at": [
     "071E"
    ],
@@ -214,7 +214,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…ええっ！",
-   "en": "",
+   "en": "Yes...!",
    "at": [
     "07A2"
    ],
@@ -241,7 +241,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…あれだけの数を相手に[n]したらひとたまりもない。",
-   "en": "",
+   "en": "We wouldn't stand a chance[n]against that many...",
    "at": [
     "0DF5",
     "0E17"
@@ -270,7 +270,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "１度、出直そう…。",
-   "en": "",
+   "en": "Let's go back and try again[n]later...",
    "at": [
     "0E6C"
    ],
@@ -297,7 +297,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…ええ……。",
-   "en": "",
+   "en": "Yes...",
    "at": [
     "0EED"
    ],
@@ -324,7 +324,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ふぅ、ミリィの白魔法の[n]おかげで助かった。",
-   "en": "",
+   "en": "Phew... Millie's white magic[n]saved us.",
    "at": [
     "1046",
     "106A"
@@ -353,7 +353,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "一時はどうなるかと[n]思ったよ…。",
-   "en": "",
+   "en": "I thought we were done for[n]back there...",
    "at": [
     "10BE",
     "10DC"
@@ -382,7 +382,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "へへへっ、[n]どんなもんだい！[n]ミリィの力は！",
-   "en": "",
+   "en": "Heh heh heh! How about that![n]That's Millie's power!",
    "at": [
     "115C",
     "1172",
@@ -413,7 +413,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "ありがとうございます、[n]ミリィさん。",
-   "en": "",
+   "en": "Thank you very much,[n]Millie-san.",
    "at": [
     "1210",
     "1232"
@@ -442,7 +442,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "でもよく偶然会えたよな、[n]こんな村から離れた場所で。",
-   "en": "",
+   "en": "But it's amazing we ran into[n]you by chance, this far from[n]the village.",
    "at": [
     "12B2",
     "12D6"
@@ -471,7 +471,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "偶然じゃないよ。[n]だってミリィお兄ちゃんのこと[n]追って来たんだもん。",
-   "en": "",
+   "en": "It wasn't by chance. Millie came[n]after you, Big Brother.",
    "at": [
     "1332",
     "134E",
@@ -502,7 +502,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…えっ！？",
-   "en": "",
+   "en": "Huh!?",
    "at": [
     "13CC"
    ],
@@ -529,7 +529,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "お兄ちゃん、[n]ミュウさんの生まれ故郷を[n]探しに行くんでしょ！？",
-   "en": "",
+   "en": "You're going to look for the[n]place May-san was born, right,[n]Big Brother!?",
    "at": [
     "1418",
     "1430",
@@ -560,7 +560,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "安心して、ミリィも手伝って[n]あげるよ！",
-   "en": "",
+   "en": "Don't worry, Millie will[n]help too!",
    "at": [
     "14AC",
     "14D2"
@@ -589,7 +589,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "これでお兄ちゃん、百人力！[n]よかったねっ！！",
-   "en": "",
+   "en": "Now you've got the strength[n]of a hundred, Big Brother![n]Lucky you!!",
    "at": [
     "151E",
     "1544"
@@ -618,7 +618,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…お、おい、ミリィ…",
-   "en": "",
+   "en": "H-hey, Millie...",
    "at": [
     "1596"
    ],
@@ -645,7 +645,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…安心して、お父ちゃんと[n]お母ちゃんからは許して[n]もらったから。",
-   "en": "",
+   "en": "Don't worry, Daddy and Mommy[n]said it's okay.",
    "at": [
     "15EC",
     "1610",
@@ -676,7 +676,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そういう問題[n]じゃなくて！！",
-   "en": "",
+   "en": "That's not the problem!!",
    "at": [
     "1682",
     "169A"
@@ -705,7 +705,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "どうしてお前が一緒に[n]来なきゃいけないんだ！",
-   "en": "",
+   "en": "Why do you have to come[n]with us!?",
    "at": [
     "16EA",
     "170A"
@@ -734,7 +734,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "別にそんなこと、[n]どうでもいいでしょ。",
-   "en": "",
+   "en": "Who cares about[n]that, anyway?",
    "at": [
     "1762",
     "177E"
@@ -763,7 +763,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "それよりも３人力を合わせて、[n]ミュウさんの故郷を探しに[n]レッツゴー！！",
-   "en": "",
+   "en": "Never mind that! The three of[n]us team up and find May-san's[n]home! Let's go!!",
    "at": [
     "17D4",
     "17FC",
@@ -794,7 +794,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "さあ行こっ、[n]お兄ちゃんっ！！",
-   "en": "",
+   "en": "Come on, Big Brother,[n]let's go!!",
    "at": [
     "18F6",
     "190E"
@@ -809,7 +809,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "[!0][#50][>]ミリィ",
-   "en": "",
+   "en": "[!0][#50][>]Millie",
    "at": [
     "1C27"
    ],
@@ -822,7 +822,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "・・・お兄ちゃん、はやく、はやくっ！！[<]",
-   "en": "",
+   "en": "Hurry, Big Brother, hurry!![<]",
    "at": [
     "1C44"
    ],
@@ -835,7 +835,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "[!0][#50][>]セディ",
-   "en": "",
+   "en": "[!0][#50][>]Sedon",
    "at": [
     "1C89"
    ],
@@ -848,7 +848,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "・・・はぁ、[n]まさか、ミリィがいっしょに来ることになるなんてなぁ・・・[<]",
-   "en": "",
+   "en": "Haah... I can't believe Millie ended up coming[n]along with us...[<]",
    "at": [
     "1CA6",
     "1CBE"
@@ -863,7 +863,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "[!0][#50][>]ミュウ",
-   "en": "",
+   "en": "[!0][#50][>]May",
    "at": [
     "1D15"
    ],
@@ -876,7 +876,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "・・・ふふふっ。[<]",
-   "en": "",
+   "en": "Hee hee hee.[<]",
    "at": [
     "1D32"
    ],

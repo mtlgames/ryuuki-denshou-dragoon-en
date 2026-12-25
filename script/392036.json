@@ -33,7 +33,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…さあ行こう、[n]お兄ちゃんっ！",
-   "en": "",
+   "en": "Come on, Big Brother,[n]let's go!",
    "at": [
     "04D1",
     "04EB"
@@ -62,7 +62,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…はあ。",
-   "en": "",
+   "en": "Haaah...",
    "at": [
     "056D"
    ],
@@ -89,7 +89,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "この雪道を抜けたら、[n]フェアルードの国だよ！",
-   "en": "",
+   "en": "Once we get through this snowy[n]road, we'll be in the land of[n]Fairoud!",
    "at": [
     "05B7",
     "05D7"
@@ -118,7 +118,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そういや、母さんから[n]雪原の向こうに行っちゃ[n]いけないって言われてたっけ。",
-   "en": "",
+   "en": "Come to think of it, Mother[n]told us never to go past the[n]snowfield...",
    "at": [
     "0671",
     "0693",

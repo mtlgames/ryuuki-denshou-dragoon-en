@@ -19,7 +19,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "うあわああああっ！",
-   "en": "",
+   "en": "Uwaaaaaah!",
    "at": [
     "0250"
    ],
@@ -46,7 +46,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…ああ、せっかく造った[n]飛行機械が…",
-   "en": "",
+   "en": "Aah, my flying machine... And[n]after all the work of[n]building it...",
    "at": [
     "0788",
     "07AA"
@@ -75,7 +75,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ちょっとジェノア！",
-   "en": "",
+   "en": "Hey, Genoa!",
    "at": [
     "08B3"
    ],
@@ -102,7 +102,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…なんだよう。",
-   "en": "",
+   "en": "What is it now?",
    "at": [
     "09C6"
    ],
@@ -129,7 +129,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "あんたねぇ！[n]もっとまともに[n]操縦できないの！",
-   "en": "",
+   "en": "Honestly! Can't you fly this[n]thing any better than that!",
    "at": [
     "0A43",
     "0A5B",
@@ -160,7 +160,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "死ぬかと[n]思ったじゃない！",
-   "en": "",
+   "en": "I thought I was going to die!",
    "at": [
     "0AC2",
     "0AD6"
@@ -189,7 +189,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "飛行機械はデリケートなんだ。[n]あんなに揺らされたら[n]バランスが保てないよ。",
-   "en": "",
+   "en": "Flying machines are delicate.[n]Rock one that hard and it[n]can't keep its balance.",
    "at": [
     "0D0E",
     "0D36",
@@ -220,7 +220,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…ご、ごめん…。",
-   "en": "",
+   "en": "S-sorry...",
    "at": [
     "0DDB"
    ],
@@ -247,7 +247,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "でも楽しかったよ！[n]スリル満点で！",
-   "en": "",
+   "en": "But it was fun! What a thrill!",
    "at": [
     "0E69",
     "0E87"
@@ -276,7 +276,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "はい、[n]楽しかったでしゅ！",
-   "en": "",
+   "en": "Yesh, it wash fun!",
    "at": [
     "0F04",
     "0F16"
@@ -305,7 +305,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…まったく、[n]あんた達って人は…。",
-   "en": "",
+   "en": "Honestly, you people...",
    "at": [
     "102A",
     "1042"
@@ -334,7 +334,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…ところで、[n]ここはどこなのかしら…。",
-   "en": "",
+   "en": "By the way... where[n]might we be?",
    "at": [
     "136F",
     "1387"
@@ -363,7 +363,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…たぶん……、",
-   "en": "",
+   "en": "Probably...",
    "at": [
     "149E"
    ],
@@ -376,7 +376,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…アザンドラ大陸だ。",
-   "en": "",
+   "en": "...the continent of Azandra.",
    "at": [
     "14BD"
    ],
@@ -403,7 +403,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…アザンドラ大陸？",
-   "en": "",
+   "en": "The continent of Azandra?",
    "at": [
     "1540"
    ],
@@ -430,7 +430,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…かつて世界を武力によって[n]制圧しようとした、ガルバード[n]帝国がある大陸さ。",
-   "en": "",
+   "en": "It's home to the Galbard[n]Empire, which once tried to[n]conquer the world by force.",
    "at": [
     "1591",
     "15B7",
@@ -461,7 +461,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…それでこの[n]大陸からでる方法は？",
-   "en": "",
+   "en": "So, how do we get off this[n]continent?",
    "at": [
     "16EE",
     "1706"
@@ -490,7 +490,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "現在はラファールの法で、[n]この大陸に船を乗り入れては[n]ならないことになってるはず…",
-   "en": "",
+   "en": "By Rafale's law, no ship's[n]supposed to come near this[n]continent now...",
    "at": [
     "1819",
     "183D",
@@ -521,7 +521,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "普通の方法じゃハイラッドに[n]戻れないだろうな。",
-   "en": "",
+   "en": "So I doubt we can get back to[n]Hailad by any ordinary means.",
    "at": [
     "18BE",
     "18E4"
@@ -550,7 +550,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…その機械は[n]もう使えないのか？",
-   "en": "",
+   "en": "Can't that machine be used[n]anymore?",
    "at": [
     "1965",
     "197D"
@@ -579,7 +579,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…さっき調べた限りでは[n]飛べないこともない[n]みたいなんだけど…。",
-   "en": "",
+   "en": "Well, from what I've checked[n]so far, it's not that it[n]can't fly...",
    "at": [
     "19CE",
     "19F0",
@@ -610,7 +610,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "ただ、墜落のショックで[n]魔法石がどっかいっちゃった[n]みたいなんだ。",
-   "en": "",
+   "en": "It's just, the magic stone[n]seems to have gone missing in[n]the crash.",
    "at": [
     "1A61",
     "1A83",
@@ -641,7 +641,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…そっか、[n]確か魔法石がないと[n]飛べないんだったよな…。",
-   "en": "",
+   "en": "Oh, right. It can't fly without[n]a magic stone, can it...",
    "at": [
     "1AF4",
     "1B0A",
@@ -672,7 +672,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "よし、そうと決まれば[n]いつまでもこんなところに[n]いてもしょうがない。",
-   "en": "",
+   "en": "All right, that settles it. No[n]point hanging around here[n]forever.",
    "at": [
     "1BAF",
     "1BCF",
@@ -703,7 +703,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "この大陸から出る方法を[n]探しに行こうか！",
-   "en": "",
+   "en": "Let's go find a way off this[n]continent!",
    "at": [
     "1C44",
     "1C66"
@@ -732,7 +732,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "そうだね、[n]まず町を探そうか。",
-   "en": "",
+   "en": "Yeah. Let's look for a[n]town first.",
    "at": [
     "1D78",
     "1D8E"
@@ -761,7 +761,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "マール達が落ちていくとき、[n]大きな城下町が見えたでしゅ！",
-   "en": "",
+   "en": "When we were falling, Marl[n]shaw a big cashtle town!",
    "at": [
     "1E9D",
     "1EC3"
@@ -790,7 +790,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "よし！じゃあとりあえず、[n]その城下町を探そうか！",
-   "en": "",
+   "en": "All right! Then let's go look[n]for that castle town!",
    "at": [
     "20A9",
     "20CD"

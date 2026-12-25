@@ -37,6 +37,12 @@ L.on_frame(function(n)
   if choice and patched and not warped then
     ram[CHOICE % 0x200000], ram[CHOICE % 0x200000 + 1] = choice % 256, math.floor(choice / 256)
   end
+  if patched and not warped then -- VARS='960=7500,300=90': VM variables, e.g. a shop (docs/re/scenes.md)
+    for var, v in (VARS or ""):gmatch("(%d+)=(%d+)") do
+      local a = (0x80131544 + 2 * tonumber(var)) % 0x200000
+      ram[a], ram[a + 1] = v % 256, math.floor(v / 256)
+    end
+  end
   if not warped then
     if n == 2100 or n == 2406 then L.press("start", 6) end
     if n > 2700 and n % 60 == 0 then L.press("circle", 6) end

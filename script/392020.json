@@ -19,7 +19,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "山小屋は森の一番奥だ！[n]急ごう！！",
-   "en": "",
+   "en": "The cabin's at the very[n]back of the forest! I have[n]to hurry!!",
    "at": [
     "0186",
     "01A8"
@@ -48,7 +48,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "今は剣の修行を[n]している場合じゃない！",
-   "en": "",
+   "en": "This is no time for sword[n]practice!",
    "at": [
     "023D",
     "0257"
@@ -77,7 +77,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "早くこの子を暖かい所に[n]連れて行かなきゃ！",
-   "en": "",
+   "en": "I have to get this girl[n]somewhere warm, quick!",
    "at": [
     "02AA",
     "02CC"
@@ -106,7 +106,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…まだ俺が少年だった時、[n]ここでよく剣の修行を[n]したっけ。",
-   "en": "",
+   "en": "Back when I was a boy, I used[n]to practice with my sword here[n]all the time.",
    "at": [
     "0353",
     "0377",
@@ -137,7 +137,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そういや僕がまだ小さい時、[n]この木の下で、日が暮れるまで[n]木刀の素振りをさせられ[n]たっけ。",
-   "en": "",
+   "en": "When I was little, I had to[n]swing a wooden sword[n]under this tree until the[n]sun went down.",
    "at": [
     "0416",
     "043C",
@@ -170,7 +170,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "セディさんって、[n]剣の達人なんですか…？",
-   "en": "",
+   "en": "Are you a master swordsman,[n]Sedon-san?",
    "at": [
     "04FD",
     "0519"
@@ -199,7 +199,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "い、いや、[n]全然達人なんかじゃ…",
-   "en": "",
+   "en": "N-no, I'm nothing like a[n]master...",
    "at": [
     "056C",
     "0582"
@@ -228,7 +228,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "でも、[n]剣の修行は大好きさ！",
-   "en": "",
+   "en": "But I love sword training!",
    "at": [
     "05D3",
     "05E5"
@@ -257,7 +257,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "だって、修行を[n]すればするほど…",
-   "en": "",
+   "en": "I mean, the more I train...",
    "at": [
     "0636",
     "0650"
@@ -286,7 +286,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…強くなれば強くなるほど、[n]父さんに近づいたような[n]気がするから…。",
-   "en": "",
+   "en": "...and the stronger I get, the[n]closer I feel to my father.",
    "at": [
     "069D",
     "06C3",
@@ -344,7 +344,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…この木とも[n]しばらくお別れだな…。",
-   "en": "",
+   "en": "I guess it's goodbye to this[n]tree too, for a while...",
    "at": [
     "07BE",
     "07D6"
@@ -373,7 +373,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "確かこのへんに、[n]埋めておいたはずだけど…。",
-   "en": "",
+   "en": "I'm pretty sure I buried it[n]somewhere around here...",
    "at": [
     "0EF5",
     "0F11"
@@ -388,7 +388,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0]　　　　　　……ごそごそ……",
-   "en": "",
+   "en": "[!0]　　　　　...rummage, rummage...",
    "at": [
     "0F74"
    ],
@@ -415,7 +415,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…あっ、あったあった。",
-   "en": "",
+   "en": "Ah, there it is!",
    "at": [
     "1018"
    ],
@@ -442,7 +442,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ん～と…[n]にんじん２本に、[n]じゃがいも３個…[n]それに玉ねぎ１玉か。",
-   "en": "",
+   "en": "Let's see... Two carrots,[n]three potatoes... and one[n]onion.",
    "at": [
     "106B",
     "107F",
@@ -475,7 +475,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…あっ、イノシシの肉と[n]羊のミルクもある！",
-   "en": "",
+   "en": "Oh, and there's boar meat and[n]sheep's milk too!",
    "at": [
     "1108",
     "112A"
@@ -504,7 +504,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "塩やこしょうは中にあったし、[n]これならなんとかシチュー[n]くらいは作れそうだな。",
-   "en": "",
+   "en": "There's salt and pepper[n]inside, so I guess I can[n]manage some kind of stew.",
    "at": [
     "1179",
     "11A1",
@@ -521,7 +521,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0]　　　　[#50]セディ[#70]は[#40]食材[#70]を手に入れた！　　　",
-   "en": "",
+   "en": "[!0]　　　　[#50]Sedon[#70] got the [#40]ingredients[#70]!",
    "at": [
     "1217"
    ],
@@ -548,7 +548,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "材料はみんな持った。[n]さあて、後は水を[n]汲んでこなきゃ。",
-   "en": "",
+   "en": "I've got all the[n]ingredients. Now I just need[n]to fetch some water.",
    "at": [
     "12EB",
     "130B",
@@ -579,7 +579,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "これでシチューの材料は[n]みんな揃ったな。",
-   "en": "",
+   "en": "That's everything I need for[n]the stew.",
    "at": [
     "13AC",
     "13CE"
@@ -608,7 +608,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "さあ、早く小屋に帰って[n]シチューを作らなきゃ。",
-   "en": "",
+   "en": "Now I'd better hurry back to[n]the cabin and make it.",
    "at": [
     "141B",
     "143D"
@@ -623,7 +623,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "まだ出来てないよん。",
-   "en": "",
+   "en": "Not finished yet, folks!",
    "at": [
     "150F"
    ],
@@ -650,7 +650,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "早く彼女を[n]山小屋に連れていかないと！",
-   "en": "",
+   "en": "I have to get her to the[n]cabin, quick!",
    "at": [
     "15A2",
     "15B8"
@@ -679,7 +679,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "たしか、小屋の裏に…。",
-   "en": "",
+   "en": "I think it was behind the[n]cabin...",
    "at": [
     "1654"
    ],

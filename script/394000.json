@@ -295,7 +295,7 @@
    "speaker": "パウエル船長",
    "box": "dialogue",
    "jp": "……さあ乗りたまえ！[n]私の命にかけても、君たちをアザンドラに[n]運んでやる！！",
-   "en": "",
+   "en": "Come, climb aboard! I'll carry you all to Azandra[n]if it costs me my life!!",
    "at": [
     "0DE9",
     "0E09",
@@ -326,7 +326,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ありがとう、船長さんっ！！",
-   "en": "",
+   "en": "Thank you so much, Captain!!",
    "at": [
     "0EB8"
    ],
@@ -353,7 +353,7 @@
    "speaker": "パウエル船長",
    "box": "dialogue",
    "jp": "野郎ども、帆をあげろっ！[n]目標は、南西の大陸アザンドラだっ！！",
-   "en": "",
+   "en": "Hoist the sails, lads! We're bound for Azandra,[n]the continent to the southwest!!",
    "at": [
     "135D",
     "1381"
@@ -382,7 +382,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "船長、ありがとう。",
-   "en": "",
+   "en": "Thanks, Captain.",
    "at": [
     "1959"
    ],
@@ -409,7 +409,7 @@
    "speaker": "パウエル船長",
    "box": "dialogue",
    "jp": "いやいや、[n]君たちを再び私の船に乗せることができて[n]大変満足しているところじゃよ。",
-   "en": "",
+   "en": "Not at all, not at all. Having you aboard my ship[n]once more does my old heart good, aye.",
    "at": [
     "1A02",
     "1A18",
@@ -440,7 +440,7 @@
    "speaker": "パウエル船長",
    "box": "dialogue",
    "jp": "私の船はしばらくこの地に滞在するつもりだ。[n]用があったらいつでも来なさい。",
-   "en": "",
+   "en": "My ship will be staying in these parts a while. If[n]you need me, come by any time.",
    "at": [
     "1AFF",
     "1B35"
@@ -482,7 +482,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "うわ～っ、この先、[n]辺り一面砂だらけだ！",
-   "en": "",
+   "en": "Whoa! It's nothing but sand as[n]far as you can see!",
    "at": [
     "20BB",
     "20D9"
@@ -511,7 +511,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…この人数で砂漠を[n]越えるのは難しいな…。",
-   "en": "",
+   "en": "Crossing the desert with just[n]this many of us would be[n]tough...",
    "at": [
     "22E3",
     "2301"
@@ -540,7 +540,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "セディ、ここを越える前に[n]どこかで準備しようぜ！",
-   "en": "",
+   "en": "Sedon, let's go get ready[n]somewhere before we[n]cross this!",
    "at": [
     "23D0",
     "23F4"
@@ -569,7 +569,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "セディ、砂漠越えの前に[n]どこかで準備しようぜ！",
-   "en": "",
+   "en": "Sedon, let's go get ready[n]somewhere before we cross[n]the desert!",
    "at": [
     "264B",
     "266D"
@@ -598,7 +598,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…もう用は済んだだろ？[n]早く町に戻ろうぜ…。",
-   "en": "",
+   "en": "We're done here, aren't we?[n]Let's hurry back to town...",
    "at": [
     "2850",
     "2872"
@@ -627,7 +627,7 @@
    "speaker": "ガモン",
    "box": "dialogue",
    "jp": "…くっくっく、[n]この町の奴はこのワシが[n]皆殺しにしてやるでス！！",
-   "en": "",
+   "en": "Heh heh heh... I shall slaughter[n]everyone in this town, YES!!",
    "at": [
     "2B2D",
     "2B47",
@@ -658,7 +658,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…誰っ！？",
-   "en": "",
+   "en": "Who are you!?",
    "at": [
     "2BF5"
    ],
@@ -685,7 +685,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…お前はアークランドさんの[n]屋敷にいたっ！！",
-   "en": "",
+   "en": "You're the one from[n]Arkland-san's mansion!!",
    "at": [
     "2E28",
     "2E4E"
@@ -714,7 +714,7 @@
    "speaker": "ガモン",
    "box": "dialogue",
    "jp": "…私の名前はガモン、[n]獣操師ガモン様デース！！",
-   "en": "",
+   "en": "My name is Gamon.[n]Gamon-sama, the great[n]beast tamerrr, YES!!",
    "at": [
     "2ED2",
     "2EF2"
@@ -743,7 +743,7 @@
    "speaker": "ガモン",
    "box": "dialogue",
    "jp": "帝王のお言い付けでこの町を[n]破壊しに来ましタネ！",
-   "en": "",
+   "en": "The Emperor commands it, so I[n]have come to destroy this[n]town, YOU SEE!",
    "at": [
     "2F4C",
     "2F72"
@@ -772,7 +772,7 @@
    "speaker": "ガモン",
    "box": "dialogue",
    "jp": "やっと壊れていたガーナ橋が[n]直りましたからネ！",
-   "en": "",
+   "en": "At long last, the broken Garna[n]bridge is all fiiixed, YOU SEE!",
    "at": [
     "2FC8",
     "2FEE"
@@ -801,7 +801,7 @@
    "speaker": "ガモン",
    "box": "dialogue",
    "jp": "これからはガンガン攻めるで[n]ガスヨ！",
-   "en": "",
+   "en": "From now on, we attack and[n]attack and ATTAAACK!",
    "at": [
     "3042",
     "3068"
@@ -830,7 +830,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…貴様、帝国の手先[n]だったのか！？",
-   "en": "",
+   "en": "You! So you were one of the[n]Empire's lackeys!?",
    "at": [
     "30E4",
     "3102"
@@ -859,7 +859,7 @@
    "speaker": "ガモン",
    "box": "dialogue",
    "jp": "力のあるものに従う、[n]これ世間の常識ネ。",
-   "en": "",
+   "en": "One obeys those with[n]power. That is only common[n]sense, YES?",
    "at": [
     "3152",
     "3172"
@@ -888,7 +888,7 @@
    "speaker": "ガモン",
    "box": "dialogue",
    "jp": "さあ覚悟しなさい、[n]皆サァン！",
-   "en": "",
+   "en": "Now prepare yourselves,[n]EVERYBODYYY!",
    "at": [
     "31C6",
     "31E4"
@@ -917,7 +917,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…そうはさせないわっ！[n]行くわよ、みんなっ！！",
-   "en": "",
+   "en": "We won't let you! Let's go,[n]everyone!!",
    "at": [
     "3262",
     "3284"
@@ -946,7 +946,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ガルバードはあんな奴まで[n]手先にしてやがるのか。",
-   "en": "",
+   "en": "So Galbard's even got[n]creeps like that doing its[n]dirty work.",
    "at": [
     "3936",
     "395A"
@@ -975,7 +975,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…あいつ、ガーナの釣り橋が[n]直ったとか言ってたな。",
-   "en": "",
+   "en": "He said something about the[n]Garna suspension bridge[n]being fixed.",
    "at": [
     "39DF",
     "3A05"
@@ -1004,7 +1004,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "様子を見に行ってみるか。",
-   "en": "",
+   "en": "Let's go have a look.",
    "at": [
     "3A58"
    ],
@@ -1031,7 +1031,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…そうですね、[n]なんだか嫌な胸騒ぎもするし。",
-   "en": "",
+   "en": "Yes, let's. Something has me[n]terribly uneasy, too.",
    "at": [
     "3ADF",
     "3AF9"
@@ -1060,7 +1060,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "兄さん…。",
-   "en": "",
+   "en": "Brother...",
    "at": [
     "3B84"
    ],
@@ -1087,7 +1087,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うん、[n]俺もなんか嫌な予感がする。",
-   "en": "",
+   "en": "Yeah, I've got a bad feeling[n]about it myself.",
    "at": [
     "3BFD",
     "3C0F"
@@ -1116,7 +1116,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "よし、みんな行こう。[n]占領下のラファールへ！",
-   "en": "",
+   "en": "All right, let's go, everyone.[n]To occupied Rafale!",
    "at": [
     "3C98",
     "3CB8"
@@ -1145,7 +1145,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ねぇリリス、[n]ウェルディーンって[n]どこにあるの？",
-   "en": "",
+   "en": "Hey, Lilith, where is[n]Weldeen, anyway?",
    "at": [
     "3FBD",
     "3FD7",
@@ -1176,7 +1176,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ここから北東にある[n]深い洞窟の先にある孤島…",
-   "en": "",
+   "en": "Northeast of here there's a[n]deep cave, and past it, a lone[n]island...",
    "at": [
     "4072",
     "4092"
@@ -1205,7 +1205,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…伝説の魔法都市は[n]今でもそこに眠る…。",
-   "en": "",
+   "en": "The legendary city of magic[n]still sleeps there...",
    "at": [
     "40E7",
     "4105"
@@ -1234,7 +1234,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…わかった、[n]じゃあまず北の洞窟に[n]行けばいいんだねっ！",
-   "en": "",
+   "en": "I see. So first we just[n]have to head for the[n]cave to the north!",
    "at": [
     "4156",
     "416E",
@@ -1265,7 +1265,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "こんな所入っている場合じゃ[n]ないわよ、兄さん！",
-   "en": "",
+   "en": "This is no time to be going in[n]there, Brother!",
    "at": [
     "43EA",
     "4410"
@@ -1294,7 +1294,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "…あれっ、[n]この先に洞窟があるよ。",
-   "en": "",
+   "en": "Oh? There'sh a cave up ahead.",
    "at": [
     "449E",
     "44B4"
@@ -1323,7 +1323,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…別にこんな場所に[n]用はないだろ…？",
-   "en": "",
+   "en": "We've got no business in a[n]place like this, do we...?",
    "at": [
     "4539",
     "4557"
@@ -1407,7 +1407,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "この先の洞窟は魔物の巣だ。[n]進むのにはそうとうな覚悟が[n]必要だがどうする？",
-   "en": "",
+   "en": "The cave ahead is a nest[n]of monsters. Be ready[n]for the worst if you go[n]on. What'll it be?",
    "at": [
     "46C2",
     "46E8",
@@ -1424,7 +1424,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "[!0][#70]　進　　む[@]",
-   "en": "",
+   "en": "[!0][#70]　Go on[@]",
    "at": [
     "4749"
    ],
@@ -1437,7 +1437,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "[!0][#50]　戻　　る[!4]",
-   "en": "",
+   "en": "[!0][#50]　Go back[!4]",
    "at": [
     "475C"
    ],
@@ -1464,7 +1464,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "よし、[n]それじゃあ行こうか…。",
-   "en": "",
+   "en": "All right, let's get[n]going, then...",
    "at": [
     "4847",
     "4859"
@@ -1493,7 +1493,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…そうだな、[n]近くの村で戦力を[n]整えてからにしよう。",
-   "en": "",
+   "en": "Yeah... Let's build up our[n]strength in a nearby[n]village first.",
    "at": [
     "4925",
     "493D",
@@ -1524,7 +1524,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…うわっ、明るい！",
-   "en": "",
+   "en": "Whoa, it's bright!",
    "at": [
     "4BB3"
    ],
@@ -1551,7 +1551,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…どうやら洞窟を[n]抜けたみたいだ！",
-   "en": "",
+   "en": "Looks like we're out of[n]the cave!",
    "at": [
     "4C34",
     "4C50"
@@ -1580,7 +1580,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "南に町が見えるでしょ？[n]あれがウェルディーンよ。",
-   "en": "",
+   "en": "See the town to the south?[n]That's Weldeen.",
    "at": [
     "4CCF",
     "4CF1"
@@ -1609,7 +1609,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "さあ早く行きましょう。",
-   "en": "",
+   "en": "Come on, let's hurry.",
    "at": [
     "4D46"
    ],
@@ -1674,7 +1674,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "やあ君たち、[n]来てくれたのか。",
-   "en": "",
+   "en": "Oh, hey, all of you! You came!",
    "at": [
     "62D9",
     "62F1"
@@ -1703,7 +1703,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ねぇジェノア、この大きい[n]のはいったい何なの？",
-   "en": "",
+   "en": "Hey, Genoa, what is this big[n]thing, anyway?",
    "at": [
     "6375",
     "639B"
@@ -1732,7 +1732,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "ああ、まだ[n]言ってなかったっけ。",
-   "en": "",
+   "en": "Oh, right, I hadn't told[n]you yet.",
    "at": [
     "63F3",
     "6409"
@@ -1761,7 +1761,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "これは“飛行機械”、[n]空を飛ぶ乗り物さ。",
-   "en": "",
+   "en": "This is a \"flying machine\". It's[n]a vehicle that flies through[n]the sky.",
    "at": [
     "6461",
     "6481"
@@ -1790,7 +1790,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ええっ！？[n]空飛ぶ乗り物！",
-   "en": "",
+   "en": "Whaaat!? A vehicle that flies!",
    "at": [
     "663C",
     "6654"
@@ -1819,7 +1819,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "船じゃなかったの？",
-   "en": "",
+   "en": "Wasn't it supposed to[n]be a ship?",
    "at": [
     "66D1"
    ],
@@ -1846,7 +1846,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "人を遠くに運ぶという点では[n]船と一緒さ。",
-   "en": "",
+   "en": "Well, technically, it carries[n]people a long way, so it's the[n]same as a ship.",
    "at": [
     "67D2",
     "67F8"
@@ -1875,7 +1875,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "魔法石をくれた礼は[n]コイツを使って返すよ。",
-   "en": "",
+   "en": "You gave me a magic stone,[n]so I'll use this thing to pay[n]you back.",
    "at": [
     "6843",
     "6861"
@@ -1904,7 +1904,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "マールたち、[n]これに乗れるんでしゅか！？",
-   "en": "",
+   "en": "Marl and her friendsh get to[n]ride in thish!?",
    "at": [
     "68E6",
     "68FE"
@@ -1933,7 +1933,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "ああ、君たちは運がいい。",
-   "en": "",
+   "en": "That's right. You're all[n]very lucky.",
    "at": [
     "6957"
    ],
@@ -1960,7 +1960,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "なんてったって、[n]この歴史を変える[n]世紀の大発明の目撃者に[n]なれるんだからね。",
-   "en": "",
+   "en": "After all, you get to witness[n]the invention of the century,[n]one that will change history.",
    "at": [
     "69AE",
     "69CA",
@@ -1993,7 +1993,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "わ～い、わ～い！[n]マールたち、お空の上を[n]飛べるんでしゅ～！",
-   "en": "",
+   "en": "Yay, yay! Marl and her friendsh get to fly up in[n]the shky!",
    "at": [
     "6A57",
     "6A73",
@@ -2024,7 +2024,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "じゃあジェノア、はやいとこ[n]私らをコイツでラファールに[n]連れて行ってくれ。",
-   "en": "",
+   "en": "Right, Genoa, then hurry up and fly us to Rafale[n]in this thing.",
    "at": [
     "6B25",
     "6B4B",
@@ -2055,7 +2055,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "私たち、早くラファールに[n]帰らなくてはならないんです！",
-   "en": "",
+   "en": "We must return to Rafale as soon as we can!",
    "at": [
     "6BF2",
     "6C16"
@@ -2084,7 +2084,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "おいおい、まだテスト飛行を[n]してないんだぞ！？",
-   "en": "",
+   "en": "Hold on, we haven't even done a test flight yet!",
    "at": [
     "6CA3",
     "6CC9"
@@ -2113,7 +2113,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…本当に飛ぶかどうか…",
-   "en": "",
+   "en": "I'm not sure it'll really fly...",
    "at": [
     "6D1A"
    ],
@@ -2139,7 +2139,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "なんじゃとっ！？",
-   "en": "",
+   "en": "What did you say!?",
    "at": [
     "6DD6"
    ],
@@ -2166,7 +2166,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "ジェノア、お前はワシの発明した[n]この飛行機械が飛ばないとでもいうのか！？",
-   "en": "",
+   "en": "Genoa! Are you telling me this flying machine I[n]invented won't fly!?",
    "at": [
     "6F0E",
     "6F38"
@@ -2195,7 +2195,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "ち、違います、博士！[n]ただ、テストをしてから[n]じゃないと危ないと思って…",
-   "en": "",
+   "en": "N-no, Doctor, not at all! I just thought it'd be[n]dangerous without a test first...",
    "at": [
     "704F",
     "706F",
@@ -2226,7 +2226,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "大丈夫じゃ！！[n]この天才科学者ベンディ様の造ったもんじゃ！[n]かならず成功するに決まっておる！！",
-   "en": "",
+   "en": "It's fine!! It was built by the great genius[n]Bendy-sama himself! Of course it'll be a[n]success!!",
    "at": [
     "7147",
     "7161",
@@ -2257,7 +2257,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…で、でも今まで[n]２１回も失敗してる[n]んですよ？",
-   "en": "",
+   "en": "B-but it's already failed 21[n]times, you know...",
    "at": [
     "71FD",
     "7219",
@@ -2288,7 +2288,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "今回は大丈夫なんじゃ！！",
-   "en": "",
+   "en": "This time it'll be fine, I tell you!!",
    "at": [
     "72DD"
    ],
@@ -2315,7 +2315,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "さあさあ君たち、せっかくの初飛行じゃ。[n]遠慮せずに乗りたまえ。",
-   "en": "",
+   "en": "Come, come, all of you, it's her maiden flight.[n]Don't be shy, climb aboard.",
    "at": [
     "740E",
     "7440"
@@ -2344,7 +2344,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…えっ、ええ……",
-   "en": "",
+   "en": "Uh, y-yeah...",
    "at": [
     "74CA"
    ],
@@ -2371,7 +2371,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…ところでコイツ、[n]誰が操縦するんですか？",
-   "en": "",
+   "en": "By the way, who's going to fly this thing?",
    "at": [
     "755F",
     "757D"
@@ -2400,7 +2400,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "お前に決まっとろうが！",
-   "en": "",
+   "en": "You are, of course!",
    "at": [
     "76A7"
    ],
@@ -2427,7 +2427,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…ボクが！？",
-   "en": "",
+   "en": "M-me!?",
    "at": [
     "7733"
    ],
@@ -2454,7 +2454,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "じゃあ博士は…！？",
-   "en": "",
+   "en": "Then what about you, Doctor...!?",
    "at": [
     "7783"
    ],
@@ -2481,7 +2481,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "ワシはここで見物しておる。",
-   "en": "",
+   "en": "I'll be watching from right here.",
    "at": [
     "782B"
    ],
@@ -2535,7 +2535,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…わ、私たち、[n]やっぱり遠慮しとくわ。",
-   "en": "",
+   "en": "O-on second thought, I think we'll pass.",
    "at": [
     "794E",
     "7968"
@@ -2564,7 +2564,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "あっ、ずるい！！",
-   "en": "",
+   "en": "Hey, no fair!!",
    "at": [
     "7A72"
    ],
@@ -2591,7 +2591,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "い、いや、私はまだ[n]死にたくないし…",
-   "en": "",
+   "en": "I-I mean, I'm not ready to die yet...",
    "at": [
     "7AF6",
     "7B14"
@@ -2620,7 +2620,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "ボ、ボクだってまだ[n]やりたいことがいっぱい[n]あるんだ！",
-   "en": "",
+   "en": "W-well, neither am I! There's still so much I[n]want to do!",
    "at": [
     "7B68",
     "7B86",
@@ -2651,7 +2651,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "ふたりとも、なにをごちゃごちゃごちゃごちゃ[n]言うとるんだ！？[n]さっさとコイツを飛ばしてくれ。",
-   "en": "",
+   "en": "What are you two jabbering and jabbering[n]about!? Hurry up and get this thing in the air!",
    "at": [
     "7C57",
     "7C8D",
@@ -2682,7 +2682,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "マール、早くお空を[n]飛んでみたいでしゅ！",
-   "en": "",
+   "en": "Marl wantsh to hurry up and fly in the shky!",
    "at": [
     "7DB9",
     "7DD7"
@@ -2711,7 +2711,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…おいおい、マール、[n]これに乗るのはやめようよ。",
-   "en": "",
+   "en": "Hey now, Marl, let's not get on this thing, okay?",
    "at": [
     "7EDD",
     "7EFD"
@@ -2740,7 +2740,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "…いやでしゅ！[n]マールこれに乗るんでしゅ！",
-   "en": "",
+   "en": "No! Marl ish going to ride it!",
    "at": [
     "7F8B",
     "7FA5"
@@ -2769,7 +2769,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ねえセディ、マールに[n]ひとこと言ってやってよ。",
-   "en": "",
+   "en": "Hey, Sedon, say something to Marl for me,[n]will you?",
    "at": [
     "8001",
     "8023"
@@ -2798,7 +2798,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "僕もこれに乗って、[n]そして空を飛んでみたい！",
-   "en": "",
+   "en": "I want to ride it too, and fly through the sky!",
    "at": [
     "8132",
     "8150"
@@ -2855,7 +2855,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…まったく[n]このお子さまたちは…。",
-   "en": "",
+   "en": "Good grief, these children...",
    "at": [
     "83C6",
     "83DC"
@@ -2884,7 +2884,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…リリスさん、[n]ここは覚悟を決めたほうが[n]いいようですね。",
-   "en": "",
+   "en": "Lilith-san, it looks like we'd better just resign[n]ourselves to it.",
    "at": [
     "8480",
     "849A",
@@ -2915,7 +2915,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…そのようね…",
-   "en": "",
+   "en": "Looks that way...",
    "at": [
     "85C0"
    ],
@@ -2942,7 +2942,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…それじゃ博士、[n]テスト飛行に行って来ます。",
-   "en": "",
+   "en": "Well then, Doctor, we're off on the test flight.",
    "at": [
     "8736",
     "8752"
@@ -2971,7 +2971,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "うむ、健闘を祈っておるぞ。",
-   "en": "",
+   "en": "Mm. I'll be praying for your success.",
    "at": [
     "8886"
    ],
@@ -2998,7 +2998,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…それじゃ行こうか、[n]みんな…。",
-   "en": "",
+   "en": "Well, shall we go, everyone...?",
    "at": [
     "898F",
     "89AF"
@@ -3027,7 +3027,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…へぇ……",
-   "en": "",
+   "en": "Riiight...",
    "at": [
     "8A28"
    ],
@@ -3054,7 +3054,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "みんな乗った？",
-   "en": "",
+   "en": "Is everyone on board?",
    "at": [
     "A0BD"
    ],
@@ -3081,7 +3081,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うん、オッケーだよ！",
-   "en": "",
+   "en": "Yep, all set!",
    "at": [
     "A13A"
    ],
@@ -3108,7 +3108,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…それじゃエンジンユニット[n]に魔法石をはめ込んでと…",
-   "en": "",
+   "en": "Right, now I just fit the magic stone into the[n]engine unit...",
    "at": [
     "A18D",
     "A1B3"
@@ -3123,7 +3123,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "[!0][#50]　　　カチャッ！[#70]　　",
-   "en": "",
+   "en": "[!0][#50]　　　Click![#70]",
    "at": [
     "A265"
    ],
@@ -3150,7 +3150,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "よし、エンジンに[n]火が入った！",
-   "en": "",
+   "en": "All right, the[n]engine's lit!",
    "at": [
     "A455",
     "A471"
@@ -3179,7 +3179,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "一気に上昇するから、[n]みんな、なにかにつかまって！",
-   "en": "",
+   "en": "We're going up fast, so grab on to something,[n]everybody!",
    "at": [
     "A4BC",
     "A4DC"
@@ -3208,7 +3208,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "つかまったよ！",
-   "en": "",
+   "en": "I'm holding on!",
    "at": [
     "A567"
    ],
@@ -3235,7 +3235,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "だいじょうぶでしゅよ！",
-   "en": "",
+   "en": "Marl ish all right!",
    "at": [
     "A5E4"
    ],
@@ -3262,7 +3262,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "それじゃ[n]テイクオフだっ！",
-   "en": "",
+   "en": "Here we go! Takeoff!!",
    "at": [
     "A639",
     "A64D"

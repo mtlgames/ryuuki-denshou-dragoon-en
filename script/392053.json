@@ -19,7 +19,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "セディ、お待ちなさい。",
-   "en": "",
+   "en": "Sedon, wait a moment.",
    "at": [
     "0071"
    ],
@@ -46,7 +46,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "セディ、どこに行くの？[n]今日はもう遅いから夕食を[n]すませたらお休みなさい。",
-   "en": "",
+   "en": "Sedon, where are you going?[n]It's late. Have your supper[n]and then go to bed.",
    "at": [
     "0210",
     "0232",
@@ -77,7 +77,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "さあミュウさんもご一緒に、[n]夕食を召し上がって行って。",
-   "en": "",
+   "en": "Come, May-san, please have[n]supper with us too.",
    "at": [
     "02B0",
     "02D6"
@@ -106,7 +106,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "えっ…？[n]で、でも……。",
-   "en": "",
+   "en": "Oh...? B-but...",
    "at": [
     "0364",
     "0378"
@@ -135,7 +135,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "気にしなくていいのよ。[n]我が家にはすでに大喰らいが[n]２人もいるし、１人くらい[n]増えても同じなんだから。",
-   "en": "",
+   "en": "Don't you worry. We already[n]have two gluttons in this[n]house, so one more makes no[n]difference.",
    "at": [
     "03C8",
     "03EA",
@@ -168,7 +168,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "誰が大喰らいなんだよ、[n]誰が！",
-   "en": "",
+   "en": "Who's a glutton!? Who!?",
    "at": [
     "04DD",
     "04FF"
@@ -197,7 +197,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ミリィの事じゃないよねっ、[n]ねぇ、お母ちゃん！？",
-   "en": "",
+   "en": "You don't mean Millie, right?[n]Right, Mommy!?",
    "at": [
     "078E",
     "07B4"
@@ -226,7 +226,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "…ほらね、[n]２人とも気にしてるでしょ？",
-   "en": "",
+   "en": "You see? They're both touchy[n]about it.",
    "at": [
     "0846",
     "085C"
@@ -255,7 +255,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "ふふふっ……ありがとう[n]ございます、おば様。[n]それでは、遠慮なく[n]ご馳走になりますわ。",
-   "en": "",
+   "en": "Hee hee... Thank you very[n]much, ma'am. Then I will gladly[n]join you.",
    "at": [
     "08EA",
     "090C",
@@ -288,7 +288,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "どうぞ、どうぞ。[n]若いうちは遠慮なんかせず、[n]じゃんじゃん食べなくてはね。",
-   "en": "",
+   "en": "Please do. When you're young,[n]you mustn't hold back. You[n]have to eat and eat!",
    "at": [
     "09A0",
     "09BC",
@@ -319,7 +319,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ちぇっ、僕は喰いしん坊[n]なんかじゃないのに！",
-   "en": "",
+   "en": "Hmph, I'm not a glutton!",
    "at": [
     "0A81",
     "0AA3"
@@ -348,7 +348,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ミリィだって！！",
-   "en": "",
+   "en": "Millie's not either!!",
    "at": [
     "0B2B"
    ],
@@ -375,7 +375,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "はいはい、わかりました。[n]それじゃすぐに準備[n]できますから[n]少し待っててね。",
-   "en": "",
+   "en": "Yes, yes, I understand. It'll be[n]ready in no time, so wait just[n]a little, all right?",
    "at": [
     "0BBE",
     "0BE2",
@@ -394,7 +394,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "[!0]　　むしゃ、むしゃ、むしゃ…！　",
-   "en": "",
+   "en": "[!0]　　Munch, munch, munch...!",
    "at": [
     "0CFE"
    ],
@@ -407,7 +407,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "[!0]　　　もぐ、もぐ、もぐ…！　　　",
-   "en": "",
+   "en": "[!0]　　Chomp, chomp, chomp...!",
    "at": [
     "0DC7"
    ],
@@ -420,7 +420,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "[!0]　　　はぐ、はぐ、はぐ…！！　　",
-   "en": "",
+   "en": "[!0]　　Gobble, gobble, gobble...!!",
    "at": [
     "0E90"
    ],
@@ -447,7 +447,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ふわぁ～っ、[n]食べた、食べた！！",
-   "en": "",
+   "en": "Phewww, Millie ate sooo much!!",
    "at": [
     "0FFE",
     "1016"
@@ -476,7 +476,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ああ、おいしかった！[n]やっぱりお母ちゃんの料理、[n]サイコーだねっ！",
-   "en": "",
+   "en": "Ahh, that was yummy! Mommy's[n]cooking is the best!",
    "at": [
     "19B3",
     "19D3",
@@ -507,7 +507,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うん、うん！[n]母さんのつくったご飯なら[n]いくらでもお腹に入るよ！",
-   "en": "",
+   "en": "Yeah, yeah! There's always[n]room for more of Mother's[n]cooking!",
    "at": [
     "1A78",
     "1A90",
@@ -538,7 +538,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "ふふふふふっ。",
-   "en": "",
+   "en": "Hee hee hee.",
    "at": [
     "1B4A"
    ],
@@ -565,7 +565,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ん？[n]どうしたの、ミュウ？",
-   "en": "",
+   "en": "Hm? What is it, May?",
    "at": [
     "1BC7",
     "1BD9"
@@ -594,7 +594,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "セディさんって、[n]おば様が言っていた通り。",
-   "en": "",
+   "en": "Sedon-san, you are just as[n]your mother said.",
    "at": [
     "1C2A",
     "1C46"
@@ -623,7 +623,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "だってご飯、６杯も[n]おかわりしちゃうんですもの。",
-   "en": "",
+   "en": "You had six extra helpings,[n]after all.",
    "at": [
     "1C9B",
     "1CB9"
@@ -652,7 +652,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "へへん、[n]やっぱり喰いしん坊は、[n]お兄ちゃんだったんだ。",
-   "en": "",
+   "en": "Heh heh! So Big Brother was[n]the glutton after all.",
    "at": [
     "1D44",
     "1D58",
@@ -683,7 +683,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "な、なに言ってんだ！",
-   "en": "",
+   "en": "Wh-what are you talking about!",
    "at": [
     "1DFF"
    ],
@@ -710,7 +710,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミリィだって父さんの残した[n]羊のステーキ、ちゃっかり[n]食べてたじゃないか！",
-   "en": "",
+   "en": "You're one to talk, Millie! You[n]helped yourself to the mutton[n]steak Father left!",
    "at": [
     "1E50",
     "1E76",
@@ -741,7 +741,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "違うもん、違うもん！",
-   "en": "",
+   "en": "Nuh-uh, nuh-uh!",
    "at": [
     "1F1D"
    ],
@@ -768,7 +768,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "あれはお料理の神様の罰が[n]当たらないように、[n]残さず食べただけだもん！",
-   "en": "",
+   "en": "Millie just ate up the[n]leftovers so the god of[n]cooking wouldn't punish us!",
    "at": [
     "1F6E",
     "1F92",
@@ -799,7 +799,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ああっ、[n]自分だけいい子になって！",
-   "en": "",
+   "en": "Hey! Don't act like you're the[n]only good kid here!",
    "at": [
     "2005",
     "2019"
@@ -828,7 +828,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "だってミリィは、[n]ホントにいい子だもん！",
-   "en": "",
+   "en": "But Millie really is a[n]good girl!",
    "at": [
     "206E",
     "208A"
@@ -857,7 +857,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "ふふっ、[n]いいですね、２人とも[n]仲が良くって。",
-   "en": "",
+   "en": "Hee hee. How nice that you two[n]get along so well.",
    "at": [
     "211E",
     "2132",
@@ -888,7 +888,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "えっ…？",
-   "en": "",
+   "en": "Huh...?",
    "at": [
     "21CF"
    ],
@@ -915,7 +915,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そ、そうかな…？",
-   "en": "",
+   "en": "Y-you think so...?",
    "at": [
     "2246"
    ],
@@ -969,7 +969,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ふぁ～あ、ミリィ、[n]お腹がいっぱいになったら[n]眠くなっちゃった。",
-   "en": "",
+   "en": "Fwaaah... Millie's all full, and[n]now Millie's sleepy.",
    "at": [
     "2455",
     "2473",
@@ -1000,7 +1000,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ミリィ、[n]そろそろ寝ようかな…",
-   "en": "",
+   "en": "Millie thinks it's bedtime...",
    "at": [
     "24E6",
     "24FA"
@@ -1029,7 +1029,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…なんなんだ、[n]ミリィの奴？",
-   "en": "",
+   "en": "What's gotten into Millie?",
    "at": [
     "2A88",
     "2AA2"
@@ -1058,7 +1058,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…ふふふっ、[n]いいな、セディさんは。",
-   "en": "",
+   "en": "Hee hee... You are so lucky,[n]Sedon-san.",
    "at": [
     "2B22",
     "2B3A"
@@ -1087,7 +1087,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…えっ？[n]僕のどこがいいんだよ？",
-   "en": "",
+   "en": "Huh? What's so lucky about me?",
    "at": [
     "2C09",
     "2C1D"
@@ -1116,7 +1116,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "羨ましいですわ…。",
-   "en": "",
+   "en": "I envy you...",
    "at": [
     "2CA2"
    ],
@@ -1143,7 +1143,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "だってあんなにかわいい[n]妹さんや優しい御両親が[n]いるんですもの。",
-   "en": "",
+   "en": "After all, you have such a[n]cute little sister and such[n]kind parents.",
    "at": [
     "2CF1",
     "2D13",
@@ -1174,7 +1174,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そんなことないよ、[n]父さんは剣の修行の事と[n]なるとうるさいし…",
-   "en": "",
+   "en": "It's not that great. Father[n]never stops nagging me about[n]sword training...",
    "at": [
     "2D82",
     "2DA0",
@@ -1205,7 +1205,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "それに母さんは洗濯仕事を[n]僕に押しつける。",
-   "en": "",
+   "en": "And Mother pushes the[n]laundry onto me.",
    "at": [
     "2E11",
     "2E35"
@@ -1234,7 +1234,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ミリィのヤツに至っては、[n]僕のすることにいちいち、[n]けちをつけるんだぜ！",
-   "en": "",
+   "en": "And Millie's the worst,[n]she picks on every single[n]thing I do!",
    "at": [
     "2E82",
     "2EA8",
@@ -1265,7 +1265,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…でも、温かいわ。",
-   "en": "",
+   "en": "But... it is warm.",
    "at": [
     "2F1D"
    ],
@@ -1292,7 +1292,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "私、セディさん達の会話、[n]触れ合う手のひらに[n]人の温かさを感じるの…。",
-   "en": "",
+   "en": "In the way you all talk,[n]Sedon-san, in the touch of[n]hands, I feel people's[n]warmth...",
    "at": [
     "2FE8",
     "300C",
@@ -1323,7 +1323,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そんなもんかな？",
-   "en": "",
+   "en": "Is that how it is?",
    "at": [
     "30B1"
    ],
@@ -1350,7 +1350,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…うん……。",
-   "en": "",
+   "en": "Yes...",
    "at": [
     "3105"
    ],
@@ -1377,7 +1377,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そんな事よりミュウ、[n]今日は色々あって疲れたし、[n]僕達もそろそろ寝ようか？",
-   "en": "",
+   "en": "Anyway, May, a lot happened[n]today and we're tired. Should[n]we get some sleep too?",
    "at": [
     "314E",
     "316E",
@@ -1408,7 +1408,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "ええ、私も疲れちゃった。",
-   "en": "",
+   "en": "Yes, I'm tired too.",
    "at": [
     "31E9"
    ],
@@ -1435,7 +1435,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "それじゃあ、[n]下のベッド使ってよ。[n]母さんが使っていいって[n]言ってたから。",
-   "en": "",
+   "en": "Then take the bed[n]downstairs. Mother said[n]you could.",
    "at": [
     "323E",
     "3256",
@@ -1468,7 +1468,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…うん、ありがとう、[n]セディさん…。",
-   "en": "",
+   "en": "Yes, thank you, Sedon-san...",
    "at": [
     "32E3",
     "3303"
@@ -1497,7 +1497,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…んんん……",
-   "en": "",
+   "en": "Mmm...",
    "at": [
     "34C4"
    ],
@@ -1524,7 +1524,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…今日は色々なことが[n]あったせいか[n]ちっとも寝付けないや…。",
-   "en": "",
+   "en": "Maybe it's because so much[n]happened today, but I can't[n]fall asleep at all...",
    "at": [
     "354E",
     "356E",
@@ -1583,7 +1583,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そうだ、気分転換に外の[n]空気でも吸いに、[n]久しぶりに村はずれの泉にでも[n]いってみよっかな。",
-   "en": "",
+   "en": "I know, I'll go get some fresh[n]air. Maybe at the spring[n]outside the village. It's been[n]a while.",
    "at": [
     "365F",
     "3681",

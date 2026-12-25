@@ -19,7 +19,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…久しぶりだな、[n]ここに来たの。",
-   "en": "",
+   "en": "It's been a while since I[n]came here.",
    "at": [
     "02B3",
     "02CF"
@@ -48,7 +48,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…昔は父さんに怒られた時[n]なんか、ここで朝まで[n]泣き明かしたっけな。",
-   "en": "",
+   "en": "When Father got mad at me, I[n]used to come here and cry[n]until morning...",
    "at": [
     "031F",
     "0343",
@@ -106,7 +106,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "なぜ父さんはミュウを[n]助けてくれないんだろ…。",
-   "en": "",
+   "en": "Why won't Father help May...?",
    "at": [
     "0436",
     "0456"
@@ -163,7 +163,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…自分の力でか。[n]そういや、あんなこと[n]父さんに言われたの[n]初めてだな。",
-   "en": "",
+   "en": "With my own strength, huh...[n]Come to think of it, Father's[n]never said that to me before.",
    "at": [
     "04FD",
     "0519",
@@ -196,7 +196,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "父さん、剣のことには[n]うるさかったけど…[n]…それ以外のことで怒った[n]ことなんかなかったのに…。",
-   "en": "",
+   "en": "Father was always strict[n]about the sword... but he[n]never got angry at me over[n]anything else...",
    "at": [
     "05A5",
     "05C5",
@@ -257,7 +257,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…これからどうしたら[n]いいんだろう…。",
-   "en": "",
+   "en": "What should I do now...?",
    "at": [
     "06EC",
     "070C"
@@ -286,7 +286,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "答えは見つかったか、[n]セディ？",
-   "en": "",
+   "en": "Have you found your[n]answer, Sedon?",
    "at": [
     "079E",
     "07BE"
@@ -343,7 +343,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "と、父さん！",
-   "en": "",
+   "en": "F-Father!",
    "at": [
     "09C9"
    ],
@@ -370,7 +370,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "父さん、ダメだよ。[n]病気なのにこんな所に[n]出てきちゃ。",
-   "en": "",
+   "en": "Father, you can't. You're[n]sick, you shouldn't be out in a[n]place like this.",
    "at": [
     "0D33",
     "0D51",
@@ -401,7 +401,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "お前こそこんな真夜中に[n]何をしているんだ、セディ？",
-   "en": "",
+   "en": "I could ask you the same. What[n]are you doing here in the dead[n]of night, Sedon?",
    "at": [
     "0DF5",
     "0E17"
@@ -430,7 +430,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "い、いや…、",
-   "en": "",
+   "en": "I, uh... well...",
    "at": [
     "0EA5"
    ],
@@ -457,7 +457,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "はっはっ、そういえば昔は、[n]私に怒られるたびに[n]よくここで泣いてたな。",
-   "en": "",
+   "en": "Ha ha. Come to think of it,[n]you always used to cry here[n]whenever I scolded you.",
    "at": [
     "0EF7",
     "0F1D",
@@ -488,7 +488,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…と、父さん！[n]それは僕がまだ[n]子供だったから…。",
-   "en": "",
+   "en": "F-Father! That's because I was[n]still a kid...",
    "at": [
     "0F93",
     "0FAD",
@@ -519,7 +519,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "私から見れば、[n]お前は今でも十分子供だよ。",
-   "en": "",
+   "en": "In my eyes, you are still very[n]much a child.",
    "at": [
     "101F",
     "1039"
@@ -548,7 +548,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ち、違うよっ！[n]僕はもう…",
-   "en": "",
+   "en": "N-no, I'm not! I'm already...",
    "at": [
     "1095",
     "10AF"
@@ -577,7 +577,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "…私は正直言って、[n]セディがうらやましい。",
-   "en": "",
+   "en": "To be honest, Sedon, I[n]envy you.",
    "at": [
     "10FF",
     "111D"
@@ -634,7 +634,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "…かつて私が戦場で倒れた時[n]瀕死の重傷を負った私を[n]助けてくれたひとがいた。",
-   "en": "",
+   "en": "Long ago, I fell on the[n]battlefield, gravely wounded[n]and near death, and someone[n]saved me.",
    "at": [
     "11C8",
     "11EE",
@@ -665,7 +665,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "あれはまだ、私がフェア[n]ルードの騎士をしていた頃……",
-   "en": "",
+   "en": "It was when I was still a knight[n]of Fairoud...",
    "at": [
     "12C2",
     "12E4"
@@ -694,7 +694,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "ガルバードという国の[n]侵略からこの大陸を守ろうと[n]したときの話だ。",
-   "en": "",
+   "en": "We were trying to defend this[n]continent from invasion by a[n]country called Galbard.",
    "at": [
     "1346",
     "1366",
@@ -725,7 +725,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "帝国の侵略に我がレムリアの[n]大地は激戦地となった…。",
-   "en": "",
+   "en": "The Empire's invasion turned[n]our land of Lemuria into a[n]fierce battleground...",
    "at": [
     "13E2",
     "1408"
@@ -754,7 +754,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "……我々王国騎士団は敵軍の[n]侵攻を阻止する為、その身体を[n]盾とする覚悟でこの戦いに[n]臨んだ。",
-   "en": "",
+   "en": "We royal knights went to[n]battle ready to make shields[n]of our own bodies to halt the[n]enemy's advance.",
    "at": [
     "1466",
     "148C",
@@ -787,7 +787,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "消耗戦となったこの戦い、[n]ガルバードの侵攻を直前で食い[n]止めることはできたものの…",
-   "en": "",
+   "en": "It became a war of attrition.[n]We stopped Galbard's advance[n]at the last moment, but...",
    "at": [
     "1526",
     "154A",
@@ -818,7 +818,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "戦いの終わる頃には敵兵の繰り[n]出す剣や槍をさけることなく、",
-   "en": "",
+   "en": "By the end, I had taken[n]every sword and spear the[n]enemy thrust at me, dodging[n]none of them,",
    "at": [
     "15D2",
     "15FA"
@@ -847,7 +847,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "受け止め続けた私の身体は[n]寿命を終えた朽ち木のように[n]ただ……",
-   "en": "",
+   "en": "and my body was like a rotten[n]tree at the end of its life. It[n]was all I could do...",
    "at": [
     "165C",
     "1680",
@@ -878,7 +878,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "立ち尽くすだけがやっとと[n]なっていた。",
-   "en": "",
+   "en": "...just to stay standing.",
    "at": [
     "16F4",
     "1718"
@@ -907,7 +907,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "いつしか身体が動かなくなり、意識すらも遠のいていった。",
-   "en": "",
+   "en": "Before long, my body would no[n]longer move, and even my mind[n]began to slip away.",
    "at": [
     "176A"
    ],
@@ -934,7 +934,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "…私は戦場に倒れる同志の屍に[n]囲まれ、この命が尽きるときを[n]ただ待っていた……。",
-   "en": "",
+   "en": "Surrounded by the bodies of my[n]fallen comrades, I lay there,[n]only waiting for my life to[n]run out...",
    "at": [
     "17E6",
     "180E",
@@ -965,7 +965,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "……が、そんな私の身体は次に[n]気が付いたとき、なぜか[n]ベッドの上にあった。",
-   "en": "",
+   "en": "But when I next came to, I was[n]somehow lying in a bed.",
    "at": [
     "1890",
     "18B8",
@@ -996,7 +996,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "助けてくれたのは女性だった。[n]歳の頃なら…２５くらい[n]だろうか…。",
-   "en": "",
+   "en": "It was a woman who had saved[n]me. She would have been... about[n]twenty-five, perhaps...",
    "at": [
     "1934",
     "195C",
@@ -1027,7 +1027,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "彼女は傷ついた[n]私の身体を癒すため[n]何日も看病してくれた。",
-   "en": "",
+   "en": "She nursed me for days on end[n]to heal my wounded body.",
    "at": [
     "19D0",
     "19EA",
@@ -1058,7 +1058,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "…おかげで私は一命を[n]とりとめることができた。",
-   "en": "",
+   "en": "Thanks to her, I[n]escaped death.",
    "at": [
     "1A64",
     "1A84"
@@ -1087,7 +1087,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "もう１０年も前のことだ…。",
-   "en": "",
+   "en": "That was ten years ago now...",
    "at": [
     "1AE2"
    ],
@@ -1114,7 +1114,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "…未だ私は彼女に[n]恩義を尽くせずにいる。",
-   "en": "",
+   "en": "To this day, I have not been[n]able to repay my debt to her.",
    "at": [
     "1B42",
     "1B5E"
@@ -1143,7 +1143,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "…いや、こんな病に冒された[n]体ではおそらく永遠に出来ない[n]だろう…。",
-   "en": "",
+   "en": "No... With my body eaten[n]away by this illness, I[n]doubt I ever will...",
    "at": [
     "1BBA",
     "1BE0",
@@ -1174,7 +1174,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…父さん。",
-   "en": "",
+   "en": "Father...",
    "at": [
     "1C86"
    ],
@@ -1201,7 +1201,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "しかしあるいはお前が…",
-   "en": "",
+   "en": "But perhaps you could...",
    "at": [
     "1CD6"
    ],
@@ -1228,7 +1228,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "…うっ、[n]ごほっ、ごほっ！！",
-   "en": "",
+   "en": "Ugh... Cough, cough!!",
    "at": [
     "1D32",
     "1D46"
@@ -1257,7 +1257,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "だ、大丈夫、[n]父さん！！",
-   "en": "",
+   "en": "A-are you all right, Father!?",
    "at": [
     "1F15",
     "1F2D"
@@ -1286,7 +1286,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "今のお前では私が言っている[n]意味などわからないだろう…。[n]…いや、わからなくて当然だ。",
-   "en": "",
+   "en": "As you are now, I doubt you[n]understand what I mean...[n]No, it is only natural that[n]you do not.",
    "at": [
     "1FAF",
     "1FD5",
@@ -1317,7 +1317,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "ただひとつ教えてやれる事が[n]あるとすれば、それはお前が[n]若いということ…。",
-   "en": "",
+   "en": "If there is one thing I can[n]teach you, it is this: you are[n]young...",
    "at": [
     "205F",
     "2085",
@@ -1348,7 +1348,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "若さとは何にでも挑戦できる[n]無限の可能性を秘めた宝石に[n]他ならない。",
-   "en": "",
+   "en": "Youth is nothing less than a[n]jewel. It holds endless[n]possibilities, to take on any[n]challenge.",
    "at": [
     "2103",
     "2129",
@@ -1379,7 +1379,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…父さん、早く家に戻ろう！[n]こんな寒い所にいつまでも[n]いたら父さんの病気、[n]よけいひどくなっちゃうよ。",
-   "en": "",
+   "en": "Father, let's hurry home! If you[n]stay out in this cold much[n]longer, you'll only get sicker.",
    "at": [
     "219D",
     "21C3",
@@ -1412,7 +1412,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "わ、私なら大丈夫だ…",
-   "en": "",
+   "en": "I-I'm all right...",
    "at": [
     "2267"
    ],
@@ -1439,7 +1439,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "それよりセディ、若いと[n]いうことを大切にしろ。",
-   "en": "",
+   "en": "More than that, Sedon,[n]treasure your youth.",
    "at": [
     "22C1",
     "22E3"
@@ -1468,7 +1468,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "今の時間は永久のものでは[n]ないのだからな…。",
-   "en": "",
+   "en": "For the time you have now will[n]not last forever...",
    "at": [
     "233F",
     "2363"
@@ -1497,7 +1497,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "今ならできること、[n]今しかできないこと……[n]それをしっかりと感じ[n]とるのだ。",
-   "en": "",
+   "en": "The things you can do now,[n]the things you can only do[n]now... Feel them, and grasp[n]them firmly.",
    "at": [
     "23BB",
     "23D9",
@@ -1558,7 +1558,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "…ははは。[n]また話が、説教じみて[n]しまったな。",
-   "en": "",
+   "en": "Ha ha ha. There I go,[n]lecturing you again.",
    "at": [
     "24E9",
     "24FF",
@@ -1589,7 +1589,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "しかし、妙に息子のことが[n]気になるのも、私が歳をとった[n]証拠なのかもしれん。",
-   "en": "",
+   "en": "But perhaps worrying so much[n]about my son is proof that I[n]have grown old.",
    "at": [
     "2571",
     "2595",
@@ -1620,7 +1620,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "さあ家に帰るか、セディ。[n]今宵のうちに[n]しっかり休まんと、[n]明日が大変だぞ。",
-   "en": "",
+   "en": "Well, shall we go home, Sedon?[n]Rest well tonight, or tomorrow[n]will be hard on you.",
    "at": [
     "2617",
     "263B",
@@ -1653,7 +1653,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うん、父さん！",
-   "en": "",
+   "en": "Yes, Father!",
    "at": [
     "26F5"
    ],

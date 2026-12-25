@@ -19,7 +19,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…うわっ、[n]ここは魔獣の巣だっ！",
-   "en": "",
+   "en": "Whoa, this is a nest of[n]demon beasts!",
    "at": [
     "06A4",
     "06BA"
@@ -48,7 +48,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "こりゃ腕試しには[n]ちょうどいいな。",
-   "en": "",
+   "en": "Good place to test our skills.",
    "at": [
     "073D",
     "0759"
@@ -77,7 +77,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "どうするセディ、[n]戦うか？",
-   "en": "",
+   "en": "What'll it be, Sedon? Do[n]we fight?",
    "at": [
     "07A6",
     "07C2"
@@ -134,7 +134,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "どうする、戦う？",
-   "en": "",
+   "en": "So, do we fight?",
    "at": [
     "08EB"
    ],
@@ -189,7 +189,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そうだね、[n]たまには修行もしないと、[n]腕がなまっちゃうし。",
-   "en": "",
+   "en": "I guess so. If we don't train[n]now and then, we'll get rusty.",
    "at": [
     "0A29",
     "0A41",
@@ -220,7 +220,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…よし、[n]それじゃ行くぞ！",
-   "en": "",
+   "en": "All right, then let's go!",
    "at": [
     "0AE8",
     "0AFC"
@@ -249,7 +249,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…必要のない戦いは[n]やめとこうよ。",
-   "en": "",
+   "en": "Let's not fight when we don't[n]need to.",
    "at": [
     "13EA",
     "1408"
@@ -278,7 +278,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "そうですね、[n]魔獣にも私達と同じ、[n]命があります。",
-   "en": "",
+   "en": "I agree. Demon beasts have[n]lives, just as we do.",
    "at": [
     "1485",
     "149D",
@@ -309,7 +309,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…無益な戦いは[n]避けましょう…。",
-   "en": "",
+   "en": "Let us avoid pointless[n]fighting...",
    "at": [
     "1508",
     "1522"
@@ -338,7 +338,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…魔獣の巣…！？",
-   "en": "",
+   "en": "A nest of demon beasts...!?",
    "at": [
     "1B18"
    ],
@@ -365,7 +365,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…修行がてら、[n]少し戦っていこう、[n]セディ！",
-   "en": "",
+   "en": "It'd be good training. Let's[n]fight a little, Sedon!",
    "at": [
     "1B97",
     "1BB1",
@@ -382,7 +382,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "[!0][#70]　戦　　う[@]",
-   "en": "",
+   "en": "[!0][#70]　Fight[@]",
    "at": [
     "1C05"
    ],
@@ -395,7 +395,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "[!0][#50]　退　　却[!4]",
-   "en": "",
+   "en": "[!0][#50]　Retreat[!4]",
    "at": [
     "1C18"
    ],
@@ -422,7 +422,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そうだな、[n]たまには修行もしないと、[n]腕がなまっちゃうし。",
-   "en": "",
+   "en": "Yeah. If we don't train now[n]and then, we'll get rusty.",
    "at": [
     "1D0A",
     "1D22",
@@ -453,7 +453,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…よし、[n]それじゃ行くか！",
-   "en": "",
+   "en": "All right, let's get to it!",
    "at": [
     "1DC9",
     "1DDD"
@@ -482,7 +482,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ええ、行きましょう、[n]兄さんっ！！",
-   "en": "",
+   "en": "Yes, let's go, Brother!!",
    "at": [
     "1E5C",
     "1E7C"
@@ -511,7 +511,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "兄さん、今は無駄な争いを[n]している時じゃないわ。",
-   "en": "",
+   "en": "Brother, this is no time for[n]needless fighting.",
    "at": [
     "2730",
     "2754"
@@ -540,7 +540,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そうだな。[n]たとえ相手が魔獣でも、[n]殺し合うことはいけない。",
-   "en": "",
+   "en": "You're right. Even if they're[n]demon beasts, we shouldn't be[n]killing each other.",
    "at": [
     "27D9",
     "27EF",
@@ -571,7 +571,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…行こうか、みんな。",
-   "en": "",
+   "en": "Let's go, everyone.",
    "at": [
     "2866"
    ],

@@ -19,7 +19,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うわ～っ、[n]綺麗な小川っ！",
-   "en": "",
+   "en": "Wow, what a pretty stream!",
    "at": [
     "0188",
     "019E"
@@ -48,7 +48,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "まるで鏡のように[n]深く透き通ってる…。",
-   "en": "",
+   "en": "It's so deep and clear, it's[n]just like a mirror...",
    "at": [
     "01E9",
     "0205"
@@ -77,7 +77,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ここの水なら、[n]きっととってもおいしい[n]シチューが作れるぞっ！",
-   "en": "",
+   "en": "With water like this, I bet I[n]can make a really tasty stew!",
    "at": [
     "0256",
     "0270",
@@ -108,7 +108,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うんしょ、うんしょ…。",
-   "en": "",
+   "en": "Heave-ho, heave-ho...",
    "at": [
     "0333"
    ],
@@ -135,7 +135,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…よし、これだけあれば[n]シチューを作るには十分だ。",
-   "en": "",
+   "en": "There, this should be plenty[n]for a stew.",
    "at": [
     "03CD",
     "03EF"
@@ -150,7 +150,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0]　　[#50]セディ[#70]は[#40]おいしい水[#70]を手に入れた！　　",
-   "en": "",
+   "en": "[!0]　　　[#50]Sedon[#70] got some [#40]delicious water[#70]!",
    "at": [
     "044E"
    ],
@@ -177,7 +177,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "さあて、[n]次はシチューの材料だな。",
-   "en": "",
+   "en": "All right, next I need the[n]ingredients for the stew.",
    "at": [
     "0527",
     "053B"
@@ -206,7 +206,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "材料は確か、[n]小屋の裏に…",
-   "en": "",
+   "en": "I'm pretty sure they're behind[n]the cabin...",
    "at": [
     "0590",
     "05A8"
@@ -235,7 +235,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "よ～し、これで材料は[n]全部揃ったぞ。",
-   "en": "",
+   "en": "All right, that's all the[n]ingredients.",
    "at": [
     "0629",
     "0649"
@@ -264,7 +264,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "あとは小屋に帰って[n]料理するだけ…っと！",
-   "en": "",
+   "en": "Now I just have to go back to[n]the cabin and cook!",
    "at": [
     "0694",
     "06B2"
@@ -293,7 +293,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "あの子を置いては[n]帰れないよ…。",
-   "en": "",
+   "en": "I can't go home and leave[n]her here...",
    "at": [
     "0755",
     "0771"
@@ -322,7 +322,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "とりあえず目を覚ますまで[n]一緒にいよう…。",
-   "en": "",
+   "en": "I'll stay with her until she[n]wakes up, at least...",
    "at": [
     "07BC",
     "07E0"
@@ -351,7 +351,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "どこから[n]水を汲もうかな…",
-   "en": "",
+   "en": "Where should I draw the[n]water...?",
    "at": [
     "095F",
     "0973"
@@ -380,7 +380,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…よし、あの橋の[n]上からにしようっと！",
-   "en": "",
+   "en": "All right, I'll do it from up on[n]that bridge!",
    "at": [
     "09FC",
     "0A18"

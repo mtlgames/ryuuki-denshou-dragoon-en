@@ -2354,7 +2354,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#40]メモリーカードの空き容量が足りません！",
-   "en": "[!0][#40]Not enough free space on the[n]memory card!",
+   "en": "[!0][#40]Not enough space on the memory card!",
    "at": [
     "4C97"
    ],

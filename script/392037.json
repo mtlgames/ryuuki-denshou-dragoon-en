@@ -33,7 +33,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ん、[n]……あれは……？",
-   "en": "",
+   "en": "Huh? What's... that?",
    "at": [
     "02D3",
     "02E5"
@@ -62,7 +62,7 @@
    "speaker": "謎の兵士１",
    "box": "dialogue",
    "jp": "……ふう、やっと見つけたぜ。[n]それにしてもこんな北の辺境まで[n]逃げてくるとはな。",
-   "en": "",
+   "en": "Phew, found her at last. Can't believe she ran[n]all the way up here to the far north.",
    "at": [
     "072A",
     "0752",
@@ -93,7 +93,7 @@
    "speaker": "謎の兵士１",
    "box": "dialogue",
    "jp": "……まったくこの女、見かけによらず、[n]手こずらせてくれる。",
-   "en": "",
+   "en": "Damn girl. She's a lot more trouble than[n]she looks.",
    "at": [
     "0828",
     "0858"
@@ -122,7 +122,7 @@
    "speaker": "謎の兵士２",
    "box": "dialogue",
    "jp": "…しかし、マーシュ様はなぜこんな女に[n]こだわるんだ？[n]見た所、ただのガキじゃねえか。",
-   "en": "",
+   "en": "But why's Marsh-sama so hung up on a girl like[n]this? Far as I can see, she's just some kid.",
    "at": [
     "0AAC",
     "0ADC",
@@ -153,7 +153,7 @@
    "speaker": "謎の兵士１",
    "box": "dialogue",
    "jp": "知らんよ、そんなことは。[n]…きっとあのお方にはそれなりの[n]お考えがあるんだろう。",
-   "en": "",
+   "en": "How should I know? I'm sure a man like him has his[n]reasons.",
    "at": [
     "0BAE",
     "0BD2",
@@ -184,7 +184,7 @@
    "speaker": "謎の兵士１",
    "box": "dialogue",
    "jp": "…それより早くこいつを連れて[n]キャンプに戻るぞ。[n]こんな寒いところは一刻も早くおさらばしたい。",
-   "en": "",
+   "en": "Never mind that. Let's grab her and get back to[n]camp. The sooner I'm out of this freezing place,[n]the better.",
    "at": [
     "0CAC",
     "0CD4",
@@ -215,7 +215,7 @@
    "speaker": "謎の兵士２",
    "box": "dialogue",
    "jp": "…そうだな。",
-   "en": "",
+   "en": "Yeah, you're right.",
    "at": [
     "0DB7"
    ],
@@ -242,7 +242,7 @@
    "speaker": "謎の兵士２",
    "box": "dialogue",
    "jp": "おい、おきろ女！[n]船に戻るぞ！！",
-   "en": "",
+   "en": "Hey, girl, wake up! We're going back to the ship!!",
    "at": [
     "0E57",
     "0E73"
@@ -271,7 +271,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "なんだ、[n]あの人達は！？",
-   "en": "",
+   "en": "What the... Who are those[n]people!?",
    "at": [
     "0F9D",
     "0FB1"
@@ -300,7 +300,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "それにあの女の子、[n]気絶してるみたいだけど…。",
-   "en": "",
+   "en": "And that girl... It looks like[n]she's passed out...",
    "at": [
     "1001",
     "101F"
@@ -329,7 +329,7 @@
    "speaker": "謎の兵士１",
    "box": "dialogue",
    "jp": "…何者だ、貴様！！",
-   "en": "",
+   "en": "You there! Who are you!?",
    "at": [
     "10D8"
    ],
@@ -383,7 +383,7 @@
    "speaker": "謎の兵士２",
    "box": "dialogue",
    "jp": "…ちっ、ただのガキか。",
-   "en": "",
+   "en": "Tch. Just some kid.",
    "at": [
     "16FF"
    ],
@@ -410,7 +410,7 @@
    "speaker": "謎の兵士１",
    "box": "dialogue",
    "jp": "…いや、ガキといえども、[n]オレ達の姿を見たものを[n]生かしておくわけにはいかねぇ。",
-   "en": "",
+   "en": "Kid or not, he's seen us. We can't let him live.",
    "at": [
     "17B4",
     "17D8",
@@ -441,7 +441,7 @@
    "speaker": "謎の兵士１",
    "box": "dialogue",
    "jp": "女は気絶している。[n]ほっといても逃げやしねぇ！",
-   "en": "",
+   "en": "The girl's out cold. Leave her be, she's not[n]running anywhere!",
    "at": [
     "18B2",
     "18D0"
@@ -470,7 +470,7 @@
    "speaker": "謎の兵士１",
    "box": "dialogue",
    "jp": "まずアイツを始末するぞ！[n]子供だからって手加減すんなよ！",
-   "en": "",
+   "en": "We take care of him first! And don't go easy on[n]him just 'cause he's a kid!",
    "at": [
     "1984",
     "19A8"
@@ -499,7 +499,7 @@
    "speaker": "謎の兵士２",
    "box": "dialogue",
    "jp": "わかってるって！！",
-   "en": "",
+   "en": "Yeah, yeah, I know!!",
    "at": [
     "1A5F"
    ],
@@ -526,7 +526,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!4][#70]…な、なんだ！？",
-   "en": "",
+   "en": "[!4][#70]Wh-what!?",
    "at": [
     "1CEA"
    ],
@@ -553,7 +553,7 @@
    "speaker": "謎の兵士２",
    "box": "dialogue",
    "jp": "…な、なんでこんな北の辺境に、[n]これほどまでに剣の腕がたつガキがいるんだ！！",
-   "en": "",
+   "en": "H-how can there be a kid this good with a sword[n]way up here in the far north!?",
    "at": [
     "2330",
     "235A"
@@ -582,7 +582,7 @@
    "speaker": "謎の兵士１",
    "box": "dialogue",
    "jp": "…し、仕方がない、[n]ここは一時退却しよう…。",
-   "en": "",
+   "en": "N-no choice. We fall back for now...",
    "at": [
     "241B",
     "2439"
@@ -611,7 +611,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…な、なんなんだ、[n]あの人達は？",
-   "en": "",
+   "en": "Wh-who in the world were[n]those people?",
    "at": [
     "264D",
     "266B"
@@ -681,7 +681,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0][#50][>]セディ[@][<]",
-   "en": "",
+   "en": "[!0][#50][>]Sedon[@][<]",
    "at": [
     "2AE7"
    ],
@@ -694,7 +694,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]・・・ねえ、君、大丈夫！？[<]",
-   "en": "",
+   "en": "[>]Hey, are you all right!?[<]",
    "at": [
     "2B06"
    ],
@@ -707,7 +707,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0][#50][>]少女[<][@]",
-   "en": "",
+   "en": "[!0][#50][>]Girl[<][@]",
    "at": [
     "2B40"
    ],
@@ -733,7 +733,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0][#50][>]セディ[<][@]",
-   "en": "",
+   "en": "[!0][#50][>]Sedon[<][@]",
    "at": [
     "2B93"
    ],
@@ -746,7 +746,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]・・・ねえっ、ねえったら！！[<]",
-   "en": "",
+   "en": "[>]Hey! Come on, can you hear me!?[<]",
    "at": [
     "2BB2"
    ],
@@ -773,7 +773,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]・・・んん・・・。[<]",
-   "en": "",
+   "en": "[>]Mmm...[<]",
    "at": [
     "2C0B"
    ],
@@ -800,7 +800,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]・・・よかった、まだ息はあるみたいだ！！[<]",
-   "en": "",
+   "en": "[>]Thank goodness, she's still breathing!![<]",
    "at": [
     "2C5C"
    ],
@@ -827,7 +827,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]・・・でも、肌が真っ青・・・[n]それに、身体全体が氷みたいに冷たくなってる！[<]",
-   "en": "",
+   "en": "[>]But she's so pale... and her whole body has gone[n]as cold as ice![<]",
    "at": [
     "2CC3",
     "2CEC"
@@ -856,7 +856,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]・・・これは早く身体を暖めないと大変だ・・・。[<]",
-   "en": "",
+   "en": "[>]I have to warm her up fast, or else...[<]",
    "at": [
     "2D56"
    ],
@@ -883,7 +883,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]・・・そうだ！！[n]森の山小屋なら暖炉で火がたけるしベッドもある！[<]",
-   "en": "",
+   "en": "[>]I know!! The cabin in the forest! I can light the[n]fireplace there, and there's a bed too![<]",
    "at": [
     "2DC3",
     "2DE0"
@@ -912,7 +912,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]今は一刻も早く[n]この女の人を暖かい所に連れていかなきゃ。[n]よし、森の山小屋に行こう！！[<]",
-   "en": "",
+   "en": "[>]I've got to get this girl somewhere warm, as fast[n]as I can. All right, to the cabin in the forest!![<]",
    "at": [
     "2E4C",
     "2E67",

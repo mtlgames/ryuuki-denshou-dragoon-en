@@ -21,6 +21,8 @@ Read files over ~4 KB in parts (Read with offset/limit); a whole read of a big f
 order. Lines the game repeats are left out, so a dialogue can miss a reply. The speaker column can be wrong (the notes say
 where): narration, choices, system text and sounds stand under the last speaker.
 `limit` is like `100 (4x28)`: about 100 letters in all, 4 rows of 28. The rows are the hard limit; stay near or under the total.
+`under 16BF` after it: this text goes on in the same box as the line ending in 16BF, below it. The check adds up the rows of
+such a box ("6 rows in one box of 5"): shorten any of its lines.
 
 ## Output: `work/tl/<batch>.out.tsv`, written with your file-write tool (not a shell heredoc)
 `id<TAB>English`, every input id once, same order. Plain ASCII: straight quotes, `...`, `-`. Full-width space `　` where codes ask for it.
@@ -30,10 +32,13 @@ where): narration, choices, system text and sounds stand under the last speaker.
 - **Copy every other code**: `[!0]`, `[#40]`..`[#DD]` colours, `[>]`..`[<]` double size, `[@]` new row, `[;]` text goes on in the
   next entry, `[I214]`, `[%-5H024]`, `[H223]` inserted names and numbers. A colour goes around the English of what it coloured;
   `[#70]` is the normal colour. After `[<]` write `[<][@][n]`, never `[<][n]`.
+- `[;]` joins the next entry onto this row: end the text before it with a space when a word follows. `[ ]` is a pause mark, copy it.
+  `[!0]　[n][!0]` at the start is a blank row above the text: copy it as it is.
+- Signs like ○△◇×□☆ (cursing) become `#$%&*@`.
 - **Choices and menus** (`[!0]　はい[@]　いいえ`, `[!0][#70]　戦　　う[@]`): keep the full-width spaces at the start of each row (the
   cursor stands there) and the number of rows; drop the spaces inside a word: `[!0][#70]　Fight[@]　Retreat`.
-- Centred narration (rows starting with several `　`): start the English rows with full-width spaces too, about (width - text) / 2,
-  12 px each, a letter being about 5 px.
+- Centred narration (rows starting with several `　`): start the English rows with full-width spaces too: (row px - text px) / 2 / 12,
+  where a row of 28 letters is 168 px, 44 is 264 px, and a letter is about 5 px.
 
 ## Validate
 Run `python -X utf8 tools/batches.py check <batch>` from the repo root and fix every reported id until it prints OK. Dry-run a

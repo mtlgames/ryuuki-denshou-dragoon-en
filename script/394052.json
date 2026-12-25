@@ -32,7 +32,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "・・・飛んだ、飛んだぞっ！！",
-   "en": "",
+   "en": "We're flying... We're really flying!!",
    "at": [
     "0237"
    ],
@@ -59,7 +59,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・見て見てミュウ、[@]町があんなに小さいっ！！",
-   "en": "",
+   "en": "Look, look, May![@]The town's so tiny!!",
    "at": [
     "028D"
    ],
@@ -86,7 +86,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "・・・これが空の上なんですねっ。",
-   "en": "",
+   "en": "So this is what it is like up in the sky.",
    "at": [
     "02F6"
    ],
@@ -113,7 +113,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "・・・まるで私たち、[n]鳥にでもなったみたいだ・・・。",
-   "en": "",
+   "en": "It's like we've turned into birds...",
    "at": [
     "0350",
     "0370"
@@ -142,7 +142,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "すごいでしゅ！[n]くもが手でつかめそうでしゅっ！！",
-   "en": "",
+   "en": "Amazhing! It feelsh like Marl could grab the[n]cloudsh!!",
    "at": [
     "03C8",
     "03E2"
@@ -171,7 +171,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "・・・やった、ボクと博士は遂に[n]空をも飛べる機械をつくったんだっ！！",
-   "en": "",
+   "en": "We did it! The Doctor and I finally built a machine[n]that can fly through the sky!!",
    "at": [
     "043E",
     "0468"
@@ -200,7 +200,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "新しい時代の幕開けだっ！！",
-   "en": "",
+   "en": "It's the dawn of a new age!!",
    "at": [
     "04C8"
    ],
@@ -227,7 +227,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "か、感動しているところ悪いんだけどさ・・・、[n]さ、さっさとラファールに向かってくれない？",
-   "en": "",
+   "en": "S-sorry to spoil the moment, but... c-could you[n]hurry up and head for Rafale?",
    "at": [
     "0521",
     "0559"
@@ -256,7 +256,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "そんなにあせらないで！[n]ボクはもう少しこの感動を味わっていたいんだ！",
-   "en": "",
+   "en": "Don't be in such a rush! Let me savor this feeling[n]a little longer!",
    "at": [
     "05BF",
     "05E1"
@@ -285,7 +285,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "そうでしゅ、そうでしゅ！！[n]マールももっとお空にいたいでしゅ！！",
-   "en": "",
+   "en": "Yesh, yesh!! Marl wantsh to shtay up in the shky[n]longer too!!",
    "at": [
     "0642",
     "0668"
@@ -314,7 +314,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "・・・そ、そんなこと言わずにさ・・・[n]は、はやく降りようよ・・・！！",
-   "en": "",
+   "en": "D-don't say that... L-let's hurry up and get[n]down...!!",
    "at": [
     "06C1",
     "06F1"
@@ -343,7 +343,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・あれ、リリスどうしたの？[n]顔色が青いよ。それに体も震えてるし・・・？",
-   "en": "",
+   "en": "Huh? What's wrong, Lilith? You look pale, and[n]you're shaking too...",
    "at": [
     "0744",
     "076E"
@@ -372,7 +372,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "・・・い、いや、べつに・・・。",
-   "en": "",
+   "en": "N-no, it's nothing...",
    "at": [
     "07CD"
    ],
@@ -399,7 +399,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "あっ、わかった！[n]リリス、空の上が恐いんだろ？",
-   "en": "",
+   "en": "Oh, I get it! You're scared of being up in the sky,[n]aren't you, Lilith?",
    "at": [
     "0820",
     "083C"
@@ -428,7 +428,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "・・・ち、ちち・・・違うよ！！",
-   "en": "",
+   "en": "N-n-no... I am not!!",
    "at": [
     "088D"
    ],
@@ -455,7 +455,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "ほんとに？[n]じゃ、これでも恐くない？",
-   "en": "",
+   "en": "Really? Then this doesn't scare you either?",
    "at": [
     "08E0",
     "08F6"
@@ -484,7 +484,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "うぎゃあああああぁぁっ！！！！",
-   "en": "",
+   "en": "Gyaaaaaaaaaaaah!!!",
    "at": [
     "0950"
    ],
@@ -511,7 +511,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "[ ]いやっ！！",
-   "en": "",
+   "en": "[ ]Eek!!",
    "at": [
     "09A3"
    ],
@@ -538,7 +538,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うわっ！",
-   "en": "",
+   "en": "Whoa!",
    "at": [
     "09E3"
    ],
@@ -565,7 +565,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "わあっ、シルバさん、機体を揺らさないで！",
-   "en": "",
+   "en": "Aah! Silva-san, don't rock the machine!",
    "at": [
     "0A22"
    ],
@@ -592,7 +592,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "あっはは、すっごい叫び声！[n]リリス、やっぱり恐いんじゃないの？",
-   "en": "",
+   "en": "Ahaha, what a scream! You are scared after all,[n]aren't you, Lilith?",
    "at": [
     "0A7F",
     "0AA5"
@@ -621,7 +621,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "そ、そんなことないわよっっ！",
-   "en": "",
+   "en": "I-I am not!!",
    "at": [
     "0AFC"
    ],
@@ -648,7 +648,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "じゃあ、これでどう？",
-   "en": "",
+   "en": "Then how about this?",
    "at": [
     "0B4D"
    ],
@@ -675,7 +675,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "あ゛あ゛あ゛あ゛あ[ ]゛ーーーっっ！！！",
-   "en": "",
+   "en": "Aaaaaaa[ ]aaaaaaaargh!!!",
    "at": [
     "0BA3"
    ],
@@ -702,7 +702,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "こらーっ、シルバさんっ！！",
-   "en": "",
+   "en": "Hey! Silva-san!!",
    "at": [
     "0BFF"
    ],
@@ -729,7 +729,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "もう、やめなよシルバ！",
-   "en": "",
+   "en": "Come on, Silva, cut it out!",
    "at": [
     "0C4E"
    ],
@@ -756,7 +756,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "ごめん、ごめん、[n]ちょっとリリスをからかってみたくてさ。",
-   "en": "",
+   "en": "Sorry, sorry. I just felt like teasing Lilith[n]a little.",
    "at": [
     "0C99",
     "0CB5"
@@ -785,7 +785,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "・・・もおおーっ、いやぁぁぁ～～っ！！",
-   "en": "",
+   "en": "Nooo! I can't take any mooore!!",
    "at": [
     "0D2B"
    ],
@@ -812,7 +812,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "シルバッ、もういいかげんやめなよ！",
-   "en": "",
+   "en": "Silva! That's enough, stop it!",
    "at": [
     "0D86"
    ],
@@ -839,7 +839,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "私はなにもしてないけど・・・",
-   "en": "",
+   "en": "I'm not doing anything, though...",
    "at": [
     "0DDD"
    ],
@@ -866,7 +866,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・えっ、じゃあ今の揺れは？",
-   "en": "",
+   "en": "Huh? Then what was that shaking?",
    "at": [
     "0E2E"
    ],
@@ -893,7 +893,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "・・・大変だ、機体がバランスを崩した！！",
-   "en": "",
+   "en": "This is bad! The machine's lost its balance!!",
    "at": [
     "0E91"
    ],
@@ -920,7 +920,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "きゃああああっ！！",
-   "en": "",
+   "en": "Eeeeeek!!",
    "at": [
     "0EFB"
    ],
@@ -947,7 +947,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ねえねえ、ジェノア！[n]どんどん地面が近くなってるよっ！！",
-   "en": "",
+   "en": "Hey, hey, Genoa! The ground's getting closer and[n]closer!!",
    "at": [
     "0F42",
     "0F62"
@@ -976,7 +976,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "マールの横に地面が見えるでしゅー！",
-   "en": "",
+   "en": "Marl can shee the ground right beshide her!",
    "at": [
     "0FB9"
    ],
@@ -1003,7 +1003,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "ダメだっ、完全にバランスを失ってる！",
-   "en": "",
+   "en": "It's no good, we're completely off balance!",
    "at": [
     "1012"
    ],
@@ -1030,7 +1030,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "シルバさんっ、あなたが機体を揺らすからっ！",
-   "en": "",
+   "en": "Silva-san, this is because you rocked it!",
    "at": [
     "106D"
    ],
@@ -1057,7 +1057,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "ご、ごめん・・・。",
-   "en": "",
+   "en": "S-sorry...",
    "at": [
     "10CC"
    ],
@@ -1084,7 +1084,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "・・・・・○△◇×□☆！！",
-   "en": "",
+   "en": "...#$%&*@!!",
    "at": [
     "1120"
    ],
@@ -1111,7 +1111,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ジェノアッ！[n]地面が上に見えるよっ！！",
-   "en": "",
+   "en": "Genoa! I can see the ground above us!!",
    "at": [
     "116F",
     "1187"
@@ -1140,7 +1140,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "だめだっ、落ちるっ！！",
-   "en": "",
+   "en": "It's no use, we're going down!!",
    "at": [
     "11D6"
    ],
@@ -1167,7 +1167,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "みんなっ、なにかにつかまれっ！！",
-   "en": "",
+   "en": "Everyone, grab on to something!!",
    "at": [
     "1223"
    ],
