@@ -18,7 +18,7 @@
    "speaker": "右の山賊",
    "box": "dialogue",
    "jp": "……食い物がなくなってきたなぁ。",
-   "en": "",
+   "en": "...We're runnin' low on grub.",
    "at": [
     "0261"
    ],
@@ -45,7 +45,7 @@
    "speaker": "右の山賊",
    "box": "dialogue",
    "jp": "よう兄弟！[n]そろそろまたあの村に食い物でも奪いにいくか？",
-   "en": "",
+   "en": "Hey, brother! How about we go grab some more[n]food from that village?",
    "at": [
     "030E",
     "0324"
@@ -73,7 +73,7 @@
    "speaker": "左の山賊",
    "box": "dialogue",
    "jp": "そうだな。",
-   "en": "",
+   "en": "Good idea.",
    "at": [
     "03E3"
    ],
@@ -100,7 +100,7 @@
    "speaker": "左の山賊",
    "box": "dialogue",
    "jp": "あの村の奴ら、[n]オレ達がなにをしようと何の抵抗もしねえから[n]仕事がやりやすくてたまんねぇぜ。",
-   "en": "",
+   "en": "Those villagers don't put up a fight no matter[n]what we do to 'em. Makes the job so easy I can't[n]get enough of it.",
    "at": [
     "0480",
     "049A",
@@ -131,7 +131,7 @@
    "speaker": "左の山賊",
    "box": "dialogue",
    "jp": "まったく、いいカモを見つけたもんだぜ。",
-   "en": "",
+   "en": "We sure found ourselves some nice fat pigeons.",
    "at": [
     "0583"
    ],
@@ -158,7 +158,7 @@
    "speaker": "右の山賊",
    "box": "dialogue",
    "jp": "よし、それじゃ行くとするかっ！！",
-   "en": "",
+   "en": "All right, let's get goin'!!",
    "at": [
     "0636"
    ],
@@ -185,7 +185,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……どうやらここが[n]山賊たちのアジトらしいな…。",
-   "en": "",
+   "en": "...Looks like this is the[n]bandits' hideout...",
    "at": [
     "0786",
     "07A4"
@@ -214,7 +214,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "山賊の奴らめ……[n]こんな所に砦を構えて[n]隠れ住んでいたのか……！！",
-   "en": "",
+   "en": "Those damned bandits... So[n]they built a fort out here and[n]have been hiding in it...!!",
    "at": [
     "082F",
     "084B",
@@ -245,7 +245,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "よし、村のみんなのためにも[n]私たちの力で山賊どもを[n]やっつけてやる！！",
-   "en": "",
+   "en": "Right. For everyone in the[n]village, we'll crush those[n]bandits with our own[n]strength!!",
    "at": [
     "08C2",
     "08E8",
@@ -276,7 +276,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "いこう、バブ、セディ！！",
-   "en": "",
+   "en": "Let's go, Bubb, Sedon!!",
    "at": [
     "0959"
    ],
@@ -303,7 +303,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ああ！！",
-   "en": "",
+   "en": "Yeah!!",
    "at": [
     "09E0"
    ],
@@ -330,7 +330,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "オッケィ！！[n]山賊の奴ら、[n]ギッタン、ギッタンに[n]してやる！！",
-   "en": "",
+   "en": "Okay!! We're gonna pound them[n]bandits flat!!",
    "at": [
     "0A5B",
     "0A73",
@@ -363,7 +363,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "やったぜ、シルバ！[n]これでもう、山賊どもに村を[n]襲われることはなくなった！",
-   "en": "",
+   "en": "We did it, Silva! Now them[n]bandits ain't ever gonna[n]attack the village again!",
    "at": [
     "1060",
     "107E",
@@ -394,7 +394,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "シルバ、[n]早く村に帰ってこのことを[n]伝えようよ！！",
-   "en": "",
+   "en": "Silva, let's hurry back to the[n]village and tell everybody!!",
    "at": [
     "112D",
     "1141",
@@ -425,7 +425,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "……ああ、そうだな。",
-   "en": "",
+   "en": "...Yes, let's.",
    "at": [
     "11E2"
    ],

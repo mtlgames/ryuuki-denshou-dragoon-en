@@ -33,7 +33,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "アークランドさんのお屋敷が[n]今はソルフォルスの本部に[n]なっているわ。",
-   "en": "",
+   "en": "Arkland-san's mansion is[n]the headquarters of the[n]Solfors now.",
    "at": [
     "029F",
     "02C5",
@@ -64,7 +64,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "急ぎましょう、兄さん。",
-   "en": "",
+   "en": "Let's hurry, Brother.",
    "at": [
     "0334"
    ],
@@ -91,7 +91,7 @@
    "speaker": "ミシェル",
    "box": "dialogue",
    "jp": "ここは港町ブーイッド……[n]とは言っても、今では船の行き来は[n]ほとんどありません。",
-   "en": "",
+   "en": "This is the port town of Booid... Though these[n]days, hardly any ships come and go.",
    "at": [
     "03E9",
     "040D",
@@ -122,7 +122,7 @@
    "speaker": "ミシェル",
    "box": "dialogue",
    "jp": "しかし私達町の者は、いつの日か再びかつての[n]賑わいを取り戻す日が来ると信じています。",
-   "en": "",
+   "en": "But we townspeople believe the day will come[n]when it is as lively as it once was.",
    "at": [
     "04E0",
     "0516"
@@ -151,7 +151,7 @@
    "speaker": "ミシェル",
    "box": "dialogue",
    "jp": "解放組織ソルフォルスの人達がいつの日か必ず[n]私たちに再び心からの笑顔で語り合える日を[n]もたらしてくれることを。",
-   "en": "",
+   "en": "And that one day the people of the liberation[n]movement, the Solfors, will surely let us talk[n]together again with smiles from the heart.",
    "at": [
     "05D1",
     "0607",
@@ -182,7 +182,7 @@
    "speaker": "ロディ",
    "box": "dialogue",
    "jp": "蔵の中に入っている食料はみんなハイラッドから[n]アークランドさんが購入したものさ。[n]これのおかげで僕らはこんなご時世でも、[n]食べ物や衣服に困ったりしないんだ。",
-   "en": "",
+   "en": "All the food in the storehouse was bought from[n]Hailad by Arkland-san. Thanks to that, even in[n]times like these we don't go short of food or[n]clothes.",
    "at": [
     "06EA",
     "0722",
@@ -215,7 +215,7 @@
    "speaker": "ロディ",
    "box": "dialogue",
    "jp": "こんな時代でもなんとか生き抜いていけるのは[n]アークランドさんが築いた巨大な財のおかげだよ。[n]あれがなければ僕たちは２年も前にのたれ死んで[n]いただろうね。",
-   "en": "",
+   "en": "It's thanks to the huge fortune Arkland-san[n]built up that we can scrape by even in times[n]like these. Without it, we'd have dropped dead[n]in a ditch two years ago.",
    "at": [
     "0835",
     "086B",
@@ -248,7 +248,7 @@
    "speaker": "コーディ",
    "box": "dialogue",
    "jp": "アークランドさんはノベールから大量にタマゴを[n]仕入れ、それを売ることであの巨大な財を[n]築いたそうだ。",
-   "en": "",
+   "en": "They say Arkland-san bought up eggs by the[n]cartload from Nober, and made that huge[n]fortune of his by selling them.",
    "at": [
     "0984",
     "09BC",
@@ -279,7 +279,7 @@
    "speaker": "コーディ",
    "box": "dialogue",
    "jp": "そういう意味ではアークランドさんにとっては、[n]世の中のタマゴすべてが金に見えていたのかも[n]しれねぇな。",
-   "en": "",
+   "en": "In that sense, maybe every egg in the world[n]looked like gold to Arkland-san.",
    "at": [
     "0A8F",
     "0AC7",
@@ -310,7 +310,7 @@
    "speaker": "カーリッシュ",
    "box": "dialogue",
    "jp": "えっ、白ドングリ？[n]…ああ、白ドングリ売りはとうの昔に辞めたよ。",
-   "en": "",
+   "en": "Huh, white acorns? ...Oh, I gave up selling white[n]acorns ages ago.",
    "at": [
     "0BAD",
     "0BCB"
@@ -339,7 +339,7 @@
    "speaker": "カーリッシュ",
    "box": "dialogue",
    "jp": "だって町の外にはフェアルードの巡視兵が[n]うろうろしてるんだぜ？[n]山にドングリを採りに行って命を落としたんじゃ[n]シャレにならねぇからな。",
-   "en": "",
+   "en": "I mean, there's Fairoud patrols hanging around[n]right outside town, see? Going up the hills[n]for acorns and losing my life over it would be[n]no joke.",
    "at": [
     "0C8E",
     "0CC0",
@@ -372,7 +372,7 @@
    "speaker": "カーリッシュ",
    "box": "dialogue",
    "jp": "それにこんな戦乱の世の中じゃ観光客なんて[n]来やしねぇし、あんな商売やってても[n]しょうがねぇってワケよ。",
-   "en": "",
+   "en": "Besides, with the world at war like this, no[n]tourists are ever gonna come. No point sticking[n]with a business like that.",
    "at": [
     "0DC9",
     "0DFD",
@@ -403,7 +403,7 @@
    "speaker": "カーリッシュ",
    "box": "dialogue",
    "jp": "やっぱり人間、真っ当な生き方が一番だよな。[n]はっはっは！",
-   "en": "",
+   "en": "When you get down to it, an honest life's the[n]best life. Ha ha ha!",
    "at": [
     "0EE5",
     "0F1B"
@@ -432,7 +432,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "私もう天国には行けないわ……。[n]だっていくら戦乱で食べるものがなかった[n]とはいえ、自分の可愛がってたペットを[n]食べちゃったんですもの……。",
-   "en": "",
+   "en": "I'll never get into heaven now... I don't care how[n]bad the war was, or that there was nothing to[n]eat. I ate the pet I loved so much...",
    "at": [
     "0FC7",
     "0FF1",
@@ -465,7 +465,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "……ああ、クックちゃん、[n]こんな酷いことをした私をお許しください。[n]とっても美味しいクックちゃん……。",
-   "en": "",
+   "en": "...Ohh, Cluck-chan, please forgive me for doing[n]such an awful thing to you. My ever so yummy[n]Cluck-chan...",
    "at": [
     "1102",
     "1126",
@@ -496,7 +496,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "人間というのはとても罪深き生き物よね…。[n]自分達が生きていく為には手段を選ばない、[n]たとえそれが自分以外の何者かを苦しめることに[n]なっても……。",
-   "en": "",
+   "en": "Humans are such sinful creatures, aren't they...[n]To keep ourselves alive, we'll stop at nothing,[n]even if it makes somebody else suffer...",
    "at": [
     "121A",
     "124E",
@@ -529,7 +529,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "……そう考えると、ガルバード帝国が私たちに[n]していることと、私達が生きる為に他の動物達に[n]してきたことは、結局同じなのかもしれないわ。",
-   "en": "",
+   "en": "...When I think of it that way, maybe what the[n]Galbard Empire is doing to us is no different[n]from what we've done to other animals in order[n]to live.",
    "at": [
     "135B",
     "1391",
@@ -560,7 +560,7 @@
    "speaker": "フェイル",
    "box": "dialogue",
    "jp": "最近は魚すら釣れなくなってきた。[n]潮の流れも以前とはまったく反対に[n]なっているしな…。",
-   "en": "",
+   "en": "Lately I can't even catch fish. The currents[n]run completely backward from how they used[n]to, too...",
    "at": [
     "148E",
     "14BA",
@@ -591,7 +591,7 @@
    "speaker": "フェイル",
    "box": "dialogue",
    "jp": "ガルバードがあんな物騒な兵器を造りやがるから、[n]自然の摂理までおかしくなってきちまってる！",
-   "en": "",
+   "en": "It's because Galbard keeps building those[n]dreadful weapons. Now even the laws of nature[n]are going haywire!",
    "at": [
     "158B",
     "15C5"
@@ -620,7 +620,7 @@
    "speaker": "エストナ",
    "box": "dialogue",
    "jp": "ガルバードとの戦いが始まったころから、[n]肉や野菜が安く買えるようになってきたのよね。",
-   "en": "",
+   "en": "You know, meat and vegetables have been[n]getting cheaper ever since the fighting with[n]Galbard started.",
    "at": [
     "1688",
     "16BA"
@@ -649,7 +649,7 @@
    "speaker": "エストナ",
    "box": "dialogue",
    "jp": "毎日のように帝国と戦っている戦士様達には[n]悪いけど、私のような主婦にとっては今の[n]時代の方が暮らしやすいわ。",
-   "en": "",
+   "en": "I feel bad for the warriors out there fighting[n]the Empire day in and day out, but for a[n]housewife like me, times are easier now.",
    "at": [
     "1779",
     "17AD",
@@ -680,7 +680,7 @@
    "speaker": "カッツ",
    "box": "dialogue",
    "jp": "今や帝国に対立し続けている町は[n]ここブーイッドを含めても数えるほどしかない…。",
-   "en": "",
+   "en": "You could count the towns still standing up to[n]the Empire on your fingers now, and that's[n]including us here in Booid...",
    "at": [
     "1890",
     "18BA"
@@ -709,7 +709,7 @@
    "speaker": "カッツ",
    "box": "dialogue",
    "jp": "今は辛うじて帝国の度重なる攻撃を防いでいるが、[n]それもいつまで持ちこたえられるか…。",
-   "en": "",
+   "en": "We're just barely holding off the Empire's[n]attacks, one after another. But who knows how[n]long we can last...",
    "at": [
     "1979",
     "19B3"
@@ -738,7 +738,7 @@
    "speaker": "アルス",
    "box": "dialogue",
    "jp": "戦争初期の食料不足で、町のニワトリ達はみんな[n]食料として食べられちゃったんだ…。",
-   "en": "",
+   "en": "Food ran short early in the war, and all the[n]chickens in town got eaten...",
    "at": [
     "1A6E",
     "1AA6"
@@ -767,7 +767,7 @@
    "speaker": "アルス",
    "box": "dialogue",
    "jp": "僕はニワトリがタマゴを産むのを観察するのが、[n]人生唯一の楽しみだったのに…。",
-   "en": "",
+   "en": "Watching chickens lay their eggs was the one and[n]only joy in my life...",
    "at": [
     "1B59",
     "1B91"
@@ -796,7 +796,7 @@
    "speaker": "アルス",
    "box": "dialogue",
    "jp": "…あ～あ、僕はこれからなにを楽しみにして[n]生きていけばいいんだ…。",
-   "en": "",
+   "en": "...Haah, what am I supposed to look forward to[n]from now on...?",
    "at": [
     "1C40",
     "1C74"
@@ -824,7 +824,7 @@
    "speaker": "解放軍兵士バリオン",
    "box": "dialogue",
    "jp": "解放組織の本部？[n]ああ、それなら目の前に見える大きな屋敷が[n]そうさ。",
-   "en": "",
+   "en": "The liberation movement's headquarters? Oh,[n]that's the big mansion you see right in[n]front of you.",
    "at": [
     "1D2F",
     "1D4B",
@@ -855,7 +855,7 @@
    "speaker": "解放軍兵士バリオン",
    "box": "dialogue",
    "jp": "お前も解放軍へ参加したいのなら、[n]組織の本部にいるアークランドさんに会うがいい。[n]きっと快く迎えてくれるよ。",
-   "en": "",
+   "en": "If you want to join the Liberation Army too, go[n]see Arkland-san at headquarters. I'm sure he'll[n]be glad to have you.",
    "at": [
     "1E24",
     "1E50",
@@ -885,7 +885,7 @@
    "speaker": "解放軍兵士ハミルトン",
    "box": "dialogue",
    "jp": "ガルバード帝国の本軍は、今はその本拠地を[n]元ラファール王国のあった場所に移動しつつある。",
-   "en": "",
+   "en": "The Galbard Empire's main army is moving[n]its base to where the Kingdom of Rafale[n]used to be.",
    "at": [
     "1F49",
     "1F7D"
@@ -914,7 +914,7 @@
    "speaker": "解放軍兵士ハミルトン",
    "box": "dialogue",
    "jp": "その分、本国であるアザンドラのガルバード[n]城塞は今は手薄になっているはず、[n]総攻撃をかけるのなら今なのだがな…。",
-   "en": "",
+   "en": "That should leave Galbard Fortress, back in[n]their homeland of Azandra, short of men. If[n]we're ever going to launch an all-out attack,[n]now's the time...",
    "at": [
     "204A",
     "207E",
@@ -944,7 +944,7 @@
    "speaker": "解放軍兵士フォルナーガ",
    "box": "dialogue",
    "jp": "ハイラッドにある工場で、帝国の飛行攻撃艇の[n]ような空飛ぶ兵器の開発が成功したらしい。",
-   "en": "",
+   "en": "I hear the factory in Hailad has managed to[n]develop a flying weapon like the Empire's[n]gunships.",
    "at": [
     "2175",
     "21AB"
@@ -973,7 +973,7 @@
    "speaker": "解放軍兵士フォルナーガ",
    "box": "dialogue",
    "jp": "それさえあれば、ガルバード軍とも[n]対等に戦えるのだがなぁ。[n]早く我々のところにも送られてこないかなぁ。",
-   "en": "",
+   "en": "If we only had those, we could fight the Galbard[n]army on equal terms. I wish they'd hurry up and[n]send some our way.",
    "at": [
     "2274",
     "22A0",
@@ -1003,7 +1003,7 @@
    "speaker": "解放軍兵士ファイブル",
    "box": "dialogue",
    "jp": "ここは解放組織ソルフォルスの[n]北方統轄本部である。[n]用があるのならば中に入られよ。",
-   "en": "",
+   "en": "This is the Northern Command of the liberation[n]movement, the Solfors. If you have business[n]here, you may enter.",
    "at": [
     "2393",
     "23BB",

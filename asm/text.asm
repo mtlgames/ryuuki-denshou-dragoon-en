@@ -57,6 +57,38 @@ LINE_LEFT equ 0x8013155C
 .org 0x80025DF4             ; x = 16 is outside the cell
   nop
 
+; Shop, item under the cursor: category word of image 409855 (a3 = characters, once 12 px each), power, effect line.
+; Width is now 8 * a3 + 24; the counts below are the ones whose English word or right-hand neighbour needs another
+.org 0x80020AD4             ; Gun
+  li a3, 1
+.org 0x80020B48             ; Jewelry
+  li a3, 2
+.org 0x80020B64             ; Medicine
+  li a3, 3
+.org 0x80020B80             ; Medicine
+  li a3, 3
+.org 0x80020BE4             ; Medicine, Food
+  li a3, 3
+.org 0x80020C14             ; Knife, Mace, Robe, Jewelry, Clothes, Other
+  li a3, 2
+.org 0x80020C20
+  andi v0, a3, 0xFFFF
+  sll a3, v0, 3
+  addiu a3, a3, 24
+  nop
+.org 0x80020D18             ; "Power", then its digits 12 px further right
+  li a3, 32
+.org 0x80020D68
+  li a1, 0x74
+.org 0x80020E44
+  li a1, 0x80
+.org 0x80020EB4             ; "Restores HP"
+  li a3, 150
+.org 0x80020F10             ; "Cures poison"
+  li a3, 150
+.org 0x80020F68             ; "Cures poison, paralysis"
+  li a3, 150
+
 ; --- payload -----------------------------------------------------------------------------------------------------
 .org FONT_ORG
 font:                       ; 12 bytes a glyph: 11 rows (bit 7 = left pixel), advance

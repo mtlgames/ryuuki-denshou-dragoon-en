@@ -18,7 +18,7 @@
    "speaker": "ガブリエル博士",
    "box": "dialogue",
    "jp": "…もう終わりだ。私の力では[n]どうすることもできん…。",
-   "en": "",
+   "en": "It is all over. There is nothing[n]I have the power to do...",
    "at": [
     "00F0",
     "0116"
@@ -47,7 +47,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "おじいさん、[n]それってどういうこと？",
-   "en": "",
+   "en": "What do you mean by that, sir?",
    "at": [
     "019D",
     "01B5"
@@ -76,7 +76,7 @@
    "speaker": "ガブリエル博士",
    "box": "dialogue",
    "jp": "…なんとまだドラグーンに[n]取り込まれておらん者が[n]おったか…。",
-   "en": "",
+   "en": "What's this... There are still[n]some whom Dragoon has not[n]swallowed up...?",
    "at": [
     "0343",
     "0367",
@@ -107,7 +107,7 @@
    "speaker": "ガブリエル博士",
    "box": "dialogue",
    "jp": "…悪いことは言わん、[n]少しでも生きていたければ、[n]すみやかにこの場を去るのだ。",
-   "en": "",
+   "en": "Heed my warning. If you wish[n]to live even a little longer,[n]leave this place at once.",
    "at": [
     "03DA",
     "03FA",
@@ -138,7 +138,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…それはできない！[n]俺たちはこの空飛ぶ城を[n]止めなければならないから！",
-   "en": "",
+   "en": "We can't do that! We have to[n]stop this flying castle!",
    "at": [
     "04AB",
     "04C9",
@@ -169,7 +169,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "あんたこそ、[n]怪我したくなかったら[n]そこをどきなっ！",
-   "en": "",
+   "en": "You're the one who'd better[n]get out of the way, if you[n]don't wanna get hurt!",
    "at": [
     "0574",
     "058C",
@@ -200,7 +200,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "私らはこの城に乗った[n]時から死を覚悟してんだ。",
-   "en": "",
+   "en": "We've been ready to die[n]from the moment we got[n]on this castle.",
    "at": [
     "05F9",
     "0619"
@@ -229,7 +229,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "どんなことがあっても、[n]後には退かないよっ！！",
-   "en": "",
+   "en": "Whatever happens, we're not[n]backing down!!",
    "at": [
     "066E",
     "0690"
@@ -258,7 +258,7 @@
    "speaker": "ガブリエル博士",
    "box": "dialogue",
    "jp": "…君らは帝国の者では[n]ないのか？",
-   "en": "",
+   "en": "Then you are not with[n]the Empire?",
    "at": [
     "06EB",
     "070B"
@@ -287,7 +287,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…や、やるのか、[n]じいさんっ！！",
-   "en": "",
+   "en": "Y-you want a fight, old man!?",
    "at": [
     "0784",
     "07A0"
@@ -316,7 +316,7 @@
    "speaker": "ガブリエル博士",
    "box": "dialogue",
    "jp": "…いや、私は見ての通り、[n]老い先短い老人…[n]君達とでは勝負にならんよ。",
-   "en": "",
+   "en": "No. As you can see, I am an old[n]man with few years left. I[n]would be no match for you.",
    "at": [
     "07F3",
     "0817",
@@ -347,7 +347,7 @@
    "speaker": "ガブリエル博士",
    "box": "dialogue",
    "jp": "それに私には、[n]この城を守る理由がない…。",
-   "en": "",
+   "en": "Besides, I have no reason to[n]defend this castle...",
    "at": [
     "0892",
     "08AC"
@@ -376,7 +376,7 @@
    "speaker": "ガブリエル博士",
    "box": "dialogue",
    "jp": "…この時代に生きる君達には、[n]自らが生きる世界の未来を[n]見定める義務がある…。",
-   "en": "",
+   "en": "You who live in this age have[n]a duty to see for yourselves[n]the future of your own[n]world...",
    "at": [
     "0B5F",
     "0B87",
@@ -407,7 +407,7 @@
    "speaker": "ガブリエル博士",
    "box": "dialogue",
    "jp": "…さあ行きなさい、若者達。[n]もしその瞳で現実を直視する[n]勇気があるのなら…。",
-   "en": "",
+   "en": "Now go, young ones. If you[n]have the courage to look upon[n]reality with your own eyes...",
    "at": [
     "0C06",
     "0C2C",
@@ -438,7 +438,7 @@
    "speaker": "ガブリエル博士",
    "box": "dialogue",
    "jp": "そしてできれば……",
-   "en": "",
+   "en": "And, if you can...",
    "at": [
     "0CAB"
    ],
@@ -465,7 +465,7 @@
    "speaker": "ガブリエル博士",
    "box": "dialogue",
    "jp": "…できれば全てを[n]元通りにして欲しい…。",
-   "en": "",
+   "en": "...if you can, I would have[n]you put everything back as[n]it was...",
    "at": [
     "0D02",
     "0D1E"
@@ -494,7 +494,7 @@
    "speaker": "ガブリエル博士",
    "box": "dialogue",
    "jp": "…なんということだ、[n]まだ城に残る者が[n]おったか……。",
-   "en": "",
+   "en": "What is this... There are still[n]people left in the castle...?",
    "at": [
     "0DDB",
     "0DFB",
@@ -525,7 +525,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "………！！[n]…あなたはミュウを[n]知ってた人……？",
-   "en": "",
+   "en": "...!! You're... the man who[n]knew May...?",
    "at": [
     "0E94",
     "0EAA",
@@ -556,7 +556,7 @@
    "speaker": "ガブリエル博士",
    "box": "dialogue",
    "jp": "…君達は私の元に[n]ミュウを連れてきた[n]若者たちか？",
-   "en": "",
+   "en": "Are you the young people who[n]brought May to me?",
    "at": [
     "10FA",
     "1116",
@@ -614,7 +614,7 @@
    "speaker": "ガブリエル博士",
    "box": "dialogue",
    "jp": "…絶望は希望と共に…[n]このような局面において、[n]まだ運命は見定まらずか…。",
-   "en": "",
+   "en": "Despair comes hand in hand[n]with hope... Even at such a[n]pass, fate is not yet[n]decided...?",
    "at": [
     "11DE",
     "11FE",
@@ -645,7 +645,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…どういうことですか！？",
-   "en": "",
+   "en": "What do you mean!?",
    "at": [
     "12AB"
    ],
@@ -672,7 +672,7 @@
    "speaker": "ガブリエル博士",
    "box": "dialogue",
    "jp": "本来私やミュウが、[n]君達の運命に入り込む[n]余地はなかった…。",
-   "en": "",
+   "en": "By rights, there was no room[n]for May and me to enter into[n]your fates...",
    "at": [
     "1308",
     "1326",
@@ -703,7 +703,7 @@
    "speaker": "ガブリエル博士",
    "box": "dialogue",
    "jp": "しかしヒトは、運命すら[n]自らの力で曲げてしまう…。",
-   "en": "",
+   "en": "And yet humans will bend even[n]fate itself by their own[n]strength...",
    "at": [
     "139D",
     "13BF"
@@ -760,7 +760,7 @@
    "speaker": "ガブリエル博士",
    "box": "dialogue",
    "jp": "若者たちよ、[n]真実はこの先にある。",
-   "en": "",
+   "en": "Young ones, the truth[n]lies ahead.",
    "at": [
     "1471",
     "1489"
@@ -789,7 +789,7 @@
    "speaker": "ガブリエル博士",
    "box": "dialogue",
    "jp": "この先に私が作り出した[n]悪夢の世界……",
-   "en": "",
+   "en": "Ahead lies the world of[n]nightmare that I created...",
    "at": [
     "14E2",
     "1504"
@@ -818,7 +818,7 @@
    "speaker": "ガブリエル博士",
    "box": "dialogue",
    "jp": "滅びの現実がある…。",
-   "en": "",
+   "en": "There lies the reality[n]of ruin...",
    "at": [
     "1557"
    ],
@@ -845,7 +845,7 @@
    "speaker": "ガブリエル博士",
    "box": "dialogue",
    "jp": "…すまぬ、若者達よ……。",
-   "en": "",
+   "en": "Forgive me, young ones...",
    "at": [
     "1617"
    ],
@@ -884,7 +884,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ここは外に通じているみたい。[n]空中に浮上した今は[n]先には進めないわよ！",
-   "en": "",
+   "en": "Looks like this leads outside.[n]Now that we're up in the air, we[n]can't go any farther!",
    "at": [
     "1F12",
     "1F3A",
@@ -901,7 +901,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "[!0]　　　　　　鍵がかかっている　　　　　　",
-   "en": "",
+   "en": "[!0]　　　　　　　It's locked.",
    "at": [
     "1F9F"
    ],

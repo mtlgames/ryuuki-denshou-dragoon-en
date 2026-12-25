@@ -19,7 +19,7 @@
    "speaker": "衛兵バリアント",
    "box": "dialogue",
    "jp": "レイン殿下、こんな時間にいったいどこに？",
-   "en": "",
+   "en": "Prince Layne, where are you off to at this hour?",
    "at": [
     "00F2"
    ],
@@ -46,7 +46,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "い、いや……、[n]ちょっとね……。",
-   "en": "",
+   "en": "W-well... just, you know...",
    "at": [
     "0189",
     "01A3"
@@ -75,7 +75,7 @@
    "speaker": "衛兵バリアント",
    "box": "dialogue",
    "jp": "……殿下、あまりうろうろなさらず、[n]寝室でお休みください。[n]こんな時間に姿が見えないとなれば、[n]また王妃様がご心配なされます。",
-   "en": "",
+   "en": "...Your Highness, please stop wandering about[n]and go to bed. If you are not to be found at[n]this hour, Her Majesty will worry again.",
    "at": [
     "024C",
     "027A",
@@ -108,7 +108,7 @@
    "speaker": "衛兵バリアント",
    "box": "dialogue",
    "jp": "もっと王子らしく、毅然とした態度で[n]生活なさってもらわないと困ります。",
-   "en": "",
+   "en": "We really do need you to conduct yourself with[n]the dignity of a prince.",
    "at": [
     "0381",
     "03AF"
@@ -137,7 +137,7 @@
    "speaker": "衛兵バリアント",
    "box": "dialogue",
    "jp": "あなた様はこの国でただひとりの[n]王位継承者なのですから……。",
-   "en": "",
+   "en": "You are, after all, this country's only heir to[n]the throne...",
    "at": [
     "046A",
     "0494"
@@ -166,7 +166,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……ああ、言われなくても[n]わかってるよ。",
-   "en": "",
+   "en": "...Yeah, I know that without[n]being told.",
    "at": [
     "04ED",
     "0511"
@@ -195,7 +195,7 @@
    "speaker": "衛兵バリアント",
    "box": "dialogue",
    "jp": "きっと王妃様も御心配なさっていると思います。[n]早く寝室にお戻りください。",
-   "en": "",
+   "en": "I am sure Her Majesty is worried about you.[n]Please hurry back to your bedroom.",
    "at": [
     "05C8",
     "0600"
@@ -224,7 +224,7 @@
    "speaker": "衛兵ディーン",
    "box": "dialogue",
    "jp": "おやレイン……？[n]……い、いや、レイン王子。",
-   "en": "",
+   "en": "Oh, Layne...? ...I-I mean, Prince Layne.",
    "at": [
     "06BE",
     "06DA"
@@ -253,7 +253,7 @@
    "speaker": "衛兵ディーン",
    "box": "dialogue",
    "jp": "この先は兵士用の通用門に通じる通路、[n]あなた様のようなお方をお通しする訳には[n]参りません。",
-   "en": "",
+   "en": "This passage leads to the soldiers' gate. I[n]cannot let a person of your standing through.",
    "at": [
     "078B",
     "07BB",
@@ -284,7 +284,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……そ、そうか。",
-   "en": "",
+   "en": "...O-oh, right.",
    "at": [
     "0868"
    ],
@@ -311,7 +311,7 @@
    "speaker": "衛兵ディーン",
    "box": "dialogue",
    "jp": "この先は兵士の者しか通すわけには参りません。[n]申し訳ないですがお引き取りを。",
-   "en": "",
+   "en": "Only soldiers may go beyond this point. I am[n]sorry, but please turn back.",
    "at": [
     "091F",
     "0957"
@@ -339,7 +339,7 @@
    "speaker": "フェリーナ",
    "box": "dialogue",
    "jp": "あっ、これはレイン王子。[n]こんな夜遅くに、このような場所においでに[n]なるなんて、いったいどうなされたのですか？",
-   "en": "",
+   "en": "Oh, Prince Layne. What brings you to a place[n]like this so late at night?",
    "at": [
     "0A62",
     "0A86",
@@ -370,7 +370,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……君こそこんな時間に[n]いったい何を？",
-   "en": "",
+   "en": "...I could ask you the same.[n]What are you doing here at[n]this hour?",
    "at": [
     "0B53",
     "0B75"
@@ -399,7 +399,7 @@
    "speaker": "フェリーナ",
    "box": "dialogue",
    "jp": "……えっ？[n]わ、私はべ、別に……",
-   "en": "",
+   "en": "...Huh? I-I was j-just...",
    "at": [
     "0C18",
     "0C2E"
@@ -455,7 +455,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……フェリーナ、[n]ディーンのこと、よろしくな。",
-   "en": "",
+   "en": "...Felina, take good care of[n]Dean, okay?",
    "at": [
     "0CCE",
     "0CEA"
@@ -484,7 +484,7 @@
    "speaker": "フェリーナ",
    "box": "dialogue",
    "jp": "……えっ？",
-   "en": "",
+   "en": "...Huh?",
    "at": [
     "0D9B"
    ],
@@ -511,7 +511,7 @@
    "speaker": "フェリーナ",
    "box": "dialogue",
    "jp": "……は、はい。",
-   "en": "",
+   "en": "...Y-yes, I will.",
    "at": [
     "0E3F"
    ],
@@ -538,7 +538,7 @@
    "speaker": "フェリーナ",
    "box": "dialogue",
    "jp": "月の光があの人を明るく照らしてくれている……。",
-   "en": "",
+   "en": "The moonlight is shining so brightly on him...",
    "at": [
     "0F0D"
    ],
@@ -565,7 +565,7 @@
    "speaker": "フェリーナ",
    "box": "dialogue",
    "jp": "私が想い焦がれるあの人を……。",
-   "en": "",
+   "en": "On the one my heart aches for...",
    "at": [
     "0FD0"
    ],
@@ -592,7 +592,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "どうしよう、レインさん。[n]ここを通らなきゃ、[n]城の外に出られないよ！",
-   "en": "",
+   "en": "What do we do, Layne-san? If[n]we can't go through here, we[n]can't get out of the castle!",
    "at": [
     "11DA",
     "11FE",
@@ -623,7 +623,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "大丈夫、この城には[n]兵士達だけが使う通用門が[n]ある。[n]そこから外に出よう。",
-   "en": "",
+   "en": "It's fine. This castle has a[n]gate only the soldiers use.[n]We'll get out through there.",
    "at": [
     "12A1",
     "12BF",
@@ -656,7 +656,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ディーン、お願いだ。[n]なにも聞かずここを[n]通してくれないか？",
-   "en": "",
+   "en": "Please, Dean. Could you let us[n]through and not ask why?",
    "at": [
     "17A3",
     "17C3",
@@ -687,7 +687,7 @@
    "speaker": "衛兵ディーン",
    "box": "dialogue",
    "jp": "……し、しかし王子、そのようなことをすれば、[n]私は王妃様に……。",
-   "en": "",
+   "en": "...B-but, my prince, if I did such a thing, I would[n]have to answer to Her Majesty...",
    "at": [
     "188A",
     "18C2"
@@ -716,7 +716,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "頼む、ディーン。[n]オレとお前の仲じゃないか…",
-   "en": "",
+   "en": "Please, Dean. It's you and me[n]we're talking about...",
    "at": [
     "1911",
     "192D"
@@ -745,7 +745,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "幼き時、同じ師のもとで[n]槍術を修行した仲間だろ？",
-   "en": "",
+   "en": "We learned the spear from the[n]same master when we were[n]little, didn't we?",
    "at": [
     "1984",
     "19A6"
@@ -774,7 +774,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "苦しみも楽しみも[n]わかちあった……",
-   "en": "",
+   "en": "We shared the hard times and[n]the fun...",
    "at": [
     "19FB",
     "1A17"
@@ -803,7 +803,7 @@
    "speaker": "衛兵ディーン",
    "box": "dialogue",
    "jp": "しかし……。",
-   "en": "",
+   "en": "But...",
    "at": [
     "1ABE"
    ],
@@ -830,7 +830,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "友達として……、[n]王子じゃなくレインとして……[n]……頼む、ディーン。",
-   "en": "",
+   "en": "As a friend... not as the[n]prince, just as Layne...[n]...please, Dean.",
    "at": [
     "1B07",
     "1B23",
@@ -888,7 +888,7 @@
    "speaker": "衛兵ディーン",
    "box": "dialogue",
    "jp": "……わかったよ、レイン。[n]お前は昔から自ら面倒ごとに[n]首を突っ込みたがる奴だったからな。",
-   "en": "",
+   "en": "...All right, Layne. You always did love sticking[n]your nose into trouble.",
    "at": [
     "1C9B",
     "1CBF",
@@ -919,7 +919,7 @@
    "speaker": "衛兵ディーン",
    "box": "dialogue",
    "jp": "……さあ行きな、レイン。[n]オレの目になにも[n]映っていない間に。",
-   "en": "",
+   "en": "...Go on, Layne. While my eyes aren't seeing[n]a thing.",
    "at": [
     "1FD4",
     "1FF8",
@@ -950,7 +950,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ディーン……ありがとう。",
-   "en": "",
+   "en": "Dean... thank you.",
    "at": [
     "2095"
    ],
@@ -977,7 +977,7 @@
    "speaker": "衛兵ディーン",
    "box": "dialogue",
    "jp": "必ず帰って来いよ、[n]レイン……。",
-   "en": "",
+   "en": "You'd better come back, Layne...",
    "at": [
     "2484",
     "24A2"

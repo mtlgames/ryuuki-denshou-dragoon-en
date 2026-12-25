@@ -18,7 +18,7 @@
    "speaker": "エリーネス先生",
    "box": "dialogue",
    "jp": "今日はどうしてこの世界ができたかを[n]お勉強しましょう。",
-   "en": "",
+   "en": "Today, let's learn about how this world of ours[n]came to be.",
    "at": [
     "00DC",
     "010A"
@@ -47,7 +47,7 @@
    "speaker": "エリーネス先生",
    "box": "dialogue",
    "jp": "皆さん、[n]教科書の３２ページを開いてください。",
-   "en": "",
+   "en": "Everyone, please open your textbooks to[n]page 32.",
    "at": [
     "01B5",
     "01C9"
@@ -76,7 +76,7 @@
    "speaker": "エリーネス先生",
    "box": "dialogue",
    "jp": "…かつてこのプリアティーズの大地には…。",
-   "en": "",
+   "en": "Once, long ago, here in the land of Priaties...",
    "at": [
     "0291"
    ],
@@ -102,7 +102,7 @@
    "speaker": "バイン",
    "box": "dialogue",
    "jp": "…僕は大きくなったら学者さんになるんだ。[n]だからいっぱい勉強するんだ！",
-   "en": "",
+   "en": "When I grow up, I'm gonna be a scholar. That's why[n]I'm studying super hard!",
    "at": [
     "0350",
     "0384"
@@ -130,7 +130,7 @@
    "speaker": "ティーネ",
    "box": "dialogue",
    "jp": "ティーネたちって生まれるまえは[n]お星さまだったんだって。",
-   "en": "",
+   "en": "Tine and everybody used to be stars before we[n]were born. That's what they said.",
    "at": [
     "0439",
     "0463"
@@ -158,7 +158,7 @@
    "speaker": "カチル",
    "box": "dialogue",
    "jp": "この世界って僕たちが生まれる前は、[n]土と木と水しかなかったんだって。[n]…本当かなぁ？",
-   "en": "",
+   "en": "They say before we were born, there was[n]nothing in the world but dirt and trees and[n]water. ...I wonder if that's true.",
    "at": [
     "0512",
     "0540",
@@ -188,7 +188,7 @@
    "speaker": "チチル",
    "box": "dialogue",
    "jp": "フィルソレイナって人がお空にいるんだって。[n]いったいどんな人なんだろう？",
-   "en": "",
+   "en": "They say somebody called Filsoreina lives up in[n]the sky. I wonder what she's like?",
    "at": [
     "0611",
     "0647"
@@ -216,7 +216,7 @@
    "speaker": "ラブル",
    "box": "dialogue",
    "jp": "…先生のお話ってむじゅかしすぎて、[n]ぜんぜんわかんない…。",
-   "en": "",
+   "en": "Teacher's shtories are way too hard. I don't get[n]'em at all...",
    "at": [
     "06FA",
     "0728"
@@ -244,7 +244,7 @@
    "speaker": "ギル",
    "box": "dialogue",
    "jp": "…ぐうぐう。",
-   "en": "",
+   "en": "...Zzz, zzz.",
    "at": [
     "07D3"
    ],
@@ -270,7 +270,7 @@
    "speaker": "神官ブリオトール",
    "box": "dialogue",
    "jp": "我々地の民は、すべからく星を司る女神[n]フィルソレイナによって大地を守るために[n]大空から地上に遣わされし存在。",
-   "en": "",
+   "en": "We people of the earth are, one and all,[n]beings sent down from the heavens by[n]Filsoreina, the goddess who rules the stars,[n]to protect the land.",
    "at": [
     "0887",
     "08B7",
@@ -301,7 +301,7 @@
    "speaker": "神官ブリオトール",
    "box": "dialogue",
    "jp": "しかし我々は幾度となく愚かな争いを繰り返し、[n]そしてこの母なる大地を汚してきた。",
-   "en": "",
+   "en": "And yet, time and time again, we have fallen[n]into foolish strife, and defiled this mother[n]earth of ours.",
    "at": [
     "09A2",
     "09DA"
@@ -330,7 +330,7 @@
    "speaker": "神官ブリオトール",
    "box": "dialogue",
    "jp": "…もし再び地の民同士が争うことがあれば、[n]我々はどうなるかわからん…。",
-   "en": "",
+   "en": "Should the people of the earth ever again make[n]war on one another, there is no knowing what[n]will become of us...",
    "at": [
     "0A97",
     "0ACB"
@@ -359,7 +359,7 @@
    "speaker": "神官ブリオトール",
    "box": "dialogue",
    "jp": "そのためには一刻も早く争いの無い、[n]約束された平和をこの地にもたらさなくては。",
-   "en": "",
+   "en": "To prevent that, we must bring to this land,[n]without a moment's delay, the promised peace,[n]free of all strife.",
    "at": [
     "0B82",
     "0BB0"
@@ -388,7 +388,7 @@
    "speaker": "神官ブリオトール",
    "box": "dialogue",
    "jp": "…我々は誓わねばならんのじゃ。[n]その両腕から刃を捨て、永久の平和と共に[n]生きていくということを…。",
-   "en": "",
+   "en": "We must make a vow. To cast the blades from our[n]hands, and to live on in everlasting peace...",
    "at": [
     "0C80",
     "0CAA",
@@ -418,7 +418,7 @@
    "speaker": "僧侶カルディナ",
    "box": "dialogue",
    "jp": "…フィルソレイナ様はいつも見ています。[n]その姿、考え、そして心までも…。",
-   "en": "",
+   "en": "Filsoreina-sama is always watching. She sees how[n]you look, what you think, and even what is in[n]your heart...",
    "at": [
     "0D95",
     "0DC7"
@@ -447,7 +447,7 @@
    "speaker": "僧侶カルディナ",
    "box": "dialogue",
    "jp": "…清き心を大切にしなさい。[n]あなた達がまっすぐ生き続けている限り[n]フィルソレイナ様の微笑みが絶えることは[n]ありません…。",
-   "en": "",
+   "en": "Take good care of the purity of your[n]hearts. As long as you go on living[n]honestly, Filsoreina-sama will never cease[n]to smile on you...",
    "at": [
     "0E80",
     "0EA6",
@@ -479,7 +479,7 @@
    "speaker": "僧侶リディ",
    "box": "dialogue",
    "jp": "…私、戦記ものの小説が大好きなの！[n]戦いの歴史、それは私たちの創造の歴史。",
-   "en": "",
+   "en": "I just love war novels! The history of battle is[n]the history of our own creation.",
    "at": [
     "0FB8",
     "0FE6"
@@ -508,7 +508,7 @@
    "speaker": "僧侶リディ",
    "box": "dialogue",
    "jp": "そう、文明は戦いによって育まれるのよっ！",
-   "en": "",
+   "en": "Yes, civilization is nurtured by battle!",
    "at": [
     "10A1"
    ],
@@ -535,7 +535,7 @@
    "speaker": "僧侶リディ",
    "box": "dialogue",
    "jp": "…って、昨日呼んだ本の受け売りなんだけどね。[n]でも私もその仮説、わかるような気がするの。",
-   "en": "",
+   "en": "...Well, I'm only parroting the book I read[n]yesterday. But I feel like I understand the[n]theory, too.",
    "at": [
     "115E",
     "1196"
@@ -564,7 +564,7 @@
    "speaker": "僧侶リディ",
    "box": "dialogue",
    "jp": "…あっ、でもこの話は神官様には内緒ね。[n]あのお方は戦争の“せ”の字を出しただけで[n]激怒する人だから…。",
-   "en": "",
+   "en": "Oh, but don't tell the high priest I said so. He[n]flies into a rage if you so much as say the \"w\" in[n]\"war\"...",
    "at": [
     "1255",
     "1287",
@@ -595,7 +595,7 @@
    "speaker": "僧侶リディ",
    "box": "dialogue",
    "jp": "…さて、今晩はどの本を読もうかしら…。",
-   "en": "",
+   "en": "Now then, which book shall I read tonight...?",
    "at": [
     "136F"
    ],
@@ -621,7 +621,7 @@
    "speaker": "僧侶ディスティー",
    "box": "dialogue",
    "jp": "…リディったらちょっと目を離すと[n]すぐ本を読み始めるの。",
-   "en": "",
+   "en": "Honestly, that Lydie. Take your eyes off her for[n]one moment, and she's got her nose in a book.",
    "at": [
     "1436",
     "1462"
@@ -650,7 +650,7 @@
    "speaker": "僧侶ディスティー",
    "box": "dialogue",
    "jp": "好きなのはわかるけど、[n]仕事をほっぽりだして読むのは[n]やめて欲しいものね。",
-   "en": "",
+   "en": "I know she loves them, but I do wish she wouldn't[n]drop her work to read.",
    "at": [
     "1513",
     "1535",
@@ -680,7 +680,7 @@
    "speaker": "ビビディ",
    "box": "dialogue",
    "jp": "…争いのない世界か。[n]僕も神官様の意見に大賛成だな！",
-   "en": "",
+   "en": "A world without strife, huh? I'm all for the high[n]priest's idea!",
    "at": [
     "160A",
     "162A"

@@ -18,7 +18,7 @@
    "speaker": "少年ディディ",
    "box": "dialogue",
    "jp": "馬鹿だな、カリンは。[n]僕たちはお父さんとお母さんが愛し合って[n]生まれたんだよ。",
-   "en": "",
+   "en": "You're so dumb, Karin. We were born because Dad[n]and Mom love each other.",
    "at": [
     "00D1",
     "00F1",
@@ -48,7 +48,7 @@
    "speaker": "少女カリン",
    "box": "dialogue",
    "jp": "違うモン！[n]カリンたちは、お星様の神様が[n]お空からはこんできてくれたんだモン！",
-   "en": "",
+   "en": "Nuh-uh! The goddess of the stars carried Karin[n]and you down from the sky!",
    "at": [
     "01CE",
     "01E4",
@@ -79,7 +79,7 @@
    "speaker": "少女カリン",
    "box": "dialogue",
    "jp": "カリン、[n]絵本でそう読んだんだモン！",
-   "en": "",
+   "en": "Karin read it in a picture book, so there!",
    "at": [
     "02C5",
     "02D9"
@@ -107,7 +107,7 @@
    "speaker": "ガディル",
    "box": "dialogue",
    "jp": "む、息子たちがああいう会話をしてるのを聞くと、[n]こっちのほうが照れちゃうよ。[n]まったく、最近の子供はどこでそんなことを[n]覚えてくるんだか……。",
-   "en": "",
+   "en": "H-hearing my kids talk about that sort of thing[n]makes me the one who gets embarrassed.[n]Honestly, where do children pick these things up[n]nowadays...?",
    "at": [
     "038C",
     "03C6",
@@ -140,7 +140,7 @@
    "speaker": "ネーシア",
    "box": "dialogue",
    "jp": "……ケンカをするのは仲のいい証拠。[n]子供達なら、ほうっておいても大丈夫よ。",
-   "en": "",
+   "en": "...They only quarrel because they're so close. The[n]children will be fine if we leave them be.",
    "at": [
     "04D1",
     "04FF"
@@ -169,7 +169,7 @@
    "speaker": "ネーシア",
    "box": "dialogue",
    "jp": "あの子達は世界でたったふたりの兄妹、[n]お互い助け合って生きていって欲しいものね……。",
-   "en": "",
+   "en": "They're the only brother and sister they've got[n]in the whole world. I do hope they'll go through[n]life helping each other...",
    "at": [
     "05B8",
     "05E8"
@@ -197,7 +197,7 @@
    "speaker": "レビン",
    "box": "dialogue",
    "jp": "……私だってできれば、[n]息子の好きなように生きさせてやりたい……。",
-   "en": "",
+   "en": "...If I could, I too would like to let my son live[n]the way he wants to...",
    "at": [
     "06B4",
     "06D6"
@@ -226,7 +226,7 @@
    "speaker": "レビン",
    "box": "dialogue",
    "jp": "しかし、母さんが死んでから親１人子１人で[n]ここまで一緒に暮らしてきたんだ。",
-   "en": "",
+   "en": "But ever since his mother died, it's been just[n]the two of us, father and son, living here[n]together.",
    "at": [
     "0791",
     "07C5"
@@ -255,7 +255,7 @@
    "speaker": "レビン",
    "box": "dialogue",
    "jp": "私とてこれ以上、寂しい思いはしたくないのだよ。",
-   "en": "",
+   "en": "Even I don't want to be any lonelier than I[n]already am.",
    "at": [
     "0876"
    ],
@@ -310,7 +310,7 @@
    "speaker": "レビン",
    "box": "dialogue",
    "jp": "親の心子知らずか…。",
-   "en": "",
+   "en": "A child never knows his parent's heart,[n]they say...",
    "at": [
     "09C8"
    ],
@@ -337,7 +337,7 @@
    "speaker": "レビン",
    "box": "dialogue",
    "jp": "いや、むしろビィーナの心がわかっていないのは、[n]この私なのかも知れん…。",
-   "en": "",
+   "en": "No... Perhaps I'm the one who doesn't know[n]Veena's heart...",
    "at": [
     "0A6D",
     "0AA7"
@@ -365,7 +365,7 @@
    "speaker": "ビィーナ",
    "box": "dialogue",
    "jp": "なんだい父さんの奴！[n]僕の気も知らないで！！",
-   "en": "",
+   "en": "What's the matter with Father!? He has no idea[n]how I feel!!",
    "at": [
     "0B5F",
     "0B7F"
@@ -394,7 +394,7 @@
    "speaker": "ビィーナ",
    "box": "dialogue",
    "jp": "僕は工業都市ハイラッドに行って、[n]機械の勉強をしたいのに、[n]父さん行っちゃダメだって言うんだ！！",
-   "en": "",
+   "en": "I want to go to the industrial city of Hailad[n]and study machines, but Father says I'm not[n]allowed!!",
    "at": [
     "0C28",
     "0C54",
@@ -425,7 +425,7 @@
    "speaker": "ビィーナ",
    "box": "dialogue",
    "jp": "あんなものわかりの悪い父さんなんて、[n]僕、大嫌いだよ！！",
-   "en": "",
+   "en": "He just refuses to understand! I hate him!!",
    "at": [
     "0D2F",
     "0D5F"
@@ -482,7 +482,7 @@
    "speaker": "ビィーナ",
    "box": "dialogue",
    "jp": "父さんが反対したって構うもんか！[n]どんなことがあったって、僕はハイラッドに[n]行ってやる！",
-   "en": "",
+   "en": "Who cares if Father's against it? Whatever[n]happens, I'm going to Hailad!",
    "at": [
     "0E97",
     "0EC3",

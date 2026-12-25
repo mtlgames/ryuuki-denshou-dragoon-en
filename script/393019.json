@@ -19,7 +19,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "たらふく食ったし、[n]死ぬほど飲んだし…[n]さぁて、どうするかねぇ。",
-   "en": "",
+   "en": "Well, I've eaten my fill, I've[n]drunk myself half to death...[n]Now, what to do next?",
    "at": [
     "022D",
     "024B",
@@ -50,7 +50,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "オイラは、[n]リリスについていくよ！",
-   "en": "",
+   "en": "I'm goin' wherever you[n]go, Lilith!",
    "at": [
     "02F9",
     "030F"
@@ -79,7 +79,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "へへっ、[n]そうこなくっちゃねっ！",
-   "en": "",
+   "en": "Heheh, that's what I like[n]to hear!",
    "at": [
     "0367",
     "037B"
@@ -108,7 +108,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "よし、バブッ！[n]もっと面白いこと、[n]探しに行こうかっ！！",
-   "en": "",
+   "en": "All right, Bubb! Let's go find[n]ourselves something even[n]more fun!!",
    "at": [
     "0414",
     "042E",
@@ -139,7 +139,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "そうこなくっちゃっ！！",
-   "en": "",
+   "en": "That's what I like to hear!!",
    "at": [
     "04D8"
    ],
@@ -166,7 +166,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "よっしゃ、行くよっ！！",
-   "en": "",
+   "en": "Okay, here we go!!",
    "at": [
     "0530"
    ],
@@ -179,7 +179,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "[!4]　　時として、その出逢いが悲しみを産むこともある・・・",
-   "en": "",
+   "en": "[!4]　　　At times, such a meeting may give birth to sorrow...",
    "at": [
     "061D"
    ],
@@ -205,7 +205,7 @@
    "speaker": "ラディス",
    "box": "dialogue",
    "jp": "…ほう、お前さん達、[n]フェアルードから来なさったのか。[n]それはさぞかし長い道のりだっただろう？",
-   "en": "",
+   "en": "Oho, so you've come all the way from Fairoud,[n]have you? That must have been a long, long[n]road, eh?",
    "at": [
     "0723",
     "0743",
@@ -236,7 +236,7 @@
    "speaker": "ラディス",
    "box": "dialogue",
    "jp": "…そういえば、ワシがまだ王宮の騎士だった頃、[n]騎士団にお前たちと同じフェアルード出身の[n]腕の立つ剣士がおった…。",
-   "en": "",
+   "en": "Come to think of it, back when I was still a[n]knight of the royal palace, we had a fine[n]swordsman in our order who hailed from[n]Fairoud, like you...",
    "at": [
     "0828",
     "0860",
@@ -267,7 +267,7 @@
    "speaker": "ラディス",
    "box": "dialogue",
    "jp": "しかしガルバードによる侵略戦争勃発後、[n]彼は祖国を守るために自国へと帰っていった。[n]それ以来、あの男の消息を知るものはいない…。",
-   "en": "",
+   "en": "But when Galbard began its war of invasion, he[n]went home to defend his own country. No one[n]has had word of the man since...",
    "at": [
     "093F",
     "0971",
@@ -298,7 +298,7 @@
    "speaker": "ラディス",
    "box": "dialogue",
    "jp": "…しかしあれほどの腕前の剣士、[n]風の噂すら聞こえてこぬとはいったい[n]あの男はどこでなにをしているのだろう…。",
-   "en": "",
+   "en": "Still, a swordsman of such skill, and not so[n]much as a rumor on the wind... Where can he be,[n]and what is he doing now...?",
    "at": [
     "0A66",
     "0A90",
@@ -329,7 +329,7 @@
    "speaker": "ラディス",
    "box": "dialogue",
    "jp": "…若き天才剣士、ゲイト＝グランパス。[n]おそらく彼を越える剣の腕を持つ者は[n]この地上には存在せぬだろう。",
-   "en": "",
+   "en": "The young genius of the sword, Gate Grampus. I[n]doubt there's a soul on this earth who could[n]best him with a blade.",
    "at": [
     "0B84",
     "0BB4",
@@ -359,7 +359,7 @@
    "speaker": "エルーナ",
    "box": "dialogue",
    "jp": "…うちの息子は今、[n]騎士になるためにお城で修行してますの。",
-   "en": "",
+   "en": "My son is at the castle right now, training to[n]become a knight.",
    "at": [
     "0C97",
     "0CB5"
@@ -388,7 +388,7 @@
    "speaker": "エルーナ",
    "box": "dialogue",
    "jp": "はやく父さんみたいに立派な騎士になって、[n]母さんにその姿を見せて欲しいわ…。",
-   "en": "",
+   "en": "I hope he'll soon be a fine knight like his[n]father, and let his mother see him in his[n]armor...",
    "at": [
     "0D6E",
     "0DA2"
@@ -416,7 +416,7 @@
    "speaker": "バディス",
    "box": "dialogue",
    "jp": "かつて王宮の騎士を務めていたこのワシが[n]まとめた、いくさでの常勝三箇条を[n]聞いてみたくはないかの？",
-   "en": "",
+   "en": "I once served as a knight of the royal palace,[n]my boy. Wouldn't you like to hear my very own[n]Three Rules for Certain Victory in battle?",
    "at": [
     "0E64",
     "0E96",
@@ -433,7 +433,7 @@
    "speaker": "バディス",
    "box": "dialogue",
    "jp": "[!0][#70]　聞きたい",
-   "en": "",
+   "en": "[!0][#70]　Tell me",
    "at": [
     "0F3B"
    ],
@@ -446,7 +446,7 @@
    "speaker": "バディス",
    "box": "dialogue",
    "jp": "[!0][#70]　聞きたくない",
-   "en": "",
+   "en": "[!0][#70]　No, thanks",
    "at": [
     "0F4D"
    ],
@@ -473,7 +473,7 @@
    "speaker": "バディス",
    "box": "dialogue",
    "jp": "おおそうか！！[n]やはりワシの話を聞きたいか！",
-   "en": "",
+   "en": "Oho, is that so!! You do want to hear what I have[n]to say, eh!",
    "at": [
     "1054",
     "106E"
@@ -502,7 +502,7 @@
    "speaker": "バディス",
    "box": "dialogue",
    "jp": "それじゃ、ワシの歴戦の記録を元に作った、[n]いくさを勝ち抜く常勝三箇条を伝授してやろう。",
-   "en": "",
+   "en": "Then I shall teach you the Three Rules for[n]Certain Victory, drawn from my own long record[n]of battles!",
    "at": [
     "111D",
     "1151"
@@ -531,7 +531,7 @@
    "speaker": "バディス",
    "box": "dialogue",
    "jp": "…これさえ知っていれば相手と大きな力の差が[n]ない限り、百戦錬磨、常勝確実じゃ！[n]…心して聞くように！！",
-   "en": "",
+   "en": "Know these, and unless your foe is far[n]stronger than you, you'll win a hundred battles[n]out of a hundred! So listen with all your heart!!",
    "at": [
     "1210",
     "1246",
@@ -562,7 +562,7 @@
    "speaker": "バディス",
    "box": "dialogue",
    "jp": "…おいおい、ちゃんとメモの準備をせんか、[n]ワシは同じことを２度話さんからの、[n]ちゃんとメモらないと後で泣きを見るぞ。",
-   "en": "",
+   "en": "Now, now, get ready to take proper notes! I[n]never say the same thing twice, so if you don't[n]write it down, you'll be crying about it later.",
    "at": [
     "131E",
     "1352",
@@ -593,7 +593,7 @@
    "speaker": "バディス",
    "box": "dialogue",
    "jp": "どうじゃ、メモの用意は出来たかの？",
-   "en": "",
+   "en": "Well? Are you ready to take notes, eh?",
    "at": [
     "1439"
    ],
@@ -606,7 +606,7 @@
    "speaker": "バディス",
    "box": "dialogue",
    "jp": "[!0][#70]　準備ＯＫ",
-   "en": "",
+   "en": "[!0][#70]　Ready",
    "at": [
     "14BC"
    ],
@@ -619,7 +619,7 @@
    "speaker": "バディス",
    "box": "dialogue",
    "jp": "[!0][#70]　まだ",
-   "en": "",
+   "en": "[!0][#70]　Wait",
    "at": [
     "14CE"
    ],
@@ -646,7 +646,7 @@
    "speaker": "バディス",
    "box": "dialogue",
    "jp": "……そうか……、まあそうじゃろうな。[n]こんな平和な時代に戦のコツなど聞いても[n]しょうがないからの。",
-   "en": "",
+   "en": "I see... Well, I suppose that's only natural. In[n]times as peaceful as these, what good are tips[n]for war, eh?",
    "at": [
     "15CD",
     "15FD",
@@ -677,7 +677,7 @@
    "speaker": "バディス",
    "box": "dialogue",
    "jp": "……ワシの言ったことをぜひ試してみなされ。[n]そうすればばきっと、今まで開けなかった道が[n]見えてくるはずじゃ。",
-   "en": "",
+   "en": "Do try out what I've told you. If you do, I'm sure[n]you'll begin to see paths that were closed to[n]you before.",
    "at": [
     "16DC",
     "1712",
@@ -708,7 +708,7 @@
    "speaker": "バディス",
    "box": "dialogue",
    "jp": "よし、それでは教えてやろう。[n]耳をかっぽじってよく聞きなされよ。",
-   "en": "",
+   "en": "Right, then I shall teach you. Clean out your[n]ears and listen well!",
    "at": [
     "17F6",
     "181E"
@@ -737,7 +737,7 @@
    "speaker": "バディス",
    "box": "dialogue",
    "jp": "…それと、ちゃんとメモをとるように。",
-   "en": "",
+   "en": "And mind you take proper notes.",
    "at": [
     "18D3"
    ],
@@ -764,7 +764,7 @@
    "speaker": "バディス",
    "box": "dialogue",
    "jp": "それではバディス式常勝三箇条、",
-   "en": "",
+   "en": "Now then, the Badis Three Rules for Certain[n]Victory!",
    "at": [
     "198A"
    ],
@@ -791,7 +791,7 @@
    "speaker": "バディス",
    "box": "dialogue",
    "jp": "ひとつ！！",
-   "en": "",
+   "en": "Rule one!!",
    "at": [
     "1A3B"
    ],
@@ -818,7 +818,7 @@
    "speaker": "バディス",
    "box": "dialogue",
    "jp": "行動できる範囲と、[n]攻撃できるＡＰ量を常に把握せよ！",
-   "en": "",
+   "en": "Always keep in mind how far you can move, and[n]how much AP you need to attack!",
    "at": [
     "1AD8",
     "1AF6"
@@ -847,7 +847,7 @@
    "speaker": "バディス",
    "box": "dialogue",
    "jp": "ふたつ！！",
-   "en": "",
+   "en": "Rule two!!",
    "at": [
     "1BA9"
    ],
@@ -874,7 +874,7 @@
    "speaker": "バディス",
    "box": "dialogue",
    "jp": "待機は防御力ＵＰ！[n]守りを固めるのも戦略のうちじゃ！！",
-   "en": "",
+   "en": "Waiting raises your defense! Tightening your[n]guard is strategy, too!!",
    "at": [
     "1C46",
     "1C64"
@@ -903,7 +903,7 @@
    "speaker": "バディス",
    "box": "dialogue",
    "jp": "みっつ！！",
-   "en": "",
+   "en": "Rule three!!",
    "at": [
     "1D19"
    ],
@@ -930,7 +930,7 @@
    "speaker": "バディス",
    "box": "dialogue",
    "jp": "逃げることは卑怯な手段ではない！[n]敵と少し離れたところで待機し、[n]相手が近づいてきたことろを叩くと効果的じゃ！",
-   "en": "",
+   "en": "There's nothing cowardly about running away![n]Wait a little way off from the enemy, then[n]strike when they come close. Works like a charm!",
    "at": [
     "1DB6",
     "1DE2",
@@ -961,7 +961,7 @@
    "speaker": "バディス",
    "box": "dialogue",
    "jp": "…どうじゃ、為になったじゃろう？",
-   "en": "",
+   "en": "Well? That did you some good, eh?",
    "at": [
     "1ECB"
    ],
@@ -988,7 +988,7 @@
    "speaker": "バディス",
    "box": "dialogue",
    "jp": "わしの話した通りに戦えば、[n]負け戦など考えられん。",
-   "en": "",
+   "en": "Fight just the way I told you, and losing is[n]unthinkable.",
    "at": [
     "1F7E",
     "1FA4"
@@ -1017,7 +1017,7 @@
    "speaker": "バディス",
    "box": "dialogue",
    "jp": "敵を知り己を知れば百戦危うからずじゃ、[n]…ほっほっほ。",
-   "en": "",
+   "en": "Know your enemy and know yourself, and you[n]need not fear a hundred battles! Ho ho ho.",
    "at": [
     "204D",
     "207F"
@@ -1073,7 +1073,7 @@
    "speaker": "バディス",
    "box": "dialogue",
    "jp": "…ところでメモはとったかの？",
-   "en": "",
+   "en": "By the way, did you take notes?",
    "at": [
     "21D2"
    ],
@@ -1086,7 +1086,7 @@
    "speaker": "バディス",
    "box": "dialogue",
    "jp": "[!0][#70]　とった[@]",
-   "en": "",
+   "en": "[!0][#70]　I did[@]",
    "at": [
     "224F"
    ],
@@ -1099,7 +1099,7 @@
    "speaker": "バディス",
    "box": "dialogue",
    "jp": "[!0][#70]　忘れた",
-   "en": "",
+   "en": "[!0][#70]　Forgot",
    "at": [
     "2260"
    ],
@@ -1126,7 +1126,7 @@
    "speaker": "バディス",
    "box": "dialogue",
    "jp": "…なら問題はないの。[n]もしこれから先、いくさに赴かねばならぬ時、[n]必ずそのメモを見返してみなされ。[n]きっと戦いを有利に進められるはずじゃ！",
-   "en": "",
+   "en": "Then there's nothing to worry about. If you[n]ever have to go into battle, be sure to look[n]back over those notes. They're bound to give[n]you the edge!",
    "at": [
     "2310",
     "2330",
@@ -1159,7 +1159,7 @@
    "speaker": "バディス",
    "box": "dialogue",
    "jp": "わかったの？[n]バディス爺さんとの約束じゃぞ。",
-   "en": "",
+   "en": "Understood? That's a promise to old Grandpa[n]Badis, mind.",
    "at": [
     "244B",
     "2463"
@@ -1188,7 +1188,7 @@
    "speaker": "バディス",
    "box": "dialogue",
    "jp": "このたわけが！[n]あれほどメモをとれと言っておいたじゃろうが！",
-   "en": "",
+   "en": "You blockhead! After all the times I told you to[n]take notes!",
    "at": [
     "2520",
     "253A"
@@ -1217,7 +1217,7 @@
    "speaker": "バディス",
    "box": "dialogue",
    "jp": "…まったくしょうがない御仁じゃのう。[n]せめて覚えていることくらいは、[n]いくさで活かしてみなされ。",
-   "en": "",
+   "en": "Honestly, you're a hopeless one, eh? Well, at[n]least put to use in battle whatever you do[n]remember.",
    "at": [
     "25F9",
     "2629",
@@ -1247,7 +1247,7 @@
    "speaker": "道具屋ニキータ",
    "box": "dialogue",
    "jp": "いらっしゃいませっ、[n]今日はなにをお求めですか？",
-   "en": "",
+   "en": "Welcome! What are you looking for today?",
    "at": [
     "2711",
     "2731"
@@ -1276,7 +1276,7 @@
    "speaker": "道具屋ニキータ",
    "box": "dialogue",
    "jp": "どもどもどもっ、今度来たときは、[n]もっともっと買ってくださいねっ！",
-   "en": "",
+   "en": "Thank you, thank you, thank you! Next time you[n]come, buy lots and lots more, okay?",
    "at": [
     "27F9",
     "2825"
@@ -1304,7 +1304,7 @@
    "speaker": "ラース",
    "box": "dialogue",
    "jp": "新しいアミュレットを買おうと思ったんだけど…[n]…少し予算が足りないようだわ。",
-   "en": "",
+   "en": "I was hoping to buy a new amulet, but... it looks[n]like I'm a little short.",
    "at": [
     "28DC",
     "2914"
@@ -1333,7 +1333,7 @@
    "speaker": "ラース",
    "box": "dialogue",
    "jp": "…もう、最近は魔法のアイテムの物価が[n]高くて嫌になっちゃうわ！",
-   "en": "",
+   "en": "Oh, magic items have gotten so expensive[n]lately, I'm sick of it!",
    "at": [
     "29C3",
     "29F3"
@@ -1361,7 +1361,7 @@
    "speaker": "エイリア",
    "box": "dialogue",
    "jp": "うちの息子ったら学校に行きたくないって、[n]ダダをこねて困ってるのよ…。",
-   "en": "",
+   "en": "My son's throwing a tantrum, saying he doesn't[n]want to go to school. I don't know what to do[n]with him...",
    "at": [
     "2AA4",
     "2AD8"
@@ -1390,7 +1390,7 @@
    "speaker": "エイリア",
    "box": "dialogue",
    "jp": "子供のうちにちゃんと勉強しておかないと、[n]大人になってから苦労するのにね…。",
-   "en": "",
+   "en": "If you don't study properly while you're a[n]child, you only have a hard time of it when[n]you grow up...",
    "at": [
     "2B87",
     "2BBB"
@@ -1419,7 +1419,7 @@
    "speaker": "カッツ",
    "box": "dialogue",
    "jp": "ボクちんは、大人になったらおもちゃ職人に[n]なるから勉強なんかしなくていいんだい！",
-   "en": "",
+   "en": "When I grow up, I'm gonna be a toymaker, so I[n]don't have to do any dumb old studying!",
    "at": [
     "2C74",
     "2CA8"
@@ -1447,7 +1447,7 @@
    "speaker": "武器屋ガルド",
    "box": "dialogue",
    "jp": "いらっしゃい。[n]わしの店の武器はエストリアいちの名品揃い！[n]どれを買っても後悔はさせないよ。",
-   "en": "",
+   "en": "Welcome. The weapons in my shop are the finest[n]in all Estoria! Whichever you buy, you won't[n]regret it.",
    "at": [
     "2D6B",
     "2D85",
@@ -1478,7 +1478,7 @@
    "speaker": "武器屋ガルド",
    "box": "dialogue",
    "jp": "名品は、使っていればいるほど[n]その良さがじわじわ効いてくるものだ。[n]そうは思わんかな、旅の人？",
-   "en": "",
+   "en": "With a fine piece, the more you use it, the more[n]its quality grows on you. Don't you agree,[n]traveler?",
    "at": [
     "2E87",
     "2EAF",
@@ -1508,7 +1508,7 @@
    "speaker": "防具屋エリオーネ",
    "box": "dialogue",
    "jp": "いらっしゃいませ。[n]ありとあらゆる災難から身体を守る[n]防具のお店はこちらです。",
-   "en": "",
+   "en": "Welcome. This is the armor shop, for protecting[n]your body from each and every misfortune.",
    "at": [
     "2F9A",
     "2FB8",
@@ -1539,7 +1539,7 @@
    "speaker": "防具屋エリオーネ",
    "box": "dialogue",
    "jp": "うちの防具は感触からして違いますでしょう？[n]ああ、この手触り…ゾクゾクするわよね！",
-   "en": "",
+   "en": "Our armor is different from the very first[n]touch, wouldn't you say? Ahh, the feel of it... It[n]just gives you shivers!",
    "at": [
     "30AC",
     "30E2"
@@ -1567,7 +1567,7 @@
    "speaker": "冒険者ヘイン",
    "box": "dialogue",
    "jp": "武器と鎧、[n]どちらにお金をかけたほうが強くなれるか…？",
-   "en": "",
+   "en": "Weapons or armor... which should I spend my[n]money on to get stronger...?",
    "at": [
     "31AC",
     "31C2"
@@ -1596,7 +1596,7 @@
    "speaker": "冒険者ヘイン",
    "box": "dialogue",
    "jp": "攻撃重視で先制攻撃をかければ、[n]無傷で戦闘に勝利できるかもしれないが、[n]もし失敗したら、それにともなう危険は大きい。",
-   "en": "",
+   "en": "If I focus on offense and strike first, I might[n]win the fight without a scratch. But if that[n]fails, the danger that comes with it is great.",
    "at": [
     "3283",
     "32AD",
@@ -1627,7 +1627,7 @@
    "speaker": "冒険者ヘイン",
    "box": "dialogue",
    "jp": "しかし防御に力を入れすぎた場合、[n]敵そのものを打破する力がなくなる恐れがある。",
-   "en": "",
+   "en": "On the other hand, if I put too much into[n]defense, I may not have the strength to[n]actually beat the enemy.",
    "at": [
     "33A2",
     "33CE"
@@ -1656,7 +1656,7 @@
    "speaker": "冒険者ヘイン",
    "box": "dialogue",
    "jp": "…う～ん、攻守のバランスを考えるのは[n]難しいなぁ。",
-   "en": "",
+   "en": "Hmmm, balancing offense and defense sure[n]is hard.",
    "at": [
     "3491",
     "34C1"
@@ -1685,7 +1685,7 @@
    "speaker": "冒険者ヘイン",
    "box": "dialogue",
    "jp": "ラファールは城下こそ開けているが、[n]一歩町から出ればそこはまだまだ未開の地。",
-   "en": "",
+   "en": "Rafale's castle town may be developed, but take[n]one step outside, and it's still untamed land.",
    "at": [
     "356F",
     "359D"
@@ -1714,7 +1714,7 @@
    "speaker": "冒険者ヘイン",
    "box": "dialogue",
    "jp": "森や山には魔獣と呼ばれる、巨大な獣たちが[n]その牙を光らせ、弱い動物を狙っている。[n]だから町の外を出歩くのに武器は必需品さ。",
-   "en": "",
+   "en": "In the woods and mountains, giant[n]creatures called demon beasts bare their[n]fangs and prey on weaker animals. Out[n]there, a weapon is a must.",
    "at": [
     "365C",
     "3690",
@@ -1745,7 +1745,7 @@
    "speaker": "衛兵カチュアル",
    "box": "dialogue",
    "jp": "港町ノベールとの陸路をより快適なものに[n]するため、莫大な予算をかけて作られた[n]北の釣り橋が壊されるなんて。",
-   "en": "",
+   "en": "They spent a fortune building that northern[n]suspension bridge, to make the road to the[n]port town of Nober easier. And now it's been[n]wrecked!",
    "at": [
     "3789",
     "37BB",
@@ -1776,7 +1776,7 @@
    "speaker": "衛兵カチュアル",
    "box": "dialogue",
    "jp": "…まったく、[n]世の中には悪い奴がいるもんだなぁ。",
-   "en": "",
+   "en": "Honestly, there are some rotten people in[n]this world.",
    "at": [
     "38A0",
     "38B8"
@@ -1804,7 +1804,7 @@
    "speaker": "衛兵主任ジーナス",
    "box": "dialogue",
    "jp": "城下滞在の衛兵達のほとんどは、[n]何者かに壊された北の橋を修復しに行っておる。",
-   "en": "",
+   "en": "Most of the guards stationed in the castle[n]town have gone to repair the northern bridge[n]that somebody destroyed.",
    "at": [
     "397B",
     "39A5"
@@ -1833,7 +1833,7 @@
    "speaker": "衛兵主任ジーナス",
    "box": "dialogue",
    "jp": "もうすぐ国の者が皆楽しみにしている建国祭、[n]ゆえに一刻もはやく橋を直し、[n]陸路を確保せねば。",
-   "en": "",
+   "en": "The Founding Festival the whole country is[n]looking forward to is almost here. We must fix[n]that bridge and secure the road without delay.",
    "at": [
     "3A6C",
     "3AA2",
@@ -1863,7 +1863,7 @@
    "speaker": "衛兵ガップ",
    "box": "dialogue",
    "jp": "ぐが～、ぐが～っ。",
-   "en": "",
+   "en": "Zzzzz... Zzzzz...",
    "at": [
     "3B77"
    ],
@@ -1889,7 +1889,7 @@
    "speaker": "酒場店主ルーイッド",
    "box": "dialogue",
    "jp": "…国のおふれで酒場は夜しか開いては[n]ならないことになっているんだ。",
-   "en": "",
+   "en": "By order of the crown, taverns are only allowed[n]to open at night.",
    "at": [
     "3C2C",
     "3C5A"
@@ -1918,7 +1918,7 @@
    "speaker": "酒場店主ルーイッド",
    "box": "dialogue",
    "jp": "悪いが、日が暮れてから来てくれ、[n]お客さん。",
-   "en": "",
+   "en": "Sorry, but come back after sundown, friend.",
    "at": [
     "3D15",
     "3D41"
@@ -1946,7 +1946,7 @@
    "speaker": "店員エミリー",
    "box": "dialogue",
    "jp": "…当店は只今準備中なのですぅ。",
-   "en": "",
+   "en": "We're, like, still getting ready to opennn.",
    "at": [
     "3DE8"
    ],
@@ -1973,7 +1973,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "………！！[n]…あ、あなたはいったい？",
-   "en": "",
+   "en": "......!! Wh-who are you...?",
    "at": [
     "3E9D",
     "3EB3"
@@ -2030,7 +2030,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……お姉さん、[n]ミュウのこと、知ってるの？",
-   "en": "",
+   "en": "Miss... do you know something[n]about May?",
    "at": [
     "3FBD",
     "3FD7"
@@ -2059,7 +2059,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "僕たち、ミュウの[n]生まれ故郷を探してるん[n]だけど…",
-   "en": "",
+   "en": "We're looking for the place[n]where May was born...",
    "at": [
     "4033",
     "404F",
@@ -2104,7 +2104,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…なんでもいいんだ、[n]もしミュウについて心当たりが[n]あるのなら、僕たちに教えて[n]もらえませんか？",
-   "en": "",
+   "en": "Anything at all would help. If[n]something about May rings a[n]bell, would you please tell us?",
    "at": [
     "4170",
     "4190",
@@ -2137,7 +2137,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "……ごめんなさい、[n]私は皆さんのお力に[n]なれそうにありません。",
-   "en": "",
+   "en": "I am so sorry... I do not[n]believe I can be of any[n]help to you.",
    "at": [
     "4260",
     "427E",
@@ -2168,7 +2168,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…でも姉ちゃんよ、[n]あんたがミュウ[n]を見たときの顔、[n]まともじゃなかったぜ？",
-   "en": "",
+   "en": "But hey, sister, the look on[n]your face when you saw May?[n]That wasn't normal.",
    "at": [
     "4326",
     "4344",
@@ -2201,7 +2201,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "なにか隠してるんじゃ[n]ないのか？",
-   "en": "",
+   "en": "You sure you're not hiding[n]something?",
    "at": [
     "43D2",
     "43F2"
@@ -2230,7 +2230,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "……いえ、[n]そんなことは……。",
-   "en": "",
+   "en": "No... Nothing of the kind...",
    "at": [
     "443C",
     "4452"
@@ -2259,7 +2259,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "……ただ……",
-   "en": "",
+   "en": "It is only...",
    "at": [
     "44A4"
    ],
@@ -2286,7 +2286,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ただ？",
-   "en": "",
+   "en": "Only?",
    "at": [
     "4524"
    ],
@@ -2313,7 +2313,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…いえ、ごめんなさい、[n]なんでもありません…。",
-   "en": "",
+   "en": "No... Forgive me. It is[n]nothing...",
    "at": [
     "456A",
     "458C"
@@ -2342,7 +2342,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…最近、町のまわりに[n]悪しき力が感じられます…。",
-   "en": "",
+   "en": "Of late, I have sensed an[n]evil power in the lands[n]around this town...",
    "at": [
     "4632",
     "4652"
@@ -2371,7 +2371,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…なにか良くないことが[n]起こる前触れでなければ[n]よいのですが…。",
-   "en": "",
+   "en": "I only pray it is not an omen[n]that something terrible is[n]about to happen...",
    "at": [
     "46A7",
     "46C9",
@@ -2401,7 +2401,7 @@
    "speaker": "老医バダック",
    "box": "dialogue",
    "jp": "……メルは不思議な女の子じゃ。[n]わしがいくら治療しても治らん怪我や病気を[n]いとも簡単に治癒してしまう。",
-   "en": "",
+   "en": "Mel's a mysterious girl. Wounds and illnesses I[n]can't cure no matter how I treat them, she heals[n]as if it were nothing.",
    "at": [
     "479F",
     "47C9",
@@ -2432,7 +2432,7 @@
    "speaker": "老医バダック",
    "box": "dialogue",
    "jp": "…医療技術を、あの若さで…。[n]まったく、恐れ入るわい。",
-   "en": "",
+   "en": "Medical skill like that, and at her young age... I[n]take my hat off to her, I do.",
    "at": [
     "48B0",
     "48D8"
@@ -2461,7 +2461,7 @@
    "speaker": "老医バダック",
    "box": "dialogue",
    "jp": "…医者の仕事はメルに任せて、わしは趣味の[n]読書でもしながら余生を愉しむとするかのぉ…。",
-   "en": "",
+   "en": "Perhaps I'll leave the doctoring to Mel, and[n]enjoy the rest of my days with my hobby, a good[n]book, eh...?",
    "at": [
     "4992",
     "49C6"
@@ -2490,7 +2490,7 @@
    "speaker": "シオン",
    "box": "dialogue",
    "jp": "…僕は家のメイドだったクレアと恋に落ちた。[n]しかし貴族の生まれだったオヤジは僕らの[n]結婚を決して許してはくれなかった。",
-   "en": "",
+   "en": "I fell in love with Claire, a maid in our house.[n]But my old man was born a noble, and he would[n]never allow us to marry.",
    "at": [
     "4A90",
     "4AC6",
@@ -2521,7 +2521,7 @@
    "speaker": "シオン",
    "box": "dialogue",
    "jp": "だから、僕らは逃げた。[n]両親から…、祖国から…、しがらみから…。",
-   "en": "",
+   "en": "So we ran away. From our parents... from our[n]homeland... from everything that tied us down...",
    "at": [
     "4BAB",
     "4BCD"
@@ -2550,7 +2550,7 @@
    "speaker": "シオン",
    "box": "dialogue",
    "jp": "…でも後悔はしていない…。[n]なぜならこうして愛するクレアと、[n]２人の世界、時間を持つことができるのだから！",
-   "en": "",
+   "en": "But I have no regrets... Because now I can[n]share a world and a time all our own with my[n]beloved Claire!",
    "at": [
     "4C86",
     "4CAC",
@@ -2581,7 +2581,7 @@
    "speaker": "シオン",
    "box": "dialogue",
    "jp": "…小さく古い家だが、[n]僕たちの新たなる出発にはこれで十分！",
-   "en": "",
+   "en": "It's a small, old house, but it's all we need for[n]our new start!",
    "at": [
     "4DA0",
     "4DC0"
@@ -2610,7 +2610,7 @@
    "speaker": "シオン",
    "box": "dialogue",
    "jp": "明日からガンガン稼いで[n]愛するクレアを幸せにしてやるんだ！",
-   "en": "",
+   "en": "Starting tomorrow I'm going to earn heaps of[n]money and make my beloved Claire happy!",
    "at": [
     "4E75",
     "4E97"
@@ -2639,7 +2639,7 @@
    "speaker": "クレア",
    "box": "dialogue",
    "jp": "…シオンったらね、お金が溜まったら、[n]大聖堂で盛大な結婚式を挙げたいっていうの。",
-   "en": "",
+   "en": "You know, Sion says that once we've saved up, he[n]wants to hold a grand wedding in the cathedral.",
    "at": [
     "4F57",
     "4F87"
@@ -2668,7 +2668,7 @@
    "speaker": "クレア",
    "box": "dialogue",
    "jp": "私はそんなことにお金使うの、もったいないから[n]いいっていうんだけど彼がどうしてもって…。",
-   "en": "",
+   "en": "I keep telling him not to, that it'd be a waste to[n]spend money on that, but he just insists...",
    "at": [
     "5042",
     "507A"
@@ -2697,7 +2697,7 @@
    "speaker": "クレア",
    "box": "dialogue",
    "jp": "…でも、とても嬉しいわ…。",
-   "en": "",
+   "en": "But it does make me so happy...",
    "at": [
     "5135"
    ],
@@ -2724,7 +2724,7 @@
    "speaker": "クレア",
    "box": "dialogue",
    "jp": "これからはいつもシオンと一緒にいられる…。[n]…ああ、あれほど夢見たこの日が[n]まさか本当にくるなんて！",
-   "en": "",
+   "en": "From now on, I can always be with Sion... Ahh, to[n]think that the day I dreamed of for so long has[n]really come!",
    "at": [
     "51EB",
     "5221",
@@ -2754,7 +2754,7 @@
    "speaker": "衛兵リック",
    "box": "dialogue",
    "jp": "ここはラファール城下の治安を守る[n]衛兵たちの詰め所だ。",
-   "en": "",
+   "en": "This is the station for the guards who keep the[n]peace in Rafale's castle town.",
    "at": [
     "52FE",
     "532A"
@@ -2795,7 +2795,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…プハアアア～ッ！！[n]うめえええええっ！！",
-   "en": "",
+   "en": "...Pwaaaaah!! That hits the[n]spooooot!!",
    "at": [
     "6AEC",
     "6B0C"
@@ -2824,7 +2824,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ここ最近飲んでなかった[n]せいか今日のは格別[n]うまいねぇ！！",
-   "en": "",
+   "en": "Must be 'cause I haven't had a[n]drink in a while. Tonight's[n]tastes extra good!!",
    "at": [
     "6B62",
     "6B84",
@@ -2855,7 +2855,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…ごくっ、ごくっ、[n]ごくっ！！",
-   "en": "",
+   "en": "...Glug, glug, glug!!",
    "at": [
     "6C28",
     "6C46"
@@ -2884,7 +2884,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "ぷはああ～っ！[n]やっぱしコレだよ、コレ！",
-   "en": "",
+   "en": "Pwaaah! This is it! This is[n]the stuff!",
    "at": [
     "6C96",
     "6CB0"
@@ -2913,7 +2913,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "まったく……、セディと旅する[n]ようになってから、やたらと[n]戦ってばっかりだったからな。",
-   "en": "",
+   "en": "Honestly... Ever since we[n]started traveling with Sedon,[n]it's been nothing but[n]fighting.",
    "at": [
     "6D4B",
     "6D73",
@@ -2944,7 +2944,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "たまにはこうして[n]息抜きしないと[n]やってらんないよ。[n]…なあ、バブ？",
-   "en": "",
+   "en": "If I can't let my hair down like[n]this once in a while, I'll go[n]nuts. Right, Bubb?",
    "at": [
     "6DF7",
     "6E13",
@@ -2977,7 +2977,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…ホント、ホント！[n]やってらんないよ！！",
-   "en": "",
+   "en": "Right, right! We'd go nuts!!",
    "at": [
     "6ED1",
     "6EEF"
@@ -3006,7 +3006,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…でも、セディのやつ、[n]なんで他人のためにあそこまで[n]真剣になれるんだろうな…？",
-   "en": "",
+   "en": "But that Sedon... How come he[n]gets so serious over some[n]stranger...?",
    "at": [
     "6F49",
     "6F6B",
@@ -3037,7 +3037,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…たにん？",
-   "en": "",
+   "en": "Some stranger?",
    "at": [
     "6FEF"
    ],
@@ -3064,7 +3064,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…ミュウのことさ。[n]だってアイツ、ミュウのために[n]この旅を続けてるんだろ？",
-   "en": "",
+   "en": "I mean May. He's on this[n]whole journey for May's[n]sake, ain't he?",
    "at": [
     "703F",
     "705D",
@@ -3095,7 +3095,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…そりゃ簡単なことさ。[n]セディはミュウが、[n]好きなんだよ。",
-   "en": "",
+   "en": "Well, that's an easy one.[n]Sedon's in love with May.",
    "at": [
     "70DF",
     "7101",
@@ -3126,7 +3126,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…でも好きだからって[n]命までかけて戦えるか？",
-   "en": "",
+   "en": "But can ya put your life on[n]the line and fight, just 'cause[n]ya love somebody?",
    "at": [
     "7173",
     "7193"
@@ -3155,7 +3155,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…そうだよな…、[n]普通はできないよな…。",
-   "en": "",
+   "en": "Yeah, you're right... Most[n]people couldn't do that...",
    "at": [
     "71EB",
     "7207"
@@ -3212,7 +3212,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "リリスもセディが[n]好きなの？",
-   "en": "",
+   "en": "Do you love Sedon too, Lilith?",
    "at": [
     "72B6",
     "72D2"
@@ -3241,7 +3241,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…へええっ！？",
-   "en": "",
+   "en": "Wh-whaaat!?",
    "at": [
     "7336"
    ],
@@ -3268,7 +3268,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…そ、そんなこと、[n]あるわけないじゃない！！",
-   "en": "",
+   "en": "D-don't be silly, of course[n]I don't!!",
    "at": [
     "739E",
     "73BC"
@@ -3297,7 +3297,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…だってあのとき、[n]ノベールの町から奴らが出て[n]くるのを待ってたじゃないか。",
-   "en": "",
+   "en": "But that time in Nober, you[n]were waitin' for 'em to come out[n]of town, weren't ya?",
    "at": [
     "741A",
     "7438",
@@ -3328,7 +3328,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "それに盗賊に襲われてる[n]ところも助けてやったり[n]して…。",
-   "en": "",
+   "en": "And when those thieves[n]jumped 'em, you went and helped[n]'em, too...",
    "at": [
     "74C0",
     "74E2",
@@ -3359,7 +3359,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ば、ばかだな、バブは！[n]あンときは別にセディ達[n]じゃなくても助けてたさ！",
-   "en": "",
+   "en": "D-don't be stupid, Bubb![n]I'd have helped anybody[n]back then! It didn't have[n]to be Sedon!",
    "at": [
     "754E",
     "7572",
@@ -3390,7 +3390,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…ホントに？",
-   "en": "",
+   "en": "Really?",
    "at": [
     "75F2"
    ],
@@ -3417,7 +3417,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ホント！[n]めちゃめちゃホント！！",
-   "en": "",
+   "en": "Really! Really, truly, totally!!",
    "at": [
     "7640",
     "7656"
@@ -3446,7 +3446,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "私がホントに信頼してる[n]相棒はこの世でバブ[n]ただひとりだよ。",
-   "en": "",
+   "en": "The only partner in this[n]whole world I really trust[n]is you, Bubb.",
    "at": [
     "770B",
     "772D",
@@ -3477,7 +3477,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "オイラだってリリスの[n]こと信じてるよ！",
-   "en": "",
+   "en": "I trust you too, Lilith!",
    "at": [
     "77D3",
     "77F3"
@@ -3506,7 +3506,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…うん、ありがとう。[n]バブにはスッゴク[n]感謝してる。",
-   "en": "",
+   "en": "Yeah... Thanks. I'm really,[n]really grateful to you, Bubb.",
    "at": [
     "7845",
     "7865",
@@ -3537,7 +3537,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…だってあの時…",
-   "en": "",
+   "en": "I mean, that time...",
    "at": [
     "7901"
    ],
@@ -3564,7 +3564,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…奴に町を襲われたあの時に[n]重傷を負った私をバブが[n]助けてくれなかったら、[n]私はもうこの世には…",
-   "en": "",
+   "en": "When he hit my town, I was[n]badly hurt... If you hadn't[n]saved me, Bubb, I'd have left[n]this world...",
    "at": [
     "7953",
     "7979",
@@ -3597,7 +3597,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…リリスッ、そのことは[n]言わない約束だよ！",
-   "en": "",
+   "en": "Lilith! We promised not to talk[n]about that!",
    "at": [
     "7A4E",
     "7A70"
@@ -3626,7 +3626,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "あっ、そうだったね、[n]ゴメン、バブ…。",
-   "en": "",
+   "en": "Oh, right, we did.[n]Sorry, Bubb...",
    "at": [
     "7AF6",
     "7B16"
@@ -3655,7 +3655,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "さっ飲も、飲も！！[n]リリスもどんどんいきなよ！",
-   "en": "",
+   "en": "C'mon, let's drink, let's drink!![n]You drink up too, Lilith!",
    "at": [
     "7BAC",
     "7BCA"
@@ -3684,7 +3684,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…うん、[n]そうだねっ！！",
-   "en": "",
+   "en": "Yeah... you're right!!",
    "at": [
     "7C26",
     "7C3A"
@@ -3713,7 +3713,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "今日はなにもかも忘れて、[n]朝まで飲み明かそうか！！",
-   "en": "",
+   "en": "Let's forget about everything[n]and drink till morning!!",
    "at": [
     "7C8A",
     "7CAE"
@@ -3742,7 +3742,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…オッケーッ！！",
-   "en": "",
+   "en": "Okaaay!!",
    "at": [
     "7D0C"
    ],
@@ -3769,7 +3769,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ん？",
-   "en": "",
+   "en": "Hm?",
    "at": [
     "7DAD"
    ],
@@ -3809,7 +3809,7 @@
    "speaker": "酒場の主人",
    "box": "dialogue",
    "jp": "いらっしゃいませっ。",
-   "en": "",
+   "en": "Welcome!",
    "at": [
     "802C"
    ],
@@ -3862,7 +3862,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "・・・あ、あいつは・・・！！！",
-   "en": "",
+   "en": "Th-that's... It's him...!!!",
    "at": [
     "80D3"
    ],

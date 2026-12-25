@@ -18,7 +18,7 @@
    "speaker": "ジズ",
    "box": "dialogue",
    "jp": "…３年前、東の空が真っ赤に燃えたことがあった。[n]大空いっぱい、深紅の炎に包まれたことが…。",
-   "en": "",
+   "en": "...3 years ago, the eastern sky burned bright[n]red. The whole heavens were wrapped in crimson[n]flame...",
    "at": [
     "00F4",
     "012E"
@@ -47,7 +47,7 @@
    "speaker": "ジズ",
    "box": "dialogue",
    "jp": "そして村を包み守ってくれていた[n]深い霧が消えてしまったのもあの日からだ…。",
-   "en": "",
+   "en": "And it was from that very day that the deep[n]fog, which had wrapped and guarded our village,[n]was gone...",
    "at": [
     "01E7",
     "0211"
@@ -76,7 +76,7 @@
    "speaker": "ジズ",
    "box": "dialogue",
    "jp": "……やはりあの炎は、神のお怒りがもたらした[n]破滅の炎だったのだろうか……。",
-   "en": "",
+   "en": "...Were those flames, then, the flames of ruin,[n]brought down on us by the wrath of God...?",
    "at": [
     "02CA",
     "0300"
@@ -104,7 +104,7 @@
    "speaker": "キュリア",
    "box": "dialogue",
    "jp": "…北の国の兵隊さんたちは、この村の若い者を[n]兵隊として差し出すのなら山賊を[n]退治してくれるとおっしゃる…。",
-   "en": "",
+   "en": "...The soldiers from the northern country say[n]they'll get rid of the bandits for us, if we hand[n]over the village's young people as soldiers...",
    "at": [
     "03B7",
     "03ED",
@@ -135,7 +135,7 @@
    "speaker": "キュリア",
    "box": "dialogue",
    "jp": "……戦うことを知らない民である私たちには、[n]村を守る道はそれしかない。[n]でもそれで本当にいいのかしら……。",
-   "en": "",
+   "en": "...We are a people who know nothing of[n]fighting, so that's the only way we can[n]protect the village. But is that really the[n]right thing to do...?",
    "at": [
     "04C8",
     "04FE",
@@ -165,7 +165,7 @@
    "speaker": "ティリィ",
    "box": "dialogue",
    "jp": "いつしか東からなま暖かい風が、[n]この村に流れてくるようになった…。",
-   "en": "",
+   "en": "Before we knew it, a lukewarm wind began to[n]drift into this village from the east...",
    "at": [
     "05DF",
     "0609"
@@ -194,7 +194,7 @@
    "speaker": "ティリィ",
    "box": "dialogue",
    "jp": "黒く薄汚れたなま暖かい風、[n]あれはいったい何なのかしら……？",
-   "en": "",
+   "en": "A lukewarm wind, black and grimy. What in the[n]world could it be...?",
    "at": [
     "06BE",
     "06E4"
@@ -222,7 +222,7 @@
    "speaker": "ティリス",
    "box": "dialogue",
    "jp": "北のフェアルードという国の兵隊さんが、[n]この村の男達を兵士として連れて行くって言うの。",
-   "en": "",
+   "en": "The soldiers from a country up north called[n]Fairoud say they're taking the men of this[n]village away to be soldiers.",
    "at": [
     "07A4",
     "07D6"
@@ -251,7 +251,7 @@
    "speaker": "ティリス",
    "box": "dialogue",
    "jp": "…でも、そんなことしたらこの町から若い男が[n]いなくなってしまう…。",
-   "en": "",
+   "en": "...But if they do that, there won't be any young[n]men left in town...",
    "at": [
     "0897",
     "08CD"
@@ -280,7 +280,7 @@
    "speaker": "ティリス",
    "box": "dialogue",
    "jp": "そうなったら、私は誰と結婚すればいいの…？[n]一生独身？？",
-   "en": "",
+   "en": "And then who am I supposed to marry...? Will I be[n]single my whole life??",
    "at": [
     "0976",
     "09AC"
@@ -309,7 +309,7 @@
    "speaker": "ティリス",
    "box": "dialogue",
    "jp": "…そ、そんなの嫌っ、[n]私嫌、嫌、いやあああっ！！",
-   "en": "",
+   "en": "...N-no, not that! I don't want that! No, no,[n]nooooo!!",
    "at": [
     "0A4B",
     "0A6B"
@@ -338,7 +338,7 @@
    "speaker": "ティリス",
    "box": "dialogue",
    "jp": "……私のささやかな夢が……、２０歳で結婚して、[n]２人の男の子と１人の女の子をつくって、[n]夫と５人で、暖かい家庭を築くというささやかな[n]夢が音をたてて崩れていく……。",
-   "en": "",
+   "en": "...My modest little dream... To marry at 20, have[n]2 boys and 1 girl, and make a warm home for the[n]5 of us with my husband... My modest little[n]dream is crashing down around me...",
    "at": [
     "0B23",
     "0B5D",
@@ -370,7 +370,7 @@
    "speaker": "村長ラウィッド",
    "box": "dialogue",
    "jp": "……山賊事件に徴兵の要求……。[n]本当に困ったのぉ……。",
-   "en": "",
+   "en": "...First the bandits, and now they demand[n]conscripts... What a dreadful fix we're in, eh...",
    "at": [
     "0C99",
     "0CC3"
@@ -398,7 +398,7 @@
    "speaker": "村長ラウイッド",
    "box": "dialogue",
    "jp": "……わかった、この村の未来は[n]君たちに託すことにする。[n]頼んだぞ、セディ君、シルバ、バブレート。",
-   "en": "",
+   "en": "...Very well. I shall entrust the future of this[n]village to you. I'm counting on you, Sedon-kun,[n]Silva, Bubbrett.",
    "at": [
     "0D78",
     "0DA0",
@@ -429,7 +429,7 @@
    "speaker": "村長ラウィッド",
    "box": "dialogue",
    "jp": "…本当に君たちには世話になった。",
-   "en": "",
+   "en": "...You have truly done so much for us.",
    "at": [
     "0E8B"
    ],
@@ -456,7 +456,7 @@
    "speaker": "村長ラウィッド",
    "box": "dialogue",
    "jp": "またいつの日か会いたいものじゃのう…。",
-   "en": "",
+   "en": "I do hope we meet again someday, eh...",
    "at": [
     "0F44"
    ],
@@ -483,7 +483,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "村長、山賊どもを倒したよ！",
-   "en": "",
+   "en": "Chief, we beat the bandits!",
    "at": [
     "107F"
    ],
@@ -510,7 +510,7 @@
    "speaker": "村長ラウイッド",
    "box": "dialogue",
    "jp": "…おお、そうか、[n]それはよかった……。",
-   "en": "",
+   "en": "...Oh, did you now? That's good to hear...",
    "at": [
     "112C",
     "1148"
@@ -539,7 +539,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…おいおい、せっかく山賊を[n]退治してきてやったのに、[n]元気がねぇな、村長。",
-   "en": "",
+   "en": "...Hey, c'mon, we went and beat[n]them bandits for ya, so how[n]come you're so down, Chief?",
    "at": [
     "11CF",
     "11F5",
@@ -570,7 +570,7 @@
    "speaker": "村長ラウイッド",
    "box": "dialogue",
    "jp": "それがの……。",
-   "en": "",
+   "en": "Well, you see...",
    "at": [
     "12C0"
    ],
@@ -597,7 +597,7 @@
    "speaker": "男の声",
    "box": "dialogue",
    "jp": "おい、村長はいるかっ！！",
-   "en": "",
+   "en": "Hey, is the village chief here!!",
    "at": [
     "137C"
    ],
@@ -624,7 +624,7 @@
    "speaker": "帝国兵",
    "box": "dialogue",
    "jp": "村長、この村の若い男どもを[n]一刻も早くフェアルード国によこすよう[n]王からの伝令である！",
-   "en": "",
+   "en": "Village Chief, I bear a message from the King![n]Send the young men of this village to the[n]kingdom of Fairoud without delay!",
    "at": [
     "167A",
     "16A0",
@@ -655,7 +655,7 @@
    "speaker": "帝国兵",
    "box": "dialogue",
    "jp": "明朝までにこさせなければ、帝国軍をあげて[n]この村を攻撃するからそのつもりでな！",
-   "en": "",
+   "en": "If they are not there by dawn tomorrow, the[n]Imperial army will attack this village in full[n]force. Be warned!",
    "at": [
     "1775",
     "17A9"
@@ -684,7 +684,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……あれは……！？",
-   "en": "",
+   "en": "...Were those...!?",
    "at": [
     "1A9E"
    ],
@@ -711,7 +711,7 @@
    "speaker": "村長ラウイッド",
    "box": "dialogue",
    "jp": "フェアルード国の兵士じゃ……。[n]奴らは、この村の若い者を軍の兵士にするために[n]国にこさせるよう、要求してきておるのだ。",
-   "en": "",
+   "en": "Soldiers from the kingdom of Fairoud... They've[n]been demanding that we send them our young[n]people, to make soldiers of them.",
    "at": [
     "1B43",
     "1B6D",
@@ -742,7 +742,7 @@
    "speaker": "村長ラウイッド",
    "box": "dialogue",
    "jp": "そして、要求を呑まねばこの村を攻撃すると[n]脅しをかけてくる……。",
-   "en": "",
+   "en": "And they threaten to attack this village if we[n]don't give in to their demands...",
    "at": [
     "1C60",
     "1C94"
@@ -771,7 +771,7 @@
    "speaker": "村長ラウイッド",
    "box": "dialogue",
    "jp": "……しかしわしとしても村の若い衆を、[n]あのような恐ろしい国に行かせたくない……。",
-   "en": "",
+   "en": "...But I, for one, don't want to send our young[n]folk off to such a dreadful country...",
    "at": [
     "1D3D",
     "1D6D"
@@ -800,7 +800,7 @@
    "speaker": "村長ラウイッド",
    "box": "dialogue",
    "jp": "ああ、わしはいったいどうしたらいいんじゃ……。",
-   "en": "",
+   "en": "Ahh, what in the world am I to do...?",
    "at": [
     "1E2A"
    ],
@@ -827,7 +827,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "私たちが行くわ！！",
-   "en": "",
+   "en": "We'll go!!",
    "at": [
     "1ED6"
    ],
@@ -854,7 +854,7 @@
    "speaker": "村長ラウイッド",
    "box": "dialogue",
    "jp": "……おいおい、いくらなんでも君たちにそこまで[n]頼るわけにはいかんよ。",
-   "en": "",
+   "en": "...Now, now, we can't possibly lean on you as much[n]as all that.",
    "at": [
     "1FC8",
     "2000"
@@ -883,7 +883,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "……村長、私たちはどちらに[n]してもこの村を離れなければ[n]なりません。",
-   "en": "",
+   "en": "...Village Chief, we have to[n]leave this village either way.",
    "at": [
     "2085",
     "20AB",
@@ -914,7 +914,7 @@
    "speaker": "村長ラウイッド",
    "box": "dialogue",
    "jp": "……そ、そうなのか、シルバ、[n]バブレート君！？",
-   "en": "",
+   "en": "...I-is that so, Silva, Bubbrett-kun!?",
    "at": [
     "2170",
     "2198"
@@ -943,7 +943,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "……でも私たちにとって、[n]この村の人達は命の恩人。",
-   "en": "",
+   "en": "...But we owe the people of[n]this village our lives.",
    "at": [
     "21E5",
     "2209"
@@ -972,7 +972,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "だからそれはせめてものお礼。",
-   "en": "",
+   "en": "So this is the least we can do[n]to thank you.",
    "at": [
     "225E"
    ],
@@ -999,7 +999,7 @@
    "speaker": "村長ラウイッド",
    "box": "dialogue",
    "jp": "……し、しかし……！",
-   "en": "",
+   "en": "...B-but, still...!",
    "at": [
     "230D"
    ],
@@ -1026,7 +1026,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "……大丈夫、だって私たちに[n]とってこんなのいつもの[n]ことよ。",
-   "en": "",
+   "en": "...It's all right. For us, this is[n]just business as usual.",
    "at": [
     "235E",
     "2384",
@@ -1057,7 +1057,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "それに私にはセディとバブと[n]いう仲間がいる。[n]だからどんな困難だって[n]乗り越えられる！",
-   "en": "",
+   "en": "And I have friends with me,[n]Sedon and Bubb. So whatever[n]hardship comes, we can[n]overcome it!",
    "at": [
     "23EB",
     "2411",
@@ -1090,7 +1090,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "だから心配しないで、[n]村長。",
-   "en": "",
+   "en": "So don't worry, Chief.",
    "at": [
     "249C",
     "24BC"
@@ -1119,7 +1119,7 @@
    "speaker": "村長ラウイッド",
    "box": "dialogue",
    "jp": "……そうか、わかった。[n]そこまで言うのならもはやわしには止める[n]権利はない。",
-   "en": "",
+   "en": "...I see. Very well. If you're that set on it, I no[n]longer have any right to stop you.",
    "at": [
     "2555",
     "2577",
@@ -1150,7 +1150,7 @@
    "speaker": "村長ラウイッド",
    "box": "dialogue",
    "jp": "セディさんとやら。[n]この二人はあなたに多大な信頼を持って[n]いるようじゃ。",
-   "en": "",
+   "en": "Sedon-san, was it? These two seem to have a[n]great deal of faith in you.",
    "at": [
     "2648",
     "2666",
@@ -1181,7 +1181,7 @@
    "speaker": "村長ラウイッド",
    "box": "dialogue",
    "jp": "シルバとバブレートを頼みます。",
-   "en": "",
+   "en": "Please, take good care of Silva and Bubbrett.",
    "at": [
     "2737"
    ],
@@ -1208,7 +1208,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ああ、大丈夫だよ！[n]俺だってもう仲間を失うのは[n]いやだからね。",
-   "en": "",
+   "en": "Yeah, don't worry! I don't[n]want to lose any more[n]friends, either.",
    "at": [
     "27C4",
     "27E2",
@@ -1239,7 +1239,7 @@
    "speaker": "村長ラウイッド",
    "box": "dialogue",
    "jp": "わしは信じておりますぞ、[n]君たちの光あふれんばかりの未来をな。",
-   "en": "",
+   "en": "I believe in you, my young friends. I believe your[n]future will overflow with light.",
    "at": [
     "28A9",
     "28CD"
@@ -1268,7 +1268,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…どうにかして村長を、[n]そしてこの村を[@]助けてあげたい…。",
-   "en": "",
+   "en": "...I want to help the chief[n]somehow, and this[@]village too...",
    "at": [
     "29FF",
     "2A21"
@@ -1297,7 +1297,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "しかし私たちだけで、[n]あの山賊に勝てるのか…？",
-   "en": "",
+   "en": "But can we beat those bandits,[n]just the two of us...?",
    "at": [
     "2A84",
     "2AA4"
@@ -1326,7 +1326,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…シルバ？[n]もしかしてシルバなの？",
-   "en": "",
+   "en": "...Silva? Is that you, Silva?",
    "at": [
     "2B35",
     "2B4B"
@@ -1355,7 +1355,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…セ、セディ！！？",
-   "en": "",
+   "en": "...S-Sedon!!?",
    "at": [
     "2BD5"
    ],
@@ -1382,7 +1382,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "セディ、よく無事だったな！",
-   "en": "",
+   "en": "Sedon, you made it out alive!",
    "at": [
     "2D61"
    ],
@@ -1409,7 +1409,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "シルバこそ！！",
-   "en": "",
+   "en": "So did you, Silva!!",
    "at": [
     "2DEF"
    ],
@@ -1436,7 +1436,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "しかし大きくなったなセディ、[n]昔の君とあまりにも違ってた[n]から全然わからなかった！",
-   "en": "",
+   "en": "But you've grown so big,[n]Sedon. You're so different[n]from back then, I didn't know[n]you at all!",
    "at": [
     "2E3F",
     "2E67",
@@ -1467,7 +1467,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そんなに違うかな……？[n]俺……。",
-   "en": "",
+   "en": "...Am I really that[n]different...?",
    "at": [
     "2EE7",
     "2F0B"
@@ -1496,7 +1496,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "ああ、全然違うよ、[n]すごく男らしくなった。",
-   "en": "",
+   "en": "Yes, completely different.[n]You've become quite a man.",
    "at": [
     "2F55",
     "2F73"
@@ -1525,7 +1525,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そ、そうかな？",
-   "en": "",
+   "en": "...Y-you think so?",
    "at": [
     "2FCB"
    ],
@@ -1552,7 +1552,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "ははは、性格のほうは[n]あまり変わってない[n]みたいだな。",
-   "en": "",
+   "en": "Ha ha ha, but it seems you[n]haven't changed much on[n]the inside.",
    "at": [
     "301D",
     "303D",
@@ -1583,7 +1583,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "それよりシルバ、[n]他のみんなは一緒じゃないの？",
-   "en": "",
+   "en": "Anyway, Silva, aren't the[n]others with you?",
    "at": [
     "30A9",
     "30C5"
@@ -1612,7 +1612,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "外にバブがいなかったか？",
-   "en": "",
+   "en": "Wasn't Bubb outside?",
    "at": [
     "3123"
    ],
@@ -1639,7 +1639,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "えっ、バブ？",
-   "en": "",
+   "en": "Huh? Bubb?",
    "at": [
     "317D"
    ],
@@ -1666,7 +1666,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…あれっ、確か外に出ていた[n]はずなんだけどな…。",
-   "en": "",
+   "en": "...That's odd. I'm sure he was[n]out there...",
    "at": [
     "31CB",
     "31F1"
@@ -1695,7 +1695,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…バブの他には？",
-   "en": "",
+   "en": "...And besides Bubb?",
    "at": [
     "3247"
    ],
@@ -1722,7 +1722,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "それが全然わからないんだ…。",
-   "en": "",
+   "en": "That's just it. I have[n]no idea...",
    "at": [
     "32CB"
    ],
@@ -1749,7 +1749,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…空飛ぶ船からみんなが海に[n]投げ出されてすぐ、私は気を[n]失ってしまっていた…。",
-   "en": "",
+   "en": "...Right after we were all[n]thrown into the sea from that[n]flying ship, I lost[n]consciousness...",
    "at": [
     "3329",
     "334F",
@@ -1780,7 +1780,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "そして気がつくと、この村の[n]人達に助けられていたんだ、[n]バブと一緒に…。",
-   "en": "",
+   "en": "And when I came to, the people[n]of this village had rescued[n]me, together with Bubb...",
    "at": [
     "33CD",
     "33F3",
@@ -1811,7 +1811,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "どのくらい流されたかは、[n]まったくわからない…。[n]その時の記憶はまるで[n]ないんだ。",
-   "en": "",
+   "en": "How far we drifted, I have no[n]idea... I don't remember a thing[n]about it.",
    "at": [
     "346B",
     "348F",
@@ -1844,7 +1844,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "だから他のみんなが[n]どうなったのか、私には……。",
-   "en": "",
+   "en": "So what became of the[n]others, I can't say...",
    "at": [
     "351D",
     "353B"
@@ -1873,7 +1873,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……そうか……。",
-   "en": "",
+   "en": "...I see...",
    "at": [
     "3599"
    ],
@@ -1900,7 +1900,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "私たちもこの村を出てみんなを[n]探しに行きたいところなんだけ[n]ど、私たちがここに来た頃から[n]村に問題が起こって…。",
-   "en": "",
+   "en": "We want to leave and look for[n]everyone too, but around the[n]time we got here, trouble came[n]to this village...",
    "at": [
     "3618",
     "3640",
@@ -1933,7 +1933,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…問題？",
-   "en": "",
+   "en": "...Trouble?",
    "at": [
     "36E3"
    ],
@@ -1960,7 +1960,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "そうだセディ、[n]村長に会って村の悩みを[n]聞いてあげてよ！",
-   "en": "",
+   "en": "That's it, Sedon. Go meet the[n]chief, and hear what's[n]troubling the village!",
    "at": [
     "3728",
     "3742",
@@ -1991,7 +1991,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…うん、わかった。",
-   "en": "",
+   "en": "...Okay, I will.",
    "at": [
     "37B1"
    ],
@@ -2018,7 +2018,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…村長！！",
-   "en": "",
+   "en": "...Chief!!",
    "at": [
     "3914"
    ],
@@ -2045,7 +2045,7 @@
    "speaker": "村長ラウイッド",
    "box": "dialogue",
    "jp": "…どうしたんだね、シルバ？[n]それに隣の方は…？",
-   "en": "",
+   "en": "...What is it, Silva? And who is that[n]beside you...?",
    "at": [
     "3F1F",
     "3F45"
@@ -2074,7 +2074,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…彼はセディ、[n]私の大切な友人だよ。",
-   "en": "",
+   "en": "...This is Sedon, a dear friend[n]of mine.",
    "at": [
     "3FC6",
     "3FE0"
@@ -2103,7 +2103,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "セディといいます。",
-   "en": "",
+   "en": "My name is Sedon.",
    "at": [
     "4063"
    ],
@@ -2130,7 +2130,7 @@
    "speaker": "村長ラウイッド",
    "box": "dialogue",
    "jp": "おお、これはこれはよくいらしてくれた。",
-   "en": "",
+   "en": "Oh, well, well, how good of you to come.",
    "at": [
     "410E"
    ],
@@ -2157,7 +2157,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…村長、セディに村のことを[n]話してやってもらえないか？",
-   "en": "",
+   "en": "...Chief, would you tell Sedon[n]about the village's troubles?",
    "at": [
     "41A3",
     "41C9"
@@ -2186,7 +2186,7 @@
    "speaker": "村長ラウイッド",
    "box": "dialogue",
    "jp": "…ああ、山賊どものことか。",
-   "en": "",
+   "en": "...Ah, the bandits, you mean.",
    "at": [
     "427C"
    ],
@@ -2213,7 +2213,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "山賊？",
-   "en": "",
+   "en": "Bandits?",
    "at": [
     "4305"
    ],
@@ -2240,7 +2240,7 @@
    "speaker": "村長ラウイッド",
    "box": "dialogue",
    "jp": "…ガルバードとかいう軍事帝国の侵略が始まって[n]しばらくたってからのことじゃ。[n]この村が山賊どもに襲われるようになったのは…。",
-   "en": "",
+   "en": "...It was some while after that military empire,[n]Galbard or some such, began its invasion. That's[n]when the bandits started to attack this[n]village...",
    "at": [
     "43A4",
     "43DC",
@@ -2271,7 +2271,7 @@
    "speaker": "村長ラウイッド",
    "box": "dialogue",
    "jp": "きっと戦争で食べるものや生活に必要なものが[n]手に入らなくなり、仕方なく町や村を[n]捨てた者たちが徒党を組み、山賊に落ちぶれたの[n]じゃろう。",
-   "en": "",
+   "en": "With the war, I expect, they couldn't get food[n]or the things they needed to live. So they had[n]no choice but to leave their towns and villages,[n]band together, and sink to banditry.",
    "at": [
     "44CD",
     "4503",
@@ -2304,7 +2304,7 @@
    "speaker": "村長ラウイッド",
    "box": "dialogue",
    "jp": "この村は自分達が生きていくのに必要なものは、[n]すべて村の中でまかなっておる。",
-   "en": "",
+   "en": "Everything we need to live, we make right here[n]in the village ourselves.",
    "at": [
     "460C",
     "4644"
@@ -2333,7 +2333,7 @@
    "speaker": "村長ラウイッド",
    "box": "dialogue",
    "jp": "しかしそこを山賊どもに目をつけられたんじゃ。[n]奴らは我々が汗水垂らして栽培した食物や、[n]麻を紡いでつくった衣服をことごとく[n]奪っていったのじゃ…。",
-   "en": "",
+   "en": "But that's just what caught the bandits' eye.[n]The food we grew by the sweat of our brow, the[n]clothes we made from hemp we spun, they[n]carried off every last bit of it...",
    "at": [
     "46FB",
     "4733",
@@ -2366,7 +2366,7 @@
    "speaker": "村長ラウイッド",
    "box": "dialogue",
    "jp": "…今はシルバとバブレート君のおかげで、[n]奴らもうかつには手が出せん。[n]しかし、奴らだっていつまでも黙っては[n]おらんだろう。",
-   "en": "",
+   "en": "...For now, thanks to Silva and Bubbrett-kun,[n]even they can't lay a hand on us so easily. But[n]they won't sit quiet forever.",
    "at": [
     "4844",
     "4876",
@@ -2399,7 +2399,7 @@
    "speaker": "村長ラウイッド",
    "box": "dialogue",
    "jp": "あれだけの数でいっぺんに村を襲われたら、[n]戦うことを知らぬ我々はいったいどうしたら[n]よいのか？",
-   "en": "",
+   "en": "If that many of them attacked the village all at[n]once, what in the world could we do, we who know[n]nothing of fighting?",
    "at": [
     "4975",
     "49A9",
@@ -2430,7 +2430,7 @@
    "speaker": "頭にナイフをつけた少年",
    "box": "dialogue",
    "jp": "……シルバ、やっぱり[n]オイラ達で山賊のアジトを[n]叩きに行こうぜ！",
-   "en": "",
+   "en": "...Silva, I still say we oughta[n]go smash them bandits' hideout[n]ourselves!",
    "at": [
     "4C9B",
     "4CBB",
@@ -2461,7 +2461,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…バブ！！",
-   "en": "",
+   "en": "...Bubb!!",
    "at": [
     "4D63"
    ],
@@ -2488,7 +2488,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "バブなの！？[n]君が！！？",
-   "en": "",
+   "en": "Bubb!? You're Bubb!!?",
    "at": [
     "4DE1",
     "4DF9"
@@ -2517,7 +2517,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…シルバ、こいつ誰だ？[n]この妙になれなれしい奴は。",
-   "en": "",
+   "en": "...Silva, who's this guy? Actin'[n]all friendly for no reason.",
    "at": [
     "4E49",
     "4E6B"
@@ -2546,7 +2546,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "俺だよ、セディだよ！！",
-   "en": "",
+   "en": "It's me, Sedon!!",
    "at": [
     "4EC7"
    ],
@@ -2587,7 +2587,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "お前がセディ！！？[<]",
-   "en": "",
+   "en": "You're Sedon!!?[<]",
    "at": [
     "4FAD"
    ],
@@ -2614,7 +2614,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "でかくなったな、セディ！",
-   "en": "",
+   "en": "You sure got big, Sedon!",
    "at": [
     "50B5"
    ],
@@ -2641,7 +2641,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "お前こそ、バブ！！",
-   "en": "",
+   "en": "Look who's talking, Bubb!!",
    "at": [
     "5141"
    ],
@@ -2668,7 +2668,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…ところでバブ、[n]山賊のアジトを直接[n]叩くっていうのは？",
-   "en": "",
+   "en": "...So, Bubb, what's this about[n]striking the bandits' hideout[n]directly?",
    "at": [
     "51C7",
     "51E3",
@@ -2699,7 +2699,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "村を襲ってきた奴を[n]いちいち追い返すんじゃ[n]キリがないだろ？",
-   "en": "",
+   "en": "If we just keep chasin' 'em off[n]every time they hit the[n]village, there ain't gonna be no[n]end to it, right?",
    "at": [
     "5259",
     "5277",
@@ -2730,7 +2730,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "だからオイラ達のほうから[n]奴らのアジトに出向いて、[n]山賊どもを叩くのさ！",
-   "en": "",
+   "en": "So we go to them for once! We[n]hit the bandits right in their[n]own hideout!",
    "at": [
     "52EF",
     "5313",
@@ -2761,7 +2761,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "奴らのアジトは[n]きっとこの村の近くに[n]あるはずだ。",
-   "en": "",
+   "en": "I bet that hideout's gotta be[n]somewhere close to this[n]village.",
    "at": [
     "5391",
     "53AB",
@@ -2792,7 +2792,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "これだけしょっちゅう、[n]村を襲いに来やがるん[n]だからな。",
-   "en": "",
+   "en": "They come raidin' the place[n]often enough, don't they?",
    "at": [
     "541D",
     "543F",
@@ -2823,7 +2823,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…なるほど！[n]元を叩けばこの村が襲われる[n]こともなくなるってわけか。",
-   "en": "",
+   "en": "...I see! Strike at the root,[n]and the attacks on the village[n]stop too.",
    "at": [
     "54AB",
     "54C3",
@@ -2854,7 +2854,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "それにセディがいてくれたら、[n]作戦もバッチリだぜ！",
-   "en": "",
+   "en": "And with you along, Sedon, the[n]plan can't miss!",
    "at": [
     "5549",
     "5571"
@@ -2883,7 +2883,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "手伝ってくれるよな、[n]セディ？",
-   "en": "",
+   "en": "You're gonna help us,[n]right, Sedon?",
    "at": [
     "55CB",
     "55EB"
@@ -2912,7 +2912,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ああ、もちろん構わないさ！",
-   "en": "",
+   "en": "Yeah, of course I will!",
    "at": [
     "5667"
    ],
@@ -2939,7 +2939,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…と言うわけなんだが[n]村長……。",
-   "en": "",
+   "en": "...So that's how things stand,[n]Village Chief...",
    "at": [
     "57FB",
     "581B"
@@ -2968,7 +2968,7 @@
    "speaker": "村長ラウイッド",
    "box": "dialogue",
    "jp": "不思議なものじゃ。君たちの瞳に見つめられると、[n]なぜか君たちなら我々を助けてくれるという気に[n]なってくる……。",
-   "en": "",
+   "en": "Strange, it is. When you young folk look at me[n]with those eyes, I somehow start to feel you[n]really will save us...",
    "at": [
     "58BE",
     "58F8",
@@ -2999,7 +2999,7 @@
    "speaker": "村長ラウイッド",
    "box": "dialogue",
    "jp": "……わかった、この村の未来は君たちに[n]託すことにする。[n]頼んだぞ、セディ君、シルバ、バブレート。",
-   "en": "",
+   "en": "...Very well. I shall place the future of this[n]village in your hands. We're counting on you,[n]Sedon-kun, Silva, Bubbrett.",
    "at": [
     "59D9",
     "5A09",
@@ -3030,7 +3030,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "ありがとう村長、[n]必ず山賊どもを倒してくるよ！",
-   "en": "",
+   "en": "Thank you, Village Chief.[n]We'll beat those bandits, no[n]matter what!",
    "at": [
     "5A8A",
     "5AA6"
@@ -3058,7 +3058,7 @@
    "speaker": "エミリア",
    "box": "dialogue",
    "jp": "バブレート君を知ってる？",
-   "en": "",
+   "en": "Do you know Bubbrett-kun?",
    "at": [
     "5C64"
    ],
@@ -3071,7 +3071,7 @@
    "speaker": "エミリア",
    "box": "dialogue",
    "jp": "[!0][#70]　はい[@]　いいえ",
-   "en": "",
+   "en": "[!0][#70]　Yes[@]　No",
    "at": [
     "5CDD"
    ],
@@ -3098,7 +3098,7 @@
    "speaker": "エミリア",
    "box": "dialogue",
    "jp": "あの子、初めてこの町に来た時には私より[n]ぜんぜん背が低かったのに、この３年で[n]グングン大きくなっちゃって、[n]今では私が見おろされるくらいよ。",
-   "en": "",
+   "en": "When he first came to this town, he was so[n]much shorter than me. But he's shot up these[n]past three years, and now he's the one looking[n]down at me!",
    "at": [
     "5DE5",
     "5E17",
@@ -3131,7 +3131,7 @@
    "speaker": "エミリア",
    "box": "dialogue",
    "jp": "男の子の身体って何でできてるのかしら？[n]不思議よね、まったく……。",
-   "en": "",
+   "en": "What are boys' bodies made of, anyway? It's a[n]real mystery, honestly...",
    "at": [
     "5F22",
     "5F54"
@@ -3160,7 +3160,7 @@
    "speaker": "エミリア",
    "box": "dialogue",
    "jp": "この村に３年前やって来たバブって男の子が[n]いるんだけど、あの子ったら、言葉使いは汚いわ[n]ナイフは振り回すわで最初は結構やっかい者扱い[n]されてたのよ。",
-   "en": "",
+   "en": "There's a boy called Bubb who came to this[n]village three years ago. What with his foul[n]mouth and the way he swung that knife around,[n]people saw him as quite a nuisance at first.",
    "at": [
     "6008",
     "603C",
@@ -3193,7 +3193,7 @@
    "speaker": "エミリア",
    "box": "dialogue",
    "jp": "でも村のみんなに果物をとって来てくれたり、[n]家の屋根の修理を手伝ってくれたりして、[n]次第にみんなに受け入れられていったわ。",
-   "en": "",
+   "en": "But he'd bring everybody fruit and help fix the[n]roofs of our houses, and bit by bit the whole[n]village came to accept him.",
    "at": [
     "614D",
     "6183",
@@ -3224,7 +3224,7 @@
    "speaker": "エミリア",
    "box": "dialogue",
    "jp": "……ただ、言葉使いはあいかわらずだけどね。",
-   "en": "",
+   "en": "...Mind you, his mouth is as foul as ever.",
    "at": [
     "626E"
    ],
@@ -3251,7 +3251,7 @@
    "speaker": "エミリア",
    "box": "dialogue",
    "jp": "でも、ああいう野性的な感じの男の子って、[n]この村にはいないからな、私なんか結構魅力[n]感じちゃうのよね。",
-   "en": "",
+   "en": "But there aren't any other boys in this village[n]with that wild sort of feel, you know? I have to[n]say, I find it pretty attractive.",
    "at": [
     "632B",
     "635F",
@@ -3281,7 +3281,7 @@
    "speaker": "サディン",
    "box": "dialogue",
    "jp": "山賊が来るたび、シルバさんとバブレート君が、[n]奴らを追い返してくれる。",
-   "en": "",
+   "en": "Every time the bandits come, Silva-san and[n]Bubbrett-kun drive them off for us.",
    "at": [
     "6445",
     "647D"
@@ -3310,7 +3310,7 @@
    "speaker": "サディン",
    "box": "dialogue",
    "jp": "……しかし奴らは大勢、こちらは二人、[n]すべてを守りきれるはずもなく、[n]いつも食料や物資を強奪されてしまう。",
-   "en": "",
+   "en": "...But there are a great many of them, and only[n]two on our side. They can't protect everything,[n]and we always end up robbed of food and[n]supplies.",
    "at": [
     "6528",
     "6558",
@@ -3341,7 +3341,7 @@
    "speaker": "サディン",
    "box": "dialogue",
    "jp": "……やはり元を絶たねば、[n]いつまでも同じ悲劇が繰り返されるだけで、[n]根本的な解決にはならんか……。",
-   "en": "",
+   "en": "...Unless we cut this off at the root, the same[n]tragedy will just repeat itself forever. Nothing[n]will truly be solved...",
    "at": [
     "6639",
     "665D",
@@ -3372,7 +3372,7 @@
    "speaker": "サディン",
    "box": "dialogue",
    "jp": "…ああ、ワシらにもシルバ君やバブレート君の[n]ように戦う力を持っていれば山賊どもの[n]思うようにはさせんのに…！",
-   "en": "",
+   "en": "...Ahh, if only we had the strength to fight like[n]Silva-kun and Bubbrett-kun, we'd never let those[n]bandits do as they please...!",
    "at": [
     "674D",
     "6783",
@@ -3402,7 +3402,7 @@
    "speaker": "道具屋ハミー",
    "box": "dialogue",
    "jp": "いらっしゃい、[n]品数は少ないけど、見ていってくださいな…。",
-   "en": "",
+   "en": "Welcome. There isn't much in stock, but please,[n]have a look around...",
    "at": [
     "686A",
     "6884"
@@ -3431,7 +3431,7 @@
    "speaker": "道具屋ハミー",
    "box": "dialogue",
    "jp": "お役に立てました？[n]立てたのなら、とってもいいのですが…。",
-   "en": "",
+   "en": "Was it of any use to you? I'd be so very glad if[n]it was...",
    "at": [
     "695A",
     "6978"
@@ -3459,7 +3459,7 @@
    "speaker": "道具屋ステア",
    "box": "dialogue",
    "jp": "ごめんなさい、今は売るほど物がないの…。",
-   "en": "",
+   "en": "I'm sorry, I don't have enough goods to sell any[n]right now...",
    "at": [
     "6A3B"
    ],

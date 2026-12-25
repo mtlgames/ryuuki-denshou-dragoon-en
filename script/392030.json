@@ -18,7 +18,7 @@
    "speaker": "船員ガータ",
    "box": "dialogue",
    "jp": "ぶるぶるぶる……。[n]ふう～っ、寒ィ、寒ィ……。",
-   "en": "",
+   "en": "Brrrrr... Whew, it's cold. It's cold...",
    "at": [
     "01AF",
     "01CD"
@@ -47,7 +47,7 @@
    "speaker": "船員ガータ",
    "box": "dialogue",
    "jp": "ここいらの海域は、この季節北風が強くてな。[n]外での仕事は辛くていけねぇ。",
-   "en": "",
+   "en": "The north wind's fierce in these waters[n]this time of year. Makes workin' outside a[n]real misery.",
    "at": [
     "027C",
     "02B2"
@@ -76,7 +76,7 @@
    "speaker": "船員ガータ",
    "box": "dialogue",
    "jp": "でもこの航海が終われば、[n]来年の春までこの仕事も休業だ。",
-   "en": "",
+   "en": "But once this voyage is over, we're off work[n]till next spring.",
    "at": [
     "0363",
     "0387"
@@ -105,7 +105,7 @@
    "speaker": "船員ガータ",
    "box": "dialogue",
    "jp": "今年最後の仕事だ、[n]気合いを入れてやらなければな。",
-   "en": "",
+   "en": "It's the last job of the year. Gotta put my back[n]into it.",
    "at": [
     "043A",
     "0458"
@@ -134,7 +134,7 @@
    "speaker": "船員ガータ",
    "box": "dialogue",
    "jp": "長髪の老人が甲板に出てこなかったかって？[n]いや、そんな奴は来てないぜ。",
-   "en": "",
+   "en": "Did an old man with long hair come out on deck?[n]Nope, nobody like that's been by.",
    "at": [
     "0511",
     "0545"
@@ -162,7 +162,7 @@
    "speaker": "船員カーポ",
    "box": "dialogue",
    "jp": "潮の流れも風向きも良好だ。[n]雲行きも綺麗なもんだし、[n]これなら苦労なく今回の航海を終えられそうだぜ。",
-   "en": "",
+   "en": "Tide's good, wind's good, and there's hardly a[n]cloud to worry about. Looks like we'll finish this[n]voyage without any trouble.",
    "at": [
     "0601",
     "0627",
@@ -193,7 +193,7 @@
    "speaker": "船員ディール",
    "box": "dialogue",
    "jp": "船長かい？[n]船長ならさっき船首の方に歩いて行ったぜ。",
-   "en": "",
+   "en": "The cap'n? He went off toward the bow just a[n]while ago.",
    "at": [
     "0716",
     "072C"
@@ -222,7 +222,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "おお、君達か。[n]どうだね、船の旅は？",
-   "en": "",
+   "en": "Ah, it's you lads. How do you like life at[n]sea, eh?",
    "at": [
     "07F8",
     "0812"
@@ -251,7 +251,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "すっごく面白いよ！[n]僕、船に乗るの初めてだから[n]感動しちゃった！！",
-   "en": "",
+   "en": "It's so much fun! I've never[n]been on a ship before, so it's[n]amazing!!",
    "at": [
     "0895",
     "08B3",
@@ -282,7 +282,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "おお、そうか。[n]それはよかった。",
-   "en": "",
+   "en": "Is that so? Good, good!",
    "at": [
     "0982",
     "099C"
@@ -311,7 +311,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……ところで船長さんはここで何してるの？",
-   "en": "",
+   "en": "...What are you doing out[n]here, Captain?",
    "at": [
     "09E9"
    ],
@@ -338,7 +338,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "そろそろ日が沈むのでな。[n]船の進路を確認しているんだよ。",
-   "en": "",
+   "en": "The sun'll be down before long, so I'm checking[n]our course.",
    "at": [
     "0AA8",
     "0ACC"
@@ -367,7 +367,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "この海域は日が沈めば、[n]とても冷える。[n]そうなれば、外に長くはいられんからな。",
-   "en": "",
+   "en": "It gets mighty cold in these waters once the sun[n]sets. A man can't stay out long after that.",
    "at": [
     "0B81",
     "0BA3",
@@ -398,7 +398,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "君達もそろそろ部屋に戻りなさい。[n]今夜ぐっすり休めば、明朝にはエストリアの港、[n]ノベールだ。",
-   "en": "",
+   "en": "You'd best be getting back to your cabin, too.[n]Sleep well tonight, and come morning we'll be in[n]Nober, the port of Estoria.",
    "at": [
     "0C7A",
     "0CA6",
@@ -429,7 +429,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "早く部屋に戻ったほうがいい。[n]この辺りは日が沈むと死ぬほど寒いからな。",
-   "en": "",
+   "en": "Hurry on back to your cabin, now. Once the sun's[n]down around here, it's cold enough to kill ya, eh?",
    "at": [
     "0DA2",
     "0DCA"
@@ -458,7 +458,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "髪の長い、おじいさん？[n]いや、そんな人を我が船に乗せた覚えはないが。",
-   "en": "",
+   "en": "An old man with long hair? No, I don't recall[n]letting anyone like that aboard my ship.",
    "at": [
     "0E8F",
     "0EB1"
@@ -487,7 +487,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "それがどうかしたのかね？",
-   "en": "",
+   "en": "Why, is something the matter?",
    "at": [
     "0F74"
    ],
@@ -514,7 +514,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……ミリィ！？",
-   "en": "",
+   "en": "...Millie!?",
    "at": [
     "1099"
    ],
@@ -527,7 +527,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0][#50][>]ミリィ[<][@]",
-   "en": "",
+   "en": "[!0][#50][>]Millie[<][@]",
    "at": [
     "1156"
    ],
@@ -540,7 +540,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]お兄ちゃーーんっ！！[<]",
-   "en": "",
+   "en": "[>]Big Brotherrr!![<]",
    "at": [
     "1175"
    ],
@@ -567,7 +567,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]お兄ちゃーんっ！！[<][n][>]ミュウさんの故郷が見つかったら必ず帰って来てね！[<]",
-   "en": "",
+   "en": "[>]Big Brotherrr!![n][<][>]When you find May-san's home, you gotta come back![<]",
    "at": [
     "11D8",
     "11F8"
@@ -596,7 +596,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]お兄ちゃんとミリィの約束だよーーーっ！！[<]",
-   "en": "",
+   "en": "[>]That's a promise, you and Millieee!![<]",
    "at": [
     "1277"
    ],
@@ -623,7 +623,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……これからの道のり、[n]寂しくなるな。",
-   "en": "",
+   "en": "It's gonna be lonely from here[n]on, huh...",
    "at": [
     "13A3",
     "13C5"
@@ -652,7 +652,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……うん……。",
-   "en": "",
+   "en": "...Yeah...",
    "at": [
     "1447"
    ],
@@ -679,7 +679,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……でも僕はその寂しさに[n]負けちゃいけないんだ！",
-   "en": "",
+   "en": "...But I can't let that[n]loneliness beat me!",
    "at": [
     "1497",
     "14BB"
@@ -708,7 +708,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミリィは自分の身をていして、[n]僕たちを助けてくれた……。",
-   "en": "",
+   "en": "Millie put herself in danger[n]to save us...",
    "at": [
     "1513",
     "153B"
@@ -737,7 +737,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ミリィ、口ではあんなこと[n]言ってたけど、本当は一緒に[n]来たかったんだと思う。",
-   "en": "",
+   "en": "She said all those things, but[n]I think Millie really wanted to[n]come with us.",
    "at": [
     "1597",
     "15BD",
@@ -768,7 +768,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……でも父さんや、母さんの[n]ことを気遣って、ひとりこの[n]国に残ることを決心したんだ。",
-   "en": "",
+   "en": "...But she was worried about[n]Father and Mother, so she[n]decided to stay in this[n]country alone.",
    "at": [
     "163B",
     "1661",
@@ -799,7 +799,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "それはミリィ、精いっぱいの[n]勇気だと思うんだ。",
-   "en": "",
+   "en": "I think that took every bit of[n]courage Millie had.",
    "at": [
     "16E5",
     "170B"
@@ -828,7 +828,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "なら僕はミリィの勇気に[n]応えなければならない。",
-   "en": "",
+   "en": "So I have to live up to Millie's[n]courage.",
    "at": [
     "175F",
     "1781"
@@ -857,7 +857,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…僕は必ずミュウの記憶を[n]取り戻してみせる！",
-   "en": "",
+   "en": "I'll get May's memories back, no[n]matter what!",
    "at": [
     "17D9",
     "17FD"
@@ -886,7 +886,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そして必ず戻って来るよ！[n]僕の故郷、レムリアに！！",
-   "en": "",
+   "en": "And I swear I'll come back! Back[n]to my home, Lemuria!!",
    "at": [
     "1851",
     "1875"
@@ -915,7 +915,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……セディ。",
-   "en": "",
+   "en": "...Sedon.",
    "at": [
     "1959"
    ],
@@ -942,7 +942,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "セディさん……。",
-   "en": "",
+   "en": "Sedon-san...",
    "at": [
     "19D9"
    ],
@@ -969,7 +969,7 @@
    "speaker": "船員バギー",
    "box": "dialogue",
    "jp": "オメエらが子供だけで旅してるっていう、[n]今時珍しい熱血冒険少年たちだな。",
-   "en": "",
+   "en": "So you're the hot-blooded young adventurers[n]travelin' all by yerselves. Don't see many like[n]you nowadays.",
    "at": [
     "1C20",
     "1C52"
@@ -998,7 +998,7 @@
    "speaker": "船員バギー",
    "box": "dialogue",
    "jp": "オレはバギー、この船の乗組員だ。[n]船長にオメエらを部屋に連れていくように[n]言われている。",
-   "en": "",
+   "en": "Name's Buggy, and I'm one of the crew. The cap'n[n]told me to take ya to yer cabin.",
    "at": [
     "1D9C",
     "1DC8",
@@ -1029,7 +1029,7 @@
    "speaker": "船員バギー",
    "box": "dialogue",
    "jp": "オメエらがこの船旅で使う部屋に案内してやるよ。[n]さあオレについてきな。",
-   "en": "",
+   "en": "I'll show ya where you'll be stayin' this trip.[n]C'mon, follow me.",
    "at": [
     "1E9D",
     "1ED7"

@@ -18,7 +18,7 @@
    "speaker": "デニス",
    "box": "dialogue",
    "jp": "船は当分出港する予定はありません。",
-   "en": "",
+   "en": "No ships are scheduled to leave port for the[n]time being.",
    "at": [
     "0145"
    ],
@@ -45,7 +45,7 @@
    "speaker": "デニス",
    "box": "dialogue",
    "jp": "なにしろ広い海域で帝国の飛行機械が巡回して[n]いて、うかつに航海できないのです。",
-   "en": "",
+   "en": "The Empire's flying machines are patrolling a[n]wide stretch of sea, you see, so we cannot sail[n]carelessly.",
    "at": [
     "01F8",
     "022E"
@@ -73,7 +73,7 @@
    "speaker": "バギー",
    "box": "dialogue",
    "jp": "この倉庫にはハイラッドから運んできた[n]武器や食料、生活物資を保管している。",
-   "en": "",
+   "en": "This warehouse is where we store the[n]weapons, food and daily goods we've shipped in[n]from Hailad.",
    "at": [
     "02E7",
     "0317"
@@ -102,7 +102,7 @@
    "speaker": "バギー",
    "box": "dialogue",
    "jp": "そしてその費用は、[n]みんなアークランドさんが出しているんだ。",
-   "en": "",
+   "en": "And Arkland-san pays for every last bit of it.",
    "at": [
     "03CC",
     "03EA"
@@ -131,7 +131,7 @@
    "speaker": "バギー",
    "box": "dialogue",
    "jp": "こんなご時世だからな、野菜ひとつとったって[n]決して安くはないのに、これだけ大量な物資を[n]買い付けられるなんて。",
-   "en": "",
+   "en": "Times being what they are, even a single[n]vegetable doesn't come cheap. And he can still[n]buy in this much stuff!",
    "at": [
     "04A3",
     "04D9",
@@ -162,7 +162,7 @@
    "speaker": "バギー",
    "box": "dialogue",
    "jp": "まったくすごいお方だよ、[n]アークランドさんは。",
-   "en": "",
+   "en": "He's really something, that Arkland-san.",
    "at": [
     "05B6",
     "05DA"
@@ -191,7 +191,7 @@
    "speaker": "タータ",
    "box": "dialogue",
    "jp": "ママがね、テイコクにたたかいで勝つまで[n]タマゴが食べれないって言うんだ。",
-   "en": "",
+   "en": "Mommy says we can't eat eggs till we win the[n]fight with the Em-pire.",
    "at": [
     "0685",
     "06B7"
@@ -220,7 +220,7 @@
    "speaker": "タータ",
    "box": "dialogue",
    "jp": "タータはね、早くママのつくったオムレツが[n]大好きなの。",
-   "en": "",
+   "en": "Tata loves Mommy's omelets the bestest!",
    "at": [
     "0768",
     "079C"
@@ -249,7 +249,7 @@
    "speaker": "タータ",
    "box": "dialogue",
    "jp": "だから早くタマゴが食べられるように、[n]そのテイコクってところに[n]早く戦いで勝って欲しいんだ！",
-   "en": "",
+   "en": "So I want us to hurry up and win the fight with[n]that Em-pire place, so I can eat eggs soon!",
    "at": [
     "0839",
     "0869",
@@ -280,7 +280,7 @@
    "speaker": "ゴーゲン",
    "box": "dialogue",
    "jp": "私は信じている。[n]解放組織ソルフォルスの面々が必ずこの世界を[n]私たちの手に取り戻してくれるとな…。",
-   "en": "",
+   "en": "I believe in them. The men and women of the[n]liberation movement, the Solfors, will surely[n]win this world back for us...",
    "at": [
     "0942",
     "095E",
@@ -311,7 +311,7 @@
    "speaker": "エレン",
    "box": "dialogue",
    "jp": "長い戦いでタマゴや野菜はおろか、[n]パンや水も手に入りにくくなってきました…。",
-   "en": "",
+   "en": "The fighting has gone on for so long. Never mind[n]eggs and vegetables, even bread and water are[n]getting hard to come by...",
    "at": [
     "0A4F",
     "0A7B"
@@ -340,7 +340,7 @@
    "speaker": "エレン",
    "box": "dialogue",
    "jp": "このまま戦争が続けば、[n]私たちは戦わずして息絶えてしまいます…。",
-   "en": "",
+   "en": "If the war goes on like this, we'll all breathe[n]our last without ever fighting...",
    "at": [
     "0B36",
     "0B58"
@@ -369,7 +369,7 @@
    "speaker": "エレン",
    "box": "dialogue",
    "jp": "いったい私たちはいつまでこんな生活に[n]耐えなければならないのでしょうか…？",
-   "en": "",
+   "en": "How much longer do we have to put up with living[n]like this...?",
    "at": [
     "0C11",
     "0C41"
@@ -398,7 +398,7 @@
    "speaker": "エバーズ",
    "box": "dialogue",
    "jp": "アークランドの奴、昔はただの金の亡者かと[n]思っていたが、今ではこの町を本拠とする[n]解放軍の陣頭指揮を取る、いっぱしの指導者だ。",
-   "en": "",
+   "en": "That Arkland. I used to think he was just a[n]money-grubber, but now he's a proper leader,[n]at the head of the Liberation Army based in[n]this town.",
    "at": [
     "0D05",
     "0D39",
@@ -429,7 +429,7 @@
    "speaker": "エバーズ",
    "box": "dialogue",
    "jp": "……戦いに使う武器はもちろん、我々の生活に[n]不可欠な食料や衣料などはすべて、奴がかつて[n]貯め込んでいた財力によってまかなわれている。",
-   "en": "",
+   "en": "...The weapons for the fighting, of course, but[n]also the food and clothing we can't live[n]without. All of it's paid for with the fortune he[n]once hoarded.",
    "at": [
     "0E2A",
     "0E60",
@@ -460,7 +460,7 @@
    "speaker": "エバーズ",
    "box": "dialogue",
    "jp": "……今考えると、奴はこのような時代が[n]来ることを予測し、人々に嫌われながらも[n]一心不乱に金を貯め込んできたのかもしれんな。",
-   "en": "",
+   "en": "...Looking back, maybe he saw times like[n]these coming, and that's why he saved up[n]money like a man possessed, even while[n]people hated him for it.",
    "at": [
     "0F55",
     "0F85",
@@ -491,7 +491,7 @@
    "speaker": "エバーズ",
    "box": "dialogue",
    "jp": "今の我々はアークランドを信じるしかない。[n]奴がいつの日かこの大地を帝国から[n]取り戻してくれることをな……。",
-   "en": "",
+   "en": "All we can do now is trust Arkland, and that[n]he'll take this land back from the Empire[n]some day...",
    "at": [
     "1081",
     "10B5",
@@ -522,7 +522,7 @@
    "speaker": "クオート",
    "box": "dialogue",
    "jp": "息子が解放組織ソルフォルスに入って戦うと[n]言って聞かないんだよ。",
-   "en": "",
+   "en": "My son keeps saying he's going to join the[n]Solfors, the liberation movement, and fight. He[n]just won't listen.",
    "at": [
     "1198",
     "11CC"
@@ -551,7 +551,7 @@
    "speaker": "クオート",
    "box": "dialogue",
    "jp": "確かに正義を持ってくれるのは嬉しいのだが、[n]いくらなんでも早すぎるよなぁ。",
-   "en": "",
+   "en": "I'm glad he has a sense of justice, I really am,[n]but he's much too young for that.",
    "at": [
     "1275",
     "12AB"
@@ -580,7 +580,7 @@
    "speaker": "バート",
    "box": "dialogue",
    "jp": "ボクも解放軍で戦うんだ！[n]そしてディンみたいにカッコよく帝国の[n]悪い奴らをバンバンやっつけるんだ！！",
-   "en": "",
+   "en": "I'm gonna fight in the Liberation Army too! And[n]I'm gonna blow away all the bad guys from the[n]Empire, bang, bang, just like Din! He's so cool!!",
    "at": [
     "1360",
     "1384",
@@ -611,7 +611,7 @@
    "speaker": "リーン",
    "box": "dialogue",
    "jp": "長い帝国との戦いで、[n]多くの戦士の命が失われたと聞きます…。",
-   "en": "",
+   "en": "They say many warriors have lost their lives in[n]this long fight against the Empire...",
    "at": [
     "146F",
     "148F"
@@ -640,7 +640,7 @@
    "speaker": "リーン",
    "box": "dialogue",
    "jp": "…このまま戦いが続けばいつかバートも[n]戦場におもむかねばならない日が来るでしょう。",
-   "en": "",
+   "en": "...If the fighting goes on like this, the day[n]will come when Bart has to go to the[n]battlefield as well.",
    "at": [
     "1546",
     "1576"
@@ -669,7 +669,7 @@
    "speaker": "リーン",
    "box": "dialogue",
    "jp": "…でも私はその時、息子を笑顔で見送ってやる[n]自信がありません…。",
-   "en": "",
+   "en": "...But when it does, I don't think I could see my[n]son off with a smile...",
    "at": [
     "1633",
     "1669"
@@ -698,7 +698,7 @@
    "speaker": "リーン",
    "box": "dialogue",
    "jp": "…だって、いくら世界が平和になったとしても、[n]息子がそこにいなければ私には意味が[n]ありませんもの…。",
-   "en": "",
+   "en": "...Because however peaceful the world becomes,[n]it would mean nothing to me if my son weren't[n]there to see it...",
    "at": [
     "170E",
     "1746",
@@ -729,7 +729,7 @@
    "speaker": "ガーナ",
    "box": "dialogue",
    "jp": "…権力者に従って生きていても、[n]それは本当の幸せではありません。",
-   "en": "",
+   "en": "\"...You may live by obeying those in power, but[n]that is no true happiness.",
    "at": [
     "181D",
     "1847"
@@ -758,7 +758,7 @@
    "speaker": "ガーナ",
    "box": "dialogue",
    "jp": "仮にガルバード帝国に与し、平和を手に[n]入れたとしても、それは一時の幻にすぎない…。[n]……だから我々は、真の平和を手に入れるべく[n]戦うのだ。",
-   "en": "",
+   "en": "Say we did side with the Galbard Empire, and[n]gained peace that way. It would be no more than[n]a passing illusion... And so we fight, to win a[n]true peace.\"",
    "at": [
     "18F8",
     "1928",
@@ -791,7 +791,7 @@
    "speaker": "ガーナ",
    "box": "dialogue",
    "jp": "アークランド様はいつもこういって[n]私たちを励ましてくれます。[n]私もそのアークランド様のお考えに[n]大賛成ですわ。",
-   "en": "",
+   "en": "That's what Arkland-sama always tells us, to[n]keep our spirits up. And I agree with[n]Arkland-sama with all my heart.",
    "at": [
     "1A31",
     "1A5D",
@@ -824,7 +824,7 @@
    "speaker": "ミリモア",
    "box": "dialogue",
    "jp": "アークランド様はやっぱり私たちのリーダーよ。[n]フェアルード城滞在のガルバード軍の攻撃を[n]防ぐ為、自ら陣頭指揮を行い、この町を守って[n]くれる。",
-   "en": "",
+   "en": "Arkland-sama is our leader, there's no doubt[n]about it. To hold off the Galbard army stationed[n]at Fairoud Castle, he takes command himself and[n]protects this town.",
    "at": [
     "1B56",
     "1B8E",
@@ -857,7 +857,7 @@
    "speaker": "ミリモア",
    "box": "dialogue",
    "jp": "昔は金だけの権力者かと思っていたけど、[n]そうじゃなかったのね。",
-   "en": "",
+   "en": "I used to think he was a man whose only power[n]was his money, but I was wrong.",
    "at": [
     "1C93",
     "1CC5"
@@ -885,7 +885,7 @@
    "speaker": "メリーナ",
    "box": "dialogue",
    "jp": "アークランド様のお屋敷は、[n]今では解放組織ソルフォルス、レムリア[n]地方支部の本拠地となっているの。",
-   "en": "",
+   "en": "Arkland-sama's mansion is now the base of the[n]Lemuria branch of the Solfors, the liberation[n]movement.",
    "at": [
     "1D74",
     "1D9A",
@@ -916,7 +916,7 @@
    "speaker": "メリーナ",
    "box": "dialogue",
    "jp": "そして私は、ここに集った戦士様たちの為に、[n]無償でお世話をさせて頂いています。",
-   "en": "",
+   "en": "And I look after the warriors who have[n]gathered here, free of charge.",
    "at": [
     "1E7D",
     "1EB3"
@@ -944,7 +944,7 @@
    "speaker": "料理人カッポ",
    "box": "dialogue",
    "jp": "戦いから帰ってきた戦士たちに、[n]たらふくメシを食わしてやりたいのだが、[n]こう物資不足では、それもなかなかできん…。",
-   "en": "",
+   "en": "I'd love to stuff our warriors full when they[n]come home from a fight, but with supplies this[n]short, I hardly ever can...",
    "at": [
     "1F72",
     "1F9C",
@@ -975,7 +975,7 @@
    "speaker": "料理人カッポ",
    "box": "dialogue",
    "jp": "だからせめて栄養のあるものを[n]美味しく食ってもらおうと思うのじゃ。[n]その為にワシが役立つのならこれ程嬉しいことは[n]ない。",
-   "en": "",
+   "en": "So the least I can do is see that they eat[n]something nourishing, and tasty too. If these[n]old hands can be of use that way, nothing could[n]make me happier.",
    "at": [
     "208F",
     "20B7",
@@ -1008,7 +1008,7 @@
    "speaker": "エドゥ",
    "box": "dialogue",
    "jp": "……平和を支えていた秩序は崩壊し、今や[n]ガルバード帝国の独裁によってのみ世界が動く。[n]まさに暗黒の時代といっていい世の中になって[n]しまった……。",
-   "en": "",
+   "en": "...The order that held up the peace has[n]collapsed, and now the world turns only on the[n]dictates of the Galbard Empire. We truly live in[n]an age of darkness...",
    "at": [
     "21BC",
     "21EE",
@@ -1041,7 +1041,7 @@
    "speaker": "エドゥ",
    "box": "dialogue",
    "jp": "しかしそんな時代の中で、我々は団結すること、[n]そして自らの手で戦うことを覚えた。",
-   "en": "",
+   "en": "But in such an age, we have learned to stand[n]together, and to fight with our own hands.",
    "at": [
     "22FB",
     "2333"
@@ -1070,7 +1070,7 @@
    "speaker": "エドゥ",
    "box": "dialogue",
    "jp": "……そういう意味では、皮肉にも帝国が我々に[n]人間として最も強き力を与えてくれたのかも[n]しれんな。",
-   "en": "",
+   "en": "...In that sense, ironically enough, it may be the[n]Empire that gave us the greatest strength a[n]human being can have.",
    "at": [
     "23E6",
     "241C",
@@ -1100,7 +1100,7 @@
    "speaker": "解放軍兵士ジャムル",
    "box": "dialogue",
    "jp": "帝国の攻撃は日増しに激しくなってなっている。[n]このままでは我々が持ちこたえられなくなるのも[n]時間の問題だろう。",
-   "en": "",
+   "en": "The Empire's attacks get fiercer by the day. At[n]this rate, it's only a matter of time before we[n]can't hold out any longer.",
    "at": [
     "24FD",
     "2535",
@@ -1131,7 +1131,7 @@
    "speaker": "解放軍兵士ジャムル",
    "box": "dialogue",
    "jp": "それに奴等には強力な機械兵器がある…。[n]今は大砲でしのいでいるが、[n]それもいつまで通用するか……",
-   "en": "",
+   "en": "On top of that, they have those powerful[n]machine weapons... We're getting by with cannons[n]for now, but how long will those keep working...?",
    "at": [
     "261C",
     "264E",
@@ -1162,7 +1162,7 @@
    "speaker": "解放軍兵士ジャムル",
    "box": "dialogue",
    "jp": "…やはり我々解放軍が結集し、ラファール本国に[n]その居城を構えるガルバードに対し、奇襲攻撃を[n]しかけるしか我々が生き延びる道はない。",
-   "en": "",
+   "en": "...There's only one way we survive. The whole[n]Liberation Army has to join forces and launch a[n]surprise attack on Galbard, right in its castle[n]in Rafale.",
    "at": [
     "272D",
     "2765",
@@ -1192,7 +1192,7 @@
    "speaker": "解放軍兵士ウェルド",
    "box": "dialogue",
    "jp": "ねえねえ、ディンさんの銃捌きを見たことある？",
-   "en": "",
+   "en": "Hey, hey, have you ever seen Din-san[n]handle a gun?",
    "at": [
     "2866"
    ],
@@ -1205,7 +1205,7 @@
    "speaker": "解放軍兵士ウェルド",
    "box": "dialogue",
    "jp": "[!0][#70]　はい[@]　いいえ",
-   "en": "",
+   "en": "[!0][#70]　Yes[@]　No",
    "at": [
     "28F4"
    ],
@@ -1232,7 +1232,7 @@
    "speaker": "解放軍兵士ウェルド",
    "box": "dialogue",
    "jp": "ボクも早く、[n]あんな風に銃が扱えるようになりたいなぁ。",
-   "en": "",
+   "en": "I wanna be able to handle a gun like that too,[n]and soon...",
    "at": [
     "2A07",
     "2A1F"
@@ -1261,7 +1261,7 @@
    "speaker": "解放軍兵士ウェルド",
    "box": "dialogue",
    "jp": "ディンさんの早撃ちはそれはすごいんだ！[n]だって銃を撃つ姿が早すぎて見えないんだぜ！",
-   "en": "",
+   "en": "Din-san's quick draw is just amazing! I mean, he[n]shoots so fast, you can't even see him do it!",
    "at": [
     "2AEB",
     "2B1D"
@@ -1290,7 +1290,7 @@
    "speaker": "解放軍兵士ウェルド",
    "box": "dialogue",
    "jp": "あんな早撃ちが出来るのは、[n]世界広しといえども、ディンさんしかいない[n]だろう。",
-   "en": "",
+   "en": "It's a big world out there, but I bet Din-san's[n]the only one in it who can draw that fast.",
    "at": [
     "2BE4",
     "2C0A",
@@ -1320,7 +1320,7 @@
    "speaker": "解放軍兵士リネル",
    "box": "dialogue",
    "jp": "ガルバード軍はエストリア大陸のほぼ中央、[n]かつてラファールと呼ばれた国にその本拠を[n]置いている。",
-   "en": "",
+   "en": "The Galbard army has its base almost in the[n]center of the Estorian continent, in the land[n]once called Rafale.",
    "at": [
     "2CE7",
     "2D1B",
@@ -1351,7 +1351,7 @@
    "speaker": "解放軍兵士リネル",
    "box": "dialogue",
    "jp": "あそこさえ叩ければ、[n]我々にも勝機があるのだが……。",
-   "en": "",
+   "en": "If we could only strike them there, we'd have a[n]chance of winning too...",
    "at": [
     "2DF6",
     "2E16"
@@ -1379,7 +1379,7 @@
    "speaker": "解放軍兵士ガゥホーク",
    "box": "dialogue",
    "jp": "ここは解放組織ソルフォルスの[n]レムリア支部統合本部だ。",
-   "en": "",
+   "en": "This is the joint headquarters of the Lemuria[n]branch of the liberation movement, the[n]Solfors.",
    "at": [
     "2EE0",
     "2F08"
@@ -1408,7 +1408,7 @@
    "speaker": "解放軍兵士ガゥホーク",
    "box": "dialogue",
    "jp": "かつてはアークランドさんの私物だった[n]らしいのだが、今は作戦本部と兵舎をかねて[n]解放軍が使っている。",
-   "en": "",
+   "en": "I hear it used to be Arkland-san's private[n]property, but now the Liberation Army uses it as[n]both operations headquarters and barracks.",
    "at": [
     "2FBF",
     "2FEF",
@@ -1439,7 +1439,7 @@
    "speaker": "解放軍兵士ガゥホーク",
    "box": "dialogue",
    "jp": "そして我々のリーダーはこの建物を解放軍に[n]提供してくれたアークランドさんその人、[n]解放組織の運営費用のほとんどは彼が[n]出してくれている。",
-   "en": "",
+   "en": "And our leader is the very man who gave this[n]building to the Liberation Army, Arkland-san[n]himself. He pays for nearly all of the[n]movement's running costs.",
    "at": [
     "30D6",
     "310A",
@@ -1472,7 +1472,7 @@
    "speaker": "解放軍兵士ガゥホーク",
    "box": "dialogue",
    "jp": "アークランドさんがいなければこれほど長い[n]年月にわたり、帝国に対し抗戦できなかったろう。",
-   "en": "",
+   "en": "Without Arkland-san, we could never have[n]kept up the fight against the Empire for so[n]many years.",
    "at": [
     "321B",
     "324F"
@@ -1501,7 +1501,7 @@
    "speaker": "解放軍兵士ガゥホーク",
    "box": "dialogue",
    "jp": "そういう意味も含めてあの人は我々解放軍の[n]父といえる方なんだよ。",
-   "en": "",
+   "en": "For that reason too, you could call him the[n]father of our Liberation Army.",
    "at": [
     "331C",
     "3350"
@@ -1530,7 +1530,7 @@
    "speaker": "解放軍兵士ガゥホーク",
    "box": "dialogue",
    "jp": "ソルフォス本部へようこそ。[n]アークランドさんなら３階の会議室にいるよ。",
-   "en": "",
+   "en": "Welcome to Solfors headquarters. If you're[n]looking for Arkland-san, he's in the meeting[n]room on the third floor.",
    "at": [
     "3410",
     "3436"
@@ -1558,7 +1558,7 @@
    "speaker": "解放軍兵士ディーン",
    "box": "dialogue",
    "jp": "私の名はディーン。かつてはフェアルード王国の[n]兵士だった者だ。",
-   "en": "",
+   "en": "My name is Dean. I was once a soldier of the[n]Kingdom of Fairoud.",
    "at": [
     "350A",
     "3542"
@@ -1587,7 +1587,7 @@
    "speaker": "解放軍兵士ディーン",
    "box": "dialogue",
    "jp": "ランドールがフェアルードを乗っ取る前に運良く[n]城から逃げることができ、今はこうして解放軍に[n]身を置いている。",
-   "en": "",
+   "en": "By good luck I got out of the castle before[n]Randall took Fairoud over, and now I serve in[n]the Liberation Army.",
    "at": [
     "35EF",
     "3627",
@@ -1618,7 +1618,7 @@
    "speaker": "解放軍兵士ディーン",
    "box": "dialogue",
    "jp": "しかし愛しのフィアンセを共に城から連れ出す[n]事が出来なかった…。[n]彼女はいったいどうしているのか…。",
-   "en": "",
+   "en": "But I couldn't bring my beloved fiancee out of[n]the castle with me... What has become of her, I[n]wonder...",
    "at": [
     "370C",
     "3742",
@@ -1649,7 +1649,7 @@
    "speaker": "解放軍兵士ディーン",
    "box": "dialogue",
    "jp": "…フェリーナ……。[n]どうすればお前を助けることができるんだ…。",
-   "en": "",
+   "en": "...Felina... What can I do to save you...?",
    "at": [
     "382C",
     "384A"
@@ -1678,7 +1678,7 @@
    "speaker": "解放軍兵士ディーン",
    "box": "dialogue",
    "jp": "…頼む、レイン……。[n]早くこの国に帰って来てくれ、[n]そしてオレに力を貸してくれ……。",
-   "en": "",
+   "en": "...Please, Layne... Hurry back to this country,[n]and lend me your strength...",
    "at": [
     "3911",
     "3931",
@@ -1708,7 +1708,7 @@
    "speaker": "解放軍兵士ディルス",
    "box": "dialogue",
    "jp": "…きちんと休息を取るのも、[n]優れた兵士の心得のうちさ。",
-   "en": "",
+   "en": "...Getting a proper rest is part of being a[n]first-rate soldier too, you know.",
    "at": [
     "3A23",
     "3A49"
@@ -1737,7 +1737,7 @@
    "speaker": "解放軍兵士ディルス",
    "box": "dialogue",
    "jp": "だからオレはしばらく寝させてもらうよ……。",
-   "en": "",
+   "en": "So I'm gonna get some shut-eye for a while...",
    "at": [
     "3B00"
    ],
@@ -1764,7 +1764,7 @@
    "speaker": "解放軍兵士ディルス",
    "box": "dialogue",
    "jp": "…グゴ～ッ、グゴ～ッ……。",
-   "en": "",
+   "en": "...Snooore... Snooore...",
    "at": [
     "3BD2"
    ],
@@ -1791,7 +1791,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "…貴方達は……？",
-   "en": "",
+   "en": "...Who might you be...?",
    "at": [
     "3C68"
    ],
@@ -1818,7 +1818,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "僕だよ、ミレムさん、[n]セディだよ。",
-   "en": "",
+   "en": "It's me, Mirem-san. It's Sedon!",
    "at": [
     "3CE7",
     "3D07"
@@ -1847,7 +1847,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "セディさん！？[n]本当にセディさんなの？",
-   "en": "",
+   "en": "Sedon-san!? Is it really you,[n]Sedon-san?",
    "at": [
     "3D50",
     "3D6A"
@@ -1876,7 +1876,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "ああ、よく戻って来て[n]くれました…、[n]セディさん…。",
-   "en": "",
+   "en": "Oh, how good that you have[n]come back to us, Sedon-san...",
    "at": [
     "3DBD",
     "3DDD",
@@ -1907,7 +1907,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "あの日以来、アークランドは[n]自分を慕ってくれる民衆達の為[n]心を入れ替え働いてきました。",
-   "en": "",
+   "en": "Since that day, Arkland has[n]been a changed man. He has[n]worked hard for the people who[n]look up to him.",
    "at": [
     "3E42",
     "3E68",
@@ -1938,7 +1938,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "そして帝国の侵略後は、彼は[n]レムリアで活動する解放軍の[n]リーダーとして、民衆を[n]引っ張っています。",
-   "en": "",
+   "en": "And since the Empire invaded,[n]he has guided the people as[n]leader of the Liberation Army[n]here in Lemuria.",
    "at": [
     "3EE9",
     "3F0F",
@@ -1971,7 +1971,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "…あの人が今のように民衆の[n]役に立てる人間になったのは、[n]セディさん、あなたがいて[n]くれたからです。",
-   "en": "",
+   "en": "...If he has become a man who[n]can help people as he does[n]now, it is because of you,[n]Sedon-san.",
    "at": [
     "3FA6",
     "3FCC",
@@ -2004,7 +2004,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そ、そんなことないよ、[n]俺はなんにもしてないし。",
-   "en": "",
+   "en": "...N-no, that's not true. I[n]didn't do anything.",
    "at": [
     "4065",
     "4089"
@@ -2033,7 +2033,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "いいえ、セディさんの純真な心[n]そして勇気ある行動が、あの人[n]の心を開いてくれたのです。",
-   "en": "",
+   "en": "You did. Your pure heart and[n]your brave deeds are what[n]opened his heart, Sedon-san.",
    "at": [
     "40DE",
     "4106",
@@ -2064,7 +2064,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "セディさん、せっかく[n]３年ぶりにいらして[n]くださったんですもの、[n]ゆっくりしてらして。",
-   "en": "",
+   "en": "Sedon-san, it has been three[n]whole years since you were[n]here. Please, do stay a while.",
    "at": [
     "4185",
     "41A5",
@@ -2097,7 +2097,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "あの人…[n]アークランドなら解放軍本部、[n]昔の彼の屋敷のほうにいます。",
-   "en": "",
+   "en": "He... Arkland, I mean, is at[n]Liberation Army headquarters,[n]in his old mansion.",
    "at": [
     "4278",
     "428C",
@@ -2128,7 +2128,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "セディさん、お時間があれば、[n]ぜひあの人に会いに行って[n]やってください。",
-   "en": "",
+   "en": "If you have the time,[n]Sedon-san, please do go and[n]see him.",
    "at": [
     "430D",
     "4335",
@@ -2159,7 +2159,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "あの人も恩人である[n]セディさんにずっと会いた[n]がってましたから。",
-   "en": "",
+   "en": "You did so much for him,[n]Sedon-san. He has been wanting[n]to see you all this time.",
    "at": [
     "43A6",
     "43C4",
@@ -2190,7 +2190,7 @@
    "speaker": "ニーチャ",
    "box": "dialogue",
    "jp": "ニーチャね、パパがお仕事から帰ってきたら[n]一緒にあやとりするんだっ！",
-   "en": "",
+   "en": "When Daddy gets home from work, Nicha and him[n]are gonna play cat's cradle together!",
    "at": [
     "4493",
     "44C7"
@@ -2219,7 +2219,7 @@
    "speaker": "タップ",
    "box": "dialogue",
    "jp": "お兄ちゃんたち、前に会ったことあったっけ？[n]ボク、なんかお兄ちゃんたちのこと、[n]知ってるような気がするんだけど…。",
-   "en": "",
+   "en": "Hey, have I met you guys before? I kinda get the[n]feeling I know you from somewhere...",
    "at": [
     "4578",
     "45AE",

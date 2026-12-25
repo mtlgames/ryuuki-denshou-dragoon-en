@@ -18,7 +18,7 @@
    "speaker": "帝王ジェダイ",
    "box": "dialogue",
    "jp": "……ぐわあああああっ！！",
-   "en": "",
+   "en": "Gwaaaaaaah!!",
    "at": [
     "0579"
    ],
@@ -45,7 +45,7 @@
    "speaker": "帝王ジェダイ",
    "box": "dialogue",
    "jp": "……私はなぜ……",
-   "en": "",
+   "en": "Why... did I...",
    "at": [
     "05D9"
    ],
@@ -72,7 +72,7 @@
    "speaker": "帝王ジェダイ",
    "box": "dialogue",
    "jp": "なぜ…同じ地の民と、[n]戦わなければ、[n]ならなかったのだ……？",
-   "en": "",
+   "en": "Why... did I have to fight... my[n]fellow people of the earth...?",
    "at": [
     "0631",
     "0651",
@@ -103,7 +103,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "貴様も私と同じ愚かな[;][n]生き方しかできなかった[;][n]悲しい男……。",
-   "en": "",
+   "en": "You are a sad man...[;][n]Like me, you knew no way[;][n]to live but a foolish one...",
    "at": [
     "06F7",
     "0718",
@@ -134,7 +134,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "……死んで当然なのだ……。",
-   "en": "",
+   "en": "...Death was no more than[n]your due...",
    "at": [
     "078D"
    ],
@@ -161,7 +161,7 @@
    "speaker": "帝王ジェダイ",
    "box": "dialogue",
    "jp": "私は偉大な王なのだ！！[n]この大地は皆私のものなのだ！",
-   "en": "",
+   "en": "I am a great king!! This land,[n]all of it, is mine!",
    "at": [
     "085C",
     "087E"
@@ -190,7 +190,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ち、ちくしょう…！[n]ここまで来ておきながら…！！",
-   "en": "",
+   "en": "D-damn it...! And after we came[n]all this way...!!",
    "at": [
     "0909",
     "0929"
@@ -219,7 +219,7 @@
    "speaker": "帝王ジェダイ",
    "box": "dialogue",
    "jp": "…愚かな地の民どもよ！[n]マーシュ様により貰った[n]この力とくと見るがいい！！",
-   "en": "",
+   "en": "Foolish people of the earth![n]Behold well this power,[n]granted to me by Marsh-sama!!",
    "at": [
     "09E4",
     "0A06",

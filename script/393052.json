@@ -19,7 +19,7 @@
    "speaker": "観客達",
    "box": "dialogue",
    "jp": "………………（一同沈黙）。",
-   "en": "",
+   "en": "......... (Dead silence.)",
    "at": [
     "138C"
    ],
@@ -46,7 +46,7 @@
    "speaker": "観客達",
    "box": "dialogue",
    "jp": "………（一同呆然）。",
-   "en": "",
+   "en": "...... (Everyone is dumbstruck.)",
    "at": [
     "56D1"
    ],
@@ -72,7 +72,7 @@
    "speaker": "場内アナウンス",
    "box": "dialogue",
    "jp": "これにて[n]本日のステージはすべて終了いたしました。",
-   "en": "",
+   "en": "This concludes all of today's performances.",
    "at": [
     "579F",
     "57B3"
@@ -101,7 +101,7 @@
    "speaker": "場内アナウンス",
    "box": "dialogue",
    "jp": "またのご来店を、[n]店員一同、心よりお待ちしております。",
-   "en": "",
+   "en": "The entire staff looks forward to your[n]next visit.",
    "at": [
     "586E",
     "588A"
@@ -143,7 +143,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[#70]君たちは・・・",
-   "en": "",
+   "en": "[#70]You two...",
    "at": [
     "599C"
    ],
@@ -170,7 +170,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "[#70]・・・なんだい、あんたは・・？",
-   "en": "",
+   "en": "[#70]...Yeah? And who might you be...?",
    "at": [
     "59EF"
    ],
@@ -210,7 +210,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……お姉さん！[n]屋台から果物を盗んだだろう？",
-   "en": "",
+   "en": "...Miss! You stole fruit from[n]that stall, didn't you?",
    "at": [
     "5B4A",
     "5B64"
@@ -266,7 +266,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "僕は見てたんだぞ！[n]お姉さんが店のおじさんの気を[n]引いているあいだに、隣の[n]子供に果物を盗ませるのを！",
-   "en": "",
+   "en": "I saw it all! While you were[n]distracting the stall man, you[n]had the kid next to you steal[n]the fruit!",
    "at": [
     "5C49",
     "5C67",
@@ -299,7 +299,7 @@
    "speaker": "小さな男の子",
    "box": "dialogue",
    "jp": "…オ、オレは[n]子供なんかじゃないぞ…！",
-   "en": "",
+   "en": "...I-I ain't no kid...!",
    "at": [
     "5D47",
     "5D5F"
@@ -328,7 +328,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "あんたは黙ってな、バブ。",
-   "en": "",
+   "en": "You keep quiet, Bubb.",
    "at": [
     "5DF3"
    ],
@@ -355,7 +355,7 @@
    "speaker": "小さな男の子",
    "box": "dialogue",
    "jp": "……だって……。",
-   "en": "",
+   "en": "...But...",
    "at": [
     "5E85"
    ],
@@ -382,7 +382,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "人の物を盗むのは、[n]いけないことだ！[n]とても悪いことなんだぞ！",
-   "en": "",
+   "en": "It's wrong to steal other[n]people's things! It's a really[n]bad thing to do!",
    "at": [
     "5ED7",
     "5EF5",
@@ -413,7 +413,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "お姉さん、今すぐその果物、[n]お店に返しに行きなよ！！",
-   "en": "",
+   "en": "Go take that fruit back to the[n]stall right now, miss!!",
    "at": [
     "5F6B",
     "5F91"
@@ -469,7 +469,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "…言いたいことはそれだけ？[n]ぼうや？",
-   "en": "",
+   "en": "...Is that all you've got to[n]say, kid?",
    "at": [
     "607E",
     "60A4"
@@ -498,7 +498,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "……ほらよ。",
-   "en": "",
+   "en": "...Here.",
    "at": [
     "6137"
    ],
@@ -553,7 +553,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "……食えよ、うまいぜ。",
-   "en": "",
+   "en": "...Go on, eat it. It's good.",
    "at": [
     "6395"
    ],
@@ -580,7 +580,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……ば、バカにするなっ！[n]誰が盗んできたものなんか[n]食べられるか！",
-   "en": "",
+   "en": "...D-don't make fun of me! Like[n]I'd ever eat something that[n]was stolen!",
    "at": [
     "641F",
     "6443",
@@ -611,7 +611,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "……食べられないねぇ。[n]こんなに美味しいのに。",
-   "en": "",
+   "en": "...Can't eat it, huh? And it[n]tastes so good, too.",
    "at": [
     "664E",
     "6670"
@@ -640,7 +640,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "当たり前だろ！[n]その果物は人の物なんだから！",
-   "en": "",
+   "en": "Of course I can't! That fruit[n]belongs to somebody else!",
    "at": [
     "66FA",
     "6714"
@@ -669,7 +669,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "そう、このリンゴは人のもの。[n]そして、私たちがこれを[n]手に入れるには金を払わなきゃ[n]いけない。",
-   "en": "",
+   "en": "Right, this apple belongs to[n]somebody else. And if we want[n]to get our hands on it, we've[n]got to pay money.",
    "at": [
     "677A",
     "67A2",
@@ -702,7 +702,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "…でもこのリンゴと、[n]あんなキラキラ光るだけの[n]ただの石っころが同じ[n]価値だと思う？",
-   "en": "",
+   "en": "...But do you think this apple's[n]worth the same as some plain[n]old pebbles that do nothing[n]but glitter?",
    "at": [
     "6840",
     "6860",
@@ -763,7 +763,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "……答えてみなよ、[n]ぼうや？",
-   "en": "",
+   "en": "...Let's hear your answer, kid.",
    "at": [
     "69AA",
     "69C8"
@@ -792,7 +792,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……そ、それは……",
-   "en": "",
+   "en": "...W-well, that's...",
    "at": [
     "6A44"
    ],
@@ -819,7 +819,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "……ハハハッ、[n]答えられないじゃん！",
-   "en": "",
+   "en": "...Ha ha ha! See, you[n]can't answer!",
    "at": [
     "6AD2",
     "6AEC"
@@ -848,7 +848,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "自分の意見も言えない奴が、[n]人に説教しようなんて[n]ちゃんちゃらおかしいね。",
-   "en": "",
+   "en": "Somebody who can't even[n]speak his own mind wants to[n]preach at people? Don't make[n]me laugh.",
    "at": [
     "6B4A",
     "6B70",
@@ -879,7 +879,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……そ、そんなこと、[n]お前たちのような[n]泥棒なんかに[n]言われたくない！",
-   "en": "",
+   "en": "...I-I don't want to hear that[n]from a couple of thieves[n]like you!",
    "at": [
     "6C1C",
     "6C3C",
@@ -912,7 +912,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "…そうさ、[n]私らは泥棒さ……。",
-   "en": "",
+   "en": "...That's right, we're[n]thieves...",
    "at": [
     "6CCA",
     "6CE0"
@@ -941,7 +941,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "……だけどね……",
-   "en": "",
+   "en": "...But, you see...",
    "at": [
     "6D3C"
    ],
@@ -967,7 +967,7 @@
    "speaker": "孤児達",
    "box": "dialogue",
    "jp": "お姉ちゃん、リンゴとっても美味しかったよ……。",
-   "en": "",
+   "en": "Big Sis, the apple was really, really yummy...",
    "at": [
     "6DE6"
    ],
@@ -994,7 +994,7 @@
    "speaker": "孤児達",
    "box": "dialogue",
    "jp": "……お姉ちゃん、またリンゴ食べさせて……。",
-   "en": "",
+   "en": "...Big Sis, can we have apples again sometime...?",
    "at": [
     "6EAA"
    ],
@@ -1021,7 +1021,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……この子たちは…？",
-   "en": "",
+   "en": "...Who are these children...?",
    "at": [
     "6FE2"
    ],
@@ -1048,7 +1048,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "…この子たちは、[n]みんなひとりなのさ。",
-   "en": "",
+   "en": "...These kids are all alone in[n]the world, every one of them.",
    "at": [
     "7080",
     "709C"
@@ -1077,7 +1077,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そ、そんな……。",
-   "en": "",
+   "en": "...Oh, no...",
    "at": [
     "7124"
    ],
@@ -1104,7 +1104,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "金がなければ、[n]リンゴも食えない。[n]…この子たちには、[n]何の罪もないのに…。",
-   "en": "",
+   "en": "Without money, they can't even[n]eat an apple. ...And these kids[n]never did anything wrong...",
    "at": [
     "7180",
     "719A",
@@ -1165,7 +1165,7 @@
    "speaker": "小さな男の子",
    "box": "dialogue",
    "jp": "……リリスはな、[n]この子供たちのためにな…",
-   "en": "",
+   "en": "...Lilith does it for these[n]kids, y'know...",
    "at": [
     "72B5",
     "72D1"
@@ -1194,7 +1194,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "……バブ、いいんだよ。[n]私は悪者で。",
-   "en": "",
+   "en": "...It's fine, Bubb. Let me be[n]the bad guy.",
    "at": [
     "7365",
     "7387"
@@ -1223,7 +1223,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "…ぼうや、[n]…あんたが考えている正義が、[n]必ずしもすべての人にとっての[n]正義じゃない…。",
-   "en": "",
+   "en": "...Listen, kid. ...The justice you[n]believe in isn't always justice[n]for everybody...",
    "at": [
     "73E2",
     "73F8",
@@ -1256,7 +1256,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "だから私はたとえ世間から[n]悪者呼ばわりされようとも、[n]自分が正しいと思ったことを[n]貫き通す……。",
-   "en": "",
+   "en": "So even if the whole world[n]calls me a crook, I'm gonna[n]stick to what I think is[n]right, all the way...",
    "at": [
     "74A2",
     "74C6",
@@ -1289,7 +1289,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "それだけのことさ。",
-   "en": "",
+   "en": "That's all there is to it.",
    "at": [
     "756A"
    ],
@@ -1344,7 +1344,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "……じゃあな、ぼうや。[n]私たちもいつまでも[;][n]ここにいるわけにはいかない。",
-   "en": "",
+   "en": "...So long, kid. We can't [;][n]hang around here forever.",
    "at": [
     "7617",
     "7639",
@@ -1375,7 +1375,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "お、お姉さん……、[n]……ぼ、僕……",
-   "en": "",
+   "en": "M-miss... ...I, um...",
    "at": [
     "76B6",
     "76D4"
@@ -1431,7 +1431,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "縁があったらまた[n]会いたいな、[n]ぼうや。",
-   "en": "",
+   "en": "If fate allows, I'd like to run[n]into you again, kid.",
    "at": [
     "7783",
     "779F",
@@ -1462,7 +1462,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……僕が今まで正しいと[n]思っていたことは、[n]本当は正しいことではない…",
-   "en": "",
+   "en": "...So the things I always[n]thought were right aren't[n]really right at all...?",
    "at": [
     "78D1",
     "78F3",
@@ -1493,7 +1493,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…おいセディ、[n]あんな盗賊風情の女の[n]言ったことなんか[n]気にすんなって。",
-   "en": "",
+   "en": "...Hey, Sedon, don't let it get[n]to you. She's just some thief,[n]who cares what she says?",
    "at": [
     "799A",
     "79B4",
@@ -1526,7 +1526,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "お前は、お前自身が正しいと[n]思ったことを信じて生きれば[n]いいんだよ。",
-   "en": "",
+   "en": "You just live by believing in[n]what you yourself think is[n]right. That's all you need.",
    "at": [
     "7A3D",
     "7A63",
@@ -1557,7 +1557,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "この俺みたいにな。[n]はっはっは。",
-   "en": "",
+   "en": "Just like yours truly.[n]Ha ha ha!",
    "at": [
     "7AD2",
     "7AF0"
@@ -1614,7 +1614,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…セディ。",
-   "en": "",
+   "en": "...Sedon.",
    "at": [
     "7BB4"
    ],

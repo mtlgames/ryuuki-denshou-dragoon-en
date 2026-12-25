@@ -18,7 +18,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…ボ、ボクがあいつらを[n]倒したのかい？",
-   "en": "",
+   "en": "D-Did I... Did I beat them?",
    "at": [
     "064E",
     "0670"
@@ -47,7 +47,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…戦いなんて、[n]やっぱりボクには[n]無理だよ…。",
-   "en": "",
+   "en": "I knew it... I'm just not cut[n]out for fighting...",
    "at": [
     "072A",
     "0744",
@@ -78,7 +78,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "うわっ、[n]魔物がたくさん！",
-   "en": "",
+   "en": "Waah! L-Look at all those[n]monsters!",
    "at": [
     "0802",
     "0816"
@@ -107,7 +107,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "この先を抜ければ、[n]ウェルディーンだ。",
-   "en": "",
+   "en": "Once we're through here, we'll[n]be in Weldeen.",
    "at": [
     "0895",
     "08B3"
@@ -136,7 +136,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "みんな、[n]気を引き締めて行くよっ！",
-   "en": "",
+   "en": "Stay sharp, everybody![n]Let's go!",
    "at": [
     "0934",
     "0948"

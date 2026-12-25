@@ -46,7 +46,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…僕、帰って来たんだ、[n]ノーストンの村に…。",
-   "en": "",
+   "en": "I'm back... back home in[n]Norston...",
    "at": [
     "03D4",
     "03F6"
@@ -88,7 +88,7 @@
    "speaker": "ピピン",
    "box": "dialogue",
    "jp": "あっ、セディ兄ちゃんだ！",
-   "en": "",
+   "en": "Ah, it's Big Brother Sedon!",
    "at": [
     "0947"
    ],
@@ -115,7 +115,7 @@
    "speaker": "ピピン",
    "box": "dialogue",
    "jp": "みんな～っ、",
-   "en": "",
+   "en": "Heeey, everybody!",
    "at": [
     "0B6D"
    ],
@@ -128,7 +128,7 @@
    "speaker": "ピピン",
    "box": "dialogue",
    "jp": "セディ兄ちゃんが帰って来たよ～っ！",
-   "en": "",
+   "en": "Big Brother Sedon's come home!",
    "at": [
     "0B82"
    ],
@@ -154,7 +154,7 @@
    "speaker": "ジル村長",
    "box": "dialogue",
    "jp": "セディ！[n]お前さん、いったいどこに行っとったんじゃ！",
-   "en": "",
+   "en": "Sedon! Where in the world have you been, my boy!",
    "at": [
     "1163",
     "1177"
@@ -183,7 +183,7 @@
    "speaker": "ジル村長",
    "box": "dialogue",
    "jp": "みんなお前さんの事を心配して、[n]夜通し、村の周りを探したんじゃぞ！",
-   "en": "",
+   "en": "Everyone was worried about you! We were out all[n]night long, searching all around the village!",
    "at": [
     "122E",
     "1258"
@@ -212,7 +212,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "いっ、いやぁ、[n]ちょっと、剣の早朝稽古に…",
-   "en": "",
+   "en": "W-well, um... I was just off at[n]my early morning sword[n]training...",
    "at": [
     "12E9",
     "1303"
@@ -241,7 +241,7 @@
    "speaker": "ジル村長",
    "box": "dialogue",
    "jp": "馬鹿者ッ！！",
-   "en": "",
+   "en": "You fool!!",
    "at": [
     "13AA"
    ],
@@ -254,7 +254,7 @@
    "speaker": "ジル村長",
    "box": "dialogue",
    "jp": "どこに、早朝稽古に行って、[n]翌日の昼間に帰って来る奴がいるんじゃ！！",
-   "en": "",
+   "en": "Who goes to early morning training and comes[n]home at noon the next day!!",
    "at": [
     "13C7",
     "13ED"
@@ -283,7 +283,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…でも嘘は言ってないよ、[n]僕は。",
-   "en": "",
+   "en": "But I'm not lying. Really,[n]I'm not.",
    "at": [
     "1452",
     "1476"
@@ -312,7 +312,7 @@
    "speaker": "ジル村長",
    "box": "dialogue",
    "jp": "…わかっておる。[n]わしらは、お前さんが嘘をつくような[n]人間だとは思っておらんよ、セディ。",
-   "en": "",
+   "en": "I know. None of us thinks you're the sort to[n]tell lies, Sedon.",
    "at": [
     "1509",
     "1525",
@@ -343,7 +343,7 @@
    "speaker": "ジル村長",
    "box": "dialogue",
    "jp": "しかし何の連絡もなく一晩も帰って[n]こなければ誰だって心配するじゃろ？",
-   "en": "",
+   "en": "But if you stay out all night without a word,[n]anybody would worry, eh?",
    "at": [
     "1602",
     "162E"
@@ -372,7 +372,7 @@
    "speaker": "ジル村長",
    "box": "dialogue",
    "jp": "レイモンドさんやテセラさん、[n]それにミリィちゃん。",
-   "en": "",
+   "en": "Raymond-san, Tessera-san, and Millie-chan too.",
    "at": [
     "16DD",
     "1705"
@@ -401,7 +401,7 @@
    "speaker": "ジル村長",
    "box": "dialogue",
    "jp": "…みんなお前さんの事を[n]心配して一睡もしてないはずじゃ。",
-   "en": "",
+   "en": "They were all so worried about you, I doubt they[n]slept a wink.",
    "at": [
     "17A6",
     "17C8"
@@ -430,7 +430,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "えっ…？",
-   "en": "",
+   "en": "Huh...?",
    "at": [
     "1857"
    ],
@@ -456,7 +456,7 @@
    "speaker": "レーネ",
    "box": "dialogue",
    "jp": "そうよ、セディちゃん。[n]レイモンドさん、あの体であなたを探しに[n]行くって言い出して止めるのに苦労したのよ。",
-   "en": "",
+   "en": "That's right, Sedon-chan. Raymond-san said he'd[n]go out looking for you, in his condition! We had a[n]hard time stopping him.",
    "at": [
     "18EA",
     "190C",
@@ -487,7 +487,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "父さんがそんな事を…。",
-   "en": "",
+   "en": "Father did that...?",
    "at": [
     "19A5"
    ],
@@ -513,7 +513,7 @@
    "speaker": "グレック",
    "box": "dialogue",
    "jp": "ところでセディ、お前の後ろにいる[n]女の子…誰？",
-   "en": "",
+   "en": "By the way, Sedon, that girl behind you...[n]Who's she?",
    "at": [
     "1A57",
     "1A83"
@@ -542,7 +542,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そ、そんなこと、[n]おまえには関係ないだろ、[n]グレック！",
-   "en": "",
+   "en": "Th-that's got nothing to do[n]with you, Greg!",
    "at": [
     "1AFE",
     "1B1C",
@@ -573,7 +573,7 @@
    "speaker": "グレック",
    "box": "dialogue",
    "jp": "そうはいかねぇよ。[n]一晩も帰って来ねぇうえ、[n]やっと帰って来たと思ったら女の子と一緒。",
-   "en": "",
+   "en": "Oh no you don't. You stay out all night, and[n]when you finally do come home, you've got a girl[n]with you.",
    "at": [
     "1BD7",
     "1BF5",
@@ -604,7 +604,7 @@
    "speaker": "グレック",
    "box": "dialogue",
    "jp": "これで怪しむなという方が、[n]無理ってもんだろ？",
-   "en": "",
+   "en": "And you're telling me not to be suspicious?[n]That's asking too much, right?",
    "at": [
     "1CCE",
     "1CF4"
@@ -633,7 +633,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…なに言ってるんだよ！[n]ただ、悪い奴らに襲われて[n]たから助けただけだ！",
-   "en": "",
+   "en": "What are you talking about![n]Some bad guys were attacking[n]her, so I saved her, that's all!",
    "at": [
     "1D75",
     "1D97",
@@ -664,7 +664,7 @@
    "speaker": "ジル村長",
    "box": "dialogue",
    "jp": "…悪い奴らじゃと？",
-   "en": "",
+   "en": "Bad guys, you say...?",
    "at": [
     "1E5C"
    ],
@@ -691,7 +691,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うん、森の入り口で[n]この女の子…",
-   "en": "",
+   "en": "Yeah. At the edge of the[n]forest, this girl...",
    "at": [
     "1EDD",
     "1EFB"
@@ -720,7 +720,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ミュウが甲冑を着た奴らに[n]襲われているのを[n]見つけて…。",
-   "en": "",
+   "en": "I found May being attacked by[n]some men in armor...",
    "at": [
     "1F44",
     "1F6A",
@@ -751,7 +751,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "僕…、それを放って[n]おけなくて…。",
-   "en": "",
+   "en": "I... I couldn't just leave her[n]there...",
    "at": [
     "1FCF",
     "1FED"
@@ -780,7 +780,7 @@
    "speaker": "ジル村長",
    "box": "dialogue",
    "jp": "甲冑を着た者達か…。",
-   "en": "",
+   "en": "Men in armor, eh...",
    "at": [
     "2088"
    ],
@@ -834,7 +834,7 @@
    "speaker": "ジル村長",
    "box": "dialogue",
    "jp": "…セディ、わしは用事があるんでこれで帰るが、[n]お前さんは、ちゃんと家に帰って[n]レイモンドさんに謝りなさい。",
-   "en": "",
+   "en": "Sedon, I've some business to see to, so I'll be[n]off. But you go straight home, and apologize to[n]Raymond-san properly.",
    "at": [
     "2341",
     "2379",
@@ -865,7 +865,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ああ、わかってるって、[n]じっちゃん。",
-   "en": "",
+   "en": "Yeah, I know, I know, Gramps.",
    "at": [
     "242E",
     "2450"
@@ -894,7 +894,7 @@
    "speaker": "レーネ",
    "box": "dialogue",
    "jp": "もう村のみんなを心配させるような事、[n]しないでね、セディちゃん。",
-   "en": "",
+   "en": "Now don't you go worrying the whole village like[n]that again, Sedon-chan.",
    "at": [
     "24E7",
     "2517"
@@ -923,7 +923,7 @@
    "speaker": "グレック",
    "box": "dialogue",
    "jp": "おいセディ、頼むから、[n]その女の子、俺にも紹介してくれよぉ。",
-   "en": "",
+   "en": "Hey, Sedon, I'm begging you, introduce me to[n]that girl too, pleeease.",
    "at": [
     "28D7",
     "28F9"
@@ -952,7 +952,7 @@
    "speaker": "グレック",
    "box": "dialogue",
    "jp": "俺とお前の仲じゃないかよ、なっ。",
-   "en": "",
+   "en": "Come on, you and me go way back, don't we?",
    "at": [
     "29AA"
    ],
@@ -979,7 +979,7 @@
    "speaker": "レーネ",
    "box": "dialogue",
    "jp": "ほらグレック、セディちゃんは[n]家に戻らなきゃならないんだ。[n]邪魔せずにさっさと帰るよ！",
-   "en": "",
+   "en": "Come along, Greg. Sedon-chan has to get home.[n]Stop bothering him and let's go!",
    "at": [
     "2D29",
     "2D51",
@@ -1010,7 +1010,7 @@
    "speaker": "グレック",
    "box": "dialogue",
    "jp": "あっ、待って母さん、[n]まだセディに話が…！",
-   "en": "",
+   "en": "Ah, wait, Mom! I'm not done talking to Sedon...!",
    "at": [
     "2E26",
     "2E46"
@@ -1039,7 +1039,7 @@
    "speaker": "レーネ",
    "box": "dialogue",
    "jp": "つべこべ言わずさっさと行くよ！",
-   "en": "",
+   "en": "No ifs or buts, just get moving!",
    "at": [
     "2EE5"
    ],
@@ -1066,7 +1066,7 @@
    "speaker": "グレック",
    "box": "dialogue",
    "jp": "…ぐげっ！！[ ]",
-   "en": "",
+   "en": "Gwegh!![ ]",
    "at": [
     "2F96"
    ],
@@ -1093,7 +1093,7 @@
    "speaker": "グレック",
    "box": "dialogue",
    "jp": "セ、セディ！[n]あとで必ずその娘を紹介してくれよ！",
-   "en": "",
+   "en": "S-Sedon! You'd better introduce me to that[n]girl later!",
    "at": [
     "352C",
     "3544"
@@ -1108,7 +1108,7 @@
    "speaker": "グレック",
    "box": "dialogue",
    "jp": "約束だからな！",
-   "en": "",
+   "en": "That's a promise, okay!",
    "at": [
     "3577"
    ],
@@ -1190,7 +1190,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "セディさん…。",
-   "en": "",
+   "en": "Sedon-san...",
    "at": [
     "3BA3"
    ],
@@ -1217,7 +1217,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "心配するなって、ミュウ。",
-   "en": "",
+   "en": "Don't worry, May.",
    "at": [
     "3C86"
    ],
@@ -1244,7 +1244,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "俺の父さんは、[n]昔、王国の騎士隊長を[n]していたすごい人なんだ。",
-   "en": "",
+   "en": "My father's an amazing man. He[n]used to be captain of the[n]kingdom's knights.",
    "at": [
     "3CDB",
     "3CF5",
@@ -1275,7 +1275,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "父さんに頼めば、[n]きっと君の記憶だって[n]すぐに戻すことができるさ。",
-   "en": "",
+   "en": "If we ask him, I'm sure he[n]can bring your memory[n]back in no time.",
    "at": [
     "3D6A",
     "3D86",
@@ -1306,7 +1306,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "さあ行こう、ミュウ。",
-   "en": "",
+   "en": "Come on, let's go, May.",
    "at": [
     "3DFD"
    ],
@@ -1333,7 +1333,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…う、うんっ…。",
-   "en": "",
+   "en": "Y-yes...",
    "at": [
     "3E80"
    ],
@@ -1360,7 +1360,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "[!3]……おっ、[n]来たぞ、来たぞ！",
-   "en": "",
+   "en": "[!3]Oh, here they come,[n]here they come!",
    "at": [
     "45F1",
     "4609"
@@ -1389,7 +1389,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "[!3]…よっ、お似合いだよ、[n][!3]おふたりさんっ！",
-   "en": "",
+   "en": "[!3]Hey, you look great together,[n][!3]you two!",
    "at": [
     "49D7",
     "49FB"
@@ -1418,7 +1418,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "[!3]お兄ちゃん、[n][!3]おめでとう！！",
-   "en": "",
+   "en": "[!3]Congratulations,[n][!3]Big Brother!!",
    "at": [
     "4A90",
     "4AAA"
@@ -1446,7 +1446,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "[!3]…セディ、ミュウさんを、[n][!3]幸せにしてあげてね…。",
-   "en": "",
+   "en": "[!3]Sedon, make May-san[n][!3]happy, won't you...",
    "at": [
     "4B3D",
     "4B63"
@@ -1488,7 +1488,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!3]・・・ミュウ、これからもよろしくな！",
-   "en": "",
+   "en": "[!3]...May, here's to our life together!",
    "at": [
     "4C4C"
    ],
@@ -1515,7 +1515,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "[!3]・・・私の方こそよろしく、セディ。",
-   "en": "",
+   "en": "[!3]...And here's to you, Sedon.",
    "at": [
     "4CB1"
    ],
@@ -1542,7 +1542,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!3]・・・ミュウ、行こう！！！[n][!3]僕たちの新しい未来に向かって！！",
-   "en": "",
+   "en": "[!3]...May, let's go!!![n][!3]On to our new future!!",
    "at": [
     "4D14",
     "4D3C"
@@ -1571,7 +1571,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "[!3]・・・私、セディとならどこにでも行ける！！[n][!3]どんな危険なことだって楽しく思えちゃう！",
-   "en": "",
+   "en": "[!3]...With you, Sedon, I can go anywhere!![n][!3]Even the worst danger will feel like fun!",
    "at": [
     "4D98",
     "4DD0"
@@ -1600,7 +1600,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!3]よし、また世界を旅しよう！！！[n][!3]・・・今度は二人だけでっ！！",
-   "en": "",
+   "en": "[!3]All right, let's travel the world again!!![n][!3]...This time, just the two of us!!",
    "at": [
     "4E34",
     "4E60"
@@ -1629,7 +1629,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "[!3]・・・うんっ、セディ！！！",
-   "en": "",
+   "en": "[!3]...Yes, Sedon!!!",
    "at": [
     "4EB8"
    ],
@@ -1669,7 +1669,7 @@
    "speaker": "ベル",
    "box": "dialogue",
    "jp": "ワン、ワンワンッ！！",
-   "en": "",
+   "en": "Woof, woof woof!!",
    "at": [
     "4FF2"
    ],
@@ -1696,7 +1696,7 @@
    "speaker": "ベル",
    "box": "dialogue",
    "jp": "クゥ～ン、クゥ～ン。",
-   "en": "",
+   "en": "Whiiine, whiiine.",
    "at": [
     "509B"
    ],
@@ -1723,7 +1723,7 @@
    "speaker": "ベル",
    "box": "dialogue",
    "jp": "キャン、キャン、キャン！！！",
-   "en": "",
+   "en": "Yip, yip, yip!!!",
    "at": [
     "5149"
    ],
@@ -1778,7 +1778,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "よしよし、元気だったか、[n]ベル！",
-   "en": "",
+   "en": "Good boy, good boy. Have you[n]been well, Bell?",
    "at": [
     "5284",
     "52A8"
@@ -1807,7 +1807,7 @@
    "speaker": "ベル",
    "box": "dialogue",
    "jp": "ワン、ワンッ！！",
-   "en": "",
+   "en": "Woof, woof!!",
    "at": [
     "5342"
    ],
@@ -1862,7 +1862,7 @@
    "speaker": "レーネ",
    "box": "dialogue",
    "jp": "あらあらセディちゃん、[n]今日もこんな朝早くから、剣のお稽古かい？",
-   "en": "",
+   "en": "Well, well, Sedon-chan. Off to practice your[n]sword this early again today?",
    "at": [
     "54B3",
     "54D5"
@@ -1877,7 +1877,7 @@
    "speaker": "レーネ",
    "box": "dialogue",
    "jp": "[!0][#70]　はい[@]　いいえ",
-   "en": "",
+   "en": "[!0][#70]　Yes[@]　No",
    "at": [
     "5563"
    ],
@@ -1904,7 +1904,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うん、[n]今から静寂の森で稽古なんだ。",
-   "en": "",
+   "en": "Yep, I'm off to train in the[n]Forest of Silence.",
    "at": [
     "5648",
     "565A"
@@ -1933,7 +1933,7 @@
    "speaker": "レーネ",
    "box": "dialogue",
    "jp": "本当にセディちゃんは稽古が好きだねぇ。",
-   "en": "",
+   "en": "You do love your training, Sedon-chan.",
    "at": [
     "5707"
    ],
@@ -1946,7 +1946,7 @@
    "speaker": "レーネ",
    "box": "dialogue",
    "jp": "わたしゃ、あんたを五つの時から知ってるけど、[n]あの頃から、この時間に見かけなかった事は[n]一度としてないよ。",
-   "en": "",
+   "en": "I've known you since you were five, and not once[n]since then have I missed seeing you go by at[n]this hour.",
    "at": [
     "573E",
     "5776",
@@ -1977,7 +1977,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……ううん、[n]ただの散歩だよ。",
-   "en": "",
+   "en": "Nope, I'm just out for a walk.",
    "at": [
     "5837",
     "584F"
@@ -2006,7 +2006,7 @@
    "speaker": "レーネ",
    "box": "dialogue",
    "jp": "こらこら、あたしゃ、[n]あんたを５歳の時から知ってるんだからね。",
-   "en": "",
+   "en": "Now, now. I've known you since you were five[n]years old, remember?",
    "at": [
     "58F0",
     "5910"
@@ -2021,7 +2021,7 @@
    "speaker": "レーネ",
    "box": "dialogue",
    "jp": "嘘ついたってわかるんだよ、セディちゃん。",
-   "en": "",
+   "en": "I can tell when you're fibbing, Sedon-chan.",
    "at": [
     "5949"
    ],
@@ -2048,7 +2048,7 @@
    "speaker": "レーネ",
    "box": "dialogue",
    "jp": "あんたはこれから、村の東にある静寂の森に[n]剣の早朝稽古に行くんだろう？",
-   "en": "",
+   "en": "You're off to the Forest of Silence, east of the[n]village, for your early morning sword training,[n]aren't you?",
    "at": [
     "5A02",
     "5A36"
@@ -2077,7 +2077,7 @@
    "speaker": "レーネ",
    "box": "dialogue",
    "jp": "今日も頑張ってきなさいよ、[n]セディちゃん！！",
-   "en": "",
+   "en": "You do your best again today, Sedon-chan!!",
    "at": [
     "5AEE",
     "5B14"
@@ -2106,7 +2106,7 @@
    "speaker": "レーネ",
    "box": "dialogue",
    "jp": "セディちゃん、[n]早くレイモンドさん達に[n]元気な姿を見せてあげなさい。",
-   "en": "",
+   "en": "Sedon-chan, hurry and let Raymond-san and the[n]others see you're all right.",
    "at": [
     "5BBB",
     "5BD5",
@@ -2137,7 +2137,7 @@
    "speaker": "レーネ",
    "box": "dialogue",
    "jp": "みんな、夜を徹してあなたの事を[n]待っていてくれたんだからちゃんと謝るんですよ。",
-   "en": "",
+   "en": "They all sat up the whole night waiting for you,[n]so you apologize properly.",
    "at": [
     "5CA4",
     "5CCE"
@@ -2166,7 +2166,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…わかってるよ。",
-   "en": "",
+   "en": "I know, I know.",
    "at": [
     "5D6B"
    ],
@@ -2193,7 +2193,7 @@
    "speaker": "レーネ",
    "box": "dialogue",
    "jp": "セディちゃん、[n]私ったら昨晩、あんたが剣の稽古に出たまま[n]３年も帰って来ない夢を、みちまったんだよ。",
-   "en": "",
+   "en": "Sedon-chan, do you know, last night I dreamed[n]you went out for your sword training and didn't[n]come home for three years.",
    "at": [
     "5E17",
     "5E31",
@@ -2224,7 +2224,7 @@
    "speaker": "レーネ",
    "box": "dialogue",
    "jp": "たかが一晩帰ってこなかっただけで、[n]そんな夢をみちまうなんて、[n]私も心配性だねぇ。",
-   "en": "",
+   "en": "Having a dream like that, just because you[n]didn't come home for one night... I'm such a[n]worrywart.",
    "at": [
     "5F20",
     "5F4E",
@@ -2283,7 +2283,7 @@
    "speaker": "レーネ",
    "box": "dialogue",
    "jp": "セディちゃん？[n]あんたもしかしてセディちゃんかい！？",
-   "en": "",
+   "en": "Sedon-chan? Could it be... Are you Sedon-chan!?",
    "at": [
     "60A8",
     "60C2"
@@ -2312,7 +2312,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ただいま、レーネおばさん。",
-   "en": "",
+   "en": "I'm home, Lene-san.",
    "at": [
     "6155"
    ],
@@ -2339,7 +2339,7 @@
    "speaker": "レーネ",
    "box": "dialogue",
    "jp": "そうかい、戻って来てくれたのかい…。",
-   "en": "",
+   "en": "So you've come back to us...",
    "at": [
     "6200"
    ],
@@ -2366,7 +2366,7 @@
    "speaker": "レーネ",
    "box": "dialogue",
    "jp": "わたしゃ、アンタが村を出ていったきり、[n]３年も帰ってこないから、てっきりもう……",
-   "en": "",
+   "en": "You left the village and didn't come back for[n]three whole years, so I was sure you must be...",
    "at": [
     "62B5",
     "62E7"
@@ -2395,7 +2395,7 @@
    "speaker": "レーネ",
    "box": "dialogue",
    "jp": "……いえいえ、こうしてせっかく元気に戻って[n]来てくれたんですもの。[n]不吉なことを言うのはやめましょう。",
-   "en": "",
+   "en": "No, no. Here you are, back with us safe and[n]sound. Let's not talk of such unlucky things.",
    "at": [
     "63A0",
     "63D6",
@@ -2426,7 +2426,7 @@
    "speaker": "レーネ",
    "box": "dialogue",
    "jp": "それにしてもよく戻って来てくれたね……。[n]今日ほど嬉しさが心に溢れた日は[n]本当に久しぶりだよ。",
-   "en": "",
+   "en": "Still, I'm so glad you came back... It's been such a[n]long time since my heart was this full of joy.",
    "at": [
     "64AB",
     "64DF",
@@ -2457,7 +2457,7 @@
    "speaker": "レーネ",
    "box": "dialogue",
    "jp": "セディ、お願いだから[n]もうどこにも行かないでおくれ。",
-   "en": "",
+   "en": "Sedon, please, don't you go off anywhere[n]ever again.",
    "at": [
     "65BE",
     "65DE"
@@ -2486,7 +2486,7 @@
    "speaker": "レーネ",
    "box": "dialogue",
    "jp": "もう村の者みんなを、そしてテセラさんを[n]悲しませないようにしておくれ……。",
-   "en": "",
+   "en": "Don't bring any more grief to the people of this[n]village, or to Tessera-san...",
    "at": [
     "668D",
     "66BF"
@@ -2514,7 +2514,7 @@
    "speaker": "ガッシュ",
    "box": "dialogue",
    "jp": "おお、セディじゃないか。[n]今日もこんな朝早くから、剣の稽古か？[n]本当にセディは頑張り屋だなぁ。",
-   "en": "",
+   "en": "Oh, if it isn't Sedon! Up this early to practice[n]your sword again? You sure are a hard[n]worker, Sedon.",
    "at": [
     "678F",
     "67B3",
@@ -2545,7 +2545,7 @@
    "speaker": "ガッシュ",
    "box": "dialogue",
    "jp": "なぁセディ、稽古から帰って来たら、[n]また雪降ろしを手伝ってくれないか？",
-   "en": "",
+   "en": "Say, Sedon, when you're back from training,[n]could you help me clear the snow off the[n]roof again?",
    "at": [
     "6894",
     "68C2"
@@ -2560,7 +2560,7 @@
    "speaker": "ガッシュ",
    "box": "dialogue",
    "jp": "昼メシくらい食わしてやるからよ。",
-   "en": "",
+   "en": "I'll feed you lunch for your trouble.",
    "at": [
     "68F5"
    ],
@@ -2587,7 +2587,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うん、いいよ、[n]じゃあ、あとで行くね。",
-   "en": "",
+   "en": "Sure, okay. I'll come by[n]later, then.",
    "at": [
     "6984",
     "699E"
@@ -2616,7 +2616,7 @@
    "speaker": "ガッシュ",
    "box": "dialogue",
    "jp": "おお、サンキュー。[n]待ってるからな。",
-   "en": "",
+   "en": "Oh, thanks! I'll be waiting.",
    "at": [
     "6A47",
     "6A65"
@@ -2645,7 +2645,7 @@
    "speaker": "ガッシュ",
    "box": "dialogue",
    "jp": "稽古、頑張ってきなよ！",
-   "en": "",
+   "en": "Go give that training all you've got!",
    "at": [
     "6B18"
    ],
@@ -2672,7 +2672,7 @@
    "speaker": "ガッシュ",
    "box": "dialogue",
    "jp": "ようセディ、可愛い娘っ子連れて、[n]こんな朝早くからどこに行くんだ？",
-   "en": "",
+   "en": "Hey there, Sedon! Where are you off to this[n]early, with a cute lass in tow?",
    "at": [
     "6BC7",
     "6BF3"
@@ -2701,7 +2701,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ガッシュさん、また雪かき？",
-   "en": "",
+   "en": "Shoveling snow again,[n]Gash-san?",
    "at": [
     "6C8F"
    ],
@@ -2728,7 +2728,7 @@
    "speaker": "ガッシュ",
    "box": "dialogue",
    "jp": "お前さん、セディ！？[n]もしかしてセディなのかっ！？",
-   "en": "",
+   "en": "You... Sedon!? You're not Sedon, are you!?",
    "at": [
     "6D3C",
     "6D5C"
@@ -2757,7 +2757,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "もしかしなくてもそうだよ、[n]ガッシュさん。",
-   "en": "",
+   "en": "I sure am, Gash-san. Who else[n]would I be?",
    "at": [
     "6DB5",
     "6DDB"
@@ -2786,7 +2786,7 @@
    "speaker": "ガッシュ",
    "box": "dialogue",
    "jp": "……こっ、こっ、こっ、",
-   "en": "",
+   "en": "Y-y-y-you...",
    "at": [
     "6E7C"
    ],
@@ -2799,7 +2799,7 @@
    "speaker": "ガッシュ",
    "box": "dialogue",
    "jp": "このバカ野郎がっ！！！",
-   "en": "",
+   "en": "You damn fool!!!",
    "at": [
     "6EA3"
    ],
@@ -2826,7 +2826,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "えっ？",
-   "en": "",
+   "en": "Huh?",
    "at": [
     "6EF6"
    ],
@@ -2853,7 +2853,7 @@
    "speaker": "ガッシュ",
    "box": "dialogue",
    "jp": "まったくテメェって奴はバカ野郎だな！[n]テセラさんの気も知らないで３年もどこを[n]ほっつき歩いてたんだ！！",
-   "en": "",
+   "en": "What a damn fool you are! Three years! Where've[n]you been gallivanting, without a thought for how[n]Tessera-san feels!!",
    "at": [
     "6F8F",
     "6FBF",
@@ -2884,7 +2884,7 @@
    "speaker": "ガッシュ",
    "box": "dialogue",
    "jp": "ワシなんかに話しかける暇があったら、[n]さっさと家に帰らんか！",
-   "en": "",
+   "en": "If you've got time to talk to the likes of me, get[n]yourself home this minute!",
    "at": [
     "709C",
     "70CC"
@@ -2913,7 +2913,7 @@
    "speaker": "ガッシュ",
    "box": "dialogue",
    "jp": "他に謝らなければならないひと[n]がいるだろう！？",
-   "en": "",
+   "en": "There's somebody else you ought to be[n]apologizing to, isn't there!?",
    "at": [
     "7175",
     "719D"
@@ -2970,7 +2970,7 @@
    "speaker": "ガッシュ",
    "box": "dialogue",
    "jp": "もう家に戻ってきたのか、セディ？",
-   "en": "",
+   "en": "Back home already, Sedon?",
    "at": [
     "72D1"
    ],
@@ -2997,7 +2997,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…あっ、ミレンさん。",
-   "en": "",
+   "en": "Ah, Miren-san.",
    "at": [
     "7382"
    ],
@@ -3023,7 +3023,7 @@
    "speaker": "ミレン",
    "box": "dialogue",
    "jp": "あらセディ君、こんにちは。[n]今日は朝からいい天気ね。",
-   "en": "",
+   "en": "Why, hello, Sedon-kun. Lovely weather since[n]morning today, isn't it?",
    "at": [
     "7427",
     "744D"
@@ -3052,7 +3052,7 @@
    "speaker": "ミレン",
    "box": "dialogue",
    "jp": "ここんとこ毎日ふぶいてたから、[n]こんなにすがすがしい青空見たのってホントッ、[n]ひさしぶりだわ。",
-   "en": "",
+   "en": "It's been one blizzard after another lately, so[n]it's been truly ages since I saw such a fresh[n]blue sky.",
    "at": [
     "74F6",
     "7520",
@@ -3083,7 +3083,7 @@
    "speaker": "ミレン",
    "box": "dialogue",
    "jp": "朝日の光だけが持つ、鮮やかな光翼のきらめき…[n]これって生命の息吹にも通じるものがあるよね。",
-   "en": "",
+   "en": "The vivid glitter of wings of light, which only[n]the morning sun has... It's like the very breath[n]of life.",
    "at": [
     "7609",
     "7641"
@@ -3098,7 +3098,7 @@
    "speaker": "ミレン",
    "box": "dialogue",
    "jp": "ねぇ、セディ君もそう思わない？",
-   "en": "",
+   "en": "Don't you think so too, Sedon-kun?",
    "at": [
     "767E"
    ],
@@ -3125,7 +3125,7 @@
    "speaker": "ミレン",
    "box": "dialogue",
    "jp": "あら、セディ君。隣の可愛い女の子と２人[n]きりで、いったいどこに行ってたのかしら。[n]もしかして、デートかな？",
-   "en": "",
+   "en": "Oh my, Sedon-kun. Where have you been, all alone[n]with that cute girl beside you? A date, perhaps?",
    "at": [
     "7733",
     "7765",
@@ -3156,7 +3156,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ち、違うよ、ミレンさん。",
-   "en": "",
+   "en": "N-no, it's not like that,[n]Miren-san.",
    "at": [
     "7820"
    ],
@@ -3183,7 +3183,7 @@
    "speaker": "ミレン",
    "box": "dialogue",
    "jp": "隠したってだめよ、セディ君。[n]お姉さんにはちゃんとわかってるんだから。",
-   "en": "",
+   "en": "It's no use hiding it, Sedon-kun. Your big sis[n]here can tell.",
    "at": [
     "78CB",
     "78F3"
@@ -3212,7 +3212,7 @@
    "speaker": "ミレン",
    "box": "dialogue",
    "jp": "いいなぁ、私も早く素敵な男性と巡り会って、[n]このノーストンを覆う、永久凍土の大地すらも[n]溶かす、燃えるような恋をしてみたいわ。",
-   "en": "",
+   "en": "How nice... I want to meet a wonderful man soon[n]too, and have a love that burns so hot it melts[n]even the permafrost that covers Norston.",
    "at": [
     "79AC",
     "79E2",
@@ -3243,7 +3243,7 @@
    "speaker": "ミレン",
    "box": "dialogue",
    "jp": "あらセディ君、こんにちは。[n]今日もとっても天気がいいわ。",
-   "en": "",
+   "en": "Why, hello, Sedon-kun. The weather is simply[n]lovely again today.",
    "at": [
     "7ADA",
     "7B00"
@@ -3272,7 +3272,7 @@
    "speaker": "ミレン",
    "box": "dialogue",
    "jp": "こんなに暖かい日差しを、全身で浴びていると、[n]ついつい、太陽に導かれるままに、[n]旅に出たくなっちゃったりするね。",
-   "en": "",
+   "en": "When I bathe my whole body in sunlight as warm[n]as this, I almost want to set out on a journey,[n]wherever the sun may lead me.",
    "at": [
     "7BAD",
     "7BE5",
@@ -3303,7 +3303,7 @@
    "speaker": "ミレン",
    "box": "dialogue",
    "jp": "…あら、こんな混乱の時代におひとりで[n]このような辺境の村にこられる方がいるなんて…。",
-   "en": "",
+   "en": "My, to think that anyone would come to a remote[n]village like this, all alone, in such troubled[n]times...",
    "at": [
     "7CCF",
     "7CFF"
@@ -3332,7 +3332,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "嫌だなぁ、ミレンさん。[n]他人行儀な話し方して。",
-   "en": "",
+   "en": "Oh, come on, Miren-san. You're[n]talking to me like a stranger.",
    "at": [
     "7D9C",
     "7DBE"
@@ -3361,7 +3361,7 @@
    "speaker": "ミレン",
    "box": "dialogue",
    "jp": "…その声はセディ君！？",
-   "en": "",
+   "en": "That voice... Sedon-kun!?",
    "at": [
     "7E65"
    ],
@@ -3388,7 +3388,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "こんにちは、ミレンさん、[n]久しぶりだね。",
-   "en": "",
+   "en": "Hello, Miren-san. It's been a[n]long time.",
    "at": [
     "7EB8",
     "7EDC"
@@ -3417,7 +3417,7 @@
    "speaker": "ミレン",
    "box": "dialogue",
    "jp": "…ああセディ君、帰って来てくれたのね…。[n]しかもこんなに立派になって…。",
-   "en": "",
+   "en": "Oh, Sedon-kun, you've come back to us... And[n]grown into such a fine man...",
    "at": [
     "7F7B",
     "7FAF"
@@ -3446,7 +3446,7 @@
    "speaker": "ミレン",
    "box": "dialogue",
    "jp": "ああ、なんて今日は素晴らしい日なのかしら。[n]この日、神が私に与えてくれた幸せは、[n]生涯決して忘れませんわ！",
-   "en": "",
+   "en": "Oh, what a wonderful day this is! The happiness[n]God has given me today, I shall never forget as[n]long as I live!",
    "at": [
     "805E",
     "8094",
@@ -3477,7 +3477,7 @@
    "speaker": "ミレン",
    "box": "dialogue",
    "jp": "昨日降った新雪がセディ君の帰りを[n]予感してたのね…。",
-   "en": "",
+   "en": "The fresh snow that fell yesterday must have[n]sensed that you were coming home, Sedon-kun...",
    "at": [
     "817D",
     "81A9"
@@ -3506,7 +3506,7 @@
    "speaker": "ミレン",
    "box": "dialogue",
    "jp": "ああ、今日という日は[n]なんて素晴らしい日なのでしょう！！",
-   "en": "",
+   "en": "Oh, this day, what a truly wonderful day it is!!",
    "at": [
     "824C",
     "826C"
@@ -3535,7 +3535,7 @@
    "speaker": "ピピン",
    "box": "dialogue",
    "jp": "わ～い、セディ兄ちゃんが帰ってきた！[n]わ～い、わ～い。",
-   "en": "",
+   "en": "Yaaay, Big Brother Sedon's back! Yaaay, yaaay!",
    "at": [
     "832C",
     "835C"
@@ -3550,7 +3550,7 @@
    "speaker": "ピピン",
    "box": "dialogue",
    "jp": "[!0]　　　　　　鍵がかかっている…　　　　　",
-   "en": "",
+   "en": "[!0]　　　　　　　It's locked...",
    "at": [
     "839F"
    ],
@@ -3577,7 +3577,7 @@
    "speaker": "ピピン",
    "box": "dialogue",
    "jp": "…お兄ちゃん、だあれ？",
-   "en": "",
+   "en": "Who're you, mister?",
    "at": [
     "8474"
    ],
@@ -3604,7 +3604,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…僕だよ、セディだよ。[n]まさかピピン、僕のこと[n]忘れちゃったのかい？",
-   "en": "",
+   "en": "It's me, Sedon. Pippin, don't[n]tell me you've forgotten me?",
    "at": [
     "84F9",
     "851B",
@@ -3635,7 +3635,7 @@
    "speaker": "ピピン",
    "box": "dialogue",
    "jp": "…えっ、お兄ちゃんが、[n]セディ兄ちゃん！？",
-   "en": "",
+   "en": "Huh? You're Big Brother Sedon!?",
    "at": [
     "85E2",
     "8604"
@@ -3664,7 +3664,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そうだよ、正真正銘、[n]セディ＝キャリバーさ。",
-   "en": "",
+   "en": "That's right. The one and only[n]Sedon Caliber.",
    "at": [
     "8653",
     "8673"
@@ -3693,7 +3693,7 @@
    "speaker": "ピピン",
    "box": "dialogue",
    "jp": "わ～い、わ～い！[n]セディ兄ちゃんが帰ってきたっ！",
-   "en": "",
+   "en": "Yaaay, yaaay! Big Brother Sedon's back!",
    "at": [
     "871A",
     "8736"
@@ -3722,7 +3722,7 @@
    "speaker": "ピピン",
    "box": "dialogue",
    "jp": "わ～い、わ～い！！",
-   "en": "",
+   "en": "Yaaay, yaaay!!",
    "at": [
     "87E5"
    ],
@@ -3806,7 +3806,7 @@
    "speaker": "セルディオ",
    "box": "dialogue",
    "jp": "テメェ、見かけない顔だな。[n]いったいどこから来た？",
-   "en": "",
+   "en": "Hey, you. Never seen your face before. Where the[n]hell'd you come from?",
    "at": [
     "8A17",
     "8A3D"
@@ -3835,7 +3835,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…なに言ってるんだよ、[n]セルディオさん。",
-   "en": "",
+   "en": "What are you talking about,[n]Serdio-san?",
    "at": [
     "8AC2",
     "8AE4"
@@ -3864,7 +3864,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "僕だよ、[n]セディだよ。",
-   "en": "",
+   "en": "It's me, Sedon.",
    "at": [
     "8B31",
     "8B45"
@@ -3893,7 +3893,7 @@
    "speaker": "セルディオ",
    "box": "dialogue",
    "jp": "なに！[n]お前がセディだとっ！？",
-   "en": "",
+   "en": "What!? You're Sedon!?",
    "at": [
     "8BE6",
     "8BF8"
@@ -3922,7 +3922,7 @@
    "speaker": "セルディオ",
    "box": "dialogue",
    "jp": "…そ、そういえばよく見りゃ…",
-   "en": "",
+   "en": "N-now that you mention it, looking closer...",
    "at": [
     "8CA3"
    ],
@@ -3949,7 +3949,7 @@
    "speaker": "セルディオ",
    "box": "dialogue",
    "jp": "…そうか、帰って来たのか、[n]セディ…。",
-   "en": "",
+   "en": "So you came back, huh, Sedon...",
    "at": [
     "8D54",
     "8D7A"
@@ -3978,7 +3978,7 @@
    "speaker": "セルディオ",
    "box": "dialogue",
    "jp": "セディ、後で旅の話を聞かせてくれよ。",
-   "en": "",
+   "en": "Sedon, tell me about your travels later,[n]will ya?",
    "at": [
     "8E29"
    ],

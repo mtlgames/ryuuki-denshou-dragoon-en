@@ -19,7 +19,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…なんなんだ、[n]この変な機械は…！？",
-   "en": "",
+   "en": "...What is this weird[n]machine...!?",
    "at": [
     "011E",
     "0138"
@@ -48,7 +48,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…なぜ、こんなのが、[n]マリアの家の地下に…？",
-   "en": "",
+   "en": "...Why is something like this[n]under Maria's house...?",
    "at": [
     "01C6",
     "01E6"
@@ -77,7 +77,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…なんだろう、これは…？[n]なんだかベッドみたいだけど。",
-   "en": "",
+   "en": "...What could this be...? It looks[n]kind of like a bed.",
    "at": [
     "0278",
     "029C"
@@ -106,7 +106,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…このベッド、周りの機械と[n]繋がってるみたいだ…。",
-   "en": "",
+   "en": "...This bed seems to be[n]hooked up to the machines[n]around it...",
    "at": [
     "0332",
     "0358"
@@ -135,7 +135,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…しかし、いったい何に使う[n]ものなんだろう…？",
-   "en": "",
+   "en": "...But what in the world would[n]it be used for...?",
    "at": [
     "03AB",
     "03D1"
@@ -164,7 +164,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…こ、ここは…？",
-   "en": "",
+   "en": "...W-where am I...?",
    "at": [
     "0566"
    ],

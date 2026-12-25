@@ -18,7 +18,7 @@
    "speaker": "カレリア",
    "box": "dialogue",
    "jp": "本来この町で売られるものを[n]地上へと持ち込むことは許されません。",
-   "en": "",
+   "en": "By rights, nothing sold in this town may be[n]taken down to the earth.",
    "at": [
     "0166",
     "018C"
@@ -47,7 +47,7 @@
    "speaker": "カレリア",
    "box": "dialogue",
    "jp": "しかし今回ばかりは仕方ないでしょう。[n]どうぞ、お好きなアイテムをご購入ください。",
-   "en": "",
+   "en": "This once, however, I suppose it cannot be[n]helped. Please, buy whatever items you like.",
    "at": [
     "0243",
     "0273"
@@ -76,7 +76,7 @@
    "speaker": "カレリア",
    "box": "dialogue",
    "jp": "ただし、それ相応のお代は頂きます。[n]それがここでの規則ですので。",
-   "en": "",
+   "en": "I must, however, charge you a suitable price.[n]Such are the rules here.",
    "at": [
     "0330",
     "035E"
@@ -104,7 +104,7 @@
    "speaker": "宿屋の女将メイミー",
    "box": "dialogue",
    "jp": "あら、いらっしゃい。[n]まだ肉体を残す人間を泊めるのは初めてだけど、[n]よかったら泊まっていかない？[n]宿泊料は地上のお金で１０ジェルでいいわよ。",
-   "en": "",
+   "en": "Oh, welcome. I've never put up humans who still[n]have their bodies before, but would you like to[n]stay the night? In earth money, 10 gel will do.",
    "at": [
     "041D",
     "043D",
@@ -123,7 +123,7 @@
    "speaker": "宿屋の女将メイミー",
    "box": "dialogue",
    "jp": "[!0][#70]所持金　　[%-5H024]　[#40]ジェル",
-   "en": "",
+   "en": "[!0][#70]Money　　[%-5H024]　[#40]gel",
    "at": [
     "0529"
    ],
@@ -136,7 +136,7 @@
    "speaker": "宿屋の女将メイミー",
    "box": "dialogue",
    "jp": "[!0][#70]　はい[@]　いいえ",
-   "en": "",
+   "en": "[!0][#70]　Yes[@]　No",
    "at": [
     "05AB"
    ],
@@ -163,7 +163,7 @@
    "speaker": "宿屋の女将メイミー",
    "box": "dialogue",
    "jp": "泊まるのね。[n]それじゃ、ごゆっくり。",
-   "en": "",
+   "en": "So you're staying. Then make yourselves at home.",
    "at": [
     "06CE",
     "06E6"
@@ -192,7 +192,7 @@
    "speaker": "宿屋の女将メイミー",
    "box": "dialogue",
    "jp": "おはよう、皆さん。[n]昨日はゆっくりお休みになれたかしら？",
-   "en": "",
+   "en": "Good morning, everyone. Did you get a good rest[n]last night?",
    "at": [
     "07D8",
     "07F6"
@@ -221,7 +221,7 @@
    "speaker": "宿屋の女将メイミー",
    "box": "dialogue",
    "jp": "あら、泊まらないの？[n]それじゃ泊まりたくなったらいつでもいらしてね。",
-   "en": "",
+   "en": "Oh, you're not staying? Well, come back any time[n]you feel like it.",
    "at": [
     "08C4",
     "08E4"
@@ -250,7 +250,7 @@
    "speaker": "宿屋の女将メイミー",
    "box": "dialogue",
    "jp": "あら、たった１０ジェルも払えないの？[n]甲斐性のない勇者さんたちね。",
-   "en": "",
+   "en": "Oh my, you can't even pay a mere 10 gel? What[n]hopeless providers you heroes are.",
    "at": [
     "09B5",
     "09E5"
@@ -278,7 +278,7 @@
    "speaker": "エミル",
    "box": "dialogue",
    "jp": "……えっ、お酒？[n]ごめんなさい、キミたちのような肉体のある人に[n]飲んでいただけるようなものはなにもないの。",
-   "en": "",
+   "en": "Huh, a drink? I'm sorry, but I don't have a thing[n]that people with bodies like you could drink.",
    "at": [
     "0A98",
     "0AB4",
@@ -309,7 +309,7 @@
    "speaker": "エミル",
    "box": "dialogue",
    "jp": "だってここでくつろぐのって、みんな魂クンたち[n]でしょ？[n]お店に置いてある飲み物は、キミたちのお口では[n]感じることすらできないものばっかりだからね。",
-   "en": "",
+   "en": "I mean, the ones who come here to unwind are[n]all my little souls, you see? The drinks I keep[n]in here are all things your mouths couldn't[n]even feel.",
    "at": [
     "0BA7",
     "0BDF",
@@ -342,7 +342,7 @@
    "speaker": "リーナ",
    "box": "dialogue",
    "jp": "私たちが誰かですか？[n]私たちは星降る町に住むもの。[n]…それ以上は私の口からは答えられません。",
-   "en": "",
+   "en": "You ask who we are? We are those who live in[n]the Town of Falling Stars. ...More than that, I[n]cannot answer.",
    "at": [
     "0CEE",
     "0D0E",
@@ -373,7 +373,7 @@
    "speaker": "リーナ",
    "box": "dialogue",
    "jp": "私たちの存在にそれ以上のものを感じるかどうか、[n]それはあなた方の心次第です。",
-   "en": "",
+   "en": "Whether you feel anything more in our[n]existence is up to your own hearts.",
    "at": [
     "0DEF",
     "0E29"
@@ -401,7 +401,7 @@
    "speaker": "ティーナ",
    "box": "dialogue",
    "jp": "…大空に瞬く幾千の星達は皆、[n]それぞれが違った意思を持っています。",
-   "en": "",
+   "en": "The thousands of stars that twinkle in the[n]great sky each have a will of their own.",
    "at": [
     "0EDE",
     "0F06"
@@ -430,7 +430,7 @@
    "speaker": "ティーナ",
    "box": "dialogue",
    "jp": "だから地上に落ちた星が大地で[n]どんな命を育むかは、星によって違うのです。",
-   "en": "",
+   "en": "And so, what kind of life a fallen star[n]will nurture upon the land differs from[n]star to star.",
    "at": [
     "0FBD",
     "0FE5"
@@ -458,7 +458,7 @@
    "speaker": "ルシーネ",
    "box": "dialogue",
    "jp": "フィルソレイナ様が帰って来たんですってね。",
-   "en": "",
+   "en": "I hear Filsoreina-sama has come home.",
    "at": [
     "10A8"
    ],
@@ -485,7 +485,7 @@
    "speaker": "ルシーネ",
    "box": "dialogue",
    "jp": "この町に住む星の民で地上に降りることの[n]できるのは、唯一フィルソレイナ様だけ。",
-   "en": "",
+   "en": "Of all the Star Folk living in this town, only[n]Filsoreina-sama is able to go down to the earth.",
    "at": [
     "1165",
     "1197"
@@ -514,7 +514,7 @@
    "speaker": "ルシーネ",
    "box": "dialogue",
    "jp": "だから私は、フィルソレイナ様が地上から[n]戻って来た時のおみやげ話を楽しみにしているの。",
-   "en": "",
+   "en": "That's why I always look forward to the stories[n]Filsoreina-sama brings us when she comes back[n]from the earth.",
    "at": [
     "1250",
     "1282"
@@ -542,7 +542,7 @@
    "speaker": "ディファ",
    "box": "dialogue",
    "jp": "…現在のフィルソレイナ様は地上の民の生き方に[n]大変興味がおありようで、ことあるごとに[n]地上へと降りて行くの。",
-   "en": "",
+   "en": "Our present Filsoreina-sama seems very[n]interested in how the people of the earth live.[n]She finds any excuse to go down there.",
    "at": [
     "1349",
     "1381",
@@ -573,7 +573,7 @@
    "speaker": "ディファ",
    "box": "dialogue",
    "jp": "……でもずるいと思わない？[n]フィルソレイナ様ばかり、地上に遊びに[n]行けるなんて。",
-   "en": "",
+   "en": "...But don't you think it's unfair? Only[n]Filsoreina-sama gets to go and have fun on[n]the earth.",
    "at": [
     "145C",
     "1482",
@@ -604,7 +604,7 @@
    "speaker": "ディファ",
    "box": "dialogue",
    "jp": "私も一度は行ってみたいのに。",
-   "en": "",
+   "en": "I'd like to go too, just once.",
    "at": [
     "1553"
    ],
@@ -630,7 +630,7 @@
    "speaker": "ウェルニー",
    "box": "dialogue",
    "jp": "この町の掟を破り地上に降りていったドゥフト。[n]彼女今頃なにをしているのかしら…。",
-   "en": "",
+   "en": "Duft broke the law of this town and went down to[n]the earth. I wonder what she's doing now...",
    "at": [
     "160A",
     "1642"
@@ -658,7 +658,7 @@
    "speaker": "星の道具屋エルル",
    "box": "dialogue",
    "jp": "いらっしゃいませ。[n]なにをお買いになられますか？",
-   "en": "",
+   "en": "Welcome. What would you like to buy?",
    "at": [
     "1705",
     "1723"
@@ -687,7 +687,7 @@
    "speaker": "星の道具屋エルル",
    "box": "dialogue",
    "jp": "ありがとうございます。[n]また来てくださいね。",
-   "en": "",
+   "en": "Thank you very much. Please come again.",
    "at": [
     "17EF",
     "1811"
@@ -715,7 +715,7 @@
    "speaker": "星の巫女ラーリィ",
    "box": "dialogue",
    "jp": "ここは星の神殿、[n]星達は皆ここから地上に降り、そして再び[n]天へと帰るのです。",
-   "en": "",
+   "en": "This is the Temple of the Stars. From here,[n]every star goes down to the earth, and in time[n]returns to the heavens.",
    "at": [
     "18C6",
     "18E2",
@@ -745,7 +745,7 @@
    "speaker": "星の巫女ジュリ",
    "box": "dialogue",
    "jp": "この先はフィルソレイナ様のお部屋です。",
-   "en": "",
+   "en": "Beyond here is Filsoreina-sama's chamber.",
    "at": [
     "19C5"
    ],
@@ -771,7 +771,7 @@
    "speaker": "星の巫女ファイリ",
    "box": "dialogue",
    "jp": "星はここから大いなる大地へと旅立って行きます。[n]皆、それぞれの夢と希望を胸に抱いて。",
-   "en": "",
+   "en": "From here the stars set out for the vast[n]earth, each with its own dreams and hopes held[n]close to its heart.",
    "at": [
     "1A8C",
     "1AC6"
@@ -799,7 +799,7 @@
    "speaker": "星の巫女ウェリー",
    "box": "dialogue",
    "jp": "地上にてその存在を失った者は、[n]ここから再び大空に舞い戻り、[n]ひとつの星となります。",
-   "en": "",
+   "en": "Those who have lost their existence on the[n]earth soar from here back into the great sky,[n]and each becomes a star.",
    "at": [
     "1B8B",
     "1BB5",
@@ -830,7 +830,7 @@
    "speaker": "星の巫女ウェリー",
    "box": "dialogue",
    "jp": "…そして再び待つのです。[n]地上への想いをつのらせながら[n]再び人となる日を…。",
-   "en": "",
+   "en": "And then they wait once more, their longing for[n]the earth ever growing, for the day they will be[n]human again...",
    "at": [
     "1C8E",
     "1CB2",
@@ -860,7 +860,7 @@
    "speaker": "メリー",
    "box": "dialogue",
    "jp": "お疲れのようですね、[n]私が傷を癒してさしあげましょう。",
-   "en": "",
+   "en": "You look weary. Let me heal your wounds.",
    "at": [
     "1D85",
     "1DA5"
@@ -889,7 +889,7 @@
    "speaker": "メリー",
    "box": "dialogue",
    "jp": "どうですか、体が軽くなったでしょう？",
-   "en": "",
+   "en": "There, doesn't your body feel lighter now?",
    "at": [
     "1F92"
    ],
@@ -916,7 +916,7 @@
    "speaker": "ゲイト",
    "box": "dialogue",
    "jp": "私達はここから地上に降り、[n]再び天へと帰るのですね。",
-   "en": "",
+   "en": "So it is from here that we go[n]down to the earth, and to here[n]that we return.",
    "at": [
     "202B",
     "2051"
@@ -945,7 +945,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "あっ、流れ星だ…。",
-   "en": "",
+   "en": "Oh, a shooting star...",
    "at": [
     "20DE"
    ],
@@ -972,7 +972,7 @@
    "speaker": "ゲイト",
    "box": "dialogue",
    "jp": "さあ早く、[n]星が消えるまえに[n]お祈りしないと。",
-   "en": "",
+   "en": "Quickly now, you have to[n]make your wish before the[n]star fades.",
    "at": [
     "215F",
     "2175",
@@ -1003,7 +1003,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "（…あっ、ゲイト様が[n]こんなに近くに…）",
-   "en": "",
+   "en": "(Oh... Gate-sama is so close[n]to me...)",
    "at": [
     "21DE",
     "21FE"
@@ -1032,7 +1032,7 @@
    "speaker": "ゲイト",
    "box": "dialogue",
    "jp": "…どうかしましたか？",
-   "en": "",
+   "en": "...Is something the matter?",
    "at": [
     "224D"
    ],
@@ -1059,7 +1059,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "あっ、ああっ、[n]星がぁ…！！",
-   "en": "",
+   "en": "Oh... Oh no! The star...!!",
    "at": [
     "22A3",
     "22BD"

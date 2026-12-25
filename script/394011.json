@@ -33,7 +33,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "[!3]ちょっと、ちょっと！[n][!3]マールを忘れないで[n][!3]くだしゃいよ！",
-   "en": "",
+   "en": "[!3]Hey, hey![n][!3]Pleashe don't forget[n][!3]about Marl!",
    "at": [
     "0397",
     "03B9",
@@ -64,7 +64,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "[!3]世の中にはマールがいないと[n][!3]困る冒険者しゃんたちが、[n][!3]一杯いるんでしゅ！！",
-   "en": "",
+   "en": "[!3]The world ish full of[n][!3]adventurersh who can't[n][!3]get by without Marl!!",
    "at": [
     "042B",
     "0453",
@@ -95,7 +95,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "[!3]みなしゃんっ！[n][!3]マールのこと忘れちゃ[n][!3]ダメでしゅよっ！！",
-   "en": "",
+   "en": "[!3]Everybody![n][!3]You mushtn't ever forget[n][!3]about Marl!!",
    "at": [
     "0783",
     "079F",
@@ -112,7 +112,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "[!3]　　　　　その小さな胸に、夢と、希望を抱いて！！",
-   "en": "",
+   "en": "[!3]　　　　With hopes and dreams held in that little heart!!",
    "at": [
     "0BDC"
    ],
@@ -152,7 +152,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…あれっ、[n]大きな木がある…。",
-   "en": "",
+   "en": "Huh? There's a big[n]tree here...",
    "at": [
     "0DE2",
     "0DF8"
@@ -181,7 +181,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…前はなにも[n]なかったのに…。",
-   "en": "",
+   "en": "There was nothing here[n]before...",
    "at": [
     "0E47",
     "0E5F"
@@ -210,7 +210,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そっか、以前植えた[n]希望のきのみが芽を出して[n]大きくなったんだ！！",
-   "en": "",
+   "en": "That's it! The Seed of Hope we[n]planted back then sprouted[n]and grew!!",
    "at": [
     "0EDE",
     "0EFE",
@@ -241,7 +241,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "うわ～っ、[n]たった３年でここまで[n]大きくなるなんて…。",
-   "en": "",
+   "en": "Wow... To think it got this big[n]in only three years...",
    "at": [
     "0F73",
     "0F89",
@@ -272,7 +272,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…あれっ、樹の下にいる[n]あいつは…。",
-   "en": "",
+   "en": "Huh? That critter under the[n]tree, ain't that...",
    "at": [
     "1035",
     "1057"
@@ -301,7 +301,7 @@
    "speaker": "プティル",
    "box": "dialogue",
    "jp": "ミャアァ、[n]ミャアァ…！！",
-   "en": "",
+   "en": "Myaaaay, myaaaay...!!",
    "at": [
     "10EF",
     "1105"
@@ -330,7 +330,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "プティル、[n]プティルじゃないかっ！",
-   "en": "",
+   "en": "Petil! It's Petil!",
    "at": [
     "1182",
     "1198"
@@ -359,7 +359,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ミュウは[n]一緒じゃないの…？",
-   "en": "",
+   "en": "Isn't May with you...?",
    "at": [
     "121D",
     "1233"
@@ -388,7 +388,7 @@
    "speaker": "プティル",
    "box": "dialogue",
    "jp": "…ミャアァ…。",
-   "en": "",
+   "en": "...Myaaaay...",
    "at": [
     "1284"
    ],
@@ -415,7 +415,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "一緒じゃないのか…。",
-   "en": "",
+   "en": "She's not with you, huh...",
    "at": [
     "12CF"
    ],
@@ -442,7 +442,7 @@
    "speaker": "プティル",
    "box": "dialogue",
    "jp": "ミャアァ、ミャアァ…。",
-   "en": "",
+   "en": "Myaaaay, myaaaay...",
    "at": [
     "1322"
    ],
@@ -469,7 +469,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そっか、お前も[n]寂しかったんだな…。",
-   "en": "",
+   "en": "I see... You've been lonely too,[n]haven't you...",
    "at": [
     "1375",
     "1391"
@@ -498,7 +498,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そういえばお前は[n]ミュウに一番なついてた[n]ものな…。",
-   "en": "",
+   "en": "Come to think of it, May[n]was always the one you[n]loved best...",
    "at": [
     "13E2",
     "1400",
@@ -529,7 +529,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…プティル、[n]一緒に行こう…。",
-   "en": "",
+   "en": "Petil, come with us...",
    "at": [
     "1469",
     "1481"
@@ -558,7 +558,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そして一緒に探そうよ、[n]ミュウをさ！",
-   "en": "",
+   "en": "...and let's look for her[n]together. Let's find May!",
    "at": [
     "14CE",
     "14F2"
@@ -587,7 +587,7 @@
    "speaker": "プティル",
    "box": "dialogue",
    "jp": "ミャアッ、ミャアッ！！",
-   "en": "",
+   "en": "Myay, myay!!",
    "at": [
     "153D"
    ],
@@ -614,7 +614,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…さあ行こう、[n]プティル！",
-   "en": "",
+   "en": "Come on, Petil, let's go!",
    "at": [
     "1603",
     "161D"
@@ -643,7 +643,7 @@
    "speaker": "プティル",
    "box": "dialogue",
    "jp": "ミャアアアッ！！！",
-   "en": "",
+   "en": "Myaaaaaay!!!",
    "at": [
     "1698"
    ],
@@ -670,7 +670,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "リリス、[n]ここに千年樹があるの？",
-   "en": "",
+   "en": "Lilith, is this where the[n]Thousand-Year Tree is?",
    "at": [
     "1C4F",
     "1C63"
@@ -699,7 +699,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "見た所なにもない[n]みたいだけど…。",
-   "en": "",
+   "en": "It doesn't look like there's[n]anything here...",
    "at": [
     "1CBB",
     "1CD7"
@@ -728,7 +728,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…私たちの…千年樹が…[n]切られている…？",
-   "en": "",
+   "en": "Our... Our Thousand-Year[n]Tree... It's been cut down...?",
    "at": [
     "1D65",
     "1D87"
@@ -757,7 +757,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…まさか…[n]千年樹が切られて[n]しまっているなんて…",
-   "en": "",
+   "en": "It can't be... Somebody cut down[n]the Thousand-Year Tree...",
    "at": [
     "1EA4",
     "1EBA",
@@ -788,7 +788,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…どうしたのリリス？[n]そんなに悲しそうな顔して…。",
-   "en": "",
+   "en": "What's wrong, Lilith? Why do[n]you look so sad...?",
    "at": [
     "1F5E",
     "1F7E"
@@ -845,7 +845,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…闇の暗殺者バシュアが[n]私の故郷ウェルディーン[n]を襲い、一夜のうちに[n]火の海となったあの日…",
-   "en": "",
+   "en": "That day, Bashua, the assassin[n]of darkness, attacked my[n]home, Weldeen. In one night it[n]became a sea of fire...",
    "at": [
     "20D6",
     "20F8",
@@ -878,7 +878,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…幸運にも逃れることの[n]できた私はここ、ブルックの[n]町にたどりついた。",
-   "en": "",
+   "en": "I was lucky enough to escape,[n]and I made it here, to the[n]town of Brook.",
    "at": [
     "2192",
     "21B4",
@@ -909,7 +909,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "しかし深い傷を負った私は[n]もはや歩くことすらできず、[n]いつしか千年樹の下で倒れ、[n]意識を失ってた…。",
-   "en": "",
+   "en": "But I was so badly hurt I[n]couldn't even walk. I fell under[n]the Thousand-Year Tree and[n]blacked out...",
    "at": [
     "222E",
     "2252",
@@ -942,7 +942,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "しかしその時、[n]偶然にも私を見つけ、[n]助けてくれた人がいた…。",
-   "en": "",
+   "en": "And then, by pure chance,[n]somebody found me and[n]saved me...",
    "at": [
     "22F2",
     "230C",
@@ -973,7 +973,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…バブは、私の命の恩人、[n]そしてここにそびえ立っていた[n]千年樹は私たちが出会った[n]思い出の場所……",
-   "en": "",
+   "en": "I owe Bubb my life. And the[n]Thousand-Year Tree that[n]towered here is where he and I[n]first met...",
    "at": [
     "24AD",
     "24D1",
@@ -1006,7 +1006,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…でも今はなにもない、[n]ただの荒れ地…。",
-   "en": "",
+   "en": "But now there's nothing. Just[n]a patch of wasteland...",
    "at": [
     "256F",
     "2591"
@@ -1035,7 +1035,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…このことをバブが[n]知ったらあの子、[n]どんなに悲しむか…。",
-   "en": "",
+   "en": "If Bubb ever finds out about[n]this... That kid's going to be[n]heartbroken...",
    "at": [
     "25E3",
     "2601",
@@ -1066,7 +1066,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…リリスさん…",
-   "en": "",
+   "en": "Lilith-san...",
    "at": [
     "26A5"
    ],
@@ -1093,7 +1093,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そうだリリス、[n]これを植えておきなよ！",
-   "en": "",
+   "en": "I know! Lilith, plant this here!",
    "at": [
     "2752",
     "276E"
@@ -1122,7 +1122,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…これは…？",
-   "en": "",
+   "en": "What's this...?",
    "at": [
     "27F8"
    ],
@@ -1149,7 +1149,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ブーイッドからのった船の中で[n]不思議なおじいさんに[n]もらったんだ。",
-   "en": "",
+   "en": "A mysterious old man gave it[n]to me on the ship from Booid.",
    "at": [
     "2846",
     "286E",
@@ -1180,7 +1180,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…『希望のきのみ』って名前[n]なんだけど、僕が持ってても[n]しょうがないからここに[n]植えておこうよ。",
-   "en": "",
+   "en": "It's called the \"Seed of[n]Hope\". It's no use just[n]sitting in my pocket, so[n]let's plant it here.",
    "at": [
     "28DE",
     "2904",
@@ -1213,7 +1213,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そしたらいつか、[n]この種が大きな木に[n]なるかもしれないしさ！",
-   "en": "",
+   "en": "Then maybe someday this[n]seed will grow into a great[n]big tree!",
    "at": [
     "299E",
     "29BA",
@@ -1244,7 +1244,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…セディ…",
-   "en": "",
+   "en": "Sedon...",
    "at": [
     "2A62"
    ],
@@ -1271,7 +1271,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "さっ、はやくっ！",
-   "en": "",
+   "en": "Come on, hurry!",
    "at": [
     "2AAE"
    ],
@@ -1298,7 +1298,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…う、うん…。",
-   "en": "",
+   "en": "Y-Yeah...",
    "at": [
     "2B00"
    ],
@@ -1325,7 +1325,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…神さま…、[n]どうかこの地に再び[n]緑生い茂る偉大なる巨木を[n]甦らせてください…。",
-   "en": "",
+   "en": "Dear God... Please, bring a[n]great, mighty tree, thick[n]with green, back to this[n]land once more...",
    "at": [
     "2D7A",
     "2D92",
@@ -1358,7 +1358,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "希望という名の[n]伝説の樹を…。",
-   "en": "",
+   "en": "The legendary tree whose[n]name is Hope...",
    "at": [
     "2E2A",
     "2E44"
@@ -1373,7 +1373,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "[!0][#50]　　リリス[#70]は千年樹の切り取られた跡に　　[n][!0][#40]　　　希望のきのみ[#70]をそっと植えた…　　　",
-   "en": "",
+   "en": "[!0]　[#50]Lilith[#70] gently planted the [#40]Seed of Hope[#70][n][!0]where the Thousand-Year Tree had stood...",
    "at": [
     "2EE7",
     "2F23"
@@ -1402,7 +1402,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…大丈夫、リリス？",
-   "en": "",
+   "en": "Are you all right, Lilith?",
    "at": [
     "2FD9"
    ],
@@ -1429,7 +1429,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ああ、セディのおかげで[n]元気が戻ってきたよ。",
-   "en": "",
+   "en": "Yeah. Thanks to you, Sedon, I've got my[n]spirits back.",
    "at": [
     "30C5",
     "30E9"
@@ -1458,7 +1458,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ありがとう、感謝してる。",
-   "en": "",
+   "en": "Thank you. I mean it.",
    "at": [
     "313F"
    ],
@@ -1485,7 +1485,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…いいよ、お礼なんて。[n]照れくさいじゃないか。",
-   "en": "",
+   "en": "Oh, you don't have to thank[n]me. You're making me blush.",
    "at": [
     "31CB",
     "31ED"
@@ -1514,7 +1514,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ははは、[n]それじゃ行こうか、みんな。",
-   "en": "",
+   "en": "Hahaha! All right, everybody,[n]shall we get going?",
    "at": [
     "3245",
     "325B"

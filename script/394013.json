@@ -18,7 +18,7 @@
    "speaker": "ルーカス",
    "box": "dialogue",
    "jp": "…まさかあんなものがこれほど[n]飛ぶように売れるとは思わなかった。",
-   "en": "",
+   "en": "I never dreamed that a thing like that would fly[n]off the shelves this way...",
    "at": [
     "00C8",
     "00F0"
@@ -47,7 +47,7 @@
    "speaker": "ルーカス",
    "box": "dialogue",
    "jp": "ここ数年、飛躍的に進歩した火薬技術を用い[n]鉛の玉を飛ばせる機械を作ったら、[n]それがとある国の商人に認められてね。",
-   "en": "",
+   "en": "Gunpowder technology has come on by leaps and[n]bounds in recent years. I used it to build a[n]machine that shoots lead balls, and a merchant[n]from a certain country took notice.",
    "at": [
     "01A5",
     "01D9",
@@ -78,7 +78,7 @@
    "speaker": "ルーカス",
    "box": "dialogue",
    "jp": "それ以来、工場をつくって生産するほどの[n]すごい売れ行きなのだよ。",
-   "en": "",
+   "en": "It's sold so tremendously ever since that I've[n]built a factory to turn them out.",
    "at": [
     "02BC",
     "02EE"
@@ -107,7 +107,7 @@
    "speaker": "ルーカス",
    "box": "dialogue",
    "jp": "世間で鉄砲だの銃だの呼ばれている機械は、[n]みんな私の発明品…。",
-   "en": "",
+   "en": "Those machines that people call guns and[n]firearms and what have you are all my[n]invention...",
    "at": [
     "0399",
     "03CD"
@@ -136,7 +136,7 @@
    "speaker": "ルーカス",
    "box": "dialogue",
    "jp": "おかげで、私は信じられないほど、[n]巨万の富を得ることができた！",
-   "en": "",
+   "en": "And thanks to them, I have amassed a fortune[n]beyond belief!",
    "at": [
     "0474",
     "04A0"
@@ -165,7 +165,7 @@
    "speaker": "ルーカス",
    "box": "dialogue",
    "jp": "君にわかるかね！？[n]私のこの素晴らしき栄光の道のりが！",
-   "en": "",
+   "en": "Can you grasp it!? This magnificent road to[n]glory of mine!",
    "at": [
     "054F",
     "056D"
@@ -194,7 +194,7 @@
    "speaker": "ルーカス",
    "box": "dialogue",
    "jp": "ラファールにも銃を売り込んだのだが、[n]なぜか受け入れてもらえなかった。",
-   "en": "",
+   "en": "I tried to sell guns to Rafale as well, but for[n]some reason they wouldn't have them.",
    "at": [
     "062D",
     "065D"
@@ -223,7 +223,7 @@
    "speaker": "ルーカス",
    "box": "dialogue",
    "jp": "どうやら私のお得意様になってくれるのは、[n]あの国だけのようだな…。",
-   "en": "",
+   "en": "It would seem that country is the only one[n]that's going to be a regular customer of mine...",
    "at": [
     "0710",
     "0744"
@@ -251,7 +251,7 @@
    "speaker": "召使いジーヌ",
    "box": "dialogue",
    "jp": "…この前ルーカスさんに銃って機械を[n]見せてもらったんだけど、[n]私にはあれが武器だなんて信じられないわ。",
-   "en": "",
+   "en": "Lucas-san showed me one of those gun machines[n]the other day, but I just can't believe that[n]thing's a weapon.",
    "at": [
     "07F9",
     "0827",
@@ -282,7 +282,7 @@
    "speaker": "召使いジーヌ",
    "box": "dialogue",
    "jp": "だって手のひらに乗っちゃうんだよ？[n]あんなが剣や槍より強力だなんて[n]信じられないよ。",
-   "en": "",
+   "en": "I mean, it fits in the palm of your hand! How[n]could something like that be stronger than a[n]sword or a spear?",
    "at": [
     "090A",
     "0938",
@@ -312,7 +312,7 @@
    "speaker": "グリエル",
    "box": "dialogue",
    "jp": "エリー、危ないから[n]家の外に出ちゃいけませんよ。",
-   "en": "",
+   "en": "Ellie, it's dangerous out there. You mustn't leave[n]the house.",
    "at": [
     "0A0B",
     "0A29"
@@ -340,7 +340,7 @@
    "speaker": "エリー",
    "box": "dialogue",
    "jp": "町の裏の丘に遊びに行くだけなのに、[n]お母ちゃん、外に出してくれないんだ…。",
-   "en": "",
+   "en": "I only want to go play on the hill behind the[n]town, but Mommy won't let me go out...",
    "at": [
     "0ADC",
     "0B0A"

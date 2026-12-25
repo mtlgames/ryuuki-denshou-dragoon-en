@@ -19,7 +19,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…助かったよ、ディン。",
-   "en": "",
+   "en": "...You saved us, Din.",
    "at": [
     "0247"
    ],
@@ -46,7 +46,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "いや、いいってことよ。[n]それよりなんでシルバが[n]フェアルードの帝国軍に？",
-   "en": "",
+   "en": "Ahh, don't mention it. But[n]what're ya doin' with Fairoud's[n]Imperial army, Silva?",
    "at": [
     "02D1",
     "02F3",
@@ -77,7 +77,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…じつは……。",
-   "en": "",
+   "en": "...Well, the truth is...",
    "at": [
     "036F"
    ],
@@ -90,7 +90,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "[!0]　[#70]今までのいきさつを[#50]ディン[#70]たちに話した　",
-   "en": "",
+   "en": "[!0]　[#70]Told [#50]Din[#70] and the others the whole story",
    "at": [
     "03B9"
    ],
@@ -117,7 +117,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…なるほど、[n]それでシルバが帝国軍と[n]一緒にいたのか。",
-   "en": "",
+   "en": "...I get it. So that's why[n]you were with the Imperial[n]army, Silva.",
    "at": [
     "0477",
     "048F",
@@ -148,7 +148,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "俺はてっきり、[n]シルバが帝国軍に入っちまった[n]のかと思ったぜ。",
-   "en": "",
+   "en": "And here I figured you'd[n]gone and joined the Imperial[n]army, Silva.",
    "at": [
     "0503",
     "051D",
@@ -179,7 +179,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "そんなわけないだろ！",
-   "en": "",
+   "en": "As if I ever would!",
    "at": [
     "05C9"
    ],
@@ -206,7 +206,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "私は今でもあの日のことは[n]忘れてない…。",
-   "en": "",
+   "en": "I still haven't forgotten[n]that day...",
    "at": [
     "0651",
     "0675"
@@ -235,7 +235,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "あの地獄のような光景は[n]忘れたくても忘れられない！",
-   "en": "",
+   "en": "That was a scene out of hell.[n]I couldn't forget it even if I[n]wanted to!",
    "at": [
     "06C5",
     "06E7"
@@ -264,7 +264,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "俺もそうだ…。",
-   "en": "",
+   "en": "Same here...",
    "at": [
     "0775"
    ],
@@ -291,7 +291,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "だから俺は傭兵をやめ、[n]ソルフォルスに力を貸すことに[n]したんだ。",
-   "en": "",
+   "en": "That's why I quit bein' a[n]mercenary and threw in with[n]the Solfors.",
    "at": [
     "07F7",
     "0819",
@@ -322,7 +322,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…ソルフォルス！？",
-   "en": "",
+   "en": "...The Solfors!?",
    "at": [
     "08BF"
    ],
@@ -349,7 +349,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "帝国に制圧された世界を[n]この手に取り戻すための[n]解放組織だ。",
-   "en": "",
+   "en": "A liberation movement, out to[n]take back the world the[n]Empire's got under its boot.",
    "at": [
     "0913",
     "0935",
@@ -380,7 +380,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…ところで、[n]その二人は…？",
-   "en": "",
+   "en": "...So, who're those two...?",
    "at": [
     "09A5",
     "09BD"
@@ -409,7 +409,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…ああ、大きくなったから[n]わからないか。",
-   "en": "",
+   "en": "...Ah, they've grown so much you[n]can't tell.",
    "at": [
     "0A0D",
     "0A31"
@@ -438,7 +438,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…こいつはバブさ。",
-   "en": "",
+   "en": "...This one is Bubb.",
    "at": [
     "0A81"
    ],
@@ -465,7 +465,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…ええっ、[n]こいつがバブだって！？",
-   "en": "",
+   "en": "...Whaaat, this guy's Bubb!?",
    "at": [
     "0AD5",
     "0AEB"
@@ -494,7 +494,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…あのチビがこんなに[n]でかくなるなんてな。[n]人間ってのは不思議なもんだ。",
-   "en": "",
+   "en": "...That little shrimp got this[n]damn big, huh. People sure are[n]strange things.",
    "at": [
     "0B43",
     "0B63",
@@ -525,7 +525,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "チビで悪かったな、チビで。",
-   "en": "",
+   "en": "Well, sorry for bein' a shrimp!",
    "at": [
     "0C17"
    ],
@@ -552,7 +552,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "それで、そっちの青髪の奴は？",
-   "en": "",
+   "en": "So who's the one with the[n]blue hair?",
    "at": [
     "0C73"
    ],
@@ -579,7 +579,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…俺だよ、忘れたのかい？[n]セディだよ！",
-   "en": "",
+   "en": "...It's me. Did you forget?[n]It's Sedon!",
    "at": [
     "0D03",
     "0D27"
@@ -608,7 +608,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "お、お前がセディだと！？",
-   "en": "",
+   "en": "Y-you're Sedon!?",
    "at": [
     "0D75"
    ],
@@ -635,7 +635,7 @@
    "speaker": "髪の長い少女",
    "box": "dialogue",
    "jp": "兄さんっ！！？[n]…やっぱり兄さんなのねっ！",
-   "en": "",
+   "en": "Brother!!? ...It is you,[n]Brother!",
    "at": [
     "0E07",
     "0E21"
@@ -692,7 +692,7 @@
    "speaker": "髪の長い少女",
    "box": "dialogue",
    "jp": "…もうっ、[n]私のこと、忘れちゃったの！？",
-   "en": "",
+   "en": "...Oh, honestly, have you[n]forgotten me!?",
    "at": [
     "0ECF",
     "0EE5"
@@ -721,7 +721,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…私です、[n]ミリィ＝キャリバーです。",
-   "en": "",
+   "en": "...It's me. Millie Caliber.",
    "at": [
     "0F43",
     "0F59"
@@ -750,7 +750,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "き、君がミリィだって！？",
-   "en": "",
+   "en": "Y-you're Millie!?",
    "at": [
     "1121"
    ],
@@ -777,7 +777,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…知り合いか？",
-   "en": "",
+   "en": "...You two know each other?",
    "at": [
     "12E4"
    ],
@@ -804,7 +804,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "知り合いもなにも、[n]こいつは僕の妹さ。",
-   "en": "",
+   "en": "Know each other? She's my[n]little sister.",
    "at": [
     "1366",
     "1384"
@@ -833,7 +833,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…なんだってっ！[n]ミリィがセディの妹だって！！",
-   "en": "",
+   "en": "...Say what!? Millie's Sedon's[n]little sister!!",
    "at": [
     "13D8",
     "13F4"
@@ -862,7 +862,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…兄さん……。",
-   "en": "",
+   "en": "...Brother...",
    "at": [
     "1489"
    ],
@@ -902,7 +902,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "・・・兄さん、生きてたのね・・・。",
-   "en": "",
+   "en": "...Brother, you're alive...",
    "at": [
     "1571"
    ],
@@ -929,7 +929,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "・・・あの日以来、私、[n]ずっとずっと待ってたんだから・・・。",
-   "en": "",
+   "en": "...Ever since that day, I've been waiting and[n]waiting for you...",
    "at": [
     "15CD",
     "15EF"
@@ -958,7 +958,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "兄さんが必ず帰って来るって言ったんだからっ！[n]私、その言葉を信じてずっと待ってたんだから！！",
-   "en": "",
+   "en": "You told me you would definitely come back! I[n]believed those words, and I waited all this time!!",
    "at": [
     "164D",
     "1685"
@@ -987,7 +987,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・ミリィ・・・・。",
-   "en": "",
+   "en": "...Millie...",
    "at": [
     "16ED"
    ],
@@ -1014,7 +1014,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "・・・でも・・・、[n]でも兄さんはこうしてちゃんと私のところに[n]帰って来てくれた・・・。",
-   "en": "",
+   "en": "...But... But you really did come back to me,[n]Brother, just as you said...",
    "at": [
     "173D",
     "175B",
@@ -1045,7 +1045,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "・・・ありがとう・・・、[n]私との約束、守ってくれて・・・。",
-   "en": "",
+   "en": "...Thank you... for keeping your promise to me...",
    "at": [
     "17E1",
     "1805"
@@ -1074,7 +1074,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・悪かったな、ミリィ、[n]心配ばかりかけてしまって・・・。",
-   "en": "",
+   "en": "...I'm sorry, Millie, for making you worry all[n]this time...",
    "at": [
     "185F",
     "1885"
@@ -1103,7 +1103,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "・・・ううん、いいの。[n]それはもう過ぎ去ったことだから・・・。",
-   "en": "",
+   "en": "...No, it's all right. That's all in the past now...",
    "at": [
     "18DF",
     "1901"
@@ -1132,7 +1132,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "それより今は一刻も早くガルバード帝国の手から、[n]私たちの大地を取り戻さなきゃいけないわ。",
-   "en": "",
+   "en": "What matters now is taking our land back from[n]the Galbard Empire, as soon as we possibly can.",
    "at": [
     "1961",
     "199B"
@@ -1161,7 +1161,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "そうだ、兄さん！[n]兄さんも私たちソルフォルスに力を貸して！！",
-   "en": "",
+   "en": "I know, Brother! Lend your strength to us, to[n]the Solfors!!",
    "at": [
     "19FD",
     "1A19"
@@ -1204,7 +1204,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…お願い兄さん！[n]私たちソルフォルスに[n]力を貸して！！",
-   "en": "",
+   "en": "...Please, Brother! Lend your[n]strength to us, to the[n]Solfors!!",
    "at": [
     "1C41",
     "1C5D",
@@ -1235,7 +1235,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ああ、[n]もちろんそのつもりだ！",
-   "en": "",
+   "en": "Yeah, of course! That's just[n]what I mean to do!",
    "at": [
     "1CFA",
     "1D0C"
@@ -1264,7 +1264,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ありがとう、お兄さん！",
-   "en": "",
+   "en": "Thank you, Brother!",
    "at": [
     "1D5F"
    ],
@@ -1291,7 +1291,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "よし、そうと決まったら[n]一度ブーイッドに戻ろう。",
-   "en": "",
+   "en": "All right, that settles[n]it. Let's head back to[n]Booid first.",
    "at": [
     "1E5C",
     "1E7E"
@@ -1320,7 +1320,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "ブーイッドは我々ソル[n]フォルスのレムリア本部が[n]ある場所だ。",
-   "en": "",
+   "en": "Booid's where us Solfors got[n]our Lemuria headquarters.",
    "at": [
     "1ED3",
     "1EF3",
@@ -1351,7 +1351,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "一度本部に戻ってから、[n]これからのことを考えよう。",
-   "en": "",
+   "en": "We'll go back to HQ, then[n]figure out what comes next.",
    "at": [
     "1F60",
     "1F82"
@@ -1380,7 +1380,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ああ、わかった。",
-   "en": "",
+   "en": "...Yeah, got it.",
    "at": [
     "200B"
    ],
@@ -1407,7 +1407,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ところでディン、[n]ミュウは……",
-   "en": "",
+   "en": "...By the way, Din, is May...",
    "at": [
     "20A9",
     "20C7"
@@ -1436,7 +1436,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…彼女の行方は[n]俺たちにはわからない…。",
-   "en": "",
+   "en": "...We don't know where she[n]ended up...",
    "at": [
     "2142",
     "215C"
@@ -1465,7 +1465,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…すまん、セディ。",
-   "en": "",
+   "en": "...Sorry, Sedon.",
    "at": [
     "21B1"
    ],
@@ -1492,7 +1492,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…いや、[n]それならいいんだ…。",
-   "en": "",
+   "en": "...No, it's all right...",
    "at": [
     "2232",
     "2246"
@@ -1521,7 +1521,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "さっ、行こうか、[n]ブーイッドの町に。",
-   "en": "",
+   "en": "Come on, let's go. To Booid.",
    "at": [
     "22C9",
     "22E5"
@@ -1550,7 +1550,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…えっ、ええ……。",
-   "en": "",
+   "en": "...Oh, y-yes...",
    "at": [
     "2366"
    ],

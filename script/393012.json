@@ -18,7 +18,7 @@
    "speaker": "係官バーニャ",
    "box": "dialogue",
    "jp": "現在、ノベール発ブーイッド行き２１便の[n]乗船手続きを行っております。",
-   "en": "",
+   "en": "We are now taking boarding applications for[n]Sailing No. 21, from Nober to Booid.",
    "at": [
     "0137",
     "0169"
@@ -47,7 +47,7 @@
    "speaker": "係官バーニャ",
    "box": "dialogue",
    "jp": "ご希望の方は書類に必要事項をお書きになって、[n]窓口まで提出してください。",
-   "en": "",
+   "en": "If you wish to travel, please fill in the[n]required items on the form and hand it in at[n]the window.",
    "at": [
     "021C",
     "0254"
@@ -75,7 +75,7 @@
    "speaker": "サディ",
    "box": "dialogue",
    "jp": "すみません、[n]僕、ハイラッドに行きたいんですけど…。",
-   "en": "",
+   "en": "Excuse me, I'd like to go to Hailad...",
    "at": [
     "0305",
     "031D"
@@ -103,7 +103,7 @@
    "speaker": "ビアン",
    "box": "dialogue",
    "jp": "えっと、住所に氏名に年齢、職業……、[n]……あっ、また間違えたッ！",
-   "en": "",
+   "en": "Let's see, address, name, age, occupation... Ah, I[n]got it wrong again!",
    "at": [
     "03E1",
     "0411"
@@ -132,7 +132,7 @@
    "speaker": "ビアン",
    "box": "dialogue",
    "jp": "があああああああぁっ！[n]私、こんなの書くの大嫌いなのにッ！",
-   "en": "",
+   "en": "Gaaaaaaah! I absolutely HATE filling these[n]things out!",
    "at": [
     "04BC",
     "04DE"
@@ -161,7 +161,7 @@
    "speaker": "ビアン",
    "box": "dialogue",
    "jp": "こ、今度こそ間違えないように……。[n]エストリア北部、ノベール１３－１と……。",
-   "en": "",
+   "en": "Th-this time I won't make a mistake... Northern[n]Estoria, Nober, 13-1...",
    "at": [
     "059C",
     "05CA"
@@ -189,7 +189,7 @@
    "speaker": "ガーディン",
    "box": "dialogue",
    "jp": "……私はまだ夢を捨てたくない！[n]どうしても機械技師になりたいんだ！",
-   "en": "",
+   "en": "...I'm not ready to give up my dream! I want to be[n]a machine engineer, no matter what!",
    "at": [
     "0694",
     "06BE"
@@ -218,7 +218,7 @@
    "speaker": "ガーディン",
    "box": "dialogue",
    "jp": "いや、この歳でまだ夢を追うなんて[n]バカげた行為だということくらいわかってるよ。",
-   "en": "",
+   "en": "Oh, I know. Still chasing a dream at my age... I[n]know perfectly well how foolish it is.",
    "at": [
     "0775",
     "07A1"
@@ -247,7 +247,7 @@
    "speaker": "ガーディン",
    "box": "dialogue",
    "jp": "でも、……それでも俺には一生をかけても[n]叶えたい夢があるんだ！",
-   "en": "",
+   "en": "But... but even so, I've got a dream I'd give my[n]whole life to make come true!",
    "at": [
     "0862",
     "0894"
@@ -276,7 +276,7 @@
    "speaker": "ガーディン",
    "box": "dialogue",
    "jp": "私は行くぞ、技術と産業の都、[n]工業都市ハイラッドへ！",
-   "en": "",
+   "en": "I'm going! To the capital of technology and[n]industry, the industrial city of Hailad!",
    "at": [
     "093F",
     "0967"
@@ -305,7 +305,7 @@
    "speaker": "ガーディン",
    "box": "dialogue",
    "jp": "そうさ、夢は無限の力！[n]俺は作るぞ、大空を飛び回る鳥のような[n]乗り物を！",
-   "en": "",
+   "en": "That's right, dreams are infinite power! I'll[n]build it, a machine that soars across the sky[n]like a bird!",
    "at": [
     "0A1D",
     "0A3F",
@@ -336,7 +336,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "すみません、ちょっと聞きたい[n]ことがあるんだけど……。",
-   "en": "",
+   "en": "Excuse me, sir. There's[n]something I'd like to ask...",
    "at": [
     "0AF5",
     "0B1D"
@@ -364,7 +364,7 @@
    "speaker": "所長ガブリエフ",
    "box": "dialogue",
    "jp": "なんだね？[n]私が役に立てることならばいいんだが……。",
-   "en": "",
+   "en": "What is it? I hope I can be of some help...",
    "at": [
     "0BC8",
     "0BDE"
@@ -393,7 +393,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "実は……。",
-   "en": "",
+   "en": "Well, you see...",
    "at": [
     "0C43"
    ],
@@ -406,7 +406,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0]　[#50]セディ[#70]は今までのいきさつを話した…　　",
-   "en": "",
+   "en": "[!0]　　　[#50]Sedon[#70] told him the whole story...",
    "at": [
     "0C89"
    ],
@@ -433,7 +433,7 @@
    "speaker": "所長ガブリエフ",
    "box": "dialogue",
    "jp": "その娘さんの故郷か……。[n]う～ん、それだけの情報では解りかねるなぁ。",
-   "en": "",
+   "en": "This girl's home, eh...? Hmm, I'm afraid I can't[n]tell much from that alone.",
    "at": [
     "0D63",
     "0D87"
@@ -462,7 +462,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そうですか…。",
-   "en": "",
+   "en": "I see...",
    "at": [
     "0E20"
    ],
@@ -489,7 +489,7 @@
    "speaker": "所長ガブリエフ",
    "box": "dialogue",
    "jp": "いや、そんなに肩を落とすことはない。[n]町の中央……宿屋のすぐ北にある家に、[n]この町の町長リーベンダイクさんが住んでいる。",
-   "en": "",
+   "en": "Now, no need to look so down. In the middle of[n]town, in the house just north of the inn, lives[n]our mayor, Liebendyke-san.",
    "at": [
     "0EC1",
     "0EF1",
@@ -520,7 +520,7 @@
    "speaker": "所長ガブリエフ",
    "box": "dialogue",
    "jp": "リーベンダイクさんは古くからこの町に[n]住んでおり、他方への顔も広い。",
-   "en": "",
+   "en": "Liebendyke-san has lived in this town for ages,[n]and he knows people all over.",
    "at": [
     "0FE0",
     "1010"
@@ -549,7 +549,7 @@
    "speaker": "所長ガブリエフ",
    "box": "dialogue",
    "jp": "彼ならば、なにかしら力になって[n]くれるんじゃないかな？",
-   "en": "",
+   "en": "I should think he'd be able to help you in some[n]way, don't you?",
    "at": [
     "10C1",
     "10EB"
@@ -578,7 +578,7 @@
    "speaker": "所長ガブリエフ",
    "box": "dialogue",
    "jp": "リーベンダイクさんならきっと君たちに力を[n]貸してくれるよ。",
-   "en": "",
+   "en": "I'm sure Liebendyke-san will lend you a hand.",
    "at": [
     "11AA",
     "11DE"
@@ -606,7 +606,7 @@
    "speaker": "所員リーベック",
    "box": "dialogue",
    "jp": "今港に船が着いたところでね、[n]職員は皆、帰港手続きで出払っているんだよ。",
-   "en": "",
+   "en": "A ship's just come into port, so the whole staff[n]is out handling the arrival papers.",
    "at": [
     "128D",
     "12B5"
@@ -634,7 +634,7 @@
    "speaker": "ゴットベル",
    "box": "dialogue",
    "jp": "えっさ、えっさ……！[n]王都の建国祭が近いバッテン、この時期になると[n]世界中からたくさんの食料送られてくるバイ。",
-   "en": "",
+   "en": "Heave-ho, heave-ho! With the capital's Founding[n]Festival a-comin' up, there's heaps o' vittles[n]pourin' in from all over the world, I tell ya!",
    "at": [
     "137A",
     "139A",
@@ -665,7 +665,7 @@
    "speaker": "ゴットベル",
    "box": "dialogue",
    "jp": "おかげでこっちの仕事はいつもの[n]３倍はあるタイよ。",
-   "en": "",
+   "en": "Means I got me three times the work I usually[n]do, I reckon!",
    "at": [
     "1491",
     "14BB"
@@ -693,7 +693,7 @@
    "speaker": "駐屯兵バッツ",
    "box": "dialogue",
    "jp": "この倉庫には、２週間後にラファールで[n]開催される建国祭、ならびに王位継承式典で[n]使う為、レムリアから送られてきた荷物が[n]保管されている。",
-   "en": "",
+   "en": "This warehouse holds goods sent from Lemuria[n]for the Founding Festival and the coronation,[n]both to be held in Rafale two weeks from now.",
    "at": [
     "156A",
     "159A",
@@ -726,7 +726,7 @@
    "speaker": "駐屯兵バッツ",
    "box": "dialogue",
    "jp": "どれも大切な物だから、[n]勝手に持ち出したりしないでくれよ。",
-   "en": "",
+   "en": "Everything here is valuable, so please don't go[n]carrying anything off.",
    "at": [
     "16A7",
     "16C9"
@@ -755,7 +755,7 @@
    "speaker": "駐屯兵バッツ",
    "box": "dialogue",
    "jp": "泥棒なんかしたら、メッ！[n]……だからな。",
-   "en": "",
+   "en": "And if you steal anything, that's a no-no! ...I[n]mean it.",
    "at": [
     "1782",
     "17A6"
@@ -783,7 +783,7 @@
    "speaker": "船員ラディ",
    "box": "dialogue",
    "jp": "王位継承式典ってだけで、世界中からこれだけの[n]食料や衣服を集められるとは！",
-   "en": "",
+   "en": "To think a coronation's all it takes to[n]gather this much food and clothing from[n]around the world!",
    "at": [
     "1856",
     "188E"
@@ -812,7 +812,7 @@
    "speaker": "船員ラディ",
    "box": "dialogue",
    "jp": "さすがラファールのお姫様が、[n]女王に即位する特別な行事だけのことはある。[n]まさに世界を挙げてのお祭りって感じだな。",
-   "en": "",
+   "en": "But then, it's the special day when the princess[n]of Rafale becomes queen. Feels like the whole[n]world's putting on one big festival.",
    "at": [
     "193F",
     "1967",
@@ -843,7 +843,7 @@
    "speaker": "船員ラディ",
    "box": "dialogue",
    "jp": "せっせ、せっせ……",
-   "en": "",
+   "en": "Hup, hup... Hup, hup...",
    "at": [
     "1A65"
    ],
@@ -870,7 +870,7 @@
    "speaker": "船員ラディ",
    "box": "dialogue",
    "jp": "……ったく、これだけの荷物となると、[n]整理するのも１日や２日じゃ追いつかなねぇぜ。",
-   "en": "",
+   "en": "...Sheesh. With a load this size, a day or two[n]won't be anywhere near enough to sort it all.",
    "at": [
     "1B0C",
     "1B3C"
@@ -898,7 +898,7 @@
    "speaker": "駐在兵ガリム",
    "box": "dialogue",
    "jp": "ここは駐在兵の詰め所。[n]ノベールの治安を守る為にラファール本国から[n]派遣された兵士達が滞在する建物だ。",
-   "en": "",
+   "en": "This is the garrison post. It houses the[n]soldiers sent here from Rafale proper to keep[n]the peace in Nober.",
    "at": [
     "1C05",
     "1C27",
@@ -929,7 +929,7 @@
    "speaker": "駐在兵ガリム",
    "box": "dialogue",
    "jp": "何か用があるのなら２階にいる隊長殿の所に[n]行きたまえ。",
-   "en": "",
+   "en": "If you have business here, go and see the[n]captain on the second floor.",
    "at": [
     "1D16",
     "1D4A"
@@ -957,7 +957,7 @@
    "speaker": "駐在兵ノエル",
    "box": "dialogue",
    "jp": "武器の手入れは兵士の義務。[n]たとえ今という時が平和だとしても、[n]明日どうなるかは誰にもわからない。",
-   "en": "",
+   "en": "Caring for his weapons is a soldier's duty. We[n]may be at peace now, but no one knows what[n]tomorrow will bring.",
    "at": [
     "1DF3",
     "1E19",
@@ -988,7 +988,7 @@
    "speaker": "駐在兵ノエル",
    "box": "dialogue",
    "jp": "もしもの時、兵士の命とも言うべき剣が[n]使えぬでは名誉あるラファール兵として[n]恥すべき行為。",
-   "en": "",
+   "en": "A soldier's sword is his life. To find it useless[n]when the time comes would shame the honorable[n]name of a soldier of Rafale.",
    "at": [
     "1F00",
     "1F30",
@@ -1019,7 +1019,7 @@
    "speaker": "駐在兵ノエル",
    "box": "dialogue",
    "jp": "そんなことにならぬよう、武器の手入れは[n]１日たりとも欠かすことは出来ないのだ。",
-   "en": "",
+   "en": "So that it never comes to that, I can't let even[n]one day go by without tending to my weapons.",
    "at": [
     "2005",
     "2037"
@@ -1047,7 +1047,7 @@
    "speaker": "駐在兵カークマイト",
    "box": "dialogue",
    "jp": "最近、船の出入りが増えたせいか、[n]少し町の治安が乱れたように思える。",
-   "en": "",
+   "en": "There are more ships coming and going lately,[n]and maybe that's why the town feels a little[n]less safe.",
    "at": [
     "2100",
     "212C"
@@ -1076,7 +1076,7 @@
    "speaker": "駐在兵カークマイト",
    "box": "dialogue",
    "jp": "どうやら他国からやって来る心ない者達の[n]仕業らしい、これは少し見張りの兵を[n]増やさねばならんか。",
-   "en": "",
+   "en": "It seems to be the work of heartless types[n]from other countries. We may have to put more[n]men on watch.",
    "at": [
     "21EB",
     "221D",
@@ -1107,7 +1107,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "すいません、おじさん。[n]お願いがあるんだけど……。",
-   "en": "",
+   "en": "Excuse me, mister. I've got a[n]favor to ask...",
    "at": [
     "22E9",
     "230B"
@@ -1150,7 +1150,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "僕たちミュウの故郷を探して、[n]連れていってあげたいんだ。",
-   "en": "",
+   "en": "We want to find May's home and[n]take her back there.",
    "at": [
     "2413",
     "243B"
@@ -1178,7 +1178,7 @@
    "speaker": "駐在兵隊長バーンウェイン",
    "box": "dialogue",
    "jp": "う～ん、すまんが我々は、軍隊という大衆の為の[n]組織なのだ……。[n]いくら困っているとはいえ、そういう個人的な[n]頼みは聞きかねるのう。",
-   "en": "",
+   "en": "Hmm... I'm sorry, but we're an army, you see. We[n]exist to serve the public. You may be in[n]trouble, but we can't very well take on personal[n]requests like that.",
    "at": [
     "24F8",
     "2530",
@@ -1211,7 +1211,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……そうですか。",
-   "en": "",
+   "en": "...I see.",
    "at": [
     "25D5"
    ],
@@ -1238,7 +1238,7 @@
    "speaker": "駐在兵隊長バーンウェイン",
    "box": "dialogue",
    "jp": "まあそう落ち込むな。[n]私が個人的に色々な人に聞いておいてやる。",
-   "en": "",
+   "en": "Now, don't be so glum. I'll ask around for you[n]myself, off duty.",
    "at": [
     "2688",
     "26A8"
@@ -1267,7 +1267,7 @@
    "speaker": "駐在兵隊長バーンウェイン",
    "box": "dialogue",
    "jp": "少し時間がたったらまたおいで。",
-   "en": "",
+   "en": "Give it a little time, then come back[n]and see me.",
    "at": [
     "2773"
    ],
@@ -1294,7 +1294,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うん、[n]ありがとう、おじさん！",
-   "en": "",
+   "en": "I will. Thank you, mister!",
    "at": [
     "27CE",
     "27E0"
@@ -1323,7 +1323,7 @@
    "speaker": "駐在兵隊長バーンウェイン",
    "box": "dialogue",
    "jp": "おいおい、来るのが早すぎるよ。[n]まだ誰にも聞いておらんぞ。",
-   "en": "",
+   "en": "Whoa there, you're back far too soon. I haven't[n]asked a soul yet.",
    "at": [
     "28A9",
     "28D3"
@@ -1352,7 +1352,7 @@
    "speaker": "駐在兵隊長バーンウェイン",
    "box": "dialogue",
    "jp": "こっちも仕事があるでの。[n]そうそう君達のことばかり考えてもおれん。[n]もう少し時間をおいて来ておくれ。",
-   "en": "",
+   "en": "I've got my own work to do, you know. I can't[n]spend all my time thinking about you children.[n]Give it a little longer, then come back.",
    "at": [
     "2990",
     "29B4",
@@ -1383,7 +1383,7 @@
    "speaker": "駐在兵隊長バーンウェイン",
    "box": "dialogue",
    "jp": "おお、君達か。[n]実はな、さっき港で船員と話をしていた時に、[n]ちょっと気になる話を聞いたんだ。",
-   "en": "",
+   "en": "Ah, it's you. As it happens, I was talking with[n]some sailors at the port just now, and I heard[n]something rather curious.",
    "at": [
     "2AB1",
     "2ACB",
@@ -1414,7 +1414,7 @@
    "speaker": "駐在兵隊長バーンウェイン",
    "box": "dialogue",
    "jp": "船員の話によれば、５日程前の夜、[n]レムリア北海を国籍不明の船が航行していた[n]らしいのだ。",
-   "en": "",
+   "en": "According to them, one night about five days[n]ago, a ship of unknown nationality was seen[n]sailing the sea north of Lemuria.",
    "at": [
     "2BC4",
     "2BF0",
@@ -1445,7 +1445,7 @@
    "speaker": "駐在兵隊長バーンウェイン",
    "box": "dialogue",
    "jp": "５日前と言えば、セディ君がミュウ君を[n]助けた日だったな。",
-   "en": "",
+   "en": "Five days ago... That's the day you rescued[n]May-kun, isn't it, Sedon-kun?",
    "at": [
     "2CD3",
     "2D03"
@@ -1474,7 +1474,7 @@
    "speaker": "駐在兵隊長バーンウェイン",
    "box": "dialogue",
    "jp": "それにレムリア北海というのも、[n]君の住むノーストンに近い場所だ……。",
-   "en": "",
+   "en": "And the sea north of Lemuria is close to[n]Norston, where you live...",
    "at": [
     "2DB8",
     "2DE2"
@@ -1503,7 +1503,7 @@
    "speaker": "駐在兵隊長バーンウェイン",
    "box": "dialogue",
    "jp": "……もしこの話とミュウ君とが関係あるとすれば、[n]ミュウ君の生まれ故郷はこの世界のどこで[n]あっても不思議はない。",
-   "en": "",
+   "en": "...If that story does have something to do with[n]May-kun, then her birthplace could be anywhere[n]in this whole world.",
    "at": [
     "2EA9",
     "2EE3",
@@ -1534,7 +1534,7 @@
    "speaker": "駐在兵隊長バーンウェイン",
    "box": "dialogue",
    "jp": "……しかし、それ以上に問題なのは……",
-   "en": "",
+   "en": "...But there's an even bigger problem...",
    "at": [
     "2FCE"
    ],
@@ -1561,7 +1561,7 @@
    "speaker": "駐在兵隊長バーンウェイン",
    "box": "dialogue",
    "jp": "……いや、想像でものを言うのはよそう。[n]それより、私はもう少しこのことについて[n]調べてみるつもりだ。",
-   "en": "",
+   "en": "...No, I'd better not go on guesswork. In any[n]case, I mean to look into this a little further.",
    "at": [
     "3095",
     "30C7",
@@ -1592,7 +1592,7 @@
    "speaker": "駐在兵隊長バーンウェイン",
    "box": "dialogue",
    "jp": "……また何か新しい情報があったら連絡するよ。",
-   "en": "",
+   "en": "...I'll let you know if I learn anything new.",
    "at": [
     "31B0"
    ],
@@ -1619,7 +1619,7 @@
    "speaker": "駐在兵隊長バーンウェイン",
    "box": "dialogue",
    "jp": "……また何かあったら連絡するよ。",
-   "en": "",
+   "en": "...I'll let you know if anything else comes up.",
    "at": [
     "328A"
    ],
@@ -1645,7 +1645,7 @@
    "speaker": "駐在兵ダディル",
    "box": "dialogue",
    "jp": "君達、入隊志願に来たのかい？",
-   "en": "",
+   "en": "You there, have you come to enlist?",
    "at": [
     "3349"
    ],
@@ -1658,7 +1658,7 @@
    "speaker": "駐在兵ダディル",
    "box": "dialogue",
    "jp": "[!0][#70]　はい[@]　いいえ",
-   "en": "",
+   "en": "[!0][#70]　Yes[@]　No",
    "at": [
     "33C6"
    ],
@@ -1685,7 +1685,7 @@
    "speaker": "駐在兵ダディル",
    "box": "dialogue",
    "jp": "残念、我がラファール軍の入隊試験は、[n]ここでは行われていないのだ。",
-   "en": "",
+   "en": "Too bad. The entrance exam for the Rafale army[n]isn't held here.",
    "at": [
     "34D4",
     "3504"
@@ -1714,7 +1714,7 @@
    "speaker": "駐在兵ダディル",
    "box": "dialogue",
    "jp": "入隊したいのなら、[n]本国ラファールの軍本部に行ってみたまえ。",
-   "en": "",
+   "en": "If you want to enlist, try army headquarters in[n]Rafale itself.",
    "at": [
     "35B9",
     "35D7"
@@ -1743,7 +1743,7 @@
    "speaker": "駐在兵ダディル",
    "box": "dialogue",
    "jp": "おいおい、用がないのならウロウロせんでくれ。[n]仮にもここは軍隊の本部なのだからな。",
-   "en": "",
+   "en": "Hey now, don't go wandering around if you've no[n]business here. This is supposed to be a military[n]base, you know.",
    "at": [
     "369F",
     "36D7"
@@ -1771,7 +1771,7 @@
    "speaker": "駐在兵ジャンブ",
    "box": "dialogue",
    "jp": "ぐが～ぁ、ぐが～ぁ……。",
-   "en": "",
+   "en": "Snoooore... Snoooore...",
    "at": [
     "379A"
    ],
@@ -1797,7 +1797,7 @@
    "speaker": "駐在兵ガルゼルブ",
    "box": "dialogue",
    "jp": "ここは会議室。[n]戦（いくさ）の際に作戦会議を行う場所だ。",
-   "en": "",
+   "en": "This is the council room. In times of war, this is[n]where we plan our strategy.",
    "at": [
     "3853",
     "386D"
@@ -1826,7 +1826,7 @@
    "speaker": "駐在兵ガルゼルブ",
    "box": "dialogue",
    "jp": "もっともここ１０年ほどは、朝のミーティング[n]くらいにしか使っていないけどな。",
-   "en": "",
+   "en": "Mind you, for the last ten years or so, we[n]haven't used it for much besides the morning[n]meeting.",
    "at": [
     "3930",
     "3966"
@@ -1854,7 +1854,7 @@
    "speaker": "受け付けダーゼル",
    "box": "dialogue",
    "jp": "他国への荷物の搬入、搬出の際は、[n]必ず交易所の検査を受けてください。",
-   "en": "",
+   "en": "All cargo shipped to or from other countries[n]must be inspected here at the trading post.",
    "at": [
     "3A27",
     "3A53"
@@ -1883,7 +1883,7 @@
    "speaker": "受け付けダーゼル",
    "box": "dialogue",
    "jp": "無断で荷物を運び込んだり、持ち出したりすると、[n]王国法で罰せられますよ。",
-   "en": "",
+   "en": "Moving cargo in or out without permission is[n]punishable under the law of the kingdom.",
    "at": [
     "3B10",
     "3B4A"
@@ -1911,7 +1911,7 @@
    "speaker": "船員ガムリア",
    "box": "dialogue",
    "jp": "う～ん、この書類、[n]どうやって書けばいいんだ…？",
-   "en": "",
+   "en": "Hmmm... How in the world am I supposed to fill in[n]this form...?",
    "at": [
     "3BFF",
     "3C1D"
@@ -1940,7 +1940,7 @@
    "speaker": "船員ガムリア",
    "box": "dialogue",
    "jp": "まったく、こんなデスクワークは、[n]船乗りにゃあ、わかんねぇよ！！",
-   "en": "",
+   "en": "Blast it, a sailor's got no clue about desk work[n]like this!!",
    "at": [
     "3CD0",
     "3CFC"
@@ -1968,7 +1968,7 @@
    "speaker": "交易所職員バニングス",
    "box": "dialogue",
    "jp": "最近この国に不審物を持ち込む輩がおってな、[n]港に降ろされる荷物を厳重に調べておるのだよ。",
-   "en": "",
+   "en": "Lately, certain types have been bringing[n]suspicious articles into the country, so we're[n]checking everything unloaded at the port very[n]strictly.",
    "at": [
     "3DC6",
     "3DFC"
@@ -1997,7 +1997,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…不審物？",
-   "en": "",
+   "en": "...Suspicious articles?",
    "at": [
     "3E97"
    ],
@@ -2024,7 +2024,7 @@
    "speaker": "交易所職員バニングス",
    "box": "dialogue",
    "jp": "…うむ。[n]なんでも“てっぽう”とかいう、[n]鉄でできた武器らしいんだが…。",
-   "en": "",
+   "en": "...Mm. Some kind of weapon made of iron, so I[n]hear. \"Guns,\" they call them...",
    "at": [
     "3F40",
     "3F54",
@@ -2055,7 +2055,7 @@
    "speaker": "交易所職員バニングス",
    "box": "dialogue",
    "jp": "まったく、ハイラッドから来る船は、[n]いつも変な道具を持ち帰って来る。[n]…あの国はいったい何を作っているんだ？",
-   "en": "",
+   "en": "Honestly, the ships from Hailad always bring[n]back such strange contraptions. ...What on earth[n]are they making in that country?",
    "at": [
     "404B",
     "4079",
@@ -2085,7 +2085,7 @@
    "speaker": "貿易商人ハワード",
    "box": "dialogue",
    "jp": "レムリアの港町、[n]ブーイッドの商人アークランドさんは、[n]いつもタマゴを大量に仕入れてくれる。",
-   "en": "",
+   "en": "Arkland-san, a merchant in the port town of[n]Booid in Lemuria, always buys eggs from me by[n]the cartload.",
    "at": [
     "416C",
     "4188",
@@ -2116,7 +2116,7 @@
    "speaker": "貿易商人ハワード",
    "box": "dialogue",
    "jp": "あの人が貿易パートナーでいてくれる限り、[n]私は一生安泰だよ。[n]はっはっは。",
-   "en": "",
+   "en": "As long as he stays my trading partner, I'm set[n]for life. Ha ha ha!",
    "at": [
     "4277",
     "42AB",
@@ -2146,7 +2146,7 @@
    "speaker": "ラッド",
    "box": "dialogue",
    "jp": "今度の建国祭で、メリィーヌ姫の即位パレードが[n]行われるそうじゃないか！",
-   "en": "",
+   "en": "I hear there'll be a coronation parade for[n]Princess Merine at the Founding Festival!",
    "at": [
     "436C",
     "43A4"
@@ -2175,7 +2175,7 @@
    "speaker": "ラッド",
    "box": "dialogue",
    "jp": "これは姫を間近で見るまたとないチャンス！[n]……ああ、早く祭りの日にならぬかな……。",
-   "en": "",
+   "en": "It's the chance of a lifetime to see the[n]princess up close! ...Aah, if only the festival[n]would hurry up and get here...",
    "at": [
     "444D",
     "4481"
@@ -2203,7 +2203,7 @@
    "speaker": "マーリム",
    "box": "dialogue",
    "jp": "うちの人ったら、[n]朝から晩までメリィーヌ姫の話ばかりしているの。",
-   "en": "",
+   "en": "That husband of mine talks about nothing but[n]Princess Merine from morning till night.",
    "at": [
     "4542",
     "455E"
@@ -2232,7 +2232,7 @@
    "speaker": "マーリム",
    "box": "dialogue",
    "jp": "まったく男って、暇な生き物よね。そんな[n]暇があったら掃除のひとつでも手伝って欲しいわ。",
-   "en": "",
+   "en": "Honestly, men have way too much time on their[n]hands. If he's got that much to spare, he could[n]at least help me with the cleaning.",
    "at": [
     "461F",
     "4651"
@@ -2260,7 +2260,7 @@
    "speaker": "カーチス",
    "box": "dialogue",
    "jp": "エニーは毎日、外に遊びに出る度に、[n]ああやって泣いて帰って来るんじゃ。",
-   "en": "",
+   "en": "Every single day, Annie goes out to play and[n]comes home crying like that, poor thing.",
    "at": [
     "471F",
     "474D"
@@ -2289,7 +2289,7 @@
    "speaker": "カーチス",
    "box": "dialogue",
    "jp": "いったいなにがあったんじゃろうな……。",
-   "en": "",
+   "en": "What in the world happened to her, eh...?",
    "at": [
     "4802"
    ],
@@ -2316,7 +2316,7 @@
    "speaker": "カーチス",
    "box": "dialogue",
    "jp": "しばらくエニーを外に出さんほうがいいかのう。",
-   "en": "",
+   "en": "Maybe we'd best keep Annie indoors for a[n]while...",
    "at": [
     "48C6"
    ],
@@ -2342,7 +2342,7 @@
    "speaker": "エニー",
    "box": "dialogue",
    "jp": "お姉ちゃんね、エニーにだけリンゴくれないの。[n]他のお友達にはみんなあげてるのに……。",
-   "en": "",
+   "en": "The big girl won't give any apples to Annie. Just[n]Annie. She gives them to all my friends...",
    "at": [
     "4997",
     "49CF"
@@ -2371,7 +2371,7 @@
    "speaker": "エニー",
    "box": "dialogue",
    "jp": "お姉ちゃん、きっとエニーのこと嫌いなんだわ。[n]ぐすっ、ぐすっ……。",
-   "en": "",
+   "en": "I bet she hates Annie. *Sniff, sniff*...",
    "at": [
     "4A86",
     "4ABE"
@@ -2400,7 +2400,7 @@
    "speaker": "エニー",
    "box": "dialogue",
    "jp": "ぐすっ……。[n]あのね、リンゴをくれないのは[n]ナーバお姉ちゃんじゃないよ……。",
-   "en": "",
+   "en": "*Sniff*... Um, it's not Big Sis Narva who won't[n]give me apples...",
    "at": [
     "4B6E",
     "4B86",
@@ -2431,7 +2431,7 @@
    "speaker": "エニー",
    "box": "dialogue",
    "jp": "お外にいる、バンダナを巻いたお姉ちゃんなの。[n]ぐすっ、ぐすっ……。",
-   "en": "",
+   "en": "It's the big girl outside, the one with the[n]bandana. *Sniff, sniff*...",
    "at": [
     "4C5F",
     "4C97"
@@ -2460,7 +2460,7 @@
    "speaker": "エニー",
    "box": "dialogue",
    "jp": "ぐすん、ぐすん……。",
-   "en": "",
+   "en": "*Sob*... *sob*...",
    "at": [
     "4D42"
    ],
@@ -2486,7 +2486,7 @@
    "speaker": "ナーバ",
    "box": "dialogue",
    "jp": "最近、私の大切な妹のエニーをイジめる奴が[n]いるらしいのよ。",
-   "en": "",
+   "en": "Somebody's been picking on my precious little[n]sister Annie lately.",
    "at": [
     "4DFB",
     "4E2F"
@@ -2515,7 +2515,7 @@
    "speaker": "ナーバ",
    "box": "dialogue",
    "jp": "そんなことをする奴は、私が見つけたら、[n]ただじゃおかないわ！",
-   "en": "",
+   "en": "And when I find out who's doing it, they're not[n]getting off easy!",
    "at": [
     "4ED0",
     "4F02"
@@ -2544,7 +2544,7 @@
    "speaker": "ナーバ",
    "box": "dialogue",
    "jp": "コテンコテンのグシャングシャンに[n]してやるんだからっ！",
-   "en": "",
+   "en": "I'm gonna smash 'em and mash 'em till there's[n]nothing left but mush!",
    "at": [
     "4FA7",
     "4FD3"
@@ -2573,7 +2573,7 @@
    "speaker": "ナーバ",
    "box": "dialogue",
    "jp": "私がエニーにリンゴをあげない？[n]馬鹿言っちゃいけないわよ！",
-   "en": "",
+   "en": "Me, not give Annie any apples? Don't be stupid!",
    "at": [
     "507E",
     "50A8"
@@ -2602,7 +2602,7 @@
    "speaker": "ナーバ",
    "box": "dialogue",
    "jp": "エニーはこの世に２人といない大切な妹なのよ！[n]自分だけ食べて、エニーにあげないなんてこと[n]あるわけないじゃない！",
-   "en": "",
+   "en": "Annie's my precious little sister, the only one[n]I've got in the whole world! I'd never eat them[n]all myself and not give her any!",
    "at": [
     "5153",
     "518B",
@@ -2633,7 +2633,7 @@
    "speaker": "ナーバ",
    "box": "dialogue",
    "jp": "まったく、私がエニーをイジめたなんて[n]失礼しちゃうわ、[n]ぷん、ぷん……！！",
-   "en": "",
+   "en": "Honestly, saying that I'd pick on Annie! How rude[n]can you get? Hmph! Hmph!!",
    "at": [
     "5273",
     "52A3",
@@ -2663,7 +2663,7 @@
    "speaker": "武器屋ガッド",
    "box": "dialogue",
    "jp": "いらっしゃい！[n]冒険に欠かせない武器、防具なら当店に！[n]さあ買った、買った。",
-   "en": "",
+   "en": "Welcome! You can't have an adventure without[n]weapons and armor, and we've got the lot! Come[n]on, buy, buy!",
    "at": [
     "536E",
     "5388",
@@ -2694,7 +2694,7 @@
    "speaker": "武器屋ガッド",
    "box": "dialogue",
    "jp": "冒険の前にはこのガッドの顔を思い出してムダに[n]命を落とすんじゃねえぞ！",
-   "en": "",
+   "en": "Before you go off adventuring, remember[n]ol' Gadd's face, and don't go throwing your[n]life away!",
    "at": [
     "547A",
     "54B2"
@@ -2722,7 +2722,7 @@
    "speaker": "道具屋ナーバス",
    "box": "dialogue",
    "jp": "町の外には魔獣がいっぱい。[n]そんな時はうちのアイテムがお役に立つわよ。[n]どう、おひとつ買ってかない？",
-   "en": "",
+   "en": "It's crawling with demon beasts outside town.[n]That's when my items come in handy. How about[n]it, won't you buy a little something?",
    "at": [
     "5569",
     "558F",
@@ -2753,7 +2753,7 @@
    "speaker": "道具屋ナーバス",
    "box": "dialogue",
    "jp": "きっとうちで買っておいてよかったって思う時が[n]来るわよ。わたしが保証する。",
-   "en": "",
+   "en": "The time will come when you'll be glad you bought[n]it here. I guarantee it.",
    "at": [
     "568F",
     "56C7"
@@ -2781,7 +2781,7 @@
    "speaker": "冒険者ジャニール",
    "box": "dialogue",
    "jp": "エストリア大陸は自然に恵まれた美しい国。[n]しかしそれだけに、そこをすみかとする魔獣も[n]数多い……。",
-   "en": "",
+   "en": "Estoria is a beautiful land, blessed by nature.[n]But for that very reason, many demon beasts[n]make their home here as well...",
    "at": [
     "578B",
     "57BF",
@@ -2812,7 +2812,7 @@
    "speaker": "冒険者ジャニール",
    "box": "dialogue",
    "jp": "町の外を歩くのなら必ず戦える用意を[n]していけよ。[n]森の中で突然魔獣に襲われるなんて、[n]決して珍しいことではないのだからね。",
-   "en": "",
+   "en": "If you walk outside town, always be ready to[n]fight. Getting jumped by a beast in the middle[n]of the forest is nothing unusual at all.",
    "at": [
     "589C",
     "58CA",
@@ -2845,7 +2845,7 @@
    "speaker": "冒険者ジャニール",
    "box": "dialogue",
    "jp": "……しかし、魔獣達にとって、[n]我々は迷惑きわまりない存在なのだろうな。",
-   "en": "",
+   "en": "...Though I suppose that to the beasts, we're[n]the ones who are a terrible nuisance.",
    "at": [
     "59DA",
     "5A02"
@@ -2874,7 +2874,7 @@
    "speaker": "冒険者ジャニール",
    "box": "dialogue",
    "jp": "彼らは自分たちの縄張りを守ろうとして[n]襲ってくるにすぎない。[n]それを我々は鋭利な刃物を使い戦う。",
-   "en": "",
+   "en": "They only attack us to protect their own[n]territory. And we answer them with[n]sharpened blades.",
    "at": [
     "5AC5",
     "5AF5",
@@ -2905,7 +2905,7 @@
    "speaker": "冒険者ジャニール",
    "box": "dialogue",
    "jp": "自分たちの命を守るためとはいえ、[n]理不尽であることには変わりはないな。",
-   "en": "",
+   "en": "We do it to protect our own lives, but that[n]doesn't make it any less unfair.",
    "at": [
     "5BD4",
     "5C00"

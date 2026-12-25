@@ -18,7 +18,7 @@
    "speaker": "ジークハルト",
    "box": "dialogue",
    "jp": "…わ、私の剣を[n]破るとは…！",
-   "en": "",
+   "en": "Y-you have broken... my[n]sword...!",
    "at": [
     "0677",
     "0691"
@@ -47,7 +47,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "あんたも強かったぜっ！",
-   "en": "",
+   "en": "You were pretty tough[n]yourself!",
    "at": [
     "0711"
    ],
@@ -74,7 +74,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…なんて強さなんだ、[n]あんたってヤツは…！！",
-   "en": "",
+   "en": "Man, you are... just how strong[n]can one guy be...!!",
    "at": [
     "07D6",
     "07F6"
@@ -103,7 +103,7 @@
    "speaker": "豪剣のジークハルト",
    "box": "dialogue",
    "jp": "…ふっ、所詮その程度か。",
-   "en": "",
+   "en": "Hmph. So that is all you have.",
    "at": [
     "0887"
    ],
@@ -130,7 +130,7 @@
    "speaker": "豪剣のジークハルト",
    "box": "dialogue",
    "jp": "やはりこの私を心底震撼させる[n]戦士などこの世にはおらん…。",
-   "en": "",
+   "en": "As I thought, there is no[n]warrior in this world who can[n]shake me to the core...",
    "at": [
     "08E8",
     "0910"
@@ -159,7 +159,7 @@
    "speaker": "豪剣のジークハルト",
    "box": "dialogue",
    "jp": "…そういうことか……。",
-   "en": "",
+   "en": "...So that is how it is...",
    "at": [
     "0975"
    ],
@@ -186,7 +186,7 @@
    "speaker": "豪剣のジークハルト",
    "box": "dialogue",
    "jp": "さあかかってこい！[n]己の持つ力、全てでなっ！！",
-   "en": "",
+   "en": "Now, come at me! With all the[n]strength that is in you!!",
    "at": [
     "0A35",
     "0A53"

@@ -19,7 +19,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "よっしゃ！[n]魔獣ごときに俺達が[n]負けるかよっ！",
-   "en": "",
+   "en": "All right! Like we'd ever lose[n]to a bunch of beasts!",
    "at": [
     "0573",
     "0589",
@@ -50,7 +50,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "魔獣なんかに[n]負けちまうとはな…[n]ついてねぇぜ……。",
-   "en": "",
+   "en": "Beaten by a bunch of beasts,[n]huh... Just my luck...",
    "at": [
     "065F",
     "0677",

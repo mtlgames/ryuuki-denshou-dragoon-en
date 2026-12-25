@@ -19,7 +19,7 @@
    "speaker": "大魔導ドゥフト",
    "box": "dialogue",
    "jp": "…待ってたわよ、[n]あんた。",
-   "en": "",
+   "en": "I've been waiting for[n]you, dearie.",
    "at": [
     "00E2",
     "00FE"
@@ -48,7 +48,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…ドゥフト！！[n]あなた、[n]どうしてここに！？",
-   "en": "",
+   "en": "Duft!! What are you[n]doing here!?",
    "at": [
     "0551",
     "056B",
@@ -79,7 +79,7 @@
    "speaker": "大魔導ドゥフト",
    "box": "dialogue",
    "jp": "…くっくっくっ、[n]私は今じゃガルバードって[n]国の幹部なのさ。",
-   "en": "",
+   "en": "Heh heh heh! These days I sit[n]among the leaders of a country[n]called Galbard.",
    "at": [
     "0620",
     "063C",
@@ -110,7 +110,7 @@
    "speaker": "大魔導ドゥフト",
    "box": "dialogue",
    "jp": "そして我が帝国が世界すべてを[n]手に入れる為にはアンタの[n]存在が邪魔なのよ。",
-   "en": "",
+   "en": "And for our Empire to claim[n]the whole world, you are[n]simply in the way.",
    "at": [
     "06B5",
     "06DD",
@@ -168,7 +168,7 @@
    "speaker": "大魔導ドゥフト",
    "box": "dialogue",
    "jp": "あんたの時代は終わるんだよ。[n]そしてこれからはマーシュ様が[n]この世界の支配者になられる！",
-   "en": "",
+   "en": "Your age is over. From now on,[n]Marsh-sama shall be the ruler[n]of this world!",
    "at": [
     "07A5",
     "07CD",
@@ -199,7 +199,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…ドゥフト。[n]まさかそこまで闇に魂を[n]喰われてしまっていたとは…。",
-   "en": "",
+   "en": "Duft... I never thought you[n]had let the darkness devour so[n]much of your soul...",
    "at": [
     "0883",
     "089B",
@@ -230,7 +230,7 @@
    "speaker": "大魔導ドゥフト",
    "box": "dialogue",
    "jp": "なんだとっ！！",
-   "en": "",
+   "en": "What did you say!?",
    "at": [
     "0950"
    ],
@@ -257,7 +257,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "堕落した星よ…。[n]あなたのその運命、[n]ここで私が断ち切ります！",
-   "en": "",
+   "en": "Fallen star... Here and now,[n]I shall sever that destiny[n]of yours!",
    "at": [
     "0999",
     "09B5",
@@ -288,7 +288,7 @@
    "speaker": "大魔導ドゥフト",
    "box": "dialogue",
    "jp": "…くっくっく、[n]あんたがこの私を？[n]笑わせてくれるじゃない。",
-   "en": "",
+   "en": "Heh heh heh! You, sever me?[n]Oh, don't make me laugh.",
    "at": [
     "0A62",
     "0A7C",
@@ -319,7 +319,7 @@
    "speaker": "大魔導ドゥフト",
    "box": "dialogue",
    "jp": "ならかかっておいで。[n]そして死んでから後悔おし。",
-   "en": "",
+   "en": "Come at me, then. And once[n]you're dead, you can regret...",
    "at": [
     "0AF7",
     "0B17"
@@ -348,7 +348,7 @@
    "speaker": "大魔導ドゥフト",
    "box": "dialogue",
    "jp": "この私を、[n]見くびったことを！！",
-   "en": "",
+   "en": "...that you ever[n]underestimated me!!",
    "at": [
     "0BA8",
     "0BBE"
@@ -404,7 +404,7 @@
    "speaker": "大魔導ドゥフト",
    "box": "dialogue",
    "jp": "…さすがは星の国の女王…、[n]そう簡単にはくたばらんか。",
-   "en": "",
+   "en": "I'd expect no less from the[n]Queen of the Land of Stars...[n]You don't die easily.",
    "at": [
     "12A9",
     "12CF"
@@ -433,7 +433,7 @@
    "speaker": "大魔導ドゥフト",
    "box": "dialogue",
    "jp": "…でもこれで終わったと[n]思わないことね。",
-   "en": "",
+   "en": "But don't you go thinking this[n]is over.",
    "at": [
     "132E",
     "1350"
@@ -462,7 +462,7 @@
    "speaker": "大魔導ドゥフト",
    "box": "dialogue",
    "jp": "次に会った時には[n]必ずしとめてあげるわ！",
-   "en": "",
+   "en": "The next time we meet, I'll[n]finish you off for certain!",
    "at": [
     "13A5",
     "13C1"
@@ -491,7 +491,7 @@
    "speaker": "大魔導ドゥフト",
    "box": "dialogue",
    "jp": "ホーッホッホッ！！！",
-   "en": "",
+   "en": "Ohohohoho!!!",
    "at": [
     "141C"
    ],
@@ -518,7 +518,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…き、消えた！！",
-   "en": "",
+   "en": "Sh-she vanished!!",
    "at": [
     "1605"
    ],
@@ -545,7 +545,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…何者なんだ、[n]アイツは？",
-   "en": "",
+   "en": "Who the hell was that?",
    "at": [
     "1684",
     "169E"
@@ -574,7 +574,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…彼女は星の民…。[n]この塔の先にある世界に[n]生きる、選ばれし人間……",
-   "en": "",
+   "en": "She is one of the Star Folk...[n]the chosen, who live in the[n]world beyond this tower...",
    "at": [
     "191C",
     "193A",
@@ -605,7 +605,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…星の民？",
-   "en": "",
+   "en": "The Star Folk?",
    "at": [
     "19E3"
    ],
@@ -632,7 +632,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…さあ急ぎましょう…[n]みなさん。[n]時は一刻を争いますよ。",
-   "en": "",
+   "en": "Come, let us hurry, everyone.[n]We have not a moment to lose.",
    "at": [
     "1A28",
     "1A48",

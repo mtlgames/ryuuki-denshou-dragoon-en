@@ -19,7 +19,7 @@
    "speaker": "ガガール",
    "box": "dialogue",
    "jp": "どうぞ、会議室へ。[n]中でランドール様がお待ちになられております。",
-   "en": "",
+   "en": "Please, step into the council chamber.[n]Randall-sama is waiting for you inside.",
    "at": [
     "015C",
     "017A"
@@ -48,7 +48,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "こんにちは、[n]ランドールさん。",
-   "en": "",
+   "en": "Hello, Randall-san.",
    "at": [
     "06BC",
     "06D4"
@@ -77,7 +77,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "おお、よく来てくれた。[n]待っていたよ。",
-   "en": "",
+   "en": "Ah, good of you to come. I[n]have been expecting you.",
    "at": [
     "075C",
     "077E"
@@ -106,7 +106,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "それでミュウの故郷を探すのを[n]手伝ってもらえるんですか？",
-   "en": "",
+   "en": "So, will you help us look for[n]May's home?",
    "at": [
     "07CE",
     "07F6"
@@ -135,7 +135,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "うむ、その事については[n]食事でもしながらゆっくり[n]話そう。",
-   "en": "",
+   "en": "Mm, as for that, let us talk it[n]over at leisure while we dine.",
    "at": [
     "0856",
     "0878",
@@ -166,7 +166,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "とりあえず、かけてくれ。",
-   "en": "",
+   "en": "For now, please have a seat.",
    "at": [
     "08EA"
    ],
@@ -193,7 +193,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…あ、あの、ランドールさん、[n]ミュウのこと、どうなったん[n]ですか？",
-   "en": "",
+   "en": "...U-Um, Randall-san, what's[n]been decided about May?",
    "at": [
     "188A",
     "18B2",
@@ -224,7 +224,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "まあ、待ちたまえ。[n]今、食事を運ばせる。[n]話は食事をしながらゆっくり[n]しようではないか。",
-   "en": "",
+   "en": "Now, now, be patient. I'll have[n]the food brought in. Let us[n]take our time and talk over[n]dinner, shall we?",
    "at": [
     "1958",
     "1976",
@@ -257,7 +257,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "おい、キートン！[n]キートンはいるか！？",
-   "en": "",
+   "en": "You there, Keaton! Is[n]Keaton about!?",
    "at": [
     "1A14",
     "1A30"
@@ -286,7 +286,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "ランドール様、[n]何かご用でしょうか？",
-   "en": "",
+   "en": "You called for me, Randall-sama?",
    "at": [
     "1C4C",
     "1C66"
@@ -315,7 +315,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "お客様に、[n]お食事をお持ちしなさい。",
-   "en": "",
+   "en": "Bring our guests their dinner.",
    "at": [
     "1CF2",
     "1D08"
@@ -344,7 +344,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "はい、かしこまりました。",
-   "en": "",
+   "en": "Yes, sir. Right away.",
    "at": [
     "1DBC"
    ],
@@ -371,7 +371,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "あ、あのランドールさん、[n]僕たち別に食事なんて…。",
-   "en": "",
+   "en": "U-Um, Randall-san, we don't[n]really need any dinner...",
    "at": [
     "2062",
     "2086"
@@ -400,7 +400,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "まあまあ、遠慮せずに。",
-   "en": "",
+   "en": "Come, come, don't be shy.",
    "at": [
     "2111"
    ],
@@ -427,7 +427,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "話というものは食事を[n]とりながらこそ、弾むものだ。",
-   "en": "",
+   "en": "It is over a good meal[n]that conversation truly[n]comes alive.",
    "at": [
     "2168",
     "2188"
@@ -456,7 +456,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "それに、そちらのお嬢さんは、[n]ずいぶん空腹のようですしな。",
-   "en": "",
+   "en": "Besides, that young lady there[n]seems to be quite famished.",
    "at": [
     "21E5",
     "220D"
@@ -485,7 +485,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ごっは～ん！[n]ごっは～ん！！",
-   "en": "",
+   "en": "Foo-ood! Foo-ood!!",
    "at": [
     "22FD",
     "2315"
@@ -542,7 +542,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "まったく……、",
-   "en": "",
+   "en": "Good grief...",
    "at": [
     "246A"
    ],
@@ -569,7 +569,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "喰いしん坊の妹をもつと、[n]兄の僕まで恥ずかしい[n]思いをするよ。",
-   "en": "",
+   "en": "When your little sister's a[n]glutton, even her brother ends[n]up embarrassed.",
    "at": [
     "24B5",
     "24D9",
@@ -600,7 +600,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "あ～っ、[n]今、ミリィのこと、[n]喰いしん坊って言ったでしょ！",
-   "en": "",
+   "en": "Heeey! You just called Millie a[n]glutton, didn't you!?",
    "at": [
     "25C8",
     "25DC",
@@ -631,7 +631,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "だってそうだろ！？",
-   "en": "",
+   "en": "Well, you are one!",
    "at": [
     "26D7"
    ],
@@ -658,7 +658,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ちがうもん、[n]喰いしん坊はお兄ちゃん[n]だもん！！",
-   "en": "",
+   "en": "Nuh-uh! You're the glutton,[n]Big Brother!!",
    "at": [
     "2758",
     "2770",
@@ -689,7 +689,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "ふふふっ。",
-   "en": "",
+   "en": "Hee hee hee.",
    "at": [
     "2810"
    ],
@@ -716,7 +716,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "まあまあ、２人とも[n]やめなさい。[n]ミュウさんにも笑われて[n]いるぞ。",
-   "en": "",
+   "en": "Now, now, stop it, you two.[n]Look, even May-san is[n]laughing at you.",
    "at": [
     "288D",
     "28AB",
@@ -749,7 +749,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "ふふふっ、[n]相変わらず仲がいいですね、[n]セディさんとミリィちゃん。",
-   "en": "",
+   "en": "Hee hee hee. You two get along[n]as well as ever, Sedon-san,[n]Millie-chan.",
    "at": [
     "29FB",
     "2A11",
@@ -780,7 +780,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……あ～あ、[n]またミュウに喰いしん坊の話で[n]笑われちゃった。",
-   "en": "",
+   "en": "...Aww, May's laughing at us[n]over that glutton thing again.",
    "at": [
     "2AC0",
     "2AD8",
@@ -811,7 +811,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "でも食べる事が楽しいのって[n]いいことですわ、セディさん。",
-   "en": "",
+   "en": "But I think it is good to enjoy[n]eating, Sedon-san.",
    "at": [
     "2B4D",
     "2B73"
@@ -840,7 +840,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "私、何を食べても[n]美味しいなんて感じた[n]ことがないから…。",
-   "en": "",
+   "en": "You see, no matter what I eat,[n]I have never once felt that it[n]was delicious...",
    "at": [
     "2BCC",
     "2BE8",
@@ -898,7 +898,7 @@
    "speaker": "ウェイター",
    "box": "dialogue",
    "jp": "失礼します。",
-   "en": "",
+   "en": "Pardon me.",
    "at": [
     "2E60"
    ],
@@ -925,7 +925,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "おっと、食事が[n]運ばれてきたみたいだぞ。",
-   "en": "",
+   "en": "Oh, it seems our dinner has[n]arrived.",
    "at": [
     "2EDF",
     "2EF9"
@@ -954,7 +954,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "うわ～っ、すっごーい！[n]こんな料理初めてっ！",
-   "en": "",
+   "en": "Wooow, amazing! Millie's never[n]seen food like this!",
    "at": [
     "4365",
     "4387"
@@ -983,7 +983,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ラ、ランドールさん、[n]こんなに食べちゃって[n]いいんですか？",
-   "en": "",
+   "en": "R-Randall-san, is it really[n]okay for us to eat all this?",
    "at": [
     "440F",
     "442F",
@@ -1014,7 +1014,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "どうぞどうぞ。[n]さあ、遠慮せずに、[n]好きなだけ食べてくれたまえ。",
-   "en": "",
+   "en": "By all means. Come,[n]don't be shy, eat as[n]much as you please.",
    "at": [
     "44D5",
     "44EF",
@@ -1045,7 +1045,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "やったー！[n]よ～し、ミリィ明日のぶんまで[n]食べちゃうぞ！！",
-   "en": "",
+   "en": "Yaaay! Okay, Millie's gonna eat[n]enough for tomorrow, too!!",
    "at": [
     "459D",
     "45B3",
@@ -1076,7 +1076,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "んぐんぐんぐ……[n]ん～っ、おいしいっ！！",
-   "en": "",
+   "en": "Nom nom nom... Mmmm, yummy!!",
    "at": [
     "4632",
     "464E"
@@ -1105,7 +1105,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "むしゃむしゃむしゃ……[n]は～っ、こんなおいしい[n]料理食べたの初めてだよ！",
-   "en": "",
+   "en": "Munch, munch, munch... Haah,[n]I've never eaten food this[n]good before!",
    "at": [
     "46D8",
     "46FA",
@@ -1136,7 +1136,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "ははは、そんなに[n]喜んでもらえると[n]私も嬉しいよ。",
-   "en": "",
+   "en": "Ha ha ha. It pleases me to see[n]you enjoy it so much.",
    "at": [
     "477A",
     "4796",
@@ -1167,7 +1167,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "さあ、ミュウさんも[n]遠慮せずに、どうぞ[n]お召し上がりになって。",
-   "en": "",
+   "en": "Come, May-san, don't be shy.[n]Please, help yourself.",
    "at": [
     "4806",
     "4824",
@@ -1198,7 +1198,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そうだよ、[n]ミュウもいっぱい食べなよ。[n]すっごくおいしいよ。",
-   "en": "",
+   "en": "Yeah, you should eat lots too,[n]May. It's really good.",
    "at": [
     "4926",
     "493C",
@@ -1229,7 +1229,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "……う、うん。",
-   "en": "",
+   "en": "...O-Okay.",
    "at": [
     "49EA"
    ],
@@ -1256,7 +1256,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ぱくぱくぱく！",
-   "en": "",
+   "en": "Chomp, chomp, chomp!",
    "at": [
     "4AC6"
    ],
@@ -1283,7 +1283,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "むしゃむしゃむしゃ！",
-   "en": "",
+   "en": "Munch, munch, munch!",
    "at": [
     "4B48"
    ],
@@ -1310,7 +1310,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "んぐんぐ……",
-   "en": "",
+   "en": "Nom, nom...",
    "at": [
     "4BD0"
    ],
@@ -1337,7 +1337,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "むぐむぐむぐ……",
-   "en": "",
+   "en": "Mmph, mmph, mmph...",
    "at": [
     "4C55"
    ],
@@ -1364,7 +1364,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ところでランドールさん、[n]そろそろミュウの生まれ故郷を[n]探す手助けをしてくれるか[n]どうか教えてもらえませんか。",
-   "en": "",
+   "en": "By the way, Randall-san,[n]could you tell us now if[n]you'll help us look for the[n]place May was born?",
    "at": [
     "4CA7",
     "4CCB",
@@ -1397,7 +1397,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "そうだな、[n]それではミュウさんの[n]処遇についてお話ししよう。",
-   "en": "",
+   "en": "Indeed. Then let us discuss[n]what is to be done with[n]May-san.",
    "at": [
     "4DAB",
     "4DC1",
@@ -1428,7 +1428,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "ミュウさんの処遇だが…",
-   "en": "",
+   "en": "As for what is to be done with[n]May-san...",
    "at": [
     "4E41"
    ],
@@ -1455,7 +1455,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "我々が頂くことにしたよ。",
-   "en": "",
+   "en": "We have decided to take her[n]for ourselves.",
    "at": [
     "4EDD"
    ],
@@ -1482,7 +1482,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…………えっ！？",
-   "en": "",
+   "en": "......Huh!?",
    "at": [
     "4F37"
    ],
@@ -1509,7 +1509,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "まったく、子供というのは人を[n]疑うこともしらない、馬鹿げた[n]生き物だな。",
-   "en": "",
+   "en": "My, my, what ridiculous[n]creatures children are.[n]They don't even know how[n]to doubt people.",
    "at": [
     "4F9B",
     "4FC3",
@@ -1540,7 +1540,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "……いやいや、[n]君には感謝しているよ。[n]おかげで私も皇帝陛下に[n]会わせる顔が出来た。",
-   "en": "",
+   "en": "...No, no, I am grateful to[n]you. Thanks to you, I can[n]look His Majesty the Emperor[n]in the face.",
    "at": [
     "503D",
     "5057",
@@ -1573,7 +1573,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "それってどういうこと……",
-   "en": "",
+   "en": "What do you mean by that...?",
    "at": [
     "50F1"
    ],
@@ -1600,7 +1600,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ふわぁ～、なんかミリィ、[n]急に眠くなっちゃった…",
-   "en": "",
+   "en": "Hwaaah... Millie got kinda[n]sleepy all of a sudden...",
    "at": [
     "518C",
     "51B0"
@@ -1629,7 +1629,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "もうダメ…、[n]おやすみなさい、[n]お兄ちゃん……",
-   "en": "",
+   "en": "Can't stay awake... Good[n]night, Big Brother...",
    "at": [
     "5208",
     "5220",
@@ -1660,7 +1660,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミ、ミリィ…！",
-   "en": "",
+   "en": "M-Millie...!",
    "at": [
     "535E"
    ],
@@ -1687,7 +1687,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…な、なんだ、[n]ぼ、僕もすごく眠いぞ…",
-   "en": "",
+   "en": "...Wh-What's going on? I-I'm[n]really sleepy too...",
    "at": [
     "5435",
     "544F"
@@ -1716,7 +1716,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "どうしたんだろう…、[n]と、とても耐えられない…",
-   "en": "",
+   "en": "What's wrong with me...? I-I[n]can't fight it...",
    "at": [
     "54A7",
     "54C7"
@@ -1745,7 +1745,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "ふふふ……、[n]たわいのない……。",
-   "en": "",
+   "en": "Heh heh heh... How very[n]simple...",
    "at": [
     "55F7",
     "560F"
@@ -1774,7 +1774,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "セディさん…？[n]ミリィさん…！？",
-   "en": "",
+   "en": "Sedon-san...? Millie-san...!?",
    "at": [
     "57A3",
     "57BD"
@@ -1803,7 +1803,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "む…、あの少女には[n]薬が効いていない…？",
-   "en": "",
+   "en": "Hm...? The drug has no effect[n]on that girl...?",
    "at": [
     "584A",
     "5868"
@@ -1832,7 +1832,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "食事に入っていた睡眠薬は、[n]多量なら巨獣すら眠らす[n]強力なもの…。",
-   "en": "",
+   "en": "The sleeping drug in that food[n]is strong enough to put even a[n]giant beast to sleep, in a[n]large dose...",
    "at": [
     "594E",
     "5974",
@@ -1863,7 +1863,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "しかしそれを口にしたにも[n]かかわらず、まったく眠気を[n]催さないとはな……。",
-   "en": "",
+   "en": "And yet she has swallowed it[n]and shows not the slightest[n]sign of drowsiness...",
    "at": [
     "59EA",
     "5A0E",
@@ -1894,7 +1894,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "セディさんや、ミリィさんが[n]なんで急に寝ちゃったり[n]したんですか……！？",
-   "en": "",
+   "en": "Why did Sedon-san and[n]Millie-san suddenly fall[n]asleep...!?",
    "at": [
     "5ABC",
     "5AE2",
@@ -1925,7 +1925,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "なるほど……。[n]皇帝陛下が執心するだけあって[n]ただの少女ではないって[n]わけか……。",
-   "en": "",
+   "en": "I see... So she is no ordinary[n]girl. Small wonder His[n]Majesty the Emperor is so[n]taken with her...",
    "at": [
     "5B5E",
     "5B78",
@@ -1958,7 +1958,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "おい、その女を捕まえろ！",
-   "en": "",
+   "en": "You there, seize that girl!",
    "at": [
     "5C14"
    ],
@@ -1985,7 +1985,7 @@
    "speaker": "ウェイター",
    "box": "dialogue",
    "jp": "はっ！！",
-   "en": "",
+   "en": "Yes, sir!!",
    "at": [
     "5CC6"
    ],
@@ -2012,7 +2012,7 @@
    "speaker": "ウェイター",
    "box": "dialogue",
    "jp": "さあ来るんだ、女！",
-   "en": "",
+   "en": "Now come along, girl!",
    "at": [
     "5F82"
    ],
@@ -2039,7 +2039,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "や、やめてください！[n]……いやっ、はなしてっ！！",
-   "en": "",
+   "en": "P-Please stop! ...No,[n]let me go!!",
    "at": [
     "6008",
     "6028"
@@ -2068,7 +2068,7 @@
    "speaker": "ウェイター",
    "box": "dialogue",
    "jp": "女の子がそんなに暴れちゃいけねぇぜ。[n]アンタも静かにお寝んねしてな！",
-   "en": "",
+   "en": "Girls oughtn't to thrash around like that. You[n]go have a quiet little nap, too!",
    "at": [
     "61BD",
     "61ED"
@@ -2083,7 +2083,7 @@
    "speaker": "ウェイター",
    "box": "dialogue",
    "jp": "[!0]　　　　　　　　ドゴッ！　　　　　　　　",
-   "en": "",
+   "en": "[!0]　　　　　　　　WHAM!",
    "at": [
     "6242"
    ],
@@ -2110,7 +2110,7 @@
    "speaker": "ウェイター",
    "box": "dialogue",
    "jp": "ふぅ～う、手間取らせやがって。",
-   "en": "",
+   "en": "Phew. What a lot of trouble you were.",
    "at": [
     "6359"
    ],
@@ -2137,7 +2137,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "よし、女は地下牢に[n]入れておけ。",
-   "en": "",
+   "en": "Good. Put the girl in the[n]dungeon.",
    "at": [
     "63EF",
     "640D"
@@ -2166,7 +2166,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "私が明日の夜にでも、[n]皇帝陛下のもとに送り届ける。",
-   "en": "",
+   "en": "I shall deliver her to His[n]Majesty the Emperor[n]tomorrow night.",
    "at": [
     "645A",
     "647A"
@@ -2195,7 +2195,7 @@
    "speaker": "ウェイター",
    "box": "dialogue",
    "jp": "残りの２人はいかがいたしましょう？",
-   "en": "",
+   "en": "What shall we do with the other two, sir?",
    "at": [
     "652B"
    ],
@@ -2222,7 +2222,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "そのうち考える。[n]……とりあえず牢に[n]入れておけ。",
-   "en": "",
+   "en": "I'll think about that later.[n]...Throw them in a cell for now.",
    "at": [
     "658E",
     "65AA",
@@ -2253,7 +2253,7 @@
    "speaker": "ウェイター",
    "box": "dialogue",
    "jp": "了解！",
-   "en": "",
+   "en": "Understood!",
    "at": [
     "6669"
    ],

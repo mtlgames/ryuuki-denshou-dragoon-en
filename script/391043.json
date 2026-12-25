@@ -19,7 +19,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ここは…！？",
-   "en": "",
+   "en": "Where are we...!?",
    "at": [
     "0254"
    ],
@@ -46,7 +46,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "どうやら工場みたいだな。",
-   "en": "",
+   "en": "It looks like some kind of[n]factory.",
    "at": [
     "02D6"
    ],
@@ -73,7 +73,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "城の中に工場まであるとは、[n]この城はどこまで[n]バケモノなんだ！",
-   "en": "",
+   "en": "They've even got a factory[n]inside the castle? How big a[n]monster is this thing!?",
    "at": [
     "0362",
     "0388",
@@ -104,7 +104,7 @@
    "speaker": "ゲイト",
    "box": "dialogue",
    "jp": "みなさん、先を急ぎましょう、[n]こうしている間にも、[n]この城はハイラッドに[n]向かっているのです。",
-   "en": "",
+   "en": "Let us hurry on, everyone.[n]Even as we speak, this castle[n]is heading for Hailad.",
    "at": [
     "0595",
     "05BD",
@@ -137,7 +137,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そうだね、ゲイトさん！",
-   "en": "",
+   "en": "You're right, Gate-san!",
    "at": [
     "07E8"
    ],
@@ -164,7 +164,7 @@
    "speaker": "大魔導ドゥフト",
    "box": "dialogue",
    "jp": "…そうはさせないよ！！",
-   "en": "",
+   "en": "Oh no, you don't!!",
    "at": [
     "0894"
    ],
@@ -218,7 +218,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…貴様はドゥフト！！",
-   "en": "",
+   "en": "You...! Duft!!",
    "at": [
     "0E6C"
    ],
@@ -245,7 +245,7 @@
    "speaker": "大魔導ドゥフト",
    "box": "dialogue",
    "jp": "しかし、ここまで来るとはな。[n]アンタ達を少し見くびって[n]いたようだね。",
-   "en": "",
+   "en": "Still, to think you'd make it[n]this far. It seems I[n]underestimated you a little.",
    "at": [
     "0EFC",
     "0F24",
@@ -276,7 +276,7 @@
    "speaker": "大魔導ドゥフト",
    "box": "dialogue",
    "jp": "しかしここから先へは[n]行かしゃしないよ！",
-   "en": "",
+   "en": "But you won't take one step[n]past here!",
    "at": [
     "0FA0",
     "0FC0"
@@ -305,7 +305,7 @@
    "speaker": "大魔導ドゥフト",
    "box": "dialogue",
    "jp": "星の民の血を引くこの[n]ドゥフト様が、この世界で[n]特別な存在であることを[n]存分に思い知らせてあげるわ！",
-   "en": "",
+   "en": "Duft-sama carries the blood of[n]the Star Folk! I'll make you[n]feel just how special I am in[n]this world!",
    "at": [
     "101C",
     "103C",
@@ -338,7 +338,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "星の民は特別な存在などでは[n]ありません。",
-   "en": "",
+   "en": "The Star Folk are in no way[n]special.",
    "at": [
     "1110",
     "1136"
@@ -367,7 +367,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "ましてや、この世界を自分の[n]手中に収めようなど言語道断！",
-   "en": "",
+   "en": "And to seek to hold this world[n]in your own hands is[n]unforgivable!",
    "at": [
     "15C0",
     "15E6"
@@ -396,7 +396,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "同じ星の民として、[n]決着はつけねばならない[n]でしょう。",
-   "en": "",
+   "en": "As one of the Star Folk[n]myself, I must be the one to[n]settle this.",
    "at": [
     "1642",
     "1660",
@@ -427,7 +427,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "ドゥフト、あなたには[n]ここで死んでもらいます。",
-   "en": "",
+   "en": "Duft, you will die here.",
    "at": [
     "16CC",
     "16EC"
@@ -456,7 +456,7 @@
    "speaker": "大魔導ドゥフト",
    "box": "dialogue",
    "jp": "ほざけ、貴様ごときに[n]この私が倒せるか！",
-   "en": "",
+   "en": "Oh, shut your mouth! As if[n]the likes of you could ever[n]defeat me!",
    "at": [
     "1780",
     "17A0"
@@ -485,7 +485,7 @@
    "speaker": "大魔導ドゥフト",
    "box": "dialogue",
    "jp": "いくぞ、メル！！[n]アンタこそ二度とこの世界に[n]フィルソレイナが生まれぬよう[n]ここで殺してやるわ！！",
-   "en": "",
+   "en": "Have at you, Mel!! I'll kill you[n]here and now, so no[n]Filsoreina is ever born into[n]this world again!!",
    "at": [
     "17FC",
     "1818",
@@ -518,7 +518,7 @@
    "speaker": "大魔導ドゥフト",
    "box": "dialogue",
    "jp": "…こ、この私が、地の民[n]ごときに負けるなんて…！！",
-   "en": "",
+   "en": "I... I lost... to mere people of[n]the earth...!!",
    "at": [
     "1ED3",
     "1EF5"
@@ -547,7 +547,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "あなたは知らないのでしょう。[n]地の民が我々よりも優れた[n]存在であることを。",
-   "en": "",
+   "en": "You do not know, do you? The[n]people of the earth are[n]greater beings than we are.",
    "at": [
     "1F81",
     "1FA9",
@@ -578,7 +578,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…地の民は我々と違い、[n]常にその存在、そして力を[n]大きく飛躍していく…。",
-   "en": "",
+   "en": "Unlike us, the people of the[n]earth are always leaping[n]ahead, in what they are and in[n]strength...",
    "at": [
     "201F",
     "2041",
@@ -609,7 +609,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "時を持たない我々とは[n]違い、常に変革を続けていく[n]民なのです。",
-   "en": "",
+   "en": "We exist outside of time. But[n]they are a people who never[n]cease to change.",
    "at": [
     "20BB",
     "20DB",
@@ -640,7 +640,7 @@
    "speaker": "大魔導ドゥフト",
    "box": "dialogue",
    "jp": "…だ、だから……[n]私が負けたというのか…！！",
-   "en": "",
+   "en": "Th-then... that's why I lost,[n]you say...!?",
    "at": [
     "2157",
     "2173"
@@ -669,7 +669,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…もう我々の時代は[n]終わっているのです。",
-   "en": "",
+   "en": "Our age is already over.",
    "at": [
     "21FF",
     "221D"
@@ -698,7 +698,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…さあ滅びなさい！[n]愚かなる星の民、ドゥフト！",
-   "en": "",
+   "en": "Now, perish! Duft, you foolish[n]daughter of the Star Folk!",
    "at": [
     "2271",
     "228F"
@@ -727,7 +727,7 @@
    "speaker": "大魔導ドゥフト",
    "box": "dialogue",
    "jp": "…ぐわあああああっ！！！",
-   "en": "",
+   "en": "Gwaaaaaaah!!!",
    "at": [
     "2422"
    ],
@@ -754,7 +754,7 @@
    "speaker": "ゲイト",
    "box": "dialogue",
    "jp": "…メル、あなたはこの戦いで[n]自らを……",
-   "en": "",
+   "en": "Mel, in this battle, you mean to[n]give your own...",
    "at": [
     "270A",
     "2730"
@@ -783,7 +783,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…ゲイト、私はあなたが[n]考えているような[n]人間ではありません。",
-   "en": "",
+   "en": "Gate, I am not the kind of[n]person you imagine me to be.",
    "at": [
     "29A4",
     "29C6",
@@ -814,7 +814,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…私とて自分は惜しいですよ。",
-   "en": "",
+   "en": "Even I hold my own life dear,[n]you know.",
    "at": [
     "2A36"
    ],
@@ -841,7 +841,7 @@
    "speaker": "ゲイト",
    "box": "dialogue",
    "jp": "メル…。",
-   "en": "",
+   "en": "Mel...",
    "at": [
     "2A94"
    ],
@@ -868,7 +868,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "さあみなさん急ぎましょう！[n]こうしている間にも、[n]この城は確実に進んで[n]いるのですよ。",
-   "en": "",
+   "en": "Now, let us hurry, everyone![n]Even as we speak, this castle[n]is moving steadily onward.",
    "at": [
     "2ADC",
     "2B02",
@@ -901,7 +901,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…うん！[n]早くこの船を止めないと！！",
-   "en": "",
+   "en": "Right! We have to stop this[n]ship, and fast!!",
    "at": [
     "2BC4",
     "2BD8"
@@ -930,7 +930,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "急ぎましょう、みんな！",
-   "en": "",
+   "en": "Let's hurry, everyone!",
    "at": [
     "2C6D"
    ],
@@ -957,7 +957,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "みなしゃん、急ぎましょ！！",
-   "en": "",
+   "en": "Hurry, hurry, everyone-shan!!",
    "at": [
     "2D1A"
    ],

@@ -18,7 +18,7 @@
    "speaker": "キュイ",
    "box": "dialogue",
    "jp": "こんな奴ら、[n]全然恐くないよ！",
-   "en": "",
+   "en": "I'm not scared of these guys[n]one bit!",
    "at": [
     "089B",
     "08B3"
@@ -47,7 +47,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "いくら強くなっても[n]しょせん魔獣は魔獣。[n]私に勝てるはずはないさ！",
-   "en": "",
+   "en": "However strong they get,[n]beasts are only beasts. They[n]could never beat me!",
    "at": [
     "0D35",
     "0D53",
@@ -78,7 +78,7 @@
    "speaker": "キュイ",
    "box": "dialogue",
    "jp": "…ボク、ミュウお姉ちゃんと[n]一緒なら死ぬの、[n]恐くないよ…。",
-   "en": "",
+   "en": "If I'm with my Big Sis May, I'm[n]not scared to die...",
    "at": [
     "0E3C",
     "0E62",
@@ -109,7 +109,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…し、信じられない…！[n]アインホルンの魔獣が[n]こんなに強いなんて…！！",
-   "en": "",
+   "en": "I-I can't believe it...! The[n]beasts of Einhorn, this[n]strong...!!",
    "at": [
     "0F17",
     "0F39",

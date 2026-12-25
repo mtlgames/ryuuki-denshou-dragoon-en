@@ -19,7 +19,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…これが[n]リリスの生まれた町…。",
-   "en": "",
+   "en": "So this is the town where[n]Lilith was born...",
    "at": [
     "0165",
     "0179"
@@ -48,7 +48,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…魔導都市…[n]…ウェルディーン…。",
-   "en": "",
+   "en": "Weldeen... the city of magic...",
    "at": [
     "01D1",
     "01E9"
@@ -77,7 +77,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "これほどまでに町が[n]破壊されているなんて…",
-   "en": "",
+   "en": "I never thought the town would[n]be destroyed this badly...",
    "at": [
     "0271",
     "028F"
@@ -106,7 +106,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…くそっ！[n]バシュアの奴めっ！",
-   "en": "",
+   "en": "Damn it! Damn that Bashua!",
    "at": [
     "058E",
     "05A4"
@@ -135,7 +135,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "なぜ奴は私の町を[n]ここまで破壊する必要が[n]あったんだ…！！",
-   "en": "",
+   "en": "Why did he have to destroy my[n]town like this...!!",
    "at": [
     "05F8",
     "0614",
@@ -166,7 +166,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ちくしょおおっ！",
-   "en": "",
+   "en": "Damn iiiit!",
    "at": [
     "06BA"
    ],
@@ -193,7 +193,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…リリス……。",
-   "en": "",
+   "en": "Lilith...",
    "at": [
     "0748"
    ],
@@ -220,7 +220,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…！！！[n]あ、あ、あれはっ…！",
-   "en": "",
+   "en": "...!!! Th-Th-That's...!",
    "at": [
     "07D6",
     "07EA"
@@ -249,7 +249,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "うわっ、オバケだっ！！",
-   "en": "",
+   "en": "Waaah, it'sh a ghosht!!",
    "at": [
     "0E13"
    ],
@@ -276,7 +276,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…あっちにも！",
-   "en": "",
+   "en": "There's one over there, too!",
    "at": [
     "12FE"
    ],
@@ -303,7 +303,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…どうしよう、[n]町中オバケだらけだ！",
-   "en": "",
+   "en": "What do we do? The whole[n]town's full of ghosts!",
    "at": [
     "14AA",
     "14C4"
@@ -332,7 +332,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "バシュアに殺された者たちが[n]成仏できずにいるんだ…。",
-   "en": "",
+   "en": "They're the people Bashua[n]killed. They can't find[n]their rest...",
    "at": [
     "1556",
     "157C"
@@ -361,7 +361,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "可哀想に…！[n]あんな化け物になっちゃって！",
-   "en": "",
+   "en": "Those poor souls...! Turned into[n]monsters like that!",
    "at": [
     "15D6",
     "15EE"
@@ -390,7 +390,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "よし、私が[n]彼らを成仏させてやる！",
-   "en": "",
+   "en": "All right. I'm going to lay them[n]to rest!",
    "at": [
     "167E",
     "1694"
@@ -419,7 +419,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "いくよ、セディ！",
-   "en": "",
+   "en": "Let's go, Sedon!",
    "at": [
     "16EC"
    ],
@@ -446,7 +446,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うん！！",
-   "en": "",
+   "en": "Right!!",
    "at": [
     "1770"
    ],
@@ -473,7 +473,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…んじゃ、[n]ちょっくら探してくるわ。",
-   "en": "",
+   "en": "Right then, I'll go and have a[n]little look around.",
    "at": [
     "21C9",
     "21DF"
@@ -502,7 +502,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "気をつけてね、[n]リリス…。",
-   "en": "",
+   "en": "Be careful, Lilith...",
    "at": [
     "2266",
     "2280"
@@ -531,7 +531,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…大丈夫、自分の生まれ育った[n]町なんだから迷子には[n]ならないよ。",
-   "en": "",
+   "en": "Don't worry. I was born and[n]raised in this town. I'm not[n]going to get lost.",
    "at": [
     "22C7",
     "22EF",
@@ -562,7 +562,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…遅いな、[n]リリス……。",
-   "en": "",
+   "en": "Lilith's taking a long time...",
    "at": [
     "264B",
     "2661"
@@ -591,7 +591,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…大丈夫かな……。",
-   "en": "",
+   "en": "I-I hope she's all right...",
    "at": [
     "26E8"
    ],
@@ -618,7 +618,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…あっ……。",
-   "en": "",
+   "en": "Oh...",
    "at": [
     "2773"
    ],
@@ -645,7 +645,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…あったよ、魔法石。",
-   "en": "",
+   "en": "Found one. A magic stone.",
    "at": [
     "2AB7"
    ],
@@ -672,7 +672,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "わわわっ！[n]本物の魔法石だっ！",
-   "en": "",
+   "en": "Wa-wa-waah! It's a real[n]magic stone!",
    "at": [
     "2C60",
     "2C76"
@@ -701,7 +701,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…さあ約束通り、[n]これはもうあなたのモノよ。",
-   "en": "",
+   "en": "Here. It's yours now, just like[n]I promised.",
    "at": [
     "2CF7",
     "2D13"
@@ -730,7 +730,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "やった…ボク、[n]本当に魔法石、[n]手に入れたんだ…。",
-   "en": "",
+   "en": "I did it... I-I really got a magic[n]stone...",
    "at": [
     "2D6C",
     "2D86",
@@ -761,7 +761,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…これで飛行機械が[n]飛ばせるぞっ！！",
-   "en": "",
+   "en": "Now we can fly the flying[n]machine!!",
    "at": [
     "2DF1",
     "2E0F"
@@ -776,7 +776,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "[!0]　　[#50]セディ達[#70]は[#40]魔法石[#50]を手に入れた！　　　",
-   "en": "",
+   "en": "[!0]　　[#50]Sedon's group[#70] got the [#40]magic stone[#50]!",
    "at": [
     "2EB9"
    ],
@@ -803,7 +803,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "よかったね。[n]捜し物が見つかって。",
-   "en": "",
+   "en": "That's great. You found what[n]you were looking for.",
    "at": [
     "2FEC",
     "3004"
@@ -832,7 +832,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "うん、みんなのおかげだ、[n]ありがとう！",
-   "en": "",
+   "en": "Yeah, and it's all thanks to[n]you. Thank you, everyone!",
    "at": [
     "30FA",
     "311E"
@@ -861,7 +861,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "さっ、用は済んだし、[n]ぼちぼちハイラッドに戻ろう。",
-   "en": "",
+   "en": "Well, that's that. Let's start[n]heading back to Hailad.",
    "at": [
     "31A3",
     "31C3"
@@ -890,7 +890,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ジェノア、約束の船、[n]頼んだぜ。",
-   "en": "",
+   "en": "Genoa, I'm counting on you for[n]that ship you promised.",
    "at": [
     "321C",
     "323C"
@@ -919,7 +919,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "ああ、[n]まかせといて！",
-   "en": "",
+   "en": "Sure, just leave it to me!",
    "at": [
     "3328",
     "333A"

@@ -19,7 +19,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "いつの間にこんなところに[n]砦が……！！",
-   "en": "",
+   "en": "When did they put up a fort in[n]a place like this...!?",
    "at": [
     "0191",
     "01B5"
@@ -48,7 +48,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "……あっ、[n]向こうに誰かいる……！",
-   "en": "",
+   "en": "Hey, there's somebody over[n]there...!",
    "at": [
     "0234",
     "024A"
@@ -76,7 +76,7 @@
    "speaker": "帝国兵士",
    "box": "dialogue",
    "jp": "ジークハルト様に申し上げますっ！[n]何者かがこの砦に侵入したようです！",
-   "en": "",
+   "en": "Sieghart-sama, I beg to report! Someone[n]appears to have broken into the fort!",
    "at": [
     "0500",
     "052C"
@@ -105,7 +105,7 @@
    "speaker": "豪剣のジークハルト",
    "box": "dialogue",
    "jp": "…マーシュ様からは、[n]これより先には何人たりとも[n]通すなといわれている。",
-   "en": "",
+   "en": "Marsh-sama has commanded[n]that none shall pass beyond[n]this point.",
    "at": [
     "05D3",
     "05F3",
@@ -136,7 +136,7 @@
    "speaker": "豪剣のジークハルト",
    "box": "dialogue",
    "jp": "…それが誰であろうと、[n]私は斬りさるのみ……。",
-   "en": "",
+   "en": "Whoever they may be, I shall[n]simply cut them down...",
    "at": [
     "067D",
     "069F"
@@ -165,7 +165,7 @@
    "speaker": "豪剣のジークハルト",
    "box": "dialogue",
    "jp": "いくぞ、我が兵士ども！[n]侵入者は生かしては[n]還すな！",
-   "en": "",
+   "en": "Forward, my soldiers! Let no[n]intruder leave here alive!",
    "at": [
     "0703",
     "0725",
@@ -196,7 +196,7 @@
    "speaker": "帝国兵士",
    "box": "dialogue",
    "jp": "はっ！！",
-   "en": "",
+   "en": "Yes, sir!!",
    "at": [
     "07DE"
    ],
@@ -223,7 +223,7 @@
    "speaker": "豪剣のジークハルト",
    "box": "dialogue",
    "jp": "…貴様ら、見かけによらず[n]なかなかの腕前だな…。",
-   "en": "",
+   "en": "You wield your blades far[n]better than your looks[n]suggest...",
    "at": [
     "1165",
     "1189"
@@ -252,7 +252,7 @@
    "speaker": "豪剣のジークハルト",
    "box": "dialogue",
    "jp": "…今日の所は退いてやる。[n]しかし今度会った時には、[n]手加減せぬからな…。",
-   "en": "",
+   "en": "For today, I shall withdraw.[n]But when next we meet, I shall[n]not hold back...",
    "at": [
     "11ED",
     "1211",
@@ -283,7 +283,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…待てっ！！",
-   "en": "",
+   "en": "Wait!!",
    "at": [
     "1765"
    ],
@@ -310,7 +310,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…やめとけ、[n]向こうから去ってくれるんだ、[n]逃がしてやろう。",
-   "en": "",
+   "en": "Drop it. He's leavin' on his[n]own, so let him go.",
    "at": [
     "1A5F",
     "1A77",
@@ -341,7 +341,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…でも……！！",
-   "en": "",
+   "en": "But...!!",
    "at": [
     "1CBE"
    ],
@@ -368,7 +368,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "奴の腕はあんなもんじゃない。[n]本気を出されていたら負けて[n]いたかもしれないぜ。",
-   "en": "",
+   "en": "He's way better than that.[n]If he'd got serious, we[n]mighta lost.",
    "at": [
     "1D40",
     "1D68",
@@ -399,7 +399,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…命拾いしたのは、[n]むしろ俺たちの方かもな…。",
-   "en": "",
+   "en": "If anybody got off easy today,[n]it was us...",
    "at": [
     "1E16",
     "1E34"
@@ -428,7 +428,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "さあセディ、先を急ごう。",
-   "en": "",
+   "en": "C'mon, Sedon, let's keep movin'.",
    "at": [
     "1ED1"
    ],
@@ -455,7 +455,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……ああ……。",
-   "en": "",
+   "en": "...Yeah...",
    "at": [
     "1F5D"
    ],

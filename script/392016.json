@@ -19,7 +19,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…ふぅ、今日も一日疲れたぜ。[n]奴らと魔物相手に戦っていた頃[n]の方が全然楽だよ…。",
-   "en": "",
+   "en": "...Phew, another tiring day.[n]Fighting those guys and the[n]monsters was way easier[n]than this...",
    "at": [
     "054B",
     "0573",
@@ -50,7 +50,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "今日も一日お疲れさま。",
-   "en": "",
+   "en": "You've worked hard[n]again today.",
    "at": [
     "083D"
    ],
@@ -77,7 +77,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ああ、ミリィ。[n]ちょっと一杯飲みたいから[n]ついでくれる？",
-   "en": "",
+   "en": "Oh, Millie. I'd like a little[n]drink. Would you pour me one?",
    "at": [
     "08C7",
     "08E1",
@@ -108,7 +108,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "わかりましたわ。[n]少々お待ちあそばせ……。",
-   "en": "",
+   "en": "Certainly. If you would be so[n]kind as to wait just a[n]moment...",
    "at": [
     "0955",
     "0971"
@@ -137,7 +137,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "（…ミリィも随分色っぽく[n]なったよなぁ……う～ん、[n]あの頃がウソのようだ）",
-   "en": "",
+   "en": "(...Millie's really turned into[n]quite the woman... Mmm, hard to[n]believe how she used to be.)",
    "at": [
     "0B4A",
     "0B6E",
@@ -168,7 +168,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "はい、どうぞ。",
-   "en": "",
+   "en": "Here you are.",
    "at": [
     "0CC0"
    ],
@@ -222,7 +222,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……おいおいおい、[n]全然入ってないぞ？[n]これじゃ足りんよ……[n]……って、あれっ！？",
-   "en": "",
+   "en": "...Hey, hey, hey, there's[n]nothing in this glass! This[n]won't do at all... ...Wait, huh!?",
    "at": [
     "0E3E",
     "0E5C",
@@ -255,7 +255,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "私、疲れたから先寝るねっ！",
-   "en": "",
+   "en": "I'm tired, so I'm off to[n]bed first!",
    "at": [
     "0F27"
    ],
@@ -268,7 +268,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "[!4]　　　　　　　　それは同じ時を歩む仲間と、[n][!0]　[n][!4]　　　　励まし合いながらその時代を切り開くことだって。",
-   "en": "",
+   "en": "[!4]　　　　It means cheering each other on, with friends[n][!0]　[n][!4]　who walk through the same time, as you open up that age.",
    "at": [
     "1248",
     "1280",
@@ -299,7 +299,7 @@
    "speaker": "帝国兵",
    "box": "dialogue",
    "jp": "呼び出しがあるまで静かにこの部屋で待っていろ。",
-   "en": "",
+   "en": "Wait quietly in this room until you are called.",
    "at": [
     "1423"
    ],
@@ -326,7 +326,7 @@
    "speaker": "帝国兵",
    "box": "dialogue",
    "jp": "お前たちはまだ[n]正式に帝国軍の兵士となったわけではない。",
-   "en": "",
+   "en": "You are not yet official soldiers of the[n]Imperial army.",
    "at": [
     "14F7",
     "1511"
@@ -355,7 +355,7 @@
    "speaker": "帝国兵",
    "box": "dialogue",
    "jp": "帝国軍の兵士として認められるまでは、[n]この部屋から外出することは許さん。",
-   "en": "",
+   "en": "Until you are accepted as soldiers of the[n]Imperial army, you are forbidden to leave[n]this room.",
    "at": [
     "15CA",
     "15FA"
@@ -383,7 +383,7 @@
    "speaker": "ジール",
    "box": "dialogue",
    "jp": "フェアルードに滞在していたかなりの数の[n]帝国軍兵が、東のエストリア大陸にある新しい[n]ガルバード本国に送られたらしい。",
-   "en": "",
+   "en": "I hear a good many of the Imperial troops[n]stationed in Fairoud were sent off to the new[n]Galbard homeland, on the Estoria continent to[n]the east.",
    "at": [
     "16C2",
     "16F4",
@@ -414,7 +414,7 @@
    "speaker": "ジール",
    "box": "dialogue",
    "jp": "だからフェアルード軍はやっきになって[n]兵隊要員を探しているらしいぞ。",
-   "en": "",
+   "en": "So now the Fairoud army's scrambling to find[n]more soldiers, they say.",
    "at": [
     "17DB",
     "180B"
@@ -442,7 +442,7 @@
    "speaker": "ガルア",
    "box": "dialogue",
    "jp": "ソルフォルスを知ってるか？",
-   "en": "",
+   "en": "You know about the Solfors?",
    "at": [
     "18D4"
    ],
@@ -455,7 +455,7 @@
    "speaker": "ガルア",
    "box": "dialogue",
    "jp": "[!0][#70]　はい[@]　いいえ",
-   "en": "",
+   "en": "[!0][#70]　Yes[@]　No",
    "at": [
     "194F"
    ],
@@ -482,7 +482,7 @@
    "speaker": "ガルア",
    "box": "dialogue",
    "jp": "東のブーイッドはレムリアに展開している[n]ソルフォルスの奴らが拠点としている町だ。",
-   "en": "",
+   "en": "Booid, to the east, is the town the Solfors use[n]as their base in Lemuria.",
    "at": [
     "1A55",
     "1A87"
@@ -511,7 +511,7 @@
    "speaker": "ガルア",
    "box": "dialogue",
    "jp": "我々はそこを潰すための兵員として、[n]ここに集められたのさ。",
-   "en": "",
+   "en": "We've been gathered here as the troops who are[n]going to crush it.",
    "at": [
     "1B40",
     "1B6E"
@@ -540,7 +540,7 @@
    "speaker": "ガルア",
    "box": "dialogue",
    "jp": "ソルフォルスってのは、帝国軍に反旗を[n]ひるがえす愚かな者どもの集団さ。",
-   "en": "",
+   "en": "The Solfors are a gang of fools who've raised[n]the flag of revolt against the Imperial army.",
    "at": [
     "1C26",
     "1C56"
@@ -569,7 +569,7 @@
    "speaker": "ガルア",
    "box": "dialogue",
    "jp": "解放軍を気取ってはいるが、所詮は弱い者の[n]集まり、我がフェアルードの敵ではないぜ。",
-   "en": "",
+   "en": "They fancy themselves a Liberation Army, but[n]they're just a bunch of weaklings. No match for[n]our Fairoud.",
    "at": [
     "1D07",
     "1D3B"
@@ -597,7 +597,7 @@
    "speaker": "バイアス",
    "box": "dialogue",
    "jp": "こんな時代だからな、[n]強い者の下についた方が長生きできる。",
-   "en": "",
+   "en": "Times being what they are, you live longer under[n]somebody strong.",
    "at": [
     "1E06",
     "1E26"
@@ -626,7 +626,7 @@
    "speaker": "バイアス",
    "box": "dialogue",
    "jp": "だから俺は帝国軍の兵員募集に自ら志願したのさ。",
-   "en": "",
+   "en": "That's why I volunteered when the Imperial army[n]was recruiting.",
    "at": [
     "1EDD"
    ],
@@ -653,7 +653,7 @@
    "speaker": "帝国兵",
    "box": "dialogue",
    "jp": "うろうろせずに指令が出されるのを待っていろ！",
-   "en": "",
+   "en": "No wandering about! Wait for your orders!",
    "at": [
     "1FB1"
    ],
@@ -680,7 +680,7 @@
    "speaker": "帝国兵",
    "box": "dialogue",
    "jp": "兵員志願者、[n]大至急集合せよ！",
-   "en": "",
+   "en": "Volunteers, assemble on the double!",
    "at": [
     "20AE",
     "20C6"
@@ -709,7 +709,7 @@
    "speaker": "帝国兵",
    "box": "dialogue",
    "jp": "…ソルフォルスの奴らが我が城に向かって侵攻し[n]始めたという情報が、たった今入った。",
-   "en": "",
+   "en": "...We have just received word that the Solfors[n]have begun to advance on our castle.",
    "at": [
     "2330",
     "2368"
@@ -738,7 +738,7 @@
    "speaker": "帝国兵",
    "box": "dialogue",
    "jp": "しかし我が軍は現在多くの兵が出払っており、[n]城の警護に兵員を裂かねばならん。",
-   "en": "",
+   "en": "However, many of our soldiers are[n]currently away, and we must spare men to[n]guard the castle.",
    "at": [
     "241D",
     "2453"
@@ -767,7 +767,7 @@
    "speaker": "帝国兵",
    "box": "dialogue",
    "jp": "そのため前線に送れる兵員の数が[n]いまひとつ心許ない。",
-   "en": "",
+   "en": "That leaves us somewhat short of men to send[n]to the front.",
    "at": [
     "2504",
     "252E"
@@ -796,7 +796,7 @@
    "speaker": "帝国兵",
    "box": "dialogue",
    "jp": "そこでお前たちが前線機動部隊とともに出動し、[n]奴らの動きを押さえてこい！",
-   "en": "",
+   "en": "Therefore, you will move out with the front-line[n]mobile unit and stop them in their tracks!",
    "at": [
     "25D3",
     "260B"
@@ -825,7 +825,7 @@
    "speaker": "バイアス",
    "box": "dialogue",
    "jp": "……おいおい兵隊さん、[n]俺たちはまだ、訓練も受けてないんだぜ。",
-   "en": "",
+   "en": "...Hey, hold on, soldier. We haven't even been[n]trained yet.",
    "at": [
     "26B2",
     "26D4"
@@ -854,7 +854,7 @@
    "speaker": "バイアス",
    "box": "dialogue",
    "jp": "いきなり実戦なんてできるわけねぇだろ？",
-   "en": "",
+   "en": "How are we supposed to go straight into a[n]real battle?",
    "at": [
     "2787"
    ],
@@ -881,7 +881,7 @@
    "speaker": "帝国兵",
    "box": "dialogue",
    "jp": "うるさい！[n]貴様の意見など聞いてはおらん！！",
-   "en": "",
+   "en": "Silence! Nobody asked for your opinion!!",
    "at": [
     "283E",
     "2854"
@@ -910,7 +910,7 @@
    "speaker": "帝国兵",
    "box": "dialogue",
    "jp": "最初に断っておくが、逃げ帰ってきたりしたら、[n]敵前逃亡とみなし即刻処刑だからな！",
-   "en": "",
+   "en": "Let me make one thing clear. Anyone who comes[n]running back will be treated as a deserter and[n]executed on the spot!",
    "at": [
     "2905",
     "293D"
@@ -939,7 +939,7 @@
    "speaker": "帝国兵",
    "box": "dialogue",
    "jp": "はじめから死ぬ気で行ってこい！！",
-   "en": "",
+   "en": "Go out there ready to die from the start!!",
    "at": [
     "29F0"
    ],
@@ -966,7 +966,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……ひ、ひどすぎる……！！",
-   "en": "",
+   "en": "...Th-That's just cruel...!!",
    "at": [
     "2A7F"
    ],
@@ -993,7 +993,7 @@
    "speaker": "帝国兵",
    "box": "dialogue",
    "jp": "貴様、なんか言ったかっ！！",
-   "en": "",
+   "en": "You there, did you say something!?",
    "at": [
     "2B2A"
    ],
@@ -1020,7 +1020,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "い、いえ、[n]なにもっ！！",
-   "en": "",
+   "en": "N-No, sir! Not a thing!!",
    "at": [
     "2BB7",
     "2BCD"
@@ -1049,7 +1049,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "（……おい、セディ、気持ちは[n]わかるがここは我慢だ！）",
-   "en": "",
+   "en": "(...Hey, Sedon, I know how ya[n]feel, but ya gotta hold it in!)",
    "at": [
     "2C4C",
     "2C74"
@@ -1078,7 +1078,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "（こんな所で奴らともめても[n]なんにもならないぜ！）",
-   "en": "",
+   "en": "(Pickin' a fight with 'em in a[n]place like this ain't gonna do[n]us no good!)",
    "at": [
     "2CCD",
     "2CF3"
@@ -1107,7 +1107,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "（耐えてれば、運がこっちに[n]向くこともある。[n]それまで我慢しろ……！）",
-   "en": "",
+   "en": "(If we just stick it out, our[n]luck might turn. Hold on till[n]then...!)",
    "at": [
     "2D4A",
     "2D70",
@@ -1138,7 +1138,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "（……う、うん……）",
-   "en": "",
+   "en": "(...Y-Yeah...)",
    "at": [
     "2E13"
    ],
@@ -1165,7 +1165,7 @@
    "speaker": "帝国兵",
    "box": "dialogue",
    "jp": "それでは今から戦場に向かう！[n]全員駆け足で表に集合せよ！！",
-   "en": "",
+   "en": "We now head for the battlefield! Everyone,[n]assemble outside at a run!!",
    "at": [
     "2EC7",
     "2EEF"
@@ -1193,7 +1193,7 @@
    "speaker": "王妃エリーネ",
    "box": "dialogue",
    "jp": "城の南東の高台にある大きな建物、[n]そこにいる国家元首、ランドールさんなら[n]貴方たちの力になってくれるかもしれません。",
-   "en": "",
+   "en": "In the large building on the high ground[n]southeast of the castle, you will find our[n]head of state, Randall-san. He may be able to[n]help you.",
    "at": [
     "2FDE",
     "300A",
@@ -1224,7 +1224,7 @@
    "speaker": "王妃エリーネ",
    "box": "dialogue",
    "jp": "彼は今、この城下町で最も力を持つお方です。[n]行ってみて損はないと思いますよ。",
-   "en": "",
+   "en": "He is now the most powerful man in this[n]castle town. I think it would be well worth[n]your while to go.",
    "at": [
     "30FD",
     "3133"
@@ -1239,7 +1239,7 @@
    "speaker": "王妃エリーネ",
    "box": "dialogue",
    "jp": "[#50]王妃エリーネ",
-   "en": "",
+   "en": "[#50]Queen Eline",
    "at": [
     "31C5"
    ],
@@ -1252,7 +1252,7 @@
    "speaker": "王妃エリーネ",
    "box": "dialogue",
    "jp": "レイン、私は信じていますよ。[n]あなたが国を支える本当の男となってこの国に[n]帰って来る日を。",
-   "en": "",
+   "en": "Layne, I believe in you. I believe in the day you[n]return to this country as a true man who can[n]support it.",
    "at": [
     "31EE",
     "3216",
@@ -1282,7 +1282,7 @@
    "speaker": "クエール",
    "box": "dialogue",
    "jp": "王子、約束ですぞ！[n]帝国軍を倒したあかつきには必ず王になって[n]もらいますからなっ！",
-   "en": "",
+   "en": "You promised, my prince! The day the[n]Imperial army is beaten, you will become[n]king without fail!",
    "at": [
     "3317",
     "3335",
@@ -1312,7 +1312,7 @@
    "speaker": "衛兵ファレン",
    "box": "dialogue",
    "jp": "現在フェアルード城は国王が不在の為、[n]謁見は王妃エリーネ様によって行われています。",
-   "en": "",
+   "en": "As Fairoud Castle is currently without a king,[n]audiences are held by Queen Eline-sama.",
    "at": [
     "3428",
     "3458"
@@ -1341,7 +1341,7 @@
    "speaker": "衛兵ファレン",
    "box": "dialogue",
    "jp": "エリーネ様にお目にかかりたければ[n]謁見の間にお行きなさい。",
-   "en": "",
+   "en": "If you wish to see Eline-sama, please go to the[n]audience chamber.",
    "at": [
     "351B",
     "3547"
@@ -1370,7 +1370,7 @@
    "speaker": "衛兵ファレン",
    "box": "dialogue",
    "jp": "謁見の間は、城に入ってまっすぐに行った所です。[n]城の観覧は自由だけど、うろうろしていて[n]迷子にならないようにね。",
-   "en": "",
+   "en": "The audience chamber is straight ahead as you[n]enter the castle. You're free to look around,[n]but don't wander off and get lost, all right?",
    "at": [
     "3601",
     "363B",
@@ -1401,7 +1401,7 @@
    "speaker": "衛兵ファレン",
    "box": "dialogue",
    "jp": "お帰りなさいませ、レイン王子！[n]奥の部屋でエリーネ王妃がお待ちです！",
-   "en": "",
+   "en": "Welcome home, Prince Layne! Queen Eline is[n]waiting for you in the room at the back!",
    "at": [
     "3722",
     "374C"
@@ -1429,7 +1429,7 @@
    "speaker": "衛兵ディーン",
    "box": "dialogue",
    "jp": "ようこそ、フェアルード城へいらっしゃいました。[n]城の中は自由に見て回ってよいですが、[n]衛兵達の指示には必ず従ってくださいね。",
-   "en": "",
+   "en": "Welcome to Fairoud Castle. You are free to look[n]around inside, but please be sure to follow the[n]guards' instructions.",
    "at": [
     "3814",
     "384E",
@@ -1460,7 +1460,7 @@
    "speaker": "衛兵ディーン",
    "box": "dialogue",
    "jp": "…僕は愛する者さえ満足に救うことが[n]できなかった愚か者だ…。[n]君に軽蔑されても仕方のない男だ…。",
-   "en": "",
+   "en": "...I'm a fool who couldn't even properly save[n]the one he loves... I'd deserve it if you[n]despised me...",
    "at": [
     "394C",
     "397A",
@@ -1490,7 +1490,7 @@
    "speaker": "侍女フェリーナ",
    "box": "dialogue",
    "jp": "そんなことないわ、ディーン、だってあなたは今、[n]こうして私の前にいるじゃない！[n]そしてこうして私を助けてくれたじゃない！",
-   "en": "",
+   "en": "That's not true, Dean! Why, here you are now,[n]right in front of me! And here I am, because you[n]saved me!",
    "at": [
     "3A59",
     "3A93",
@@ -1521,7 +1521,7 @@
    "speaker": "侍女フェリーナ",
    "box": "dialogue",
    "jp": "…王城が、そして町が帝国の兵士達に占拠され、[n]奴隷のような扱いを受けていた時、[n]いつか貴方が助けてくれると信じることが[n]どれだけ私の心の支えとなってくれたことか…。",
-   "en": "",
+   "en": "...When the Empire's soldiers held the castle and[n]the town, and treated us like slaves, you can't[n]know how much it held me up to believe that[n]you'd come and save me one day...",
    "at": [
     "3B7E",
     "3BB6",
@@ -1554,7 +1554,7 @@
    "speaker": "衛兵ディーン",
    "box": "dialogue",
    "jp": "フェリーナ……。",
-   "en": "",
+   "en": "Felina...",
    "at": [
     "3CD7"
    ],
@@ -1581,7 +1581,7 @@
    "speaker": "侍女フェリーナ",
    "box": "dialogue",
    "jp": "私の貴方への愛は今でもちっとも色あせてないわ、[n]それどころか、その想いはますます強く[n]なるばかり…",
-   "en": "",
+   "en": "My love for you hasn't faded one bit. If[n]anything, it only grows stronger and[n]stronger...",
    "at": [
     "3D80",
     "3DBA",
@@ -1612,7 +1612,7 @@
    "speaker": "侍女フェリーナ",
    "box": "dialogue",
    "jp": "ディーン、愛してるわ。",
-   "en": "",
+   "en": "I love you, Dean.",
    "at": [
     "3E8F"
    ],
@@ -1639,7 +1639,7 @@
    "speaker": "衛兵ディーン",
    "box": "dialogue",
    "jp": "僕もだよ、フェリーナ。",
-   "en": "",
+   "en": "I love you too, Felina.",
    "at": [
     "3F3C"
    ],
@@ -1666,7 +1666,7 @@
    "speaker": "衛兵ディーン",
    "box": "dialogue",
    "jp": "レイン、お前ならきっとこの大地に[n]再び自由の光を当てることができる。",
-   "en": "",
+   "en": "Layne, I know you can make the light of freedom[n]shine on this land again.",
    "at": [
     "3FFB",
     "4027"
@@ -1695,7 +1695,7 @@
    "speaker": "衛兵ディーン",
    "box": "dialogue",
    "jp": "そのためだったらこの命、[n]お前に預ける覚悟はできている。",
-   "en": "",
+   "en": "If that's what it takes, I'm ready to put my life[n]in your hands.",
    "at": [
     "40E0",
     "4104"
@@ -1724,7 +1724,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "心配するな、ディーン。[n]そのくらいお前の力なんか[n]借りなくても大丈夫さ。",
-   "en": "",
+   "en": "Don't worry, Dean. I can[n]manage that much without[n]borrowing your strength.",
    "at": [
     "4191",
     "41B3",
@@ -1755,7 +1755,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "お前は俺のことなんかより[n]この城を、そしてフェリーナを[n]守ることだけを考えろ。",
-   "en": "",
+   "en": "Don't you think about me. Just[n]think about protecting this[n]castle, and Felina.",
    "at": [
     "422A",
     "424E",
@@ -1786,7 +1786,7 @@
    "speaker": "衛兵ディーン",
    "box": "dialogue",
    "jp": "レイン……。",
-   "en": "",
+   "en": "Layne...",
    "at": [
     "4323"
    ],
@@ -1813,7 +1813,7 @@
    "speaker": "衛兵ディーン",
    "box": "dialogue",
    "jp": "……ああ、この城は僕の命にかえても死守する！[n]二度と帝国などの手に渡らぬように！",
-   "en": "",
+   "en": "...Right. I'll defend this castle to the death! It[n]will never fall into the Empire's hands again!",
    "at": [
     "43C6",
     "43FE"
@@ -1842,7 +1842,7 @@
    "speaker": "衛兵ディーン",
    "box": "dialogue",
    "jp": "この城は僕が命にかけて絶対死守する。[n]だからおまえは必ずこの世界に光を当ててくれ！",
-   "en": "",
+   "en": "I'll defend this castle to the death, no[n]matter what. So you make sure to bring light[n]to this world!",
    "at": [
     "44C7",
     "44F7"
@@ -1870,7 +1870,7 @@
    "speaker": "衛兵ナッティ",
    "box": "dialogue",
    "jp": "この先は謁見の間である。[n]王妃様との面会は自由だが、[n]謁見の際はくれぐれも粗相のないようにな。",
-   "en": "",
+   "en": "The audience chamber lies ahead. Anyone may[n]meet with Her Majesty, but mind your manners[n]during the audience.",
    "at": [
     "45C7",
     "45EB",
@@ -1901,7 +1901,7 @@
    "speaker": "衛兵ナッティ",
    "box": "dialogue",
    "jp": "おや……レイン王子、[n]こんな時間にいったいどこにいらっしゃるん[n]ですか？",
-   "en": "",
+   "en": "Oh...? Prince Layne, wherever are you going at[n]this hour?",
    "at": [
     "46D6",
     "46F6",
@@ -1932,7 +1932,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "い、いや……[n]ちょっと散歩にね。",
-   "en": "",
+   "en": "N-Nowhere... Just out for a[n]little walk.",
    "at": [
     "47A1",
     "47B9"
@@ -1960,7 +1960,7 @@
    "speaker": "ナッティ",
    "box": "dialogue",
    "jp": "これはこれはレイン王子、それにゲイト様！[n]中でエリーネ王妃がお待ちです。[n]どうぞお入りください。",
-   "en": "",
+   "en": "Why, if it isn't Prince Layne, and Gate-sama[n]too! Queen Eline is waiting inside. Please, go[n]right in.",
    "at": [
     "4869",
     "489D",
@@ -1990,7 +1990,7 @@
    "speaker": "衛兵クレンドル",
    "box": "dialogue",
    "jp": "王妃様はガウェイン＝キング＝フェアルード[n]国王を失った悲しみが癒えず、未だに苦悩[n]なさっておられる。",
-   "en": "",
+   "en": "Her Majesty's grief at losing His Majesty Gawain[n]King Fairoud has not healed, and she suffers[n]from it to this day.",
    "at": [
     "4983",
     "49B7",
@@ -2021,7 +2021,7 @@
    "speaker": "衛兵クレンドル",
    "box": "dialogue",
    "jp": "レイン王子が王位を継ぎ、再びこの国を統治して[n]くれれば、少しは王妃様の悩みも安らぐの[n]だろうに。",
-   "en": "",
+   "en": "If Prince Layne would take the throne and rule[n]this country once more, it might ease Her[n]Majesty's troubles a little.",
    "at": [
     "4A94",
     "4ACC",
@@ -2052,7 +2052,7 @@
    "speaker": "衛兵クレンドル",
    "box": "dialogue",
    "jp": "再びこうしてお客様を謁見の間に[n]迎え入れられる日がくるとは……。",
-   "en": "",
+   "en": "To think the day has come when we can welcome[n]guests into the audience chamber once again...",
    "at": [
     "4BA7",
     "4BD1"
@@ -2081,7 +2081,7 @@
    "speaker": "衛兵クレンドル",
    "box": "dialogue",
    "jp": "ありがとうございます、皆さん。[n]このご恩は決して忘れません。",
-   "en": "",
+   "en": "Thank you very much, everyone. We will never[n]forget this debt.",
    "at": [
     "4C8A",
     "4CB4"
@@ -2110,7 +2110,7 @@
    "speaker": "衛兵クレンドル",
    "box": "dialogue",
    "jp": "レイン様、もう夜もふけておりますし、[n]早く寝室にお戻りください。",
-   "en": "",
+   "en": "Layne-sama, the night is already late. Please[n]return to your bedchamber.",
    "at": [
     "4D6F",
     "4D9F"
@@ -2138,7 +2138,7 @@
    "speaker": "衛兵ダンチェ",
    "box": "dialogue",
    "jp": "この先は地下牢だ。[n]お前達のような子供の来る所ではない。[n]さっさと立ち去りたまえ。",
-   "en": "",
+   "en": "The dungeon lies ahead. It is no place for[n]children like you. Kindly be off at once.",
    "at": [
     "4E64",
     "4E82",
@@ -2169,7 +2169,7 @@
    "speaker": "衛兵ダンチェ",
    "box": "dialogue",
    "jp": "コラッ、さっさとあっちに行かんか！",
-   "en": "",
+   "en": "Hey! Get along with you, now!",
    "at": [
     "4F6C"
    ],
@@ -2196,7 +2196,7 @@
    "speaker": "衛兵ダンチェ",
    "box": "dialogue",
    "jp": "いつまでもこんな所にいると、[n]お前達も地下牢の中にブチ込むぞ！",
-   "en": "",
+   "en": "Hang around here forever, and I'll throw you in[n]the dungeon too!",
    "at": [
     "5025",
     "504D"
@@ -2225,7 +2225,7 @@
    "speaker": "衛兵ダンチェ",
    "box": "dialogue",
    "jp": "人が人を裁く権利などそもそもあるわけが[n]ないのだ。[n]そして存在してはならぬことをしようとするから、[n]争いがおきる。",
-   "en": "",
+   "en": "No one ever had any right to judge another[n]person in the first place. And because we try to[n]do what must not be done, conflict arises.",
    "at": [
     "510A",
     "513C",
@@ -2258,7 +2258,7 @@
    "speaker": "衛兵ダンチェ",
    "box": "dialogue",
    "jp": "我々が帝国の二の足を踏まぬようにするためには、[n]まず人間同士がその存在を認めあわねばならん。",
-   "en": "",
+   "en": "If we are not to repeat the Empire's mistakes,[n]people must first learn to accept one another's[n]existence.",
    "at": [
     "5231",
     "526B"
@@ -2287,7 +2287,7 @@
    "speaker": "衛兵ダンチェ",
    "box": "dialogue",
    "jp": "…そしてそれが実現し、ここが完全に[n]閉鎖された時、争いのない真の平和な時代が来る、[n]そう願いたいものだ。",
-   "en": "",
+   "en": "...And when that comes true, and this place is[n]closed for good, an age of true peace without[n]conflict will come. That is what I want to hope.",
    "at": [
     "532E",
     "535C",
@@ -2317,7 +2317,7 @@
    "speaker": "衛兵エリック",
    "box": "dialogue",
    "jp": "いちばん右の入り口は地下牢へ続いている。[n]一般市民は立ち入り禁止なので、絶対に[n]ちかよらないように。",
-   "en": "",
+   "en": "The entrance on the far right leads to the[n]dungeon. It is off limits to ordinary citizens,[n]so never go near it.",
    "at": [
     "5455",
     "5489",
@@ -2348,7 +2348,7 @@
    "speaker": "衛兵エリック",
    "box": "dialogue",
    "jp": "本来、人が人を裁く権利などない。[n]しかし平和を保つ為には、人を抑制する力がいる。[n]……牢屋とはそんな人間の矛盾を象徴する、[n]悲しき部屋なのかもしれぬな。",
-   "en": "",
+   "en": "In truth, no one has any right to judge another[n]person. But keeping the peace takes a power to[n]restrain people. ...Perhaps a jail is a sad room,[n]a symbol of that human contradiction.",
    "at": [
     "556F",
     "559B",
@@ -2381,7 +2381,7 @@
    "speaker": "衛兵エリック",
    "box": "dialogue",
    "jp": "私は恥ずかしいよ、いくら帝国軍に脅された[n]とはいえ、奴らに手を貸していたりしたなんて。",
-   "en": "",
+   "en": "I'm ashamed of myself. The Imperial army may[n]have threatened me, but to think that I lent[n]them a hand...",
    "at": [
     "56C2",
     "56F6"
@@ -2410,7 +2410,7 @@
    "speaker": "衛兵エリック",
    "box": "dialogue",
    "jp": "…これからは、自分の犯した罪を償うつもりで[n]一生懸命祖国に仕えるつもりです。",
-   "en": "",
+   "en": "...From now on, I mean to atone for the wrong I[n]did and serve my homeland with all my might.",
    "at": [
     "57B9",
     "57EF"
@@ -2438,7 +2438,7 @@
    "speaker": "衛兵サジェスチャン",
    "box": "dialogue",
    "jp": "この先には物見の塔につながる、渡り廊下がある。[n]見学は自由だけど、見張りの兵達の邪魔をしない[n]ように気をつけるんだよ。",
-   "en": "",
+   "en": "Ahead is the walkway to the watchtower. You're[n]free to look around, but take care not to get in[n]the way of the soldiers on lookout.",
    "at": [
     "58B9",
     "58F3",
@@ -2469,7 +2469,7 @@
    "speaker": "衛兵サジェスチャン",
    "box": "dialogue",
    "jp": "僕、聞きましたよ！[n]レイン王子がこの城をランドールの手から[n]取り戻してくれたんですってね？",
-   "en": "",
+   "en": "I heard the news! Prince Layne took this castle[n]back from Randall's hands for us, didn't he?",
    "at": [
     "59E6",
     "5A04",
@@ -2500,7 +2500,7 @@
    "speaker": "衛兵サジェスチャン",
    "box": "dialogue",
    "jp": "さすが僕らの王になられるお方だ！[n]レイン様バンザイッ！！",
-   "en": "",
+   "en": "That's the man who will be our king for you! Long[n]live Layne-sama!!",
    "at": [
     "5AF1",
     "5B1D"
@@ -2529,7 +2529,7 @@
    "speaker": "衛兵サジェスチャン",
    "box": "dialogue",
    "jp": "レイン王子、[n]この先は夜間は立ち入り禁止になっております。",
-   "en": "",
+   "en": "Prince Layne, the area ahead is off limits[n]at night.",
    "at": [
     "5BD6",
     "5BEE"
@@ -2557,7 +2557,7 @@
    "speaker": "見張り兵ジニー",
    "box": "dialogue",
    "jp": "ふぁ～あ……[n]ふぅ、いくら絶景の見晴らしでも、[n]毎日見てれば飽きてくるよな……。",
-   "en": "",
+   "en": "Hwaaah... Phew. However superb the view is, you[n]get sick of it when you see it every day...",
    "at": [
     "5CD3",
     "5CEB",
@@ -2588,7 +2588,7 @@
    "speaker": "見張り兵ジニー",
    "box": "dialogue",
    "jp": "えっ、俺が何をしてるかって？[n]見ればわかるだろ、城の周りを見張ってるのさ。",
-   "en": "",
+   "en": "Huh, what am I doing? You can see for yourself,[n]can't you? I'm keeping watch around the castle.",
    "at": [
     "5DD0",
     "5DF8"
@@ -2603,7 +2603,7 @@
    "speaker": "見張り兵ジニー",
    "box": "dialogue",
    "jp": "ふぁ～ぁ……。",
-   "en": "",
+   "en": "Hwaaah...",
    "at": [
     "5E35"
    ],
@@ -2630,7 +2630,7 @@
    "speaker": "見張り兵ジニー",
    "box": "dialogue",
    "jp": "ふあぁ～ぁ、眠いなぁ……。",
-   "en": "",
+   "en": "Hwaaaah, I'm so sleepy...",
    "at": [
     "5EF3"
    ],
@@ -2657,7 +2657,7 @@
    "speaker": "見張り兵ジニー",
    "box": "dialogue",
    "jp": "城が解放されたとはいえ、[n]まだガルバード帝国の恐怖が消えたわけではあり[n]ません。",
-   "en": "",
+   "en": "The castle may be liberated, but the terror of[n]the Galbard Empire is not yet gone.",
    "at": [
     "5FAC",
     "5FD0",
@@ -2688,7 +2688,7 @@
    "speaker": "見張り兵ジニー",
    "box": "dialogue",
    "jp": "これからあるであろう、帝国の再襲撃にそなえ、[n]こうして厳重な警戒をしているのであります！",
-   "en": "",
+   "en": "We are keeping strict watch like this, sir, in[n]readiness for the next Imperial attack, which[n]is sure to come!",
    "at": [
     "60A9",
     "60E1"
@@ -2716,7 +2716,7 @@
    "speaker": "守備兵ガルア",
    "box": "dialogue",
    "jp": "最近、君主亡き我が国を王に代わって治めている[n]ランドール卿とその部下達が、真夜中になると[n]町の外に出かけて行くという噂を耳にする。",
-   "en": "",
+   "en": "Lately I hear a rumor that Lord Randall, who[n]governs our kingless country in the king's[n]place, goes out of town with his men in the dead[n]of night.",
    "at": [
     "61AF",
     "61E7",
@@ -2747,7 +2747,7 @@
    "speaker": "守備兵ガルア",
    "box": "dialogue",
    "jp": "……夜も寝ないで仕事とは、首相という職業は[n]兵士以上に大変なのだろうな。",
-   "en": "",
+   "en": "...Working through the night without sleep.[n]Being Prime Minister must be even harder than[n]being a soldier.",
    "at": [
     "62DC",
     "6312"
@@ -2775,7 +2775,7 @@
    "speaker": "衛兵ガルア",
    "box": "dialogue",
    "jp": "こうして再びフェアルード城に仕えることが[n]できるなんて夢みたいだ！",
-   "en": "",
+   "en": "To be able to serve at Fairoud Castle again like[n]this... it's like a dream!",
    "at": [
     "63C9",
     "63FD"
@@ -2804,7 +2804,7 @@
    "speaker": "衛兵ガルア",
    "box": "dialogue",
    "jp": "これもみんなレイン様、[n]そしてソルフォルスの方々のおかげだ！[n]本当にありがとう！！",
-   "en": "",
+   "en": "It's all thanks to Layne-sama and everyone in[n]the Solfors! Thank you so much!!",
    "at": [
     "64AA",
     "64CC",
@@ -2835,7 +2835,7 @@
    "speaker": "守備兵ザイン",
    "box": "dialogue",
    "jp": "ぐかぁ～、ぐかぁ～",
-   "en": "",
+   "en": "Zzzzz... Zzzzz...",
    "at": [
     "65AD"
    ],
@@ -2861,7 +2861,7 @@
    "speaker": "衛兵バリアント",
    "box": "dialogue",
    "jp": "ここは西の塔。[n]１階は我々兵士の詰め所、[n]３階は見張り部屋になっています。",
-   "en": "",
+   "en": "This is the west tower. The first floor is[n]our guardroom, and the third floor is the[n]lookout room.",
    "at": [
     "6665",
     "667F",
@@ -2892,7 +2892,7 @@
    "speaker": "衛兵バリアント",
    "box": "dialogue",
    "jp": "ちなみにここは２階です。[n]この城は結構複雑な構造になっていますから、[n]迷子にならないように気をつけなさいね。",
-   "en": "",
+   "en": "This, by the way, is the second floor. The[n]castle has a rather complicated layout, so take[n]care not to get lost.",
    "at": [
     "675C",
     "6780",
@@ -2923,7 +2923,7 @@
    "speaker": "衛兵バリアント",
    "box": "dialogue",
    "jp": "レイン様にこのような説明は不要でしょうが、[n]仕事ですので一応。",
-   "en": "",
+   "en": "I am sure you need no such explanation,[n]Layne-sama, but it is my job, so just for[n]form's sake.",
    "at": [
     "687B",
     "68B1"
@@ -2984,7 +2984,7 @@
    "speaker": "衛兵バリアント",
    "box": "dialogue",
    "jp": "自分のお生まれになったお城で迷わぬよう、[n]十分に注意してくださいね。",
-   "en": "",
+   "en": "Please take good care not to lose your way in[n]the very castle where you were born.",
    "at": [
     "6A53",
     "6A87"
@@ -3012,7 +3012,7 @@
    "speaker": "侍女ラーフェル",
    "box": "dialogue",
    "jp": "１０年前の戦争で城下が焼け野原になったとき、[n]国民は皆この城に避難し、町が復興するまでの[n]しばらくの間、ここで生活をしていました。",
-   "en": "",
+   "en": "When the castle town was burned to the ground[n]in the war 10 years ago, all the people took[n]refuge in this castle, and lived here for a[n]while until the town was rebuilt.",
    "at": [
     "6B4E",
     "6B86",
@@ -3043,7 +3043,7 @@
    "speaker": "侍女ラーフェル",
    "box": "dialogue",
    "jp": "その習慣がのちのちまで残り、[n]ここフェアルード城は誰もが気軽に入ることの[n]出来る、開けたお城になったんですよ。",
-   "en": "",
+   "en": "The custom lasted long afterward, and that's how[n]Fairoud Castle became an open castle that[n]anyone can feel free to enter.",
    "at": [
     "6C7D",
     "6CA5",
@@ -3074,7 +3074,7 @@
    "speaker": "侍女ラーフェル",
    "box": "dialogue",
    "jp": "あの頃、私はまだ８歳の子供でしたが、[n]生き残ったお城の兵士の方々が[n]住む所のなくなった私達の世話をしてくれた事を、[n]今でも鮮明に覚えています。",
-   "en": "",
+   "en": "I was only a child of 8 back then, but I still[n]remember vividly how the surviving castle[n]soldiers took care of us when we had nowhere[n]left to live.",
    "at": [
     "6DA3",
     "6DD3",
@@ -3107,7 +3107,7 @@
    "speaker": "侍女ラーフェル",
    "box": "dialogue",
    "jp": "私は微力ながら、その時のお礼をしようと、[n]このお城でメイドをしているの。",
-   "en": "",
+   "en": "I can't do much, but I work as a maid in this[n]castle to repay them for that time.",
    "at": [
     "6EE8",
     "6F1C"
@@ -3136,7 +3136,7 @@
    "speaker": "侍女ラーフェル",
    "box": "dialogue",
    "jp": "ああ、自由というものがこんなにも[n]素晴らしいものだったなんて！",
-   "en": "",
+   "en": "Oh, I never knew that freedom was such a[n]wonderful thing!",
    "at": [
     "6FD9",
     "7005"
@@ -3165,7 +3165,7 @@
    "speaker": "侍女ラーフェル",
    "box": "dialogue",
    "jp": "本当にありがとうございます、レイン王子。[n]私は今、あなた様への感謝の気持ちで胸が[n]いっぱいです。",
-   "en": "",
+   "en": "Thank you so very much, Prince Layne. My heart[n]is filled to the brim with gratitude to you.",
    "at": [
     "70BA",
     "70EE",
@@ -3196,7 +3196,7 @@
    "speaker": "侍女エレン",
    "box": "dialogue",
    "jp": "まったく、レイン王子ったら[n]いったいどこに行ってしまったのかしら。",
-   "en": "",
+   "en": "Honestly, that Prince Layne! Where in the world[n]has he gone?",
    "at": [
     "71D0",
     "71F6"
@@ -3225,7 +3225,7 @@
    "speaker": "侍女エレン",
    "box": "dialogue",
    "jp": "毎日このくらいの時間になると、[n]決まってお城からいなくなってしまいますのよね。",
-   "en": "",
+   "en": "Every day, when it gets to be about this time,[n]he always disappears from the castle.",
    "at": [
     "72B1",
     "72DB"
@@ -3254,7 +3254,7 @@
    "speaker": "侍女エレン",
    "box": "dialogue",
    "jp": "……ああ、早くレイン王子を探さないと、[n]また王妃様に怒られてしまいますわ。",
-   "en": "",
+   "en": "...Oh, I must find Prince Layne soon, or Her[n]Majesty will scold me again.",
    "at": [
     "73A9",
     "73DB"
@@ -3283,7 +3283,7 @@
    "speaker": "侍女フェリーナ",
    "box": "dialogue",
    "jp": "今時メイドだなんて思うでしょうけど、[n]ここの兵隊さん達はみんな優しいし、協力的だし、[n]雑用も全然気になりません。",
-   "en": "",
+   "en": "You must think, \"A maid, in this day and age?\" But[n]the soldiers here are all kind and helpful, and[n]I don't mind the chores one bit.",
    "at": [
     "74AA",
     "74DA",
@@ -3314,7 +3314,7 @@
    "speaker": "侍女フェリーナ",
    "box": "dialogue",
    "jp": "もちろん町ではもっと楽で、たくさんお金が[n]稼げる商売がいっぱいあることくらい知って[n]います。",
-   "en": "",
+   "en": "Of course, I know there are plenty of[n]easier jobs in town that would earn me a[n]lot more money.",
    "at": [
     "75C7",
     "75FB",
@@ -3345,7 +3345,7 @@
    "speaker": "侍女フェリーナ",
    "box": "dialogue",
    "jp": "でも私は仕事って、[n]お金でするもんじゃないと思うんです。",
-   "en": "",
+   "en": "But I don't think a job is something you do for[n]the money.",
    "at": [
     "76D0",
     "76EE"
@@ -3360,7 +3360,7 @@
    "speaker": "侍女フェリーナ",
    "box": "dialogue",
    "jp": "……だって私、今とっても幸せですもの！",
-   "en": "",
+   "en": "...Because you see, I'm so very happy right now!",
    "at": [
     "7723"
    ],
@@ -3387,7 +3387,7 @@
    "speaker": "侍女フェリーナ",
    "box": "dialogue",
    "jp": "さあ、今日もガンバって働くぞぉ！",
-   "en": "",
+   "en": "All right, let's work hard again today!",
    "at": [
     "77ED"
    ],
@@ -3414,7 +3414,7 @@
    "speaker": "侍女フェリーナ",
    "box": "dialogue",
    "jp": "ディーンったら、解放軍が城内に乗り込んだ時、[n]真っ先に私を見つけて駆け寄ってきたの。[n]戦いよりも女を助けることを優先するなんて、[n]彼、戦士としての自覚が足りないのかもね。",
-   "en": "",
+   "en": "When the Liberation Army stormed the castle,[n]that Dean found me first thing and came[n]running. Putting a woman ahead of the battle![n]Maybe he isn't cut out to be a warrior.",
    "at": [
     "78B7",
     "78EF",
@@ -3447,7 +3447,7 @@
    "speaker": "侍女フェリーナ",
    "box": "dialogue",
    "jp": "……でも私はとても嬉しかった。[n]だってディーンがこの世の何よりも私を愛して[n]くれていることがわかったから！！",
-   "en": "",
+   "en": "...But I was so happy. Because it showed me[n]that Dean loves me more than anything else in[n]this world!!",
    "at": [
     "7A18",
     "7A42",
@@ -3477,7 +3477,7 @@
    "speaker": "エリオット",
    "box": "dialogue",
    "jp": "フェリーナちゃんが幸せな理由を、[n][@]教えてやろうか？",
-   "en": "",
+   "en": "The reason Felina-chan's so happy...[n][@]Want me to tell you?",
    "at": [
     "7B3A",
     "7B66"
@@ -3492,7 +3492,7 @@
    "speaker": "エリオット",
    "box": "dialogue",
    "jp": "[!0][#70]　はい[@]　いいえ",
-   "en": "",
+   "en": "[!0][#70]　Yes[@]　No",
    "at": [
     "7BD8"
    ],
@@ -3519,7 +3519,7 @@
    "speaker": "エリオット",
    "box": "dialogue",
    "jp": "どうやらフェリーナちゃんが想いを寄せている[n]男性がこの城の中にいるらしいんだ。",
-   "en": "",
+   "en": "It seems the man Felina-chan has her heart set[n]on is somewhere in this castle.",
    "at": [
     "7CE3",
     "7D19"
@@ -3548,7 +3548,7 @@
    "speaker": "エリオット",
    "box": "dialogue",
    "jp": "……その男性ってのが俺の事だったら[n]うれしいんだけど…",
-   "en": "",
+   "en": "...I'd be over the moon if that man was me, but...",
    "at": [
     "7DD0",
     "7DFE"
@@ -3577,7 +3577,7 @@
    "speaker": "エリオット",
    "box": "dialogue",
    "jp": "…たぶん違うんだろうなぁ。",
-   "en": "",
+   "en": "...He probably isn't.",
    "at": [
     "7EA5"
    ],
@@ -3604,7 +3604,7 @@
    "speaker": "エリオット",
    "box": "dialogue",
    "jp": "なるほど、他人のうわさ話なんて[n]聞きたくないってわけか……。",
-   "en": "",
+   "en": "I see. So you don't care to listen to gossip[n]about other people...",
    "at": [
     "7F5B",
     "7F85"
@@ -3633,7 +3633,7 @@
    "speaker": "エリオット",
    "box": "dialogue",
    "jp": "君達、若いのになかなか人間が出来ているね。",
-   "en": "",
+   "en": "You're young, but you've got real character,[n]you lot.",
    "at": [
     "8036"
    ],
@@ -3660,7 +3660,7 @@
    "speaker": "エリオット",
    "box": "dialogue",
    "jp": "あの２人、城が解放されてからずっと[n]あんな調子なんだ。",
-   "en": "",
+   "en": "Those two have been carrying on like that ever[n]since the castle was liberated.",
    "at": [
     "80FB",
     "8129"
@@ -3689,7 +3689,7 @@
    "speaker": "エリオット",
    "box": "dialogue",
    "jp": "浮かれる気持ちはわからんでもないが、[n]さすがに人目くらいは避けて欲しいなぁ。[n]……まったく、見ているほうが恥ずかしいわい。",
-   "en": "",
+   "en": "I can understand them being giddy, but I do wish[n]they'd at least stay out of sight. ...Good grief,[n]it's embarrassing just to watch them.",
    "at": [
     "81D0",
     "8200",
@@ -3719,7 +3719,7 @@
    "speaker": "衛兵カッツェル",
    "box": "dialogue",
    "jp": "我々は誇り高きフェアルード国の象徴、[n]エリーネ王妃を警護する衛兵である！",
-   "en": "",
+   "en": "We are the guards who protect Queen Eline, the[n]symbol of the proud nation of Fairoud!",
    "at": [
     "8304",
     "8334"
@@ -3748,7 +3748,7 @@
    "speaker": "衛兵カッツェル",
    "box": "dialogue",
    "jp": "王妃にもしもの事があれば、女子供とて[n]容赦しないのでそのつもりでな！！",
-   "en": "",
+   "en": "Should anything happen to Her Majesty, we shall[n]show no mercy, not even to women and children.[n]Bear that in mind!!",
    "at": [
     "83EF",
     "841F"
@@ -3777,7 +3777,7 @@
    "speaker": "衛兵カッツェル",
    "box": "dialogue",
    "jp": "……な～んてな。",
-   "en": "",
+   "en": "...Just kidding!",
    "at": [
     "84D8"
    ],
@@ -3804,7 +3804,7 @@
    "speaker": "衛兵カッツェル",
    "box": "dialogue",
    "jp": "もうこの国は王が政治をする国じゃない。[n]エリーネ様もその事は十分承知だから[n]友達の気分で気楽に話しかけてごらん。",
-   "en": "",
+   "en": "This isn't a country where the king runs things[n]anymore. Eline-sama knows that full well, so go[n]on, chat with her like you would with a friend.",
    "at": [
     "8581",
     "85B3",
@@ -3835,7 +3835,7 @@
    "speaker": "衛兵カッツェル",
    "box": "dialogue",
    "jp": "我が祖国を救ってくださった[n]ソルフォルスの方々に敬礼！！",
-   "en": "",
+   "en": "A salute to the people of the Solfors, who saved[n]our homeland!!",
    "at": [
     "86A4",
     "86CA"
@@ -3863,7 +3863,7 @@
    "speaker": "衛兵ガウィン",
    "box": "dialogue",
    "jp": "いくら権力を持たぬ王族とはいえ、[n]我々にとって、世話になった主である事には[n]変わりはない。",
-   "en": "",
+   "en": "The royal family may hold no power, but to us[n]they are still the masters who took care of us.[n]That will never change.",
    "at": [
     "878A",
     "87B6",
@@ -3894,7 +3894,7 @@
    "speaker": "衛兵ガウィン",
    "box": "dialogue",
    "jp": "我らフェアルード兵士は、皆そういう気持ちで、[n]この城に仕えているのだ。",
-   "en": "",
+   "en": "Every soldier of Fairoud serves in this castle[n]with that feeling in his heart.",
    "at": [
     "888F",
     "88C7"
@@ -3923,7 +3923,7 @@
    "speaker": "衛兵ガウィン",
    "box": "dialogue",
    "jp": "そう、我々の命を救ってくれた、[n]前王ガウェイン＝Ｋ＝フェアルード様の恩義に[n]むくいる為にな。",
-   "en": "",
+   "en": "Yes, to repay our debt to the late king, Gawain[n]K. Fairoud-sama, who saved our lives.",
    "at": [
     "8976",
     "89A0",
@@ -3954,7 +3954,7 @@
    "speaker": "衛兵ガウィン",
    "box": "dialogue",
    "jp": "エリーネ王妃は長い投獄生活でお疲れに[n]なっておられます。[n]レイン王子、ぜひエリーネ王妃を元気づけて[n]あげてください。",
-   "en": "",
+   "en": "Queen Eline is worn out from her long[n]imprisonment. Prince Layne, please, do lift her[n]spirits.",
    "at": [
     "8A83",
     "8AB3",
@@ -3986,7 +3986,7 @@
    "speaker": "侍女カチュア",
    "box": "dialogue",
    "jp": "王妃様って、時々[n]とっても悲しそうなお顔をするんです。",
-   "en": "",
+   "en": "Sometimes Her Majesty gets such a sad look on[n]her face.",
    "at": [
     "8BC7",
     "8BE3"
@@ -4015,7 +4015,7 @@
    "speaker": "侍女カチュア",
    "box": "dialogue",
    "jp": "遥か彼方を見つめるような瞳で[n]ただただ壁を見つめる王妃…、",
-   "en": "",
+   "en": "She just stares and stares at the wall,[n]with eyes that seem to gaze at something[n]far, far away...",
    "at": [
     "8C9E",
     "8CC6"
@@ -4044,7 +4044,7 @@
    "speaker": "侍女カチュア",
    "box": "dialogue",
    "jp": "そのお姿を見ていると、こっちまでなぜか[n]悲しくなっちゃって…。",
-   "en": "",
+   "en": "When I see her like that, somehow I end up[n]feeling sad too...",
    "at": [
     "8D79",
     "8DAB"
@@ -4073,7 +4073,7 @@
    "speaker": "侍女カチュア",
    "box": "dialogue",
    "jp": "王妃がお美しいのは、やはり笑顔のとき…。[n]いつでも王妃が笑っていてくだされば、[n]私達はどんなに嬉しいことか…。",
-   "en": "",
+   "en": "Her Majesty is at her loveliest when she[n]smiles... If only she would always be smiling, how[n]happy it would make us all...",
    "at": [
     "8E63",
     "8E97",
@@ -4104,7 +4104,7 @@
    "speaker": "侍女カチュア",
    "box": "dialogue",
    "jp": "エリーネ王妃は長い間地下牢に[n]監禁されていたため、そのお体は心身ともに[n]とても疲れております。",
-   "en": "",
+   "en": "Queen Eline was locked up in the dungeon for a[n]long time, and she is terribly worn out in body[n]and mind.",
    "at": [
     "8F82",
     "8FAA",
@@ -4135,7 +4135,7 @@
    "speaker": "侍女カチュア",
    "box": "dialogue",
    "jp": "でも王妃は、国を支えねばならぬ者が寝ている[n]ことなどできないとおっしゃり、ああして王座に[n]お座りになられております…。",
-   "en": "",
+   "en": "But she says that one who must support the[n]country cannot lie in bed, and so she sits there[n]on the throne...",
    "at": [
     "908B",
     "90C1",
@@ -4166,7 +4166,7 @@
    "speaker": "侍女カチュア",
    "box": "dialogue",
    "jp": "…しかしあのお体ではそれすら辛いはず…。",
-   "en": "",
+   "en": "...Yet with her body in that state, even that[n]must be hard on her...",
    "at": [
     "91AC"
    ],
@@ -4193,7 +4193,7 @@
    "speaker": "侍女カチュア",
    "box": "dialogue",
    "jp": "…お願いです、レイン様、[n]どうか王位を継承しては頂けませんか！？",
-   "en": "",
+   "en": "...Please, Layne-sama, won't you succeed to the[n]throne!?",
    "at": [
     "926B",
     "928F"
@@ -4222,7 +4222,7 @@
    "speaker": "侍女カチュア",
    "box": "dialogue",
    "jp": "貴方が王となれば王妃は大変お喜びになられます。[n]…そして王妃自身お体を休ませられます。",
-   "en": "",
+   "en": "Her Majesty would be overjoyed if you became[n]king. ...And she could finally let her body rest.",
    "at": [
     "934C",
     "9386"
@@ -4251,7 +4251,7 @@
    "speaker": "侍女カチュア",
    "box": "dialogue",
    "jp": "そうすれば心も身体も休ませてあげることが[n]できるのですが…。",
-   "en": "",
+   "en": "Then we could let her rest, both body[n]and mind...",
    "at": [
     "9443",
     "9477"
@@ -4280,7 +4280,7 @@
    "speaker": "侍女カチュア",
    "box": "dialogue",
    "jp": "…お願いです、レイン様、[n]どうか王位を継承してください。[n]そして王妃のお体を休ませてあげてください。",
-   "en": "",
+   "en": "...Please, Layne-sama, I beg you to succeed to[n]the throne. And please let Her Majesty rest.",
    "at": [
     "952B",
     "954F",
@@ -4310,7 +4310,7 @@
    "speaker": "衛兵バーウィン",
    "box": "dialogue",
    "jp": "これはこれはレイン王子。[n]……また、お出かけですか？",
-   "en": "",
+   "en": "Well, well, Prince Layne. ...Going out again?",
    "at": [
     "9649",
     "966D"
@@ -4339,7 +4339,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……ああ、いつものように[n]皆には黙っていてくれよ。",
-   "en": "",
+   "en": "...Yeah. Keep it from the[n]others, like always.",
    "at": [
     "96F6",
     "971A"
@@ -4368,7 +4368,7 @@
    "speaker": "衛兵バーウィン",
    "box": "dialogue",
    "jp": "分かってます。[n]王子だって遊び盛りのお年頃。[n]たまには外で思いっきりハネを伸ばすことも[n]必要でしょう。",
-   "en": "",
+   "en": "I understand. Even a prince is at the age for[n]having fun. Now and then you need to go out and[n]really spread your wings.",
    "at": [
     "97CB",
     "97E5",
@@ -4401,7 +4401,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……いつも悪いな、[n]バーウィン。",
-   "en": "",
+   "en": "...Sorry to always trouble[n]you, Berwin.",
    "at": [
     "988C",
     "98AA"
@@ -4430,7 +4430,7 @@
    "speaker": "衛兵バーウィン",
    "box": "dialogue",
    "jp": "後のことは気にせずに、王子はお城の外で、[n]思いきり楽しんで来てください。",
-   "en": "",
+   "en": "Don't worry about things here, my prince. Go out[n]and enjoy yourself to the fullest.",
    "at": [
     "995F",
     "9993"
@@ -4459,7 +4459,7 @@
    "speaker": "衛兵バーウィン",
    "box": "dialogue",
    "jp": "ただし、いつものように３時間で帰って来て[n]くださいね。",
-   "en": "",
+   "en": "But please be back in three hours, like always.",
    "at": [
     "9A4A",
     "9A7E"
@@ -4488,7 +4488,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……あ、ああ。",
-   "en": "",
+   "en": "...Y-Yeah.",
    "at": [
     "9AF9"
    ],
@@ -4515,7 +4515,7 @@
    "speaker": "衛兵ファレン",
    "box": "dialogue",
    "jp": "これはレイン王子、[n]こんな夜遅くに城内の巡回ですか？",
-   "en": "",
+   "en": "Why, Prince Layne, are you patrolling the castle[n]this late at night?",
    "at": [
     "9BB0",
     "9BCE"
@@ -4544,7 +4544,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "そ、そうだ……。",
-   "en": "",
+   "en": "Th-That's right...",
    "at": [
     "9C5D"
    ],
@@ -4571,7 +4571,7 @@
    "speaker": "衛兵ファレン",
    "box": "dialogue",
    "jp": "……そうだ、巡回といえばさっきから城の外を[n]大勢の民間警備隊の連中が歩き回って[n]いましたけど泥棒でも出たんですかね？",
-   "en": "",
+   "en": "...Oh, speaking of patrols, a whole crowd from[n]the Security Force has been walking around[n]outside the castle. Was there a thief or[n]something?",
    "at": [
     "9D04",
     "9D3A",
@@ -4602,7 +4602,7 @@
    "speaker": "衛兵ファレン",
    "box": "dialogue",
    "jp": "民衆の力は本当に偉大です。[n]もはや私達の存在など必要ないくらいに……。",
-   "en": "",
+   "en": "The power of the people is truly great. So great[n]that they hardly even need the likes of us[n]anymore...",
    "at": [
     "9E33",
     "9E59"
@@ -4631,7 +4631,7 @@
    "speaker": "衛兵ファレン",
    "box": "dialogue",
    "jp": "今、時代はまさに変革の時を迎えようとして[n]いるのかもしれませんね。",
-   "en": "",
+   "en": "Perhaps the times are about to reach their[n]moment of change, right now.",
    "at": [
     "9F1A",
     "9F4E"
@@ -4660,7 +4660,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ミリィたち、これから[n]どうなっちゃうんだろ……。",
-   "en": "",
+   "en": "What's gonna happen to Millie[n]and everybody now...?",
    "at": [
     "9FFD",
     "A01D"
@@ -4716,7 +4716,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "お腹すいたね……。",
-   "en": "",
+   "en": "Millie's hungry...",
    "at": [
     "A137"
    ],
@@ -4743,7 +4743,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ねぇ、お兄ちゃん……、[n]ミリィたち、[n]もうお母ちゃんの手作り料理、[n]食べられないのかな？",
-   "en": "",
+   "en": "Hey, Big Brother... Won't we[n]ever get to eat Mommy's home[n]cooking again, you and Millie?",
    "at": [
     "A186",
     "A1A8",
@@ -4776,7 +4776,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "お腹すいたって……、",
-   "en": "",
+   "en": "You're hungry...?",
    "at": [
     "A26B"
    ],
@@ -4803,7 +4803,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……さっき食べたばっかり[n]じゃなかったかなぁ？",
-   "en": "",
+   "en": "...Didn't we just eat a little[n]while ago?",
    "at": [
     "A2BC",
     "A2E0"
@@ -4832,7 +4832,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ぐすん、ぐすん……。[n]ミリィお家に帰りたい……。",
-   "en": "",
+   "en": "Sniff, sniff... Millie wants to[n]go home...",
    "at": [
     "A373",
     "A393"
@@ -4861,7 +4861,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミリィ……。",
-   "en": "",
+   "en": "Millie...",
    "at": [
     "A41C"
    ],
@@ -4888,7 +4888,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……ミュウ、大丈夫？",
-   "en": "",
+   "en": "...May, are you all right?",
    "at": [
     "A4AE"
    ],
@@ -4915,7 +4915,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "……ええ、私は大丈夫です。",
-   "en": "",
+   "en": "...Yes, I am all right.",
    "at": [
     "A574"
    ],
@@ -4942,7 +4942,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "それよりもミリィちゃんの事、[n]心配してあげてください……。",
-   "en": "",
+   "en": "Please, worry about[n]Millie-chan rather than me...",
    "at": [
     "A5CB",
     "A5F3"
@@ -4971,7 +4971,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……そ、そうだね……。",
-   "en": "",
+   "en": "...Y-Yeah, you're right...",
    "at": [
     "A67E"
    ],
@@ -4998,7 +4998,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……ねぇ、ミュウ、僕たち[n]なんで捕まっちゃったん[n]だろう？",
-   "en": "",
+   "en": "...Hey, May, why do you think[n]they locked us up?",
    "at": [
     "A747",
     "A76B",
@@ -5057,7 +5057,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "（う～ん……、この鉄格子を[n]壊すのは無理そうだな……）",
-   "en": "",
+   "en": "(Hmm... I don't think I can break[n]these iron bars...)",
    "at": [
     "A8A1",
     "A8C7"
@@ -5085,7 +5085,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "うるさいぞ！[n]静かにしてろ、ガキども！",
-   "en": "",
+   "en": "Shut up! Keep quiet, brats!",
    "at": [
     "A985",
     "A99D"
@@ -5114,7 +5114,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "（守衛の奴、ランドールって[n]言ってたよな……）",
-   "en": "",
+   "en": "(That jailer said the name[n]Randall, didn't he...?)",
    "at": [
     "AA45",
     "AA6B"
@@ -5143,7 +5143,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "（ということは、[n]ランドールさんが僕たちを[n]この中に……？）",
-   "en": "",
+   "en": "(Does that mean Randall-san[n]is the one who put us in[n]here...?)",
    "at": [
     "AABA",
     "AAD6",
@@ -5174,7 +5174,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "おい少年、[n]この場はひとまず逃げるんだ！",
-   "en": "",
+   "en": "Hey, kid, for now we've got to[n]run for it!",
    "at": [
     "ABB0",
     "ABC6"
@@ -5202,7 +5202,7 @@
    "speaker": "警備隊",
    "box": "dialogue",
    "jp": "いたぞ、あそこだ！！",
-   "en": "",
+   "en": "There they are!!",
    "at": [
     "AFA1"
    ],
@@ -5229,7 +5229,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "いっけない、[n]見っかっちゃった！",
-   "en": "",
+   "en": "Uh-oh, they spotted us!",
    "at": [
     "B0C6",
     "B0DE"
@@ -5258,7 +5258,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ちっ、ランドールお抱えの[n]警備兵達か！",
-   "en": "",
+   "en": "Tch, Randall's private guards!",
    "at": [
     "B15F",
     "B183"
@@ -5287,7 +5287,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "みんな、はやく！[n]こっちだ！！",
-   "en": "",
+   "en": "Hurry, everyone! This way!!",
    "at": [
     "B1CC",
     "B1E8"
@@ -5316,7 +5316,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "戻っている暇はないぞ、[n]今は逃げることだけを[n]考えるんだ！",
-   "en": "",
+   "en": "There's no time to go[n]back! Just think about[n]getting away!",
    "at": [
     "BD4B",
     "BD6D",
@@ -5347,7 +5347,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "この別棟を上に登ると、[n]城の正面の見張り塔へと[n]つながる渡り廊下が[n]続いている。",
-   "en": "",
+   "en": "If we climb up this annex,[n]there's a walkway that leads[n]to the watchtower at the[n]front of the castle.",
    "at": [
     "C1FA",
     "C21C",
@@ -5380,7 +5380,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "そこにある兵士用の通用門から[n]外に出よう！",
-   "en": "",
+   "en": "We'll get outside through the[n]soldiers' service gate there!",
    "at": [
     "C2A5",
     "C2CD"
@@ -5409,7 +5409,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ランドールの部下達は[n]すぐそこまで迫っている！[n]今は逃げることだけを[n]かんがえるんだ！！",
-   "en": "",
+   "en": "Randall's men are right on our[n]heels! Just think about[n]getting away!!",
    "at": [
     "C368",
     "C388",

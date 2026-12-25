@@ -76,6 +76,7 @@ translated entries in `script/` (`minor_names`), puts the ones a batch needs in 
 | フィルソレイナ | Filsoreina | | goddess of the stars; also a title handed down | Philsoreina |
 | ベレト | Beretto | | arms maker of Hailad, M; ベレト＝チェザーレ -> Beretto Cesare | |
 | ベンディ | Bendy | | Dr. Bendy; ベン博士 -> Dr. Ben | |
+| ジェイン | Jayne | | townsman of Noverl, M, rough speech | Jane |
 
 ## Places and groups
 | JP | EN | max | notes | Avoid |
@@ -140,6 +141,7 @@ translated entries in `script/` (`minor_names`), puts the ones a batch needs in 
 | 地の民 | people of the earth / People of the Earth | | | |
 | 蒼き飛竜 | Azure Dragon | | Kyui's true form | |
 | 蒼い目の竜 | Blue-Eyed Dragon | | villagers add 様: the great Blue-Eyed Dragon | |
+| 蒼い目の竜様 | great Blue-Eyed Dragon | | | |
 | 魔獣 | demon beast / beast | | short form when it repeats | |
 | 魔物 | monster | | | |
 | 獣操師 | beast tamer | | | |

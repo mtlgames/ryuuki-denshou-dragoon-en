@@ -18,7 +18,7 @@
    "speaker": "整備兵カッツエル",
    "box": "dialogue",
    "jp": "おらっ、そこっ！たかが砲台付け直すのに[n]いつまでかかってんのっ！",
-   "en": "",
+   "en": "Hey, you there! How long are you gonna take to[n]fix one lousy gun battery!?",
    "at": [
     "028A",
     "02BC"
@@ -46,7 +46,7 @@
    "speaker": "整備兵デヴィ",
    "box": "dialogue",
    "jp": "機械ってやつは製造技術が複雑であればあるほど[n]デリケートでわがままだ。だからこうして[n]２４時間体制で整備せねばならん。",
-   "en": "",
+   "en": "The more complex a machine is, the more delicate[n]and selfish it gets. That's why it has to be[n]serviced like this, 24 hours a day.",
    "at": [
     "0371",
     "03A9",
@@ -77,7 +77,7 @@
    "speaker": "整備兵デヴィ",
    "box": "dialogue",
    "jp": "まあ、いざというときに動かなかったりしたら、[n]それこそただの鉄の塊だからな。機械を扱うもの[n]としてこれくらいの労力は当然だ。",
-   "en": "",
+   "en": "Well, if it won't run when we need it, it's[n]nothing but a lump of iron. For anyone who works[n]with machines, this much effort is only natural.",
    "at": [
     "0492",
     "04CA",

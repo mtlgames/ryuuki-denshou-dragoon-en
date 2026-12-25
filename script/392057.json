@@ -18,7 +18,7 @@
    "speaker": "大臣クエール",
    "box": "dialogue",
    "jp": "謁見を希望する者よ、[n]王妃エリーネに挨拶を。",
-   "en": "",
+   "en": "You who seek an audience, pay your respects to[n]Queen Eline.",
    "at": [
     "05D1",
     "05F1"
@@ -47,7 +47,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "こんにちは～っ、王妃様。[n]私の名前はミリィちゃん！[n]よろしくねっ！",
-   "en": "",
+   "en": "Hiii, Your Majesty! My name is[n]Millie-chan! Nice to meet you!",
    "at": [
     "0680",
     "06A4",
@@ -78,7 +78,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "お、おい、ミリィ…。",
-   "en": "",
+   "en": "H-hey, Millie...",
    "at": [
     "07BE"
    ],
@@ -105,7 +105,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "王妃様に対して、[n]そんな挨拶はないだろ…。",
-   "en": "",
+   "en": "That's no way to greet the[n]Queen...",
    "at": [
     "080F",
     "082B"
@@ -134,7 +134,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "別にいいじゃない。[n]それよりお兄ちゃんこそ、[n]早く自己紹介しなさいよっ！",
-   "en": "",
+   "en": "What's wrong with it? Never[n]mind that, Big Brother, hurry[n]up and introduce yourself!",
    "at": [
     "092B",
     "0949",
@@ -193,7 +193,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "こんにちは。[n]僕、セディっていいます。",
-   "en": "",
+   "en": "Hello, Your Majesty. My[n]name's Sedon.",
    "at": [
     "0AEE",
     "0B06"
@@ -222,7 +222,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "は、初めまして…[n]ミュウです…。",
-   "en": "",
+   "en": "H-how do you do? I am May...",
    "at": [
     "0B8D",
     "0BA9"
@@ -250,7 +250,7 @@
    "speaker": "エリーネ王妃",
    "box": "dialogue",
    "jp": "あら、これはまた小さなお客さんたちですこと。",
-   "en": "",
+   "en": "Oh my, what little guests we have here.",
    "at": [
     "0C52"
    ],
@@ -277,7 +277,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "僕たち王妃様にお願いがあって[n]ノーストンの村からきました。",
-   "en": "",
+   "en": "We came from the village of[n]Norston to ask you a favor,[n]Your Majesty.",
    "at": [
     "0CF7",
     "0D1F"
@@ -306,7 +306,7 @@
    "speaker": "エリーネ王妃",
    "box": "dialogue",
    "jp": "あら、珍しいわ。[n]ノーストンからのお客様なんて、[n]いったい何年ぶりかしら。",
-   "en": "",
+   "en": "Oh, how unusual. I wonder how many years it has[n]been since we last had guests from Norston?",
    "at": [
     "0DCC",
     "0DE8",
@@ -337,7 +337,7 @@
    "speaker": "エリーネ王妃",
    "box": "dialogue",
    "jp": "それでお願いって、いったいなにかしら？[n]私に出来ることだったらいいんだけど……。",
-   "en": "",
+   "en": "And what might this favor be? I do hope it is[n]something I can do for you...",
    "at": [
     "0EBB",
     "0EED"
@@ -366,7 +366,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "実は……",
-   "en": "",
+   "en": "Well, you see...",
    "at": [
     "0F52"
    ],
@@ -379,7 +379,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0]　[#50]セディ[#70]はいままでの経緯を[#50]王妃[#70]に話した　",
-   "en": "",
+   "en": "[!0]　[#50]Sedon[#70] told the [#50]queen[#70] the whole story.",
    "at": [
     "0F96"
    ],
@@ -406,7 +406,7 @@
    "speaker": "エリーネ王妃",
    "box": "dialogue",
    "jp": "なるほど…それで私に、[n]ミュウさんの記憶の手がかりを探して[n]欲しいという訳ですね？",
-   "en": "",
+   "en": "I see... And so you would like me to search for[n]some clue to May-san's memories, is that right?",
    "at": [
     "1074",
     "1096",
@@ -437,7 +437,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…はい。[n]ミュウは自分の名前以外[n]なにひとつ覚えてなくて…。",
-   "en": "",
+   "en": "...Yes. May doesn't remember[n]a single thing except her[n]own name...",
    "at": [
     "1149",
     "115D",
@@ -468,7 +468,7 @@
    "speaker": "エリーネ王妃",
    "box": "dialogue",
    "jp": "そうですか…。[n]それで、他に手がかりはないと…。",
-   "en": "",
+   "en": "I see... And you have no other clues...",
    "at": [
     "122A",
     "1244"
@@ -497,7 +497,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…あっ、そういえば…",
-   "en": "",
+   "en": "...Oh, now that I think of it...",
    "at": [
     "12A1"
    ],
@@ -524,7 +524,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ミュウがうなされてた時に[n]呟いていた言葉…。",
-   "en": "",
+   "en": "...There was a word May was[n]murmuring when she was having[n]a nightmare...",
    "at": [
     "12F2",
     "1318"
@@ -553,7 +553,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "「ドラグーン」……。",
-   "en": "",
+   "en": "\"Dragoon\"...",
    "at": [
     "1367"
    ],
@@ -580,7 +580,7 @@
    "speaker": "大臣クエール",
    "box": "dialogue",
    "jp": "なんとっ！[n]「ドラグーン」となっ！？",
-   "en": "",
+   "en": "What!? \"Dragoon\", did you say!?",
    "at": [
     "1485",
     "149B"
@@ -609,7 +609,7 @@
    "speaker": "大臣クエール",
    "box": "dialogue",
    "jp": "…い、いや失礼。",
-   "en": "",
+   "en": "...N-no, do forgive me.",
    "at": [
     "1549"
    ],
@@ -636,7 +636,7 @@
    "speaker": "エリーネ王妃",
    "box": "dialogue",
    "jp": "「ドラグーン」…？[n]…竜騎兵のことですね。",
-   "en": "",
+   "en": "\"Dragoon\"...? ...You must mean the dragoons, the[n]soldiers.",
    "at": [
     "1668",
     "1686"
@@ -665,7 +665,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "りゅうきへい…？",
-   "en": "",
+   "en": "Dra-goons...?",
    "at": [
     "170B"
    ],
@@ -692,7 +692,7 @@
    "speaker": "エリーネ王妃",
    "box": "dialogue",
    "jp": "竜騎兵とは、火薬を用いた武器を手にすることで[n]圧倒的力を得た騎士達のことです。",
-   "en": "",
+   "en": "Dragoons are knights who gained overwhelming[n]power by taking up weapons that use gunpowder.",
    "at": [
     "17AC",
     "17E4"
@@ -721,7 +721,7 @@
    "speaker": "エリーネ王妃",
    "box": "dialogue",
    "jp": "…昔はいくつもの国が盛んに竜騎兵団を[n]組織しようとしていました。",
-   "en": "",
+   "en": "Long ago, many nations were eager to raise[n]dragoon corps of their own.",
    "at": [
     "1895",
     "18C5"
@@ -750,7 +750,7 @@
    "speaker": "エリーネ王妃",
    "box": "dialogue",
    "jp": "しかし、肝心の火薬兵器がうまく動かず、[n]結局夢物語と終わりました…。",
-   "en": "",
+   "en": "But the firearms they depended on never worked[n]well, and in the end it all came to nothing but a[n]dream...",
    "at": [
     "1970",
     "19A2"
@@ -779,7 +779,7 @@
    "speaker": "エリーネ王妃",
    "box": "dialogue",
    "jp": "…でも「ドラグーン」などという[n]恐ろしい言葉がなぜこの少女の記憶に…",
-   "en": "",
+   "en": "...Yet why would this girl remember a word as[n]dreadful as \"Dragoon\"...?",
    "at": [
     "1A4F",
     "1A79"
@@ -808,7 +808,7 @@
    "speaker": "エリーネ王妃",
    "box": "dialogue",
    "jp": "ミュウさん、[n]その言葉をいったいどこで？",
-   "en": "",
+   "en": "May-san, where in the world did you hear[n]that word?",
    "at": [
     "1B2E",
     "1B46"
@@ -837,7 +837,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…すみません…[n]私、それ以外のことは全然…",
-   "en": "",
+   "en": "...I am sorry... I remember[n]nothing at all beyond that...",
    "at": [
     "1BCF",
     "1BE9"
@@ -866,7 +866,7 @@
    "speaker": "エリーネ王妃",
    "box": "dialogue",
    "jp": "……そうですか。",
-   "en": "",
+   "en": "...I see.",
    "at": [
     "1C94"
    ],
@@ -893,7 +893,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ミリィ達できればミュウさんを[n]生まれ故郷まで連れて行って[n]あげたいんですっ！",
-   "en": "",
+   "en": "Millie and Big Brother wanna[n]take May-san back to where[n]she was born, if we can!",
    "at": [
     "1D13",
     "1D3B",
@@ -924,7 +924,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "懐かしい空気を吸えば、[n]記憶も戻るかもしれない[n]でしょ？",
-   "en": "",
+   "en": "If she breathes the air she[n]grew up with, maybe her[n]memory'll come back, right?",
    "at": [
     "1DB0",
     "1DD2",
@@ -955,7 +955,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "お願いですエリーネ王妃、[n]ミュウの故郷を探す手助けを[n]してもらえませんか？",
-   "en": "",
+   "en": "Please, Queen Eline! Won't you[n]help us look for May's home?",
    "at": [
     "1E6B",
     "1E8F",
@@ -1013,7 +1013,7 @@
    "speaker": "エリーネ王妃",
    "box": "dialogue",
    "jp": "ごめんなさい、今の私には、[n]貴方たちの願いを聞き入れることは出来ません。",
-   "en": "",
+   "en": "I am sorry. As I am now, I cannot grant your[n]request.",
    "at": [
     "1FFF",
     "2025"
@@ -1042,7 +1042,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "えっ…、[n]どうしてですか王妃様！？",
-   "en": "",
+   "en": "Huh...? Why not, Your Majesty!?",
    "at": [
     "208E",
     "20A2"
@@ -1071,7 +1071,7 @@
    "speaker": "エリーネ王妃",
    "box": "dialogue",
    "jp": "……正確に言えば、今の私は、[n]助力できる権限を持ってはいないのです。",
-   "en": "",
+   "en": "...To be precise, as I am now, I do not have the[n]authority to help you.",
    "at": [
     "214B",
     "2173"
@@ -1100,7 +1100,7 @@
    "speaker": "エリーネ王妃",
    "box": "dialogue",
    "jp": "あなたも知ってるでしょう？[n]「黄昏し週末」のことを……",
-   "en": "",
+   "en": "You must know of it, too. The \"Twilight[n]Weekend\"...",
    "at": [
     "222A",
     "2250"
@@ -1129,7 +1129,7 @@
    "speaker": "エリーネ王妃",
    "box": "dialogue",
    "jp": "私たち王族はあの侵略戦争で国王を失ってから、[n]自らの権力を放棄し、国を国民に[n]委ねることにしました。",
-   "en": "",
+   "en": "After we of the royal family lost the king in[n]that war of invasion, we gave up our power and[n]chose to entrust the country to its people.",
    "at": [
     "22FB",
     "2333",
@@ -1160,7 +1160,7 @@
    "speaker": "エリーネ王妃",
    "box": "dialogue",
    "jp": "それ以後、政治は国民の代表が行い我々王族は[n]国が国として保つための礎（いしずえ）として[n]国を見守っているにすぎないの…。",
-   "en": "",
+   "en": "Since then, the people's representatives have[n]governed. We royals merely watch over the[n]country, as the foundation that lets it remain a[n]country...",
    "at": [
     "2404",
     "243A",
@@ -1191,7 +1191,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ふ～ん、そうなんだ…。",
-   "en": "",
+   "en": "Huh, so that's how it is...",
    "at": [
     "24CD"
    ],
@@ -1218,7 +1218,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…わかりました。[n]じゃあ僕たち、もう少し[n]自分の力で探してみます！",
-   "en": "",
+   "en": "...All right. Then we'll try[n]searching a little longer on[n]our own!",
    "at": [
     "2520",
     "253C",
@@ -1249,7 +1249,7 @@
    "speaker": "エリーネ王妃",
    "box": "dialogue",
    "jp": "本当にごめんなさいね、[n]せっかく来てくださったのに…。",
-   "en": "",
+   "en": "I am truly sorry, when you came all this way to[n]see me...",
    "at": [
     "2607",
     "2629"
@@ -1278,7 +1278,7 @@
    "speaker": "エリーネ王妃",
    "box": "dialogue",
    "jp": "私も及ばずながら、[n]あなたたちの旅の成功を祈っています。",
-   "en": "",
+   "en": "It is little enough, but I will be praying for the[n]success of your journey.",
    "at": [
     "26D8",
     "26F6"
@@ -1307,7 +1307,7 @@
    "speaker": "エリーネ王妃",
    "box": "dialogue",
    "jp": "祈るだけでしたら、[n]国の民たちの許可もいらないですからね。",
-   "en": "",
+   "en": "If it is only praying, I do not need my people's[n]permission, after all.",
    "at": [
     "27AB",
     "27C9"
@@ -1336,7 +1336,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うんっ、[n]ありがとう、王妃様。",
-   "en": "",
+   "en": "Yeah! Thank you, Your[n]Majesty.",
    "at": [
     "282C",
     "2840"
@@ -1365,7 +1365,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…すみません、王妃様。[n]私の事でご迷惑をおかけして。",
-   "en": "",
+   "en": "...I am sorry, Your Majesty,[n]for troubling you on my[n]account.",
    "at": [
     "28C3",
     "28E5"
@@ -1394,7 +1394,7 @@
    "speaker": "エリーネ王妃",
    "box": "dialogue",
    "jp": "別に気にしなくていいのよ、ミュウさん。",
-   "en": "",
+   "en": "Please don't let it worry you, May-san.",
    "at": [
     "2992"
    ],
@@ -1421,7 +1421,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そうそう、[n]だいたいミュウ、[n]自分の事を責めてばっかり。",
-   "en": "",
+   "en": "That's right. Honestly, May,[n]you're always blaming[n]yourself.",
    "at": [
     "2AA5",
     "2ABB",
@@ -1452,7 +1452,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "そうだよ、ミュウちゃん。[n]ミリィ達は仲間なんだよ。",
-   "en": "",
+   "en": "Yeah, May-chan. You and Millie[n]and Big Brother are all[n]friends!",
    "at": [
     "2B60",
     "2B84"
@@ -1481,7 +1481,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "仲間なんだから[n]遠慮なんて無用だよ！",
-   "en": "",
+   "en": "And friends don't have to be[n]shy with each other!",
    "at": [
     "2BD9",
     "2BF3"
@@ -1510,7 +1510,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ねっ、お兄ちゃん？",
-   "en": "",
+   "en": "Right, Big Brother?",
    "at": [
     "2C44"
    ],
@@ -1537,7 +1537,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "もちろんさ！",
-   "en": "",
+   "en": "Of course!",
    "at": [
     "2C93"
    ],
@@ -1564,7 +1564,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "みなさん…。",
-   "en": "",
+   "en": "Everyone...",
    "at": [
     "2D8C"
    ],
@@ -1591,7 +1591,7 @@
    "speaker": "エリーネ王妃",
    "box": "dialogue",
    "jp": "ふふっ、[n]いいお友達を持ちましたね、ミュウさん。",
-   "en": "",
+   "en": "Hee hee. You have found yourself some good[n]friends, May-san.",
    "at": [
     "2EA2",
     "2EB6"
@@ -1620,7 +1620,7 @@
    "speaker": "エリーネ王妃",
    "box": "dialogue",
    "jp": "貴方たちなら、私の手助けなんかなくても、[n]きっと目的を達することが出来ますよ。",
-   "en": "",
+   "en": "I am certain you will reach your goal, even[n]without any help from me.",
    "at": [
     "2F6D",
     "2FA1"
@@ -1649,7 +1649,7 @@
    "speaker": "エリーネ王妃",
    "box": "dialogue",
    "jp": "辛いこともたくさんあるでしょうけど、[n]くじけずに頑張ってください。[n]ミュウさん、セディさん、ミリィさん。",
-   "en": "",
+   "en": "There will be many hardships, I am sure, but do[n]your best and don't lose heart. May-san,[n]Sedon-san, Millie-san.",
    "at": [
     "3056",
     "3086",
@@ -1680,7 +1680,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "はいっ！[n]ありがとうございます、[n]王妃様！",
-   "en": "",
+   "en": "Yes! Thank you very much, Your[n]Majesty!",
    "at": [
     "3141",
     "3155",

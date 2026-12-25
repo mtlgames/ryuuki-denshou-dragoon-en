@@ -5,7 +5,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!4]　　　空に開いた大きな歪みより、地上に降り立つ一筋の光。[n][!0]　[n][!4]　　　　私にはそれがなんなのか、ひとめでわかりました。",
-   "en": "",
+   "en": "[!4]　A ray of light came to earth from a great rift in the sky.[n][!0]　[n][!4]　　　　　　　I knew at a glance what it was.",
    "at": [
     "022B",
     "0271",
@@ -22,7 +22,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!4]　　砕かれた大地を癒し、消えゆく緑に命を吹き込む微笑み。[n][!0]　[n][!4]　　　　　　闇に呑まれた世界を明るく照らす太陽。",
-   "en": "",
+   "en": "[!4]　A smile to heal the torn land and give life to fading green.[n][!0]　[n][!4]　　A sun to brightly light a world swallowed by darkness.",
    "at": [
     "034C",
     "0392",
@@ -39,7 +39,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!4]　　　　己の贖罪に嘆き苦しむ者へ希望を与える輝き。",
-   "en": "",
+   "en": "[!4]　A radiance of hope for all who grieve and suffer to atone.",
    "at": [
     "046C"
    ],
@@ -52,7 +52,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!4]　　　そしてその光は、私たちに等しく与えられる未来を、[n][!0]　[n][!4]　　　　　きっと幸せなものにしてくれるって・・・",
-   "en": "",
+   "en": "[!4]　And that light would make our future, given to all alike,[n][!0]　[n][!4]　　　　　　　　　surely a happy one...",
    "at": [
     "0538",
     "057C",
@@ -69,7 +69,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!4]　　人間に生まれてしまった哀しみを永久に背負いながらも、[n][!0]　[n][!4]　　その汚れに呑み込まれることなく生きていけるって・・・",
-   "en": "",
+   "en": "[!4]　　And we, forever bearing the sorrow of our human birth,[n][!0]　[n][!4]　　　could live on, never swallowed up by its stain...",
    "at": [
     "0656",
     "069C",
@@ -86,7 +86,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!4]　　　　　そう伝えているような気がしました・・・。",
-   "en": "",
+   "en": "[!4]　　　　　That is what it seemed to be telling us...",
    "at": [
     "077E"
    ],
@@ -99,7 +99,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!4]　　　・・・父さん、俺やっとわかったことがあるんだ。",
-   "en": "",
+   "en": "[!4]　　　...Father, there's something I finally understand.",
    "at": [
     "087A"
    ],
@@ -126,7 +126,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "ここよ、セディ。",
-   "en": "",
+   "en": "Here it is, Sedon.",
    "at": [
     "0CF3"
    ],
@@ -153,7 +153,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うわ～っ、とっても[n]綺麗だねっ！！",
-   "en": "",
+   "en": "Wow, it's so beautiful!!",
    "at": [
     "0DAF",
     "0DCD"
@@ -182,7 +182,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "水平線があんなにはっきり[n]見えてるよ！",
-   "en": "",
+   "en": "You can see the horizon so[n]clearly from here!",
    "at": [
     "0E1D",
     "0E41"
@@ -211,7 +211,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "そうでしょう？[n]ここは私の一番のお気に入りの[n]場所なの。",
-   "en": "",
+   "en": "Isn't it? This is my favorite[n]place of all.",
    "at": [
     "0EC1",
     "0EDB",
@@ -242,7 +242,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…とっても気持ちいいよ、[n]俺、こんなに綺麗な風景[n]初めて見た…。",
-   "en": "",
+   "en": "...It feels so good here. I've[n]never seen a view this[n]beautiful before...",
    "at": [
     "0F4F",
     "0F73",
@@ -273,7 +273,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…ふふふっ、[n]喜んでもらえてよかった！",
-   "en": "",
+   "en": "...Hee hee hee, I'm so glad you[n]like it!",
    "at": [
     "0FE5",
     "0FFD"
@@ -302,7 +302,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "この場所はね、[n]この季節が一番きれいなの。",
-   "en": "",
+   "en": "You know, this season is when[n]this place is at its[n]prettiest.",
    "at": [
     "1057",
     "1071"
@@ -331,7 +331,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "だからね、この日まで[n]セディにはここを[n]黙ってたんだ。",
-   "en": "",
+   "en": "That's why I kept it a secret[n]from you until today, Sedon.",
    "at": [
     "10CD",
     "10ED",
@@ -362,7 +362,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "セディには一番きれいな時に[n]ここを見て欲しかったから…。",
-   "en": "",
+   "en": "Because I wanted you to see it[n]at its prettiest, Sedon...",
    "at": [
     "1159",
     "117F"
@@ -391,7 +391,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…マリア……。",
-   "en": "",
+   "en": "...Maria...",
    "at": [
     "11DD"
    ],
@@ -418,7 +418,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…ねぇ、セディ。",
-   "en": "",
+   "en": "...Say, Sedon.",
    "at": [
     "126E"
    ],
@@ -445,7 +445,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…なんだい、マリア？",
-   "en": "",
+   "en": "...What is it, Maria?",
    "at": [
     "12F2"
    ],
@@ -486,7 +486,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "・・・私たちって不思議よね。",
-   "en": "",
+   "en": "...We're a funny pair, you and I, aren't we?",
    "at": [
     "13EE"
    ],
@@ -513,7 +513,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・なぜ？",
-   "en": "",
+   "en": "...Why?",
    "at": [
     "1444"
    ],
@@ -540,7 +540,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "だって結婚も[n]してないのに夫婦みたいなんだもん。",
-   "en": "",
+   "en": "I mean, we're not even married, but it's like we're[n]husband and wife.",
    "at": [
     "148A",
     "14A2"
@@ -569,7 +569,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・そ、そうかな？",
-   "en": "",
+   "en": "...Y-you think so?",
    "at": [
     "14FE"
    ],
@@ -596,7 +596,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "・・・ふふふっ、そんな感じがしただけ。",
-   "en": "",
+   "en": "...Hee hee hee, it just feels that way to me.",
    "at": [
     "154C"
    ],
@@ -623,7 +623,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "・・・ねぇ、セディって私たちがこの広い世界でどうして出会えたのかって考えたことある？",
-   "en": "",
+   "en": "...Say, Sedon, have you ever wondered how the[n]two of us came to meet, in this whole wide world?",
    "at": [
     "15AC"
    ],
@@ -650,7 +650,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・いや・・・。",
-   "en": "",
+   "en": "...No...",
    "at": [
     "163A"
    ],
@@ -677,7 +677,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "・・・私は思うの、[n]セディと私ってずっと前からお互いのことを[n]知ってたんじゃないかって。",
-   "en": "",
+   "en": "...I think that maybe you and I, Sedon, have known[n]each other since long, long ago.",
    "at": [
     "1686",
     "16A4",
@@ -762,7 +762,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "・・・ねぇ、セディ・・・。",
-   "en": "",
+   "en": "...Say, Sedon...",
    "at": [
     "17DF"
    ],
@@ -789,7 +789,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・なんだい、マリア・・・？",
-   "en": "",
+   "en": "...What is it, Maria...?",
    "at": [
     "1833"
    ],
@@ -816,7 +816,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "・・・私、セディのこと・・・",
-   "en": "",
+   "en": "...Sedon, the way I feel about you...",
    "at": [
     "188B"
    ],
@@ -843,7 +843,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・なんだっ！！",
-   "en": "",
+   "en": "...What's that!!",
    "at": [
     "18F5"
    ],
@@ -884,7 +884,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…あれは、[n]ガルバードの……。",
-   "en": "",
+   "en": "...That's one of Galbard's...",
    "at": [
     "1B5D",
     "1B73"
@@ -913,7 +913,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…あの地平線が燃えていた日に[n]南の方から飛んでいった[n]飛空船……。",
-   "en": "",
+   "en": "...It's the airship that came[n]flying from the south, on the[n]day the horizon was burning...",
    "at": [
     "1BF9",
     "1C21",
@@ -944,7 +944,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……そうだった……[n]俺はすっかり忘れてた…。",
-   "en": "",
+   "en": "...That's right... I'd forgotten[n]all about it...",
    "at": [
     "1CD2",
     "1CF0"
@@ -973,7 +973,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…なぜ３年も[n]思い出せなかったんだ…。",
-   "en": "",
+   "en": "...How could I not remember[n]for 3 whole years...?",
    "at": [
     "1D7C",
     "1D94"
@@ -1002,7 +1002,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そうだ、[n]俺はあの時ミュウを[n]助けようとして……。",
-   "en": "",
+   "en": "...That's it, back then I was[n]trying to save May, and...",
    "at": [
     "1DEE",
     "1E04",
@@ -1033,7 +1033,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…でも助けられなくて……。",
-   "en": "",
+   "en": "...But I couldn't save her...",
    "at": [
     "1E78"
    ],
@@ -1060,7 +1060,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "……ミュウ？",
-   "en": "",
+   "en": "...May?",
    "at": [
     "1F06"
    ],
@@ -1087,7 +1087,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そう、俺が少年のころ、[n]この世界を一緒に旅した少女。",
-   "en": "",
+   "en": "Yes. A girl who traveled[n]this world with me, back[n]when I was a boy.",
    "at": [
     "1F54",
     "1F76"
@@ -1143,7 +1143,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "俺、行かなくちゃ！",
-   "en": "",
+   "en": "I have to go!",
    "at": [
     "2050"
    ],
@@ -1170,7 +1170,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……ミュウを、[n]そしてみんなを探しに！！",
-   "en": "",
+   "en": "...To find May, and[n]everyone else!!",
    "at": [
     "20A4",
     "20BE"
@@ -1226,7 +1226,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "い…いつか、[n]…いつかこんな日が来るって[n]……わかってた。",
-   "en": "",
+   "en": "S-someday... I knew that[n]someday, a day like this[n]would come...",
    "at": [
     "22FF",
     "2317",
@@ -1257,7 +1257,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…そう、初めて会ったあの[n]日から、分かっていたのです。",
-   "en": "",
+   "en": "...Yes. I have known it since[n]the day we first met.",
    "at": [
     "238F",
     "23B3"
@@ -1286,7 +1286,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ごめん、マリア……。",
-   "en": "",
+   "en": "...I'm sorry, Maria...",
    "at": [
     "24A9"
    ],
@@ -1313,7 +1313,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "……いいの。うん、いいの！[n]それが……、それが運命なの[n]だから。",
-   "en": "",
+   "en": "...It's all right. Yes, it's all[n]right! This is... this is just[n]what fate has in store.",
    "at": [
     "2533",
     "2559",
@@ -1344,7 +1344,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "きっとセディは、[n]こんな所に[n]いちゃいけないのよ。",
-   "en": "",
+   "en": "I'm sure you were never[n]meant to be in a place like[n]this, Sedon.",
    "at": [
     "25C9",
     "25E5",
@@ -1375,7 +1375,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "あなたは、他の人にはない[n]輝きを持った人……。[n]この世界に選ばれた人なのよ。",
-   "en": "",
+   "en": "You have a radiance that no[n]one else has... This world has[n]chosen you.",
    "at": [
     "2651",
     "2675",
@@ -1406,7 +1406,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……マリア……。",
-   "en": "",
+   "en": "...Maria...",
    "at": [
     "26F3"
    ],
@@ -1433,7 +1433,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…さあ、早く行って。[n]あなたを必要としてる人の[n]ために、そして、この世界に[n]住む人々のために。",
-   "en": "",
+   "en": "...Now, hurry and go. For the[n]ones who need you, and for[n]all the people who live in[n]this world.",
    "at": [
     "2745",
     "2765",
@@ -1466,7 +1466,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ごめん、マリア！",
-   "en": "",
+   "en": "...I'm sorry, Maria!",
    "at": [
     "2803"
    ],
@@ -1493,7 +1493,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……幸せに……。",
-   "en": "",
+   "en": "...Be happy...",
    "at": [
     "2857"
    ],
@@ -1520,7 +1520,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "………………っ！！",
-   "en": "",
+   "en": ".........!!",
    "at": [
     "2A77"
    ],
@@ -1587,7 +1587,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "・・・・さようなら、[n]・・・私の・・・セディ。",
-   "en": "",
+   "en": "...Goodbye... ...my... Sedon.",
    "at": [
     "2BA6",
     "2BC6"

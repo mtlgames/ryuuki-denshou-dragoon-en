@@ -107,7 +107,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……ったく、どこが奇遇なんだよ。[n]さんざん俺たちを追い回しておいて。",
-   "en": "",
+   "en": "Oh, what a coincidence, my[n]foot. After you've chased us[n]all over the place.",
    "at": [
     "04FE",
     "052A"
@@ -282,7 +282,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ミリィちゃん、登場！",
-   "en": "",
+   "en": "Millie-chan is here!",
    "at": [
     "0B46"
    ],
@@ -694,7 +694,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "だから早く行って、[n]お兄ちゃん！！[n]ここはミリィにまかせて！",
-   "en": "",
+   "en": "So hurry up and go, Big[n]Brother!! Leave this to Millie!",
    "at": [
     "135F",
     "137D",

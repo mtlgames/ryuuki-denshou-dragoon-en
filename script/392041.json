@@ -32,7 +32,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…セディ、いつでも[n]帰って来てね。[n]私はずっと待ってるわ…。",
-   "en": "",
+   "en": "...Sedon, come back any time.[n]I'll be waiting for you,[n]always...",
    "at": [
     "01BE",
     "01DC",
@@ -63,7 +63,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "私、セディと暮らした３年間は[n]永遠に忘れない…。",
-   "en": "",
+   "en": "I'll never forget the 3 years[n]I lived with you, Sedon...",
    "at": [
     "028F",
     "02B7"
@@ -92,7 +92,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "セディ、[n]私のことは心配しないで。",
-   "en": "",
+   "en": "Sedon, don't worry about me.",
    "at": [
     "034A",
     "035E"
@@ -121,7 +121,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…私はもう何年もここで[n]一人で暮らしてるんですもの。[n]寂しいのには慣れっこよ。",
-   "en": "",
+   "en": "...I've lived here alone for[n]years and years, after all. I'm[n]used to being lonely.",
    "at": [
     "03B3",
     "03D5",
@@ -152,7 +152,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…昔ね、私、[n]お父さんとここに住んでたの。",
-   "en": "",
+   "en": "...You know, a long time ago, I[n]lived here with my father.",
    "at": [
     "0496",
     "04AE"
@@ -181,7 +181,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…でも、私がまだ子供の頃、[n]黒いマントを羽織った、[n]白髪の男にどこかに[n]連れて行かれてしまった。",
-   "en": "",
+   "en": "...But when I was still a child,[n]a white-haired man in a black[n]cloak took him away somewhere.",
    "at": [
     "0507",
     "052D",
@@ -214,7 +214,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…それからずっと私は[n]ひとりぼっち……。",
-   "en": "",
+   "en": "...And ever since then, I've[n]been all alone...",
    "at": [
     "05C2",
     "05E2"
@@ -243,7 +243,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…えっ、なぜ私が[n]こんな人里離れた丘で一人で[n]暮らしているかですって？",
-   "en": "",
+   "en": "...What? Why do I live by myself[n]on a hill like this, so far from[n]everyone?",
    "at": [
     "0675",
     "0691",
@@ -301,7 +301,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…私知らないの。[n]この丘以外の場所って…。",
-   "en": "",
+   "en": "...I don't know anything[n]else. Any place but this[n]hill, I mean...",
    "at": [
     "075B",
     "0777"
@@ -330,7 +330,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…物心ついた時から、[n]ずっとここで暮らして[n]きたから…。",
-   "en": "",
+   "en": "...I've lived here all along, for[n]as far back as I can[n]remember...",
    "at": [
     "07CC",
     "07EC",
@@ -361,7 +361,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…えっ、オレと一緒に[n]来ないかって？",
-   "en": "",
+   "en": "...What? Will I come with you?",
    "at": [
     "0899",
     "08B9"
@@ -390,7 +390,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…ごめんなさい、セディ。[n]私、ここから離れるわけには[n]いかないの…。",
-   "en": "",
+   "en": "...I'm sorry, Sedon. I can't leave[n]this place...",
    "at": [
     "0904",
     "0928",
@@ -421,7 +421,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…だって、もしお父さんが[n]ここに戻ってきたとき、[n]私がいないと、父さん、[n]寂しいと思うから…。",
-   "en": "",
+   "en": "...You see, if Father came[n]back here and I was gone, I[n]think he'd be lonely...",
    "at": [
     "0999",
     "09BD",
@@ -454,7 +454,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…セディ、[n]ミュウって人を[n]探してるのよね…。",
-   "en": "",
+   "en": "...Sedon, you're looking[n]for someone called[n]May, aren't you...?",
    "at": [
     "0A96",
     "0AAC",
@@ -485,7 +485,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…そういえば、私が幼い頃、[n]父がこんなことを言っていた[n]ことがあるわ…。",
-   "en": "",
+   "en": "...That reminds me. When I was[n]little, my father once said[n]something...",
    "at": [
     "0B15",
     "0B3B",
@@ -516,7 +516,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "「おまえはミュウと…、いや、[n]死んだ母さんとそっくりだ」[n]って。",
-   "en": "",
+   "en": "\"You look just like May... no,[n]just like your mother, who[n]passed away,\" he said.",
    "at": [
     "0BAE",
     "0BD6",
@@ -547,7 +547,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…その時はなんとも思わ[n]なかったけど、今考えると[n]とても不思議な言葉ね…。",
-   "en": "",
+   "en": "...I didn't think anything of it[n]at the time, but looking back[n]now, it was such a strange[n]thing to say...",
    "at": [
     "0C3F",
     "0C61",
@@ -578,7 +578,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…母さんは、[n]私が物心つくまえに死んだって[n]父さんが言ってた…。",
-   "en": "",
+   "en": "...Father told me that my[n]mother died before I was old[n]enough to remember her...",
    "at": [
     "0D1E",
     "0D36",
@@ -609,7 +609,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…でも、なぜか[n]この丘に母さんの[n]お墓がないの。",
-   "en": "",
+   "en": "...But for some reason,[n]there's no grave for her on[n]this hill.",
    "at": [
     "0DAF",
     "0DC9",
@@ -640,7 +640,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…でも、あの優しい父さんが、[n]母さんのお墓をたてないなんて[n]考えられないし……。",
-   "en": "",
+   "en": "...And I can't imagine that[n]Father, who was so kind, would[n]never make a grave for her...",
    "at": [
     "0E30",
     "0E58",
@@ -671,7 +671,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…私の母さん、[n]いったいどこで……。",
-   "en": "",
+   "en": "...My mother... Where in the[n]world did she...",
    "at": [
     "0ED1",
     "0EEB"
@@ -700,7 +700,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…そういえば、セディには[n]言ってなかったけど、[n]家の地下から変な音が[n]聞こえることがあるの…。",
-   "en": "",
+   "en": "...Oh, I never told you this,[n]Sedon, but sometimes I hear[n]strange sounds from under[n]the house...",
    "at": [
     "0F80",
     "0FA4",
@@ -733,7 +733,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "あれっていったい、[n]なんの音なのかしら…。",
-   "en": "",
+   "en": "What in the world could those[n]sounds be...?",
    "at": [
     "1039",
     "1057"
@@ -762,7 +762,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…私、[n]何度か夢で見たことがあるの。",
-   "en": "",
+   "en": "...There's something I've seen[n]in my dreams, many times.",
    "at": [
     "10EE",
     "1100"
@@ -791,7 +791,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "天まで連なる巨大な石の建物が[n]次々に崩壊していく様子を…。",
-   "en": "",
+   "en": "Giant buildings of stone,[n]reaching up to the heavens,[n]crumbling down one after[n]another...",
    "at": [
     "1159",
     "1181"
@@ -820,7 +820,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "そしてね、その後かならず[n]目の前が真っ白になって、[n]そして夢から覚めるの…。",
-   "en": "",
+   "en": "And then, every time,[n]everything in front of me[n]turns pure white, and I wake[n]from the dream...",
    "at": [
     "11DA",
     "11FE",
@@ -851,7 +851,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "あれって、[n]いったいなんなのかな…？",
-   "en": "",
+   "en": "What in the world could[n]it be...?",
    "at": [
     "1277",
     "128D"
@@ -880,7 +880,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…なんだか胸が痛い…。[n]どうしちゃったんだろ、私…。",
-   "en": "",
+   "en": "...My heart hurts, somehow...[n]What's the matter with me...?",
    "at": [
     "1326",
     "1348"
@@ -909,7 +909,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…セディ……",
-   "en": "",
+   "en": "...Sedon...",
    "at": [
     "13E5"
    ],
@@ -936,7 +936,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…いえ、[n]なんでもないの…。",
-   "en": "",
+   "en": "...No, it's nothing...",
    "at": [
     "1460",
     "1474"
@@ -965,7 +965,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…セディ、[n]私、待ってるから……。",
-   "en": "",
+   "en": "...Sedon, I'll be waiting...",
    "at": [
     "1500",
     "1516"
@@ -994,7 +994,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "セディーーーッ！！！",
-   "en": "",
+   "en": "Sedooooon!!!",
    "at": [
     "178C"
    ],
@@ -1021,7 +1021,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…どうしたのマリア、[n]そんな嬉しそうな顔して。",
-   "en": "",
+   "en": "...What is it, Maria? You look[n]so happy.",
    "at": [
     "197D",
     "199D"
@@ -1050,7 +1050,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…ねぇセディ、[n]外の丘にとっても綺麗な[n]お花が咲いてるのよ！",
-   "en": "",
+   "en": "...Listen, Sedon, there are[n]such pretty flowers blooming[n]on the hill outside!",
    "at": [
     "1A29",
     "1A43",
@@ -1081,7 +1081,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "ねえねえ、[n]一緒に見に行かない！？",
-   "en": "",
+   "en": "Come on, won't you go and see[n]them with me!?",
    "at": [
     "1ABB",
     "1AD1"
@@ -1110,7 +1110,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…うん、別にいいけど……。",
-   "en": "",
+   "en": "...Sure, I don't mind...",
    "at": [
     "1B29"
    ],
@@ -1137,7 +1137,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "ホントッ！！[n]じゃあ早く行こうよ！！",
-   "en": "",
+   "en": "Really!! Then let's go,[n]right now!!",
    "at": [
     "1B85",
     "1B9D"
@@ -1166,7 +1166,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うん。",
-   "en": "",
+   "en": "Okay.",
    "at": [
     "1BF5"
    ],

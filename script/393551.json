@@ -19,7 +19,7 @@
    "speaker": "観客達",
    "box": "dialogue",
    "jp": "ヒュー、ヒュー！！",
-   "en": "",
+   "en": "Woo-hoo! Woo-hoo!!",
    "at": [
     "A665"
    ],
@@ -46,7 +46,7 @@
    "speaker": "観客達",
    "box": "dialogue",
    "jp": "可愛いよ～っ、ニーナちゃん！！",
-   "en": "",
+   "en": "You're so cuuute, Nina-chan!!",
    "at": [
     "A708"
    ],
@@ -72,7 +72,7 @@
    "speaker": "ニーナ",
    "box": "dialogue",
    "jp": "今日は私の踊りを見に来てくれてありがとう。[n]これからも頑張りますので、また来てくださいね。",
-   "en": "",
+   "en": "Thank you for coming to see me dance today. I'll[n]keep on doing my best, so please come again!",
    "at": [
     "A7B1",
     "A7E7"
@@ -101,7 +101,7 @@
    "speaker": "観客達",
    "box": "dialogue",
    "jp": "ぱち、ぱち、ぱち、ぱち、ぱち…。",
-   "en": "",
+   "en": "Clap, clap, clap, clap, clap...",
    "at": [
     "CAA6"
    ],
@@ -128,7 +128,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "い、今のはいったい…？",
-   "en": "",
+   "en": "Wh-what was that just now...?",
    "at": [
     "CB3F"
    ],
@@ -155,7 +155,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…うふふふふ、[n]満足、満足。",
-   "en": "",
+   "en": "...Heh heh heh heh. Now that hit[n]the spot. Oh yeah.",
    "at": [
     "CBC4",
     "CBDE"
@@ -211,7 +211,7 @@
    "speaker": "観客達",
    "box": "dialogue",
    "jp": "アンコール、アンコール！！",
-   "en": "",
+   "en": "Encore! Encore!!",
    "at": [
     "CD09"
    ],
@@ -238,7 +238,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "おっ、アンコールの声援だ。[n]…どうするセディ、俺達も[n]アンコールするか？",
-   "en": "",
+   "en": "Oh, they're calling for an[n]encore. ...What do you say,[n]Sedon, should we call for[n]one too?",
    "at": [
     "CD92",
     "CDB8",
@@ -255,7 +255,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "[!0][#70]　はい[@]　いいえ",
-   "en": "",
+   "en": "[!0][#70]　Yes[@]　No",
    "at": [
     "CE4F"
    ],
@@ -282,7 +282,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "えっ、アンコールしないのか？[n]…本当にそれでいいんだな、[n]セディ？",
-   "en": "",
+   "en": "Huh? No encore? ...You're[n]really sure about that, Sedon?",
    "at": [
     "CF36",
     "CF5E",
@@ -327,7 +327,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "分かった。[n]…アンコールをするの[n]はやめよう…。",
-   "en": "",
+   "en": "Got it. ...No encore, then...",
    "at": [
     "D0D1",
     "D0E7",
@@ -344,7 +344,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "[!0]　[n][!0]　　　　……セディ達が声援を送らなかったせいか、[n][!0]　　　　ステージはアンコールすることなく幕を閉じた……。　　",
-   "en": "",
+   "en": "[!0]　[n][!0]　　...Perhaps because Sedon and friends did not cheer,[n][!0]　　　　　　the curtain fell without an encore...",
    "at": [
     "D1A5",
     "D1B5",
@@ -375,7 +375,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "よしセディ、[n]俺たちもアンコールしようぜ！",
-   "en": "",
+   "en": "All right, Sedon, let's call for[n]an encore too!",
    "at": [
     "D2C7",
     "D2DF"
@@ -404,7 +404,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "どうすればいいの、レイン？",
-   "en": "",
+   "en": "What do I have to do, Layne?",
    "at": [
     "D36A"
    ],
@@ -431,7 +431,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ステージに向かって、[n]『アンコールッ！』って[n]叫ぶのさ！",
-   "en": "",
+   "en": "You face the stage and yell,[n]\"Encore!\"",
    "at": [
     "D3C1",
     "D3E1",
@@ -462,7 +462,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "俺が最初に手本を見せるから、[n]マネしてやってみな。",
-   "en": "",
+   "en": "I'll go first and show you how[n]it's done, then you copy me.",
    "at": [
     "D44A",
     "D472"
@@ -491,7 +491,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "アンコールッ！！",
-   "en": "",
+   "en": "Encore!!",
    "at": [
     "D504"
    ],
@@ -518,7 +518,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "アンコール…！",
-   "en": "",
+   "en": "Encore...!",
    "at": [
     "D583"
    ],
@@ -545,7 +545,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "アンコール…！",
-   "en": "",
+   "en": "Encore...!",
    "at": [
     "D600"
    ],
@@ -572,7 +572,7 @@
    "speaker": "観客達",
    "box": "dialogue",
    "jp": "アンコールッ、アンコールッ！！",
-   "en": "",
+   "en": "Encore! Encore!!",
    "at": [
     "D6A4"
    ],
@@ -598,7 +598,7 @@
    "speaker": "レイン達",
    "box": "dialogue",
    "jp": "アンコールッ、アンコールッ！！！！",
-   "en": "",
+   "en": "Encore!! Encore!!!",
    "at": [
     "D755"
    ],
@@ -625,7 +625,7 @@
    "speaker": "観客達",
    "box": "dialogue",
    "jp": "アンコールッ、アンコールッ！！！！！",
-   "en": "",
+   "en": "ENCORE!! ENCORE!!!",
    "at": [
     "D808"
    ],
@@ -652,7 +652,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…おおっ、アンコールに[n]応えてくれたみたいだ！",
-   "en": "",
+   "en": "...Ooh, looks like they're[n]giving us our encore!",
    "at": [
     "D8B4",
     "D8D6"
@@ -681,7 +681,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…むふふふ。[n]今度はどんなステージが、[n]見られるかなぁ。",
-   "en": "",
+   "en": "...Mwa ha ha. I wonder what kind[n]of show we'll get this time...",
    "at": [
     "D929",
     "D941",

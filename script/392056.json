@@ -19,7 +19,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "がんばってね、お兄ちゃん！",
-   "en": "",
+   "en": "Good luck, Big Brother!",
    "at": [
     "03E8"
    ],
@@ -76,7 +76,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うん、[n]ありがとう、ミュウ。",
-   "en": "",
+   "en": "Okay. Thanks, May.",
    "at": [
     "050C",
     "051E"
@@ -105,7 +105,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "はぁ……[n]まさか生まれて初めて泳ぐのが[n]お城の水堀だなんて……。",
-   "en": "",
+   "en": "Haah... I never thought the[n]first swim of my life would be[n]in a castle moat...",
    "at": [
     "08C1",
     "08D5",
@@ -136,7 +136,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "まぁ、しょうがないか……。[n]困っている人が目の前に[n]いるのに知らんぷりする訳にも[n]いかないし。",
-   "en": "",
+   "en": "Oh well, I guess I've got no[n]choice... I can't just ignore[n]somebody in trouble right in[n]front of me.",
    "at": [
     "0952",
     "0978",
@@ -169,7 +169,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "よ～し、それじゃあ行くか！",
-   "en": "",
+   "en": "All right, here I go!",
    "at": [
     "0A10"
    ],
@@ -182,7 +182,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0]　　　　　　　バッシャ～ン！！　　　　　",
-   "en": "",
+   "en": "[!0]　　　　KER-SPLASH!!",
    "at": [
     "0B40"
    ],
@@ -209,7 +209,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "遅いですわね、[n]セディさん。",
-   "en": "",
+   "en": "Sedon-san is taking a[n]long time.",
    "at": [
     "0C6E",
     "0C88"
@@ -238,7 +238,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "だいじょうぶ、だいじょうぶ。[n]お兄ちゃん、運動だけは[n]村でいちばんだったからね。",
-   "en": "",
+   "en": "It's okay, it's okay. If there's[n]one thing Big Brother was best[n]at in the village, it's sports.",
    "at": [
     "0D03",
     "0D2B",
@@ -269,7 +269,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "このくらい、[n]お兄ちゃんにとっちゃぁ、[n]朝飯前よ。",
-   "en": "",
+   "en": "Something like this is a piece[n]of cake for Big Brother.",
    "at": [
     "0DA4",
     "0DBC",
@@ -330,7 +330,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…きっと、ペンダント探すのに[n]手間取ってるんだよ。",
-   "en": "",
+   "en": "...I bet he's just having[n]trouble finding the pendant.",
    "at": [
     "0F15",
     "0F3D"
@@ -389,7 +389,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "もう５分くらい経ちますわ。[n]セディさん、本当に大丈夫なの[n]かしら……",
-   "en": "",
+   "en": "It has already been about five[n]minutes. Is Sedon-san really[n]all right, I wonder...?",
    "at": [
     "10B6",
     "10DC",
@@ -420,7 +420,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "平気、平気、[n]だって、私のお兄ちゃんに[n]出来ないことなんてあるわけ[n]ないもん……",
-   "en": "",
+   "en": "He's fine, he's fine. I mean,[n]there's nothing my big brother[n]can't do...",
    "at": [
     "117D",
     "1195",
@@ -453,7 +453,7 @@
    "speaker": "衛兵サントス",
    "box": "dialogue",
    "jp": "お、おい君達……！",
-   "en": "",
+   "en": "H-hey, you kids...!",
    "at": [
     "14C0"
    ],
@@ -480,7 +480,7 @@
    "speaker": "衛兵サントス",
    "box": "dialogue",
    "jp": "彼、水中に潜って行ったまま[n]全然戻ってくる気配が[n]ないんだけど、本当に[n]大丈夫なのか！？",
-   "en": "",
+   "en": "He dived under and shows no[n]sign at all of coming back up.[n]Is he really all right!?",
    "at": [
     "1563",
     "1589",
@@ -513,7 +513,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "……だ、だいじょうぶ！[n]もう少ししたら、平気な顔して[n]戻ってくるよ。",
-   "en": "",
+   "en": "...H-he's okay! He'll be back in a[n]little bit, looking like it was[n]nothing.",
    "at": [
     "1648",
     "166A",
@@ -544,7 +544,7 @@
    "speaker": "衛兵サントス",
    "box": "dialogue",
    "jp": "しかし、この季節の水堀の[n]水温は８度前後、普通の[n]人間じゃあ、２分と潜って[n]いられない冷たさだぞ。",
-   "en": "",
+   "en": "But the moat's about 8 degrees[n]this time of year. A normal[n]person can't last 2 minutes in[n]cold like that.",
    "at": [
     "1731",
     "1755",
@@ -577,7 +577,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "……心配ないってば！[n]だって、お兄ちゃん、[n]いままで一度だってミリィとの[n]約束破ったコトないもん。",
-   "en": "",
+   "en": "...I said don't worry! Big[n]Brother's never broken a[n]promise to Millie, not[n]even once.",
    "at": [
     "17EE",
     "180E",
@@ -610,7 +610,7 @@
    "speaker": "衛兵サントス",
    "box": "dialogue",
    "jp": "しかし……、これだけ時間が[n]経っても戻ってこないと[n]なると……。",
-   "en": "",
+   "en": "But... for him not to be back[n]after all this time...",
    "at": [
     "1912",
     "1938",
@@ -641,7 +641,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "……だいじょうぶなのっ！",
-   "en": "",
+   "en": "...He IS okay!",
    "at": [
     "19D5"
    ],
@@ -668,7 +668,7 @@
    "speaker": "衛兵サントス",
    "box": "dialogue",
    "jp": "し、しかし……。",
-   "en": "",
+   "en": "B-but...",
    "at": [
     "1A7E"
    ],
@@ -695,7 +695,7 @@
    "speaker": "衛兵サントス",
    "box": "dialogue",
    "jp": "…も、もし彼がこのまま永遠に[n]水中から上がってこなかったら",
-   "en": "",
+   "en": "...I-if he never comes up out of[n]that water again...",
    "at": [
     "1B1F",
     "1B47"
@@ -738,7 +738,7 @@
    "speaker": "衛兵サントス",
    "box": "dialogue",
    "jp": "私が自分で取りに行って[n]いればこんな事には…！",
-   "en": "",
+   "en": "If I'd only gone to get it[n]myself, this would never[n]have...!",
    "at": [
     "1C2F",
     "1C51"
@@ -850,7 +850,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "……えっ？",
-   "en": "",
+   "en": "...Huh?",
    "at": [
     "2200"
    ],
@@ -877,7 +877,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……ふぅ、冷たい冷たい！[n]やっぱり水泳は夏にするもの[n]だなぁ……。",
-   "en": "",
+   "en": "...Whew, cold, cold, cold![n]Swimming really is something[n]you should do in summer...",
    "at": [
     "2547",
     "256B",
@@ -908,7 +908,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ふぇん……。",
-   "en": "",
+   "en": "Waaah...",
    "at": [
     "260C"
    ],
@@ -935,7 +935,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……あれ、どうしたのミリィ？[n]泣きそうな顔して。",
-   "en": "",
+   "en": "...Huh? What's wrong,[n]Millie? You look like you're[n]about to cry.",
    "at": [
     "2655",
     "267D"
@@ -964,7 +964,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "……な、なんでもないよ、[n]お兄ちゃん……。",
-   "en": "",
+   "en": "...I-it's nothing, Big[n]Brother...",
    "at": [
     "26CC",
     "26F0"
@@ -1083,7 +1083,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "よかったですね、兵隊さん。",
-   "en": "",
+   "en": "I am so glad for you, sir.",
    "at": [
     "2CBE"
    ],
@@ -1110,7 +1110,7 @@
    "speaker": "衛兵サントス",
    "box": "dialogue",
    "jp": "このペンダントは、見た目は薄汚れているけれど、[n]俺にとっては世界のどんな宝石よりも大切な[n]宝物なんだ。",
-   "en": "",
+   "en": "This pendant may look grimy,[n]but to me it's a treasure[n]worth more than any jewel in[n]the world.",
    "at": [
     "2FDE",
     "3018",
@@ -1141,7 +1141,7 @@
    "speaker": "衛兵サントス",
    "box": "dialogue",
    "jp": "なぜならこれは、戦争で死んだ母さんの形見……[n]あの草一本残らなかった、「黄昏し週末」後、[n]跡形もなく燃え尽きたわが家から[n]唯一見つけた母さんの遺品なのさ……。",
-   "en": "",
+   "en": "Mother died in the war. The[n]\"Twilight Weekend\" left not a[n]blade of grass, and of our[n]home, only this keepsake...",
    "at": [
     "30EF",
     "3127",
@@ -1204,7 +1204,7 @@
    "speaker": "衛兵サントス",
    "box": "dialogue",
    "jp": "我々フェアルード兵は恩義を絶対に忘れたりは[n]しない。[n]この恩返しはいつかきっとさせてもらうよ。",
-   "en": "",
+   "en": "A Fairoud soldier never[n]forgets a debt. I promise I'll[n]repay you someday.",
    "at": [
     "3319",
     "334F",

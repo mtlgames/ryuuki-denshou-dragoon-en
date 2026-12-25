@@ -19,7 +19,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…………ん？",
-   "en": "",
+   "en": "......Hm?",
    "at": [
     "0266"
    ],
@@ -46,7 +46,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…誰かしら？",
-   "en": "",
+   "en": "...Who could that be?",
    "at": [
     "035E"
    ],
@@ -99,7 +99,7 @@
    "speaker": "ガブリエル",
    "box": "dialogue",
    "jp": "…やあ、マリア。[n]元気にしていたかい…？",
-   "en": "",
+   "en": "...Hello, Maria. Have you been[n]well...?",
    "at": [
     "0734",
     "0750"
@@ -128,7 +128,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "お父さんっ！！",
-   "en": "",
+   "en": "Father!!",
    "at": [
     "07AD"
    ],
@@ -155,7 +155,7 @@
    "speaker": "ガブリエル",
    "box": "dialogue",
    "jp": "…心配をかけたね……。",
-   "en": "",
+   "en": "...I'm sorry I made you worry...",
    "at": [
     "0914"
    ],
@@ -182,7 +182,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…お父さんっ！！[n]お父さんんっ！！",
-   "en": "",
+   "en": "...Father!! Oh, Father!!",
    "at": [
     "099E",
     "09BA"
@@ -211,7 +211,7 @@
    "speaker": "ガブリエル",
    "box": "dialogue",
    "jp": "…もう終わったんだ。[n]安心しなさい……。",
-   "en": "",
+   "en": "...It's all over now. You can[n]rest easy...",
    "at": [
     "0A10",
     "0A30"
@@ -240,7 +240,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…うんっ……。",
-   "en": "",
+   "en": "...Okay...",
    "at": [
     "0A84"
    ],
@@ -253,7 +253,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "[!4]　　　　父さんが言っていた、あの言葉の意味・・・。[n][!0]　[n][!4]　　　　　　　　　今を生きるってこと。",
-   "en": "",
+   "en": "[!4]　　The meaning of those words you used to say, Father...[n][!0]　[n][!4]　　　　　　　　　To live in the present.",
    "at": [
     "0B7B",
     "0BBB",
@@ -284,7 +284,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "…傷は塞いだけど……",
-   "en": "",
+   "en": "...I've closed his[n]wounds, but...",
    "at": [
     "0DA2"
    ],
@@ -311,7 +311,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "これだけの重傷では私の力でも[n]これ以上どうすることも[n]できないわ…。",
-   "en": "",
+   "en": "They're so serious that even[n]with my power, there's nothing[n]more I can do...",
    "at": [
     "0DF1",
     "0E19",
@@ -342,7 +342,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "命が助かるかどうかは[n]この子次第……。",
-   "en": "",
+   "en": "Whether he lives or not is up[n]to him now...",
    "at": [
     "0E84",
     "0EA4"
@@ -398,7 +398,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "お願い神さま、[n]この子を助けて[n]あげてください…。",
-   "en": "",
+   "en": "Please, God, please save[n]this boy...",
    "at": [
     "1016",
     "1030",
@@ -415,7 +415,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0]あれから僕はどれくらい眠ったのだろうか？",
-   "en": "",
+   "en": "[!0]How long did I sleep after that, I wonder?",
    "at": [
     "14FE"
    ],
@@ -428,7 +428,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0]一日だった気もするし、[@]　[@]　",
-   "en": "",
+   "en": "[!0]It felt like a single day,[@]　[@]　",
    "at": [
     "15D9"
    ],
@@ -441,7 +441,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0]もっと長い間だった気もする。",
-   "en": "",
+   "en": "[!0]and it felt like much longer.",
    "at": [
     "1608"
    ],
@@ -454,7 +454,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0]静かに瞳を開けた時、[@]　[@]",
-   "en": "",
+   "en": "[!0]When I quietly opened my eyes,[@]　[@]",
    "at": [
     "16D7"
    ],
@@ -467,7 +467,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0]ぼんやりと薄れてみえる光の中、[@]　[@]",
-   "en": "",
+   "en": "[!0]in a light so faint and hazy,[@]　[@]",
    "at": [
     "1702"
    ],
@@ -480,7 +480,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0]僕は天使を見た気がした・・・。",
-   "en": "",
+   "en": "[!0]I thought I saw an angel...",
    "at": [
     "1737"
    ],
@@ -493,7 +493,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0]生きてることを、[@]　[@]　[@]感じることすら出来ない身体・・・",
-   "en": "",
+   "en": "[!0]I could not even feel[@]　[@]　[@]that my body was alive...",
    "at": [
     "1803"
    ],
@@ -506,7 +506,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0]その天使は、[@]　[@]　[@]そんな僕を優しく包み込んでくれた。",
-   "en": "",
+   "en": "[!0]And that angel[@]　[@]　[@]gently held me, just as I was.",
    "at": [
     "18ED"
    ],
@@ -519,7 +519,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0]それだけが、[@]　[@]　[@]僕に生きる力を与えてくれた・・・。",
-   "en": "",
+   "en": "[!0]That alone[@]　[@]　[@]gave me the strength to live...",
    "at": [
     "19D5"
    ],
@@ -532,7 +532,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0]少しずつだったが、[@]　[@]生命の息吹が身体に流れ込み、[@]　[@]",
-   "en": "",
+   "en": "[!0]Little by little,[@]　[@]the breath of life flowed into me,[@]　[@]",
    "at": [
     "1ABD"
    ],
@@ -545,7 +545,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0]日がたつにつれ、[@]　[@]生きていることを実感できるようになった。",
-   "en": "",
+   "en": "[!0]and as the days went by,[@]　[@]I could truly feel I was alive.",
    "at": [
     "1B06"
    ],
@@ -558,7 +558,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0]次第に己の意識が[@]　[@]現実に引き込まれ、[@]　",
-   "en": "",
+   "en": "[!0]In time, my mind[@]　[@]was drawn back to reality,[@]　",
    "at": [
     "1BF0"
    ],
@@ -571,7 +571,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0]天使がひとりの女性であることに[@]　[@]気づいた。",
-   "en": "",
+   "en": "[!0]and I saw that the angel[@]　[@]was a woman.",
    "at": [
     "1C2C"
    ],
@@ -584,7 +584,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0]女性の名前はマリアと言った。",
-   "en": "",
+   "en": "[!0]Her name, she said, was Maria.",
    "at": [
     "1D06"
    ],
@@ -597,7 +597,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0]僕はなぜかマリアのことを[@]　[@]　[@]昔から知っている気がした。",
-   "en": "",
+   "en": "[!0]Somehow, I felt as if[@]　[@]　[@]I had long known Maria.",
    "at": [
     "1DD0"
    ],
@@ -610,7 +610,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0]ただそれは、[@]　[@]あの日生まれた心の空白が見せた[@]　",
-   "en": "",
+   "en": "[!0]But perhaps that was only[@]　[@]an illusion, born of the void[@]　",
    "at": [
     "1EB7"
    ],
@@ -623,7 +623,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0]幻想だったのかもしれない・・・。",
-   "en": "",
+   "en": "[!0]that opened in my heart[n]that day...",
    "at": [
     "1EFB"
    ],
@@ -636,7 +636,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0]その空白はあまりにも辛く、[@]　[@]そして・・・[@]　",
-   "en": "",
+   "en": "[!0]That void was so painful,[@]　[@]and...[@]　",
    "at": [
     "1FC9"
    ],
@@ -649,7 +649,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0]・・・せつないものだった。",
-   "en": "",
+   "en": "[!0]...it ached with longing.",
    "at": [
     "2009"
    ],
@@ -662,7 +662,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0]しかしそんなとき、[@]　[@]マリアの笑顔を見ていると、[@]　",
-   "en": "",
+   "en": "[!0]But at such times,[@]　[@]when I saw Maria's smile,[@]　",
    "at": [
     "20D1"
    ],
@@ -675,7 +675,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0]一時ではあるが[@]　[@]その痛みが消えていた・・・。",
-   "en": "",
+   "en": "[!0]if only for a moment,[@]　[@]that pain was gone...",
    "at": [
     "2117"
    ],
@@ -688,7 +688,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0]いつしか僕はその痛みから[@]　[@]　",
-   "en": "",
+   "en": "[!0]Before I knew it, I had begun[@]　[@]　",
    "at": [
     "21F3"
    ],
@@ -701,7 +701,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0]逃れようとするようになっていた。",
-   "en": "",
+   "en": "[!0]trying to escape from that pain.",
    "at": [
     "2224"
    ],
@@ -714,7 +714,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0]この時の止まった場所に[@]　[@]　",
-   "en": "",
+   "en": "[!0]Here, in this timeless place,[@]　[@]　",
    "at": [
     "22F2"
    ],
@@ -727,7 +727,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0]いつまでもいたいと思った。",
-   "en": "",
+   "en": "[!0]I wished to stay forever.",
    "at": [
     "2321"
    ],
@@ -740,7 +740,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0]そして・・・",
-   "en": "",
+   "en": "[!0]And then...",
    "at": [
     "23E9"
    ],
@@ -767,7 +767,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "んんん………。",
-   "en": "",
+   "en": "Mmmmm...",
    "at": [
     "2653"
    ],
@@ -794,7 +794,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ふああああああ～っ、[n]今日もよく寝たなぁ。",
-   "en": "",
+   "en": "...Haaaaaaah. I slept like a[n]log again.",
    "at": [
     "2840",
     "2862"
@@ -851,7 +851,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…あれ、[n]マリアがいない…",
-   "en": "",
+   "en": "...Huh? Maria's not here...",
    "at": [
     "2966",
     "297A"
@@ -880,7 +880,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…マリアの奴、[n]こんな朝早くから、[n]どこいったんだろ？",
-   "en": "",
+   "en": "...That Maria, where could she[n]have gone so early in the[n]morning?",
    "at": [
     "29C7",
     "29E1",

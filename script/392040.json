@@ -5,7 +5,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!6][#70][>]一気に城を落とす。全機急降下、随時爆撃開始！！[<]",
-   "en": "",
+   "en": "[!6][#70][>]Take the castle in one go. All craft, dive! Bomb[n]at will!![<]",
    "at": [
     "0E48"
    ],
@@ -18,7 +18,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!6][#70][>]了解！[<]",
-   "en": "",
+   "en": "[!6][#70][>]Roger![<]",
    "at": [
     "0EB7"
    ],
@@ -31,7 +31,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!6][#70][>]皇帝陛下のご命令だ、遠慮するな！[<]",
-   "en": "",
+   "en": "[!6][#70][>]By order of His Majesty the Emperor, show[n]no mercy![<]",
    "at": [
     "0EFE"
    ],
@@ -44,7 +44,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!6][#70][>]この国を跡形もなくこの世から燃やし尽くすまで、[n][!6][#70]破壊し続けるのだ！！[<]",
-   "en": "",
+   "en": "[!6][#70][>]Keep destroying until this country is[n][!6][#70]burned from the earth without a trace!![<]",
    "at": [
     "0F57",
     "0F97"
@@ -59,7 +59,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!6][#70][>]きゃあああああああーーーーっ！！！[<]",
-   "en": "",
+   "en": "[!6][#70][>]Eeeeeeeeeeeek!!![<]",
    "at": [
     "10DA"
    ],
@@ -72,7 +72,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!6][#70][>]・・・ぐわああああああぁっ！！！[<]",
-   "en": "",
+   "en": "[!6][#70][>]...Gwaaaaaaaaah!!![<]",
    "at": [
     "113D"
    ],
@@ -85,7 +85,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!6][#70][>]な、なんなんだ、あの空飛ぶ船はっ！！！[<]",
-   "en": "",
+   "en": "[!6][#70][>]W-what are they, those flying ships!!![<]",
    "at": [
     "1199"
    ],
@@ -98,7 +98,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!6][#70][>]次々とこっちに向かってくるぞっ！！[<]",
-   "en": "",
+   "en": "[!6][#70][>]They're coming at us, one after another!![<]",
    "at": [
     "11FB"
    ],
@@ -111,7 +111,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!6][#70][>]・・・いったい何が、[n]世界に何が起こったというんだぁーっ！！[<]",
-   "en": "",
+   "en": "[!6][#70][>]...What's happening? What in the world is happening!![<]",
    "at": [
     "126B",
     "1291"
@@ -126,7 +126,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!4][#70][>]・・・お、お母ちゃん！",
-   "en": "",
+   "en": "[!4][#70][>]...M-Mommy!",
    "at": [
     "12FF"
    ],
@@ -139,7 +139,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お母ちゃんはどこにいるのぉっ！！[<]",
-   "en": "",
+   "en": "Where's my mommy!![<]",
    "at": [
     "132C"
    ],
@@ -152,7 +152,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!4][#70][>]お、お母ちゃああぁーーん！！[<]",
-   "en": "",
+   "en": "[!4][#70][>]M-Mommyyyyyy!![<]",
    "at": [
     "139E"
    ],

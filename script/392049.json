@@ -18,7 +18,7 @@
    "speaker": "解放軍兵士ラーディ",
    "box": "dialogue",
    "jp": "いくら戦乱の世とはいえ、[n]やはり生きていく為には金が必要だ。",
-   "en": "",
+   "en": "The world may be at war, but you still need[n]money to live.",
    "at": [
     "00E2",
     "0106"
@@ -47,7 +47,7 @@
    "speaker": "解放軍兵士ラーディ",
    "box": "dialogue",
    "jp": "俺達は戦うことで給金を貰い、[n]その金で武器や防具、食料などを買うことで、[n]民衆達の懐が潤う。",
-   "en": "",
+   "en": "We get paid for fighting, and when we spend that[n]pay on weapons, armor and food, it fills the[n]people's pockets.",
    "at": [
     "01C5",
     "01ED",
@@ -78,7 +78,7 @@
    "speaker": "解放軍兵士ラーディ",
    "box": "dialogue",
    "jp": "民衆達はそうして働いて手に入れた金で、[n]自分達が食べる食料や、衣服、そして店頭に[n]並べる商品などを新しく仕入れるのだ。",
-   "en": "",
+   "en": "Then with the money they've earned from[n]their work, the people buy the food they[n]eat, the clothes they wear, and new stock[n]for their shops.",
    "at": [
     "02D2",
     "0304",
@@ -109,7 +109,7 @@
    "speaker": "解放軍兵士ラーディ",
    "box": "dialogue",
    "jp": "もっともこの町に入ってくる物資はみな、[n]アークランドさんの財によって手に入れている。[n]それならば、いちいち金で買わなくても、[n]直接配給したほうが早いという考え方もある。",
-   "en": "",
+   "en": "Mind you, everything that comes into this town[n]is bought with Arkland-san's fortune. So some[n]say it'd be quicker to just hand it all out than[n]to make folks pay for it.",
    "at": [
     "03F9",
     "042B",
@@ -142,7 +142,7 @@
    "speaker": "解放軍兵士ラーディ",
    "box": "dialogue",
    "jp": "しかしアークランドさんは物資を無料配給する[n]ことで、人々がそれに甘え、自らの力で働かなく[n]なることを恐れ、貨幣社会をあえて残したのだ。",
-   "en": "",
+   "en": "But Arkland-san was afraid that if he gave[n]goods out for free, people would come to lean on[n]it and stop working for themselves. So he chose[n]to keep money in use.",
    "at": [
     "055C",
     "0592",
@@ -173,7 +173,7 @@
    "speaker": "解放軍兵士ラーディ",
    "box": "dialogue",
    "jp": "つくづくアークランドさんの考えの深さには[n]驚かされるよ。",
-   "en": "",
+   "en": "It never ceases to amaze me how deeply[n]Arkland-san thinks things through.",
    "at": [
     "0693",
     "06C7"
@@ -202,7 +202,7 @@
    "speaker": "解放軍兵士ラーディ",
    "box": "dialogue",
    "jp": "我々戦士が金を貯め込んでも仕方がない。[n]金を大切にするあまり己の装備ををおろそかにし、[n]戦場で命を落としたのでは本末転倒もいいところ。",
-   "en": "",
+   "en": "There's no point in us warriors hoarding money.[n]Love your money so much that you skimp on your[n]gear and die in battle for it, and you've got it[n]all backward.",
    "at": [
     "077D",
     "07AF",
@@ -233,7 +233,7 @@
    "speaker": "解放軍兵士ラーディ",
    "box": "dialogue",
    "jp": "生きている間に一番いい武器を買い、[n]一番旨いメシを食い、酒を浴びるように飲む。[n]これぞ戦士の正しい生き方さ。",
-   "en": "",
+   "en": "Buy the best weapons while you're alive, eat the[n]best food, and drink like there's no tomorrow.[n]That's the right way for a warrior to live.",
    "at": [
     "08B4",
     "08E2",
@@ -264,7 +264,7 @@
    "speaker": "解放軍兵士ラーディ",
    "box": "dialogue",
    "jp": "お前も戦士を目指すのなら覚えておきな、[n]戦場でくたばってから後悔しないためにもな。[n]はっはっは。",
-   "en": "",
+   "en": "If you want to be a warrior too, remember that,[n]so you don't regret it after you've dropped dead[n]on the battlefield. Ha ha ha.",
    "at": [
     "09D1",
     "0A03",
@@ -295,7 +295,7 @@
    "speaker": "武器屋カーウ",
    "box": "dialogue",
    "jp": "ワシらも生活せねばならんでなぁ、[n]解放軍の戦士といえどもタダというわけには[n]いかんのだ。",
-   "en": "",
+   "en": "We've got to eat too, y'see. You may be[n]Liberation Army warriors, but I can't be giving[n]my wares away.",
    "at": [
     "0AE2",
     "0B0E",
@@ -326,7 +326,7 @@
    "speaker": "武器屋カーウ",
    "box": "dialogue",
    "jp": "そのかわり、値段のほうはかなり勉強させて[n]もらってるよ。[n]さあどうだい、ひとつ買ってかねぇか？",
-   "en": "",
+   "en": "I've knocked the prices way down to make up for[n]it, though. So how about it? Going to buy[n]something?",
    "at": [
     "0BE5",
     "0C19",
@@ -357,7 +357,7 @@
    "speaker": "武器屋カーウ",
    "box": "dialogue",
    "jp": "どうだい、どれもこれも結構安かったろ？[n]では、またな。",
-   "en": "",
+   "en": "Well? Every last one of them was a bargain, eh?[n]See you again, then.",
    "at": [
     "0D03",
     "0D35"
@@ -386,7 +386,7 @@
    "speaker": "道具屋ウール",
    "box": "dialogue",
    "jp": "どうです戦士様、[n]戦いには不可欠な道具類をおひとつ買って[n]いかれては？",
-   "en": "",
+   "en": "How about it, brave warrior? Won't you pick up[n]some of the tools no battle should be fought[n]without?",
    "at": [
     "0DE0",
     "0DFC",
@@ -417,7 +417,7 @@
    "speaker": "道具屋ウール",
    "box": "dialogue",
    "jp": "戦士様、道具あれば憂いなしですよ。",
-   "en": "",
+   "en": "A tool in time saves nine, brave warrior.",
    "at": [
     "0EE6"
    ],
@@ -444,7 +444,7 @@
    "speaker": "宿屋トマール",
    "box": "dialogue",
    "jp": "いらっしゃい。[n]現在宿屋は泊まるところのない他の町の難民の[n]方や他国からいらっしゃった戦士様たちの為に、[n]無料で解放しています。",
-   "en": "",
+   "en": "Welcome. At present the inn is open free of[n]charge to refugees from other towns with[n]nowhere to stay, and to warriors who have come[n]from other lands.",
    "at": [
     "0FA5",
     "0FBF",
@@ -477,7 +477,7 @@
    "speaker": "宿屋トマール",
    "box": "dialogue",
    "jp": "お泊りになられますか？",
-   "en": "",
+   "en": "Will you be staying the night?",
    "at": [
     "10E0"
    ],
@@ -592,7 +592,7 @@
    "speaker": "宿屋トマール",
    "box": "dialogue",
    "jp": "そうですか、[n]ではお泊まりでしたらいつでもいらして[n]くださいね。",
-   "en": "",
+   "en": "I see. Well, whenever you would like to stay,[n]please do come by.",
    "at": [
     "14D5",
     "14ED",
@@ -622,7 +622,7 @@
    "speaker": "酒場主人ジュエル",
    "box": "dialogue",
    "jp": "戦ってばかりでは、心も体も荒んでしまうわ。[n]戦士様といえど、たまには息抜きもしないとね。",
-   "en": "",
+   "en": "Do nothing but fight, and you'll wear yourself[n]ragged, body and soul. Even warriors need to[n]unwind now and then, you know.",
    "at": [
     "15D1",
     "1607"
@@ -651,7 +651,7 @@
    "speaker": "酒場主人ジュエル",
    "box": "dialogue",
    "jp": "どう、お兄さんも一杯飲んでいかない？[n]サービスしとくわよ。",
-   "en": "",
+   "en": "How about it, handsome? Won't you have a drink[n]too? I'll treat you right.",
    "at": [
     "16CE",
     "16FE"
@@ -680,7 +680,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…い、いや、[n]俺は酒はちょっと……。",
-   "en": "",
+   "en": "...N-no, I don't really drink...",
    "at": [
     "1781",
     "1799"
@@ -709,7 +709,7 @@
    "speaker": "酒場主人ジュエル",
    "box": "dialogue",
    "jp": "そんなこと言わないで飲んでみなさいよ、[n]お兄さん。",
-   "en": "",
+   "en": "Oh, don't be like that. Give it a try, handsome.",
    "at": [
     "184A",
     "187C"
@@ -752,7 +752,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0][#70]　はい[@]　いいえ",
-   "en": "",
+   "en": "[!0][#70]　Yes[@]　No",
    "at": [
     "194F"
    ],
@@ -779,7 +779,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…じゃ、じゃあ、[n]ちょっとだけ……。",
-   "en": "",
+   "en": "...W-well, okay, just a little...",
    "at": [
     "1A34",
     "1A50"
@@ -808,7 +808,7 @@
    "speaker": "酒場主人ジュエル",
    "box": "dialogue",
    "jp": "さあさあ、どうぞどうぞ。",
-   "en": "",
+   "en": "There we go. Here, here, help yourself.",
    "at": [
     "1AFD"
    ],
@@ -821,7 +821,7 @@
    "speaker": "酒場主人ジュエル",
    "box": "dialogue",
    "jp": "[!0][#50]　　　……トクトクトクトク……",
-   "en": "",
+   "en": "[!0][#50]　　　...Glug glug glug glug...",
    "at": [
     "1B4C"
    ],
@@ -848,7 +848,7 @@
    "speaker": "酒場主人ジュエル",
    "box": "dialogue",
    "jp": "さあ、グイッといって、グイッとっ！",
-   "en": "",
+   "en": "Come on, down in one, down in one!",
    "at": [
     "1C21"
    ],
@@ -903,7 +903,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ゴクッ、ゴクッ、[n]ゴクッ、ゴクッ……",
-   "en": "",
+   "en": "...Gulp, gulp, gulp, gulp...",
    "at": [
     "1CFF",
     "1D1D"
@@ -932,7 +932,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "プハ～ッ！！！",
-   "en": "",
+   "en": "Pwaaah!!!",
    "at": [
     "1D6C"
    ],
@@ -959,7 +959,7 @@
    "speaker": "酒場主人ジュエル",
    "box": "dialogue",
    "jp": "…どう、ウチのお酒は？",
-   "en": "",
+   "en": "...So, how do you like our drinks?",
    "at": [
     "1E15"
    ],
@@ -986,7 +986,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…お、美味ひい！！",
-   "en": "",
+   "en": "...D-delicioush!!",
    "at": [
     "1E68"
    ],
@@ -1013,7 +1013,7 @@
    "speaker": "酒場主人ジュエル",
    "box": "dialogue",
    "jp": "ふふふっ、よかった。[n]いつでもお酒が飲みたくなったら来てね。",
-   "en": "",
+   "en": "Hee hee, I'm glad. Any time you feel like a drink,[n]come and see me.",
    "at": [
     "1F15",
     "1F35"
@@ -1042,7 +1042,7 @@
    "speaker": "酒場主人ジュエル",
    "box": "dialogue",
    "jp": "お兄さんみたいにカッコイイ戦士様なら[n]いつでも大歓迎よっ。",
-   "en": "",
+   "en": "A good-looking warrior like you is always more[n]than welcome, handsome.",
    "at": [
     "1FF6",
     "2026"
@@ -1071,7 +1071,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…お、俺は、[n]酒なんて飲まないから……",
-   "en": "",
+   "en": "...I-I don't drink, so...",
    "at": [
     "20B9",
     "20D1"
@@ -1100,7 +1100,7 @@
    "speaker": "酒場主人ジュエル",
    "box": "dialogue",
    "jp": "そうなの？[n]いい若い者がお酒も飲まないなんてもったいない。",
-   "en": "",
+   "en": "No? A fine young man like you, and you don't[n]even drink? What a waste.",
    "at": [
     "2184",
     "219A"
@@ -1129,7 +1129,7 @@
    "speaker": "酒場主人ジュエル",
    "box": "dialogue",
    "jp": "お酒くらい飲めなきゃ、女の子にモテないわよ。[n]せっかく容姿はカッコイイのに。",
-   "en": "",
+   "en": "If you can't even hold a drink, you'll never be[n]popular with the girls. And with those good[n]looks, too!",
    "at": [
     "2263",
     "229B"
@@ -1158,7 +1158,7 @@
    "speaker": "酒場主人ジュエル",
    "box": "dialogue",
    "jp": "お酒は嫌な現実を忘れさせてくれる魔法の薬よ。[n]こんな時代ですもの、たまには目の前の現実から[n]目を背けたくなる時だってあるわ…。",
-   "en": "",
+   "en": "Drink is a magic potion that lets you forget an[n]ugly reality. In times like these, there are[n]moments when you want to look away from what's[n]in front of you...",
    "at": [
     "235F",
     "2397",
@@ -1189,7 +1189,7 @@
    "speaker": "酒場主人ジュエル",
    "box": "dialogue",
    "jp": "…でなきゃやってられないでしょ？[n]だって私たち、いつまで生きていられるかさえ[n]わからないんですもの…。",
-   "en": "",
+   "en": "...How else could we go on? I mean, we don't even[n]know how much longer we'll be alive...",
    "at": [
     "248C",
     "24B8",
@@ -1220,7 +1220,7 @@
    "speaker": "アートネル",
    "box": "dialogue",
    "jp": "世界のほとんどの国がガルバード帝国の手に落ち、[n]その戦火の中で多くの尊い命が奪われたと[n]聞きます…。",
-   "en": "",
+   "en": "They say most of the world's countries[n]have fallen to the Galbard Empire, and that[n]a great many precious lives were lost in the[n]flames of war...",
    "at": [
     "25A8",
     "25E2",
@@ -1251,7 +1251,7 @@
    "speaker": "アートネル",
    "box": "dialogue",
    "jp": "ソルフォルスの人達は、一生懸命戦ってくれて[n]いますけど、それでも帝国の容赦ない攻撃から[n]町を守るのが精一杯。[n]城を取り戻すなんて、夢のまた夢ですわ。",
-   "en": "",
+   "en": "The Solfors are fighting for all they are worth,[n]but it's all they can do to protect the towns[n]from the Empire's merciless attacks. Taking back[n]a castle is no more than a dream.",
    "at": [
     "26B5",
     "26EB",
@@ -1284,7 +1284,7 @@
    "speaker": "アートネル",
    "box": "dialogue",
    "jp": "…こんな時代の中では私達の未来なんか[n]ないも同然、明日、命があるかすらわかりません。",
-   "en": "",
+   "en": "...In times like these, we as good as have no[n]future. We cannot even be sure we'll be alive[n]tomorrow.",
    "at": [
     "27FC",
     "282C"
@@ -1313,7 +1313,7 @@
    "speaker": "アートネル",
    "box": "dialogue",
    "jp": "ガブガブガブ…！！",
-   "en": "",
+   "en": "Glug glug glug...!!",
    "at": [
     "28EF"
    ],
@@ -1340,7 +1340,7 @@
    "speaker": "アートネル",
    "box": "dialogue",
    "jp": "プファ～ッ！！[n]…ああっ、もうお酒でも飲んでないと[n]やってられませんわっ！！",
-   "en": "",
+   "en": "Pwaaah!! ...Ohh, I just can't go on without a[n]drink in me!!",
    "at": [
     "2996",
     "29B0",
@@ -1371,7 +1371,7 @@
    "speaker": "アートネル",
    "box": "dialogue",
    "jp": "ガブガブガブ！！[n]こんな世の中、夢も希望もしらないわっ！！[n]もう私にはお酒しかないのっ！！",
-   "en": "",
+   "en": "Glug glug glug!! I don't know a thing about hopes[n]and dreams, not in a world like this!! Drink is[n]all I have left!!",
    "at": [
     "2A96",
     "2AB2",
@@ -1402,7 +1402,7 @@
    "speaker": "アートネル",
    "box": "dialogue",
    "jp": "ガブガブガブ！！！",
-   "en": "",
+   "en": "Glug glug glug!!!",
    "at": [
     "2B99"
    ],
@@ -1428,7 +1428,7 @@
    "speaker": "タットハム",
    "box": "dialogue",
    "jp": "エストリアの港町、ノベールもこの町のように[n]解放軍が長い間、帝国に抵抗し続けていたが、[n]今ではその勢力も風前の灯火と聞く。",
-   "en": "",
+   "en": "Over in the Estorian port of Nober, the[n]Liberation Army has held out against the Empire[n]for a long time, as we have here. But now I hear[n]their strength is a candle in the wind.",
    "at": [
     "2C46",
     "2C7C",
@@ -1459,7 +1459,7 @@
    "speaker": "タットハム",
    "box": "dialogue",
    "jp": "あそこがガルバードの手に落ちれば、[n]もはや残っているのはこことハイラッドだけ。",
-   "en": "",
+   "en": "If that place falls to Galbard, then all that's[n]left is here and Hailad.",
    "at": [
     "2D69",
     "2D97"
@@ -1488,7 +1488,7 @@
    "speaker": "タットハム",
    "box": "dialogue",
    "jp": "…いよいよ、覚悟を決めねばならぬ時が[n]きたのかもしれないな……。",
-   "en": "",
+   "en": "...The time may finally have come when we must[n]prepare ourselves for the worst...",
    "at": [
     "2E56",
     "2E86"
@@ -1503,7 +1503,7 @@
    "speaker": "タットハム",
    "box": "dialogue",
    "jp": "[!0][#50][0]クリオン",
-   "en": "",
+   "en": "[!0][#50][0]Clion",
    "at": [
     "2F12"
    ],
@@ -1516,7 +1516,7 @@
    "speaker": "タットハム",
    "box": "dialogue",
    "jp": "…こんな世の中だ、[n]酒くらい飲まんとやっとれんわ。",
-   "en": "",
+   "en": "...World bein' what it is, a man can't carry on[n]without at least a drink in him.",
    "at": [
     "2F3A",
     "2F58"
@@ -1544,7 +1544,7 @@
    "speaker": "ティル",
    "box": "dialogue",
    "jp": "宿屋は解放軍の戦士様や、[n]帝国の侵略を受けた町から逃げ延びてきた人達が[n]自由に泊まれるように解放されているのよ。",
-   "en": "",
+   "en": "The inn's been thrown open so that Liberation[n]Army warriors, and people who escaped from[n]towns the Empire invaded, can stay whenever[n]they like.",
    "at": [
     "300D",
     "3031",
@@ -1574,7 +1574,7 @@
    "speaker": "解放軍兵士ガッツ",
    "box": "dialogue",
    "jp": "やっぱ、戦いの後は酒だよな、酒っ！！",
-   "en": "",
+   "en": "After a fight, you gotta have a drink! A drink,[n]I tell ya!!",
    "at": [
     "3132"
    ],
@@ -1600,7 +1600,7 @@
    "speaker": "解放軍兵士エイル",
    "box": "dialogue",
    "jp": "俺達だって戦うのが恐くないわけじゃない。[n]こうやって楽しく酒を飲んでいたほうが[n]どんなに楽しいか。",
-   "en": "",
+   "en": "It's not like we aren't scared of fighting too.[n]How much nicer it'd be to just sit around[n]drinking and having fun like this.",
    "at": [
     "31F7",
     "322B",
@@ -1631,7 +1631,7 @@
    "speaker": "解放軍兵士エイル",
    "box": "dialogue",
    "jp": "……しかしすべての王国の軍隊が帝国の手に[n]落ちた今、誰も我々を助けてはくれない。[n]もはや自分達の手で自由を勝ち取るしかないのだ。",
-   "en": "",
+   "en": "...But every kingdom's army has fallen to the[n]Empire, and nobody is going to come and help us.[n]All we can do now is win our freedom with our[n]own hands.",
    "at": [
     "3308",
     "333C",
@@ -1662,7 +1662,7 @@
    "speaker": "解放軍兵士エイル",
    "box": "dialogue",
    "jp": "戦おうが帝国に従おうが、どうせ俺達に[n]未来はない。[n]なら命を張っても悔いの残らないよう生きたい。",
-   "en": "",
+   "en": "Whether we fight or bow to the Empire, we've got[n]no future either way. So I'd rather put my life[n]on the line and live with no regrets.",
    "at": [
     "3437",
     "3467",
@@ -1693,7 +1693,7 @@
    "speaker": "解放軍兵士エイル",
    "box": "dialogue",
    "jp": "解放軍の奴らはみんな心にそう誓い、[n]この辛い戦いに挑んでいるんだ…。",
-   "en": "",
+   "en": "Everyone in the Liberation Army has sworn that[n]in his heart, and that's how we face this bitter[n]fight...",
    "at": [
     "3546",
     "3574"
@@ -1721,7 +1721,7 @@
    "speaker": "ネーシア",
    "box": "dialogue",
    "jp": "私達は最も帝国の攻撃が激しいノベールを逃れ、[n]家族で戦火の小さいハイラッドに行く[n]つもりでした。",
-   "en": "",
+   "en": "We fled Nober, where the Empire's attacks are[n]the fiercest. As a family, we meant to go to[n]Hailad, where the war has done less harm.",
    "at": [
     "362D",
     "3665",
@@ -1752,7 +1752,7 @@
    "speaker": "ネーシア",
    "box": "dialogue",
    "jp": "しかし途中、混乱の中で夫や娘とはぐれてしまい[n]その上ハイラッドに向かう船もなく、[n]こうしてこの町で細々と暮らしております。",
-   "en": "",
+   "en": "But on the way, in all the confusion, I was[n]separated from my husband and daughter. There[n]was no ship to Hailad either, so I scrape by[n]here in this town.",
    "at": [
     "3734",
     "376C",
@@ -1783,7 +1783,7 @@
    "speaker": "ネーシア",
    "box": "dialogue",
    "jp": "…本当は夫達の消息を探したいのですが、[n]こんな世の中ではそれも出来ません。",
-   "en": "",
+   "en": "...In truth, I want to look for my husband and[n]daughter, but in a world like this, I can't even[n]do that.",
    "at": [
     "3855",
     "3887"
@@ -1812,7 +1812,7 @@
    "speaker": "ネーシア",
    "box": "dialogue",
    "jp": "私達はいったい、[n]これからどうなってしまうのでしょうか…。",
-   "en": "",
+   "en": "What in the world is going to become of[n]us now...?",
    "at": [
     "393C",
     "3958"
@@ -1840,7 +1840,7 @@
    "speaker": "ディディ",
    "box": "dialogue",
    "jp": "ねぇお兄ちゃん、[n]カリンお姉ちゃん見なかった？",
-   "en": "",
+   "en": "Hey, mister, have you seen my big sister Karin?",
    "at": [
     "3A19",
     "3A35"
@@ -1869,7 +1869,7 @@
    "speaker": "ディディ",
    "box": "dialogue",
    "jp": "…カリンお姉ちゃん、僕をおいて[n]いなくなっちゃったんだ…。",
-   "en": "",
+   "en": "...Karin went away and left me behind...",
    "at": [
     "3AE4",
     "3B0E"
@@ -1898,7 +1898,7 @@
    "speaker": "ディディ",
    "box": "dialogue",
    "jp": "…いったいどこに行っちゃったんだろ……。",
-   "en": "",
+   "en": "...Where in the world did she go...?",
    "at": [
     "3BBB"
    ],

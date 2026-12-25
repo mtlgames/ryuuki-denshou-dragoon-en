@@ -18,7 +18,7 @@
    "speaker": "店員ティーナ",
    "box": "dialogue",
    "jp": "いらっしゃいませ。[n]カフェレストラン『ショコラ』にようこそ。",
-   "en": "",
+   "en": "Welcome to the cafe-restaurant \"Chocolat.\"",
    "at": [
     "0153",
     "0171"
@@ -46,7 +46,7 @@
    "speaker": "料理長ケイク",
    "box": "dialogue",
    "jp": "こうして毎日ケーキを焼いていると、[n]ケーキに愛着がわいちゃって、わいちゃって。",
-   "en": "",
+   "en": "When you bake cakes every single day like this,[n]you just get so attached to them, so very[n]attached.",
    "at": [
     "023D",
     "026B"
@@ -75,7 +75,7 @@
    "speaker": "料理長ケイク",
    "box": "dialogue",
    "jp": "思わず自分の焼いたケーキに[n]名前なんかつけたりしちゃうんだ。[n]…ひょっとして、僕って変かな？",
-   "en": "",
+   "en": "Before I know it, I'm giving names to the cakes[n]I've baked. ...Say, do you think I'm weird?",
    "at": [
     "032C",
     "0352",
@@ -106,7 +106,7 @@
    "speaker": "料理長ケイク",
    "box": "dialogue",
    "jp": "おっと、僕のマロンちゃんが焼けたみたいだ。[n]こんがり美味しくできたかな？",
-   "en": "",
+   "en": "Oops, sounds like my little Marron-chan is[n]done. I wonder if she's come out nice and[n]golden and yummy?",
    "at": [
     "043E",
     "0474"
@@ -134,7 +134,7 @@
    "speaker": "店員パイ",
    "box": "dialogue",
    "jp": "いらっしゃいませ。[n]お席にご案内しますので、少々お待ちください。",
-   "en": "",
+   "en": "Welcome. I'll show you to your table, so please[n]wait just a moment.",
    "at": [
     "0534",
     "0552"
@@ -193,7 +193,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "いったいいつになったら[n]案内してくれるんだろう？",
-   "en": "",
+   "en": "When is somebody ever going to[n]show us to our table?",
    "at": [
     "06D9",
     "06FB"
@@ -221,7 +221,7 @@
    "speaker": "店員ムース",
    "box": "dialogue",
    "jp": "お客様、すみません。[n]あまり通路をうろうろなさらないで頂けますか？[n]他のお客様の邪魔になりますので。",
-   "en": "",
+   "en": "Excuse me, sir. Would you mind not wandering[n]around in the aisle? You're in the other[n]customers' way.",
    "at": [
     "07AE",
     "07CE",
@@ -251,7 +251,7 @@
    "speaker": "バニング",
    "box": "dialogue",
    "jp": "ここのプリンアラモードは最高にうまい！[n]男の俺が惚れたんだ、間違いないぞ！",
-   "en": "",
+   "en": "The pudding a la mode here is the best there is![n]It won over a real man like me, so you can trust[n]me on that!",
    "at": [
     "08BF",
     "08F1"
@@ -279,7 +279,7 @@
    "speaker": "パフィ",
    "box": "dialogue",
    "jp": "ここにくれば毎日美味しいケーキが食べられる。[n]パフィ、とっても幸せっ。",
-   "en": "",
+   "en": "If I come here, I can have yummy cake every day.[n]Puffy is sooo happy!",
    "at": [
     "09AA",
     "09E2"
@@ -307,7 +307,7 @@
    "speaker": "ミリエム",
    "box": "dialogue",
    "jp": "ここのケーキは生クリームが違うのよ。[n]舌の先で溶けていくまろやかさが[n]たまんないのよね。",
-   "en": "",
+   "en": "It's the whipped cream that makes the cakes here[n]special. So mellow, the way it melts on the tip of[n]your tongue... I just can't get enough.",
    "at": [
     "0A93",
     "0AC3",
@@ -337,7 +337,7 @@
    "speaker": "駐屯兵ラーセル",
    "box": "dialogue",
    "jp": "軍人がケーキを食っちゃいかんのかっ！[n]好きなものは好きなんだ！！",
-   "en": "",
+   "en": "What, a soldier's not allowed to eat cake!? I like[n]what I like, all right!?",
    "at": [
     "0B9E",
     "0BCE"
@@ -366,7 +366,7 @@
    "speaker": "駐屯兵ラーセル",
    "box": "dialogue",
    "jp": "むしゃ、むしゃ、むしゃ！",
-   "en": "",
+   "en": "Munch, munch, munch!",
    "at": [
     "0C81"
    ],
@@ -392,7 +392,7 @@
    "speaker": "バーティン",
    "box": "dialogue",
    "jp": "ワシはこの世の中で、[n]甘いものほど嫌いなものはない！",
-   "en": "",
+   "en": "There's nothing in this whole world I hate more[n]than sweets!",
    "at": [
     "0D3B",
     "0D5B"
@@ -421,7 +421,7 @@
    "speaker": "バーティン",
    "box": "dialogue",
    "jp": "こんな店は死んでも来るかと思っていたのだが、[n]娘がどうしてもチョコレイトパフェというものを[n]食べたいというのでな。",
-   "en": "",
+   "en": "I swore I'd die before I set foot in a place like[n]this, but my daughter would insist on eating one[n]of these \"chocolate parfait\" things.",
    "at": [
     "0E0E",
     "0E46",
@@ -452,7 +452,7 @@
    "speaker": "バーティン",
    "box": "dialogue",
    "jp": "まったく、何の因果かこのような店に来るハメに[n]なってしまった。[n]どんなに意地を張った所で娘の笑顔には勝てんよ。",
-   "en": "",
+   "en": "Honestly, what did I do to deserve ending up in[n]a shop like this? But dig in my heels all I like,[n]I'm no match for my daughter's smile.",
    "at": [
     "0F29",
     "0F61",
@@ -483,7 +483,7 @@
    "speaker": "バーティン",
    "box": "dialogue",
    "jp": "どうだい、ティップ、美味しいかい？",
-   "en": "",
+   "en": "How is it, Tip? Is it good?",
    "at": [
     "104B"
    ],
@@ -509,7 +509,7 @@
    "speaker": "ティップ",
    "box": "dialogue",
    "jp": "パパ、このちょこれーとぱふぇ、[n]とってもおいしいよっ！",
-   "en": "",
+   "en": "Daddy, this choc'late parfay is[n]super-duper yummy!",
    "at": [
     "1106",
     "1130"
@@ -537,7 +537,7 @@
    "speaker": "ダンテ",
    "box": "dialogue",
    "jp": "う～ん、この店、こんな大きな町の酒場にしては、[n]いまいち人が入っとらんな…。",
-   "en": "",
+   "en": "Hmm, for a tavern in a town this big, there[n]aren't many customers in here...",
    "at": [
     "11DD",
     "1217"
@@ -566,7 +566,7 @@
    "speaker": "ダンテ",
    "box": "dialogue",
    "jp": "場末の飲み屋ならいざしらず、[n]町の盛り場でこれでは…[n]この町の人間は酒を飲まないのかねぇ？",
-   "en": "",
+   "en": "A dive on the edge of town, sure, but this is[n]the liveliest part of the place... Don't the folks[n]around here drink?",
    "at": [
     "12C4",
     "12EC",
@@ -596,7 +596,7 @@
    "speaker": "ビリアント",
    "box": "dialogue",
    "jp": "ぶるるる…。[n]さっきから背中が妙に寒いんだよな…。",
-   "en": "",
+   "en": "Brrrr... There's been a weird chill on my back for[n]a while now...",
    "at": [
     "13D4",
     "13EC"
@@ -625,7 +625,7 @@
    "speaker": "ビリアント",
    "box": "dialogue",
    "jp": "まったく…こうも冷えると、[n]せっかくの酒が美味しく感じれないよ。[n]…北の町の冬ってこんなに寒いものなの？",
-   "en": "",
+   "en": "Sheesh... When it's this cold, I can't even enjoy[n]my drink. ...Is winter in these northern towns[n]always this freezing?",
    "at": [
     "14A5",
     "14CB",
@@ -656,7 +656,7 @@
    "speaker": "ビリアント",
    "box": "dialogue",
    "jp": "ぶるるる…、[n]ううう、寒い……。[n]これじゃ酒が美味しく飲めないよ…。",
-   "en": "",
+   "en": "Brrrr... Ooooh, it's cold... How am I supposed to[n]enjoy a drink like this...?",
    "at": [
     "15C1",
     "15D9",
@@ -686,7 +686,7 @@
    "speaker": "店員エイミー",
    "box": "dialogue",
    "jp": "いらっしゃい。[n]…お客様はこのお店初めて？",
-   "en": "",
+   "en": "Welcome. ...Is this your first time here?",
    "at": [
     "16BD",
     "16D7"
@@ -701,7 +701,7 @@
    "speaker": "店員エイミー",
    "box": "dialogue",
    "jp": "[!0][#70]　はい[@]　いいえ",
-   "en": "",
+   "en": "[!0][#70]　Yes[@]　No",
    "at": [
     "1752"
    ],
@@ -728,7 +728,7 @@
    "speaker": "店員エイミー",
    "box": "dialogue",
    "jp": "あら、そうですか。[n]それではお席の方へどうぞ…。",
-   "en": "",
+   "en": "Oh, is it? Then please, go ahead and take[n]a seat...",
    "at": [
     "185E",
     "187C"
@@ -757,7 +757,7 @@
    "speaker": "店員エイミー",
    "box": "dialogue",
    "jp": "…ダメよお客さん、ウソついちゃ。[n]私はこれでも客商売してんの。[n]１度見た顔は忘れないわ。",
-   "en": "",
+   "en": "...Now now, no telling fibs. Dealing with[n]customers is my trade, you know. I never forget[n]a face I've seen once.",
    "at": [
     "193B",
     "1967",
@@ -788,7 +788,7 @@
    "speaker": "店員エイミー",
    "box": "dialogue",
    "jp": "お客さんは今日、初めて見る顔だもん。[n]この店は初めてなんでしょ？",
-   "en": "",
+   "en": "And yours is a face I've never seen before[n]today. This is your first time here, isn't it?",
    "at": [
     "1A3E",
     "1A6E"
@@ -817,7 +817,7 @@
    "speaker": "店員エイミー",
    "box": "dialogue",
    "jp": "いらっしゃいませ。[n]ご注文が決まりましたら、呼んでくださいね。",
-   "en": "",
+   "en": "Welcome. Just call me over when you've decided[n]on your order.",
    "at": [
     "1B2A",
     "1B48"
@@ -845,7 +845,7 @@
    "speaker": "店主ガウニー",
    "box": "dialogue",
    "jp": "いらっしゃい、兄ちゃんたち若いね？[n]酒なんか飲めるのかい？",
-   "en": "",
+   "en": "Welcome! You fellas look pretty young. Sure you[n]can handle your liquor?",
    "at": [
     "1C16",
     "1C44"
@@ -874,7 +874,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ああ、そりゃもう！[n]地酒のうまいのを樽で[n]よこしな。[n]一気に飲んでやるよ！！",
-   "en": "",
+   "en": "Oh, you bet! Bring me your[n]best local sake, a whole[n]barrel of it. I'll down it in[n]one go!!",
    "at": [
     "1CC9",
     "1CE7",
@@ -907,7 +907,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "お酒はダメですよ、[n]レインさん！！",
-   "en": "",
+   "en": "No drinking, Layne-san!!",
    "at": [
     "1DA2",
     "1DC0"
@@ -936,7 +936,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "そ、そんな……！[n]いいだろ、一杯だけ？",
-   "en": "",
+   "en": "B-but...! Come on, just one[n]little cup?",
    "at": [
     "1E0B",
     "1E27"
@@ -965,7 +965,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "ダメです！！",
-   "en": "",
+   "en": "Absolutely not!!",
    "at": [
     "1E78"
    ],
@@ -992,7 +992,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ああ…、ミリィちゃんが[n]いなくなってこれでやっと[n]酒が飲めると思ったのに、[n]今度はミュウちゃんか…。",
-   "en": "",
+   "en": "Aw, man... With Millie-chan[n]gone, I thought I could finally[n]have a drink, and now it's[n]May-chan...",
    "at": [
     "1EC1",
     "1EE3",
@@ -1025,7 +1025,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "俺、いったいいつに[n]なったら酒飲めるんだろ…。",
-   "en": "",
+   "en": "When am I ever gonna get to[n]have a drink...?",
    "at": [
     "1F80",
     "1F9E"
@@ -1054,7 +1054,7 @@
    "speaker": "店主ガウニー",
    "box": "dialogue",
    "jp": "よう、兄ちゃん、[n]１杯飲んでいかねぇかい？",
-   "en": "",
+   "en": "Hey there, fella, how about a drink[n]before you go?",
    "at": [
     "205F",
     "207B"
@@ -1082,7 +1082,7 @@
    "speaker": "店員アルタス",
    "box": "dialogue",
    "jp": "申し訳ありません。[n]アルバトロスの酒場は現在閉鎖されております。",
-   "en": "",
+   "en": "I'm very sorry. The Albatross Tavern is closed[n]at present.",
    "at": [
     "2130",
     "214E"
@@ -1111,7 +1111,7 @@
    "speaker": "店員アルタス",
    "box": "dialogue",
    "jp": "営業再開のめどは、[n]いまのところついておりません…。",
-   "en": "",
+   "en": "We have no idea as yet when we will be able to[n]reopen...",
    "at": [
     "2211",
     "222F"
@@ -1140,7 +1140,7 @@
    "speaker": "店員アルタス",
    "box": "dialogue",
    "jp": "ようこそアルバトロスの酒場へ。[n]…お客様、申しわけありませんが、[n]会員証を見せて頂けますか…？",
-   "en": "",
+   "en": "Welcome to the Albatross Tavern. ...I beg your[n]pardon, sir, but may I see your membership[n]card...?",
    "at": [
     "2301",
     "232B",
@@ -1157,7 +1157,7 @@
    "speaker": "店員アルタス",
    "box": "dialogue",
    "jp": "[!0][#70]　はい[@]　いいえ",
-   "en": "",
+   "en": "[!0][#70]　Yes[@]　No",
    "at": [
     "23D4"
    ],
@@ -1184,7 +1184,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "会員証…？[n]いったい何のこと？",
-   "en": "",
+   "en": "Membership card...? What are[n]you talking about?",
    "at": [
     "24BF",
     "24D5"
@@ -1213,7 +1213,7 @@
    "speaker": "店員アルタス",
    "box": "dialogue",
    "jp": "…お客様、申し訳ございませんが、[n]会員証のない方は当店へのご入場は出来ません。[n]お引き取りください。",
-   "en": "",
+   "en": "...I'm terribly sorry, sir, but no one may[n]enter without a membership card. I must[n]ask you to leave.",
    "at": [
     "257E",
     "25AA",
@@ -1244,7 +1244,7 @@
    "speaker": "店員アルタス",
    "box": "dialogue",
    "jp": "…はい、確かに。[n]それでは正面の階段からお入りください。",
-   "en": "",
+   "en": "...Yes, that is in order. Please go in by the[n]stairs straight ahead.",
    "at": [
     "269D",
     "26B9"
@@ -1273,7 +1273,7 @@
    "speaker": "店員アルタス",
    "box": "dialogue",
    "jp": "お客様の会員証は見せて頂きました。[n]どうぞ中へお入りください。",
-   "en": "",
+   "en": "I have already seen your membership card, sir.[n]Please, go right in.",
    "at": [
     "2786",
     "27B4"
@@ -1302,7 +1302,7 @@
    "speaker": "店員アルタス",
    "box": "dialogue",
    "jp": "…会員証をお持ちでないようですね。[n]申し訳ありませんが、会員証のない方は[n]当店へのご入場はできません。[n]お引き取りください。",
-   "en": "",
+   "en": "...You don't appear to have a membership card. I'm[n]very sorry, but no one may enter without a[n]membership card. I must ask you to leave.",
    "at": [
     "286C",
     "289A",
@@ -1335,7 +1335,7 @@
    "speaker": "店員アルタス",
    "box": "dialogue",
    "jp": "会員証をお持ちでないお客様のご入場は、[n]ご遠慮願っております。",
-   "en": "",
+   "en": "We ask customers without a membership card to[n]kindly refrain from entering.",
    "at": [
     "29A8",
     "29DA"
@@ -1364,7 +1364,7 @@
    "speaker": "店員アルタス",
    "box": "dialogue",
    "jp": "本日はこれで営業を終了させて頂きます。[n]これからも当店をごひいき頂きますよう、[n]よろしくお願いします。",
-   "en": "",
+   "en": "We are now closing for the day. We hope that we[n]may continue to enjoy your patronage.",
    "at": [
     "2A8D",
     "2ABF",
@@ -1394,7 +1394,7 @@
    "speaker": "店員ジェロルド",
    "box": "dialogue",
    "jp": "お客様、奥に入られては困ります。",
-   "en": "",
+   "en": "Sir, you can't go in the back.",
    "at": [
     "2BA6"
    ],
@@ -1421,7 +1421,7 @@
    "speaker": "店員ジェロルド",
    "box": "dialogue",
    "jp": "当店は会員制となっております。[n]ご利用の際は、カウンターにて会員証を[n]提示してください。",
-   "en": "",
+   "en": "This is a members-only establishment. To make[n]use of it, please present your membership card[n]at the counter.",
    "at": [
     "2C73",
     "2C9D",
@@ -1452,7 +1452,7 @@
    "speaker": "店員ジェロルド",
    "box": "dialogue",
    "jp": "ご来店、ありがとうございました。[n]またのお越しをお待ちしております。",
-   "en": "",
+   "en": "Thank you very much for coming. We look[n]forward to your next visit.",
    "at": [
     "2D7E",
     "2DAA"
@@ -1481,7 +1481,7 @@
    "speaker": "店員ジェロルド",
    "box": "dialogue",
    "jp": "当店は２階になっております。[n]右の階段から２階に上がってください。",
-   "en": "",
+   "en": "Our tavern is on the second floor. Please take[n]the stairs on the right.",
    "at": [
     "2E6B",
     "2E93"
@@ -1510,7 +1510,7 @@
    "speaker": "店員ジェロルド",
    "box": "dialogue",
    "jp": "それではどうぞごゆっくり。",
-   "en": "",
+   "en": "Please enjoy yourselves.",
    "at": [
     "2F55"
    ],
@@ -1565,7 +1565,7 @@
    "speaker": "店員ジェロルド",
    "box": "dialogue",
    "jp": "お客さん、ここは会員制の酒場となっております。[n]入場は会員証をカウンターに提示して[n]からにしてもらえますか？",
-   "en": "",
+   "en": "Sir, this is a members-only tavern. Could you[n]show your membership card at the counter[n]before you come in, please?",
    "at": [
     "3106",
     "3140",
@@ -1595,7 +1595,7 @@
    "speaker": "店員アジェロ",
    "box": "dialogue",
    "jp": "いらっしゃいませ、お客様。[n]まもなく次のショーが始まりますので、[n]どうぞ中でお席についてお待ちくださいませ。",
-   "en": "",
+   "en": "Welcome, sir. The next show will be starting[n]shortly, so please go in, take a seat and wait.",
    "at": [
     "3263",
     "3289",
@@ -1626,7 +1626,7 @@
    "speaker": "店員アジェロ",
    "box": "dialogue",
    "jp": "本日はご来店、ありがとうございました。[n]またのお越しをお待ちしております。",
-   "en": "",
+   "en": "Thank you very much for coming today. We look[n]forward to your next visit.",
    "at": [
     "3380",
     "33B2"
@@ -1654,7 +1654,7 @@
    "speaker": "店員ミニー",
    "box": "dialogue",
    "jp": "いらっしゃ～いっ！[n]今日もイッパイサービスしちゃうから、[n]めいいっぱい楽しんでいってね！",
-   "en": "",
+   "en": "Hellooo, welcome! We're gonna treat you to lots[n]and lots of fun today too, so enjoy yourself to[n]the fullest!",
    "at": [
     "3476",
     "3494",
@@ -1685,7 +1685,7 @@
    "speaker": "店員ミニー",
    "box": "dialogue",
    "jp": "ありがとうございました～っ。[n]また来てくださいね～っ！",
-   "en": "",
+   "en": "Thank you sooo much! Do come agaaain!",
    "at": [
     "357D",
     "35A5"
@@ -1713,7 +1713,7 @@
    "speaker": "店員ジェリー",
    "box": "dialogue",
    "jp": "いらっしゃいませ～っ！",
-   "en": "",
+   "en": "Hellooo and welcome!",
    "at": [
     "3661"
    ],
@@ -1740,7 +1740,7 @@
    "speaker": "店員ジェリー",
    "box": "dialogue",
    "jp": "また来てね～っ！！",
-   "en": "",
+   "en": "Come again sooon!!",
    "at": [
     "3714"
    ],
@@ -1766,7 +1766,7 @@
    "speaker": "司会ディジェイ",
    "box": "dialogue",
    "jp": "今日の最終公演はまもなく始まります。[n]皆様、お席におつきになってお待ちください。",
-   "en": "",
+   "en": "Today's final performance will begin shortly.[n]Ladies and gentlemen, please take your seats[n]and wait.",
    "at": [
     "37C5",
     "37F5"
@@ -1794,7 +1794,7 @@
    "speaker": "ダゼット",
    "box": "dialogue",
    "jp": "俺なんてここのＮＯ１の踊り子、ニーナちゃんに[n]会うために、毎日ここに遊びに来てんだぜ！",
-   "en": "",
+   "en": "Me, I come here every single day, just to see the[n]number one dancer in the place, Nina-chan!",
    "at": [
     "38B8",
     "38F0"
@@ -1823,7 +1823,7 @@
    "speaker": "ダゼット",
    "box": "dialogue",
    "jp": "だってニーナちゃんの踊りを見ないなんて、[n]人生の半分を、棒にふるようなものだからな。",
-   "en": "",
+   "en": "I mean, not seeing Nina-chan dance is like[n]throwing away half your life.",
    "at": [
     "39B0",
     "39E4"
@@ -1851,7 +1851,7 @@
    "speaker": "ライザー",
    "box": "dialogue",
    "jp": "まだかな、まだかな…。[n]私のニーナちゃんまだかな…。",
-   "en": "",
+   "en": "Not yet? Not yet...? Where's my Nina-chan? Isn't[n]she coming yet...?",
    "at": [
     "3AAF",
     "3AD1"
@@ -1879,7 +1879,7 @@
    "speaker": "カプチュ",
    "box": "dialogue",
    "jp": "ぼ、僕、闇酒場なんて初めてだから…、[n]き、緊張しちゃうなぁ、もう……。",
-   "en": "",
+   "en": "I-I've never been in an underground bar[n]before... Oh gosh, I'm s-so nervous...",
    "at": [
     "3B8E",
     "3BBE"
@@ -1908,7 +1908,7 @@
    "speaker": "司会ディジェイ",
    "box": "dialogue",
    "jp": "ちょっとお客さん、[n]勝手にステージ内に入らないでもらえませんか？",
-   "en": "",
+   "en": "Hey, mister, could you please not walk onto[n]the stage?",
    "at": [
     "3CC3",
     "3CE1"
@@ -1937,7 +1937,7 @@
    "speaker": "司会ディジェイ",
    "box": "dialogue",
    "jp": "ショーはまもなく始まりますので、[n]空いているお席についてお待ちください。",
-   "en": "",
+   "en": "The show will begin shortly, so please find an[n]empty seat and wait there.",
    "at": [
     "3DA6",
     "3DD2"
@@ -1965,7 +1965,7 @@
    "speaker": "ハームル",
    "box": "dialogue",
    "jp": "ニーナちゃんのステージは、人生の壁に[n]突き当たったり、人間関係のしがらみに捕らわれ[n]寂しく傷ついた人の心を、優しくいやしてくれる。",
-   "en": "",
+   "en": "When you've hit a wall in life, when you're[n]tangled in the ties that bind, Nina-chan's show[n]gently heals your sad and wounded heart.",
    "at": [
     "3ECF",
     "3EFF",
@@ -1996,7 +1996,7 @@
    "speaker": "ハームル",
    "box": "dialogue",
    "jp": "しかしそれと引き替えに僕の懐は、[n]とても寂しい…。",
-   "en": "",
+   "en": "But in exchange, it's my wallet that ends up[n]feeling awfully sad...",
    "at": [
     "3FF8",
     "4024"
@@ -2024,7 +2024,7 @@
    "speaker": "店員ディジェイ",
    "box": "dialogue",
    "jp": "やっと仕事が終わったぜ。[n]さあ、後かたづけ、後かたづけと。",
-   "en": "",
+   "en": "Phew, work's finally over. All right, clean-up[n]time, clean-up time.",
    "at": [
     "40DB",
     "40FF"
@@ -2052,7 +2052,7 @@
    "speaker": "踊り子ニーナ",
    "box": "dialogue",
    "jp": "私の踊りは気に入ってもらえたかしら？[n]よかったら、また見に来てくださいね。",
-   "en": "",
+   "en": "Did you enjoy my dancing? Please come and see[n]me again, if you'd like.",
    "at": [
     "41BC",
     "41EC"
@@ -2080,7 +2080,7 @@
    "speaker": "踊り子アンジェ",
    "box": "dialogue",
    "jp": "私も早くニーナ先輩のように、[n]ステージの中央に立てるように一生懸命、[n]踊りの練習しなくっちゃ！",
-   "en": "",
+   "en": "I've got to practice my dancing as hard as I[n]can, so that someday soon I can stand center[n]stage, just like Nina-senpai!",
    "at": [
     "42AF",
     "42D7",
@@ -2110,7 +2110,7 @@
    "speaker": "踊り子ラミリィ",
    "box": "dialogue",
    "jp": "は～ぁ、疲れた…[n]…すや、すや……。",
-   "en": "",
+   "en": "Haaah, I'm beat... ...Zzz... zzz...",
    "at": [
     "43C0",
     "43DC"
@@ -2138,7 +2138,7 @@
    "speaker": "店長ゼッド",
    "box": "dialogue",
    "jp": "踊りには人を魅了する力がある。[n]私のお店に来るお客は、皆踊りの魔力に[n]とりつかれているのだ。",
-   "en": "",
+   "en": "Dance has the power to bewitch. Every customer[n]who comes to my establishment has fallen under[n]its spell.",
    "at": [
     "4489",
     "44B3",
@@ -2169,7 +2169,7 @@
    "speaker": "店長ゼッド",
    "box": "dialogue",
    "jp": "だから私の店はこんな高い入場料を[n]取っているにも関わらず、毎日たくさんの[n]お客が来てくれるのだよ。",
-   "en": "",
+   "en": "Which is why so many of them come here every[n]day, steep though my entrance fee may be.",
    "at": [
     "458E",
     "45BA",
@@ -2200,7 +2200,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…あなたが町長さん？",
-   "en": "",
+   "en": "...Are you the mayor, sir?",
    "at": [
     "4680"
    ],
@@ -2226,7 +2226,7 @@
    "speaker": "町長リーベンダイク",
    "box": "dialogue",
    "jp": "いかにも、[n]私がこのノベールの町長リーベンダイクだが。",
-   "en": "",
+   "en": "Indeed I am. Liebendyke, mayor of Nober, at your[n]service.",
    "at": [
     "472B",
     "4741"
@@ -2255,7 +2255,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "あの、町長さんに[n]お願いがあるんだけど…。",
-   "en": "",
+   "en": "Um, sir, there's something we'd[n]like to ask of you...",
    "at": [
     "47A8",
     "47C4"
@@ -2298,7 +2298,7 @@
    "speaker": "町長リーベンダイク",
    "box": "dialogue",
    "jp": "…なるほど、この娘の生まれ故郷か……。",
-   "en": "",
+   "en": "...I see. You're looking for this girl's[n]birthplace...",
    "at": [
     "48F7"
    ],
@@ -2325,7 +2325,7 @@
    "speaker": "町長リーベンダイク",
    "box": "dialogue",
    "jp": "わしは１０年前にノベールの町長になって以来の[n]この町に住む人々の顔、そして生い立ちは[n]みんな把握しているつもりじゃ。",
-   "en": "",
+   "en": "I became mayor of Nober ten years ago, and I[n]dare say I know every face in this town since[n]then, and where each of them comes from.",
    "at": [
     "49B4",
     "49EC",
@@ -2356,7 +2356,7 @@
    "speaker": "町長リーベンダイク",
    "box": "dialogue",
    "jp": "しかし、ミュウなどという娘の名前は[n]今まで聞いたことはない……。",
-   "en": "",
+   "en": "But I've never once heard of a girl by the name[n]of May...",
    "at": [
     "4AD3",
     "4B01"
@@ -2385,7 +2385,7 @@
    "speaker": "町長リーベンダイク",
    "box": "dialogue",
    "jp": "……すまんの、少年、力になれなくて。",
-   "en": "",
+   "en": "...I'm sorry I can't be of help, my boy.",
    "at": [
     "4BB4"
    ],
@@ -2440,7 +2440,7 @@
    "speaker": "町長リーベンダイク",
    "box": "dialogue",
    "jp": "……そんなに肩をおとしなさんな、少年。[n]そういう願いならラファール王国の王女、[n]メリィーヌ姫に頼むといい。",
-   "en": "",
+   "en": "...Now, now, chin up, my boy. For a wish like[n]that, you should go to Princess Merine, daughter[n]of the Queen of Rafale.",
    "at": [
     "4CEC",
     "4D1E",
@@ -2471,7 +2471,7 @@
    "speaker": "町長リーベンダイク",
    "box": "dialogue",
    "jp": "メリィーヌ姫は優しいお方じゃ。[n]そして王族としての力も持っている。[n]姫ならば、君達の勇気ある行動に応えて[n]くれるやもしれん。",
-   "en": "",
+   "en": "Princess Merine is a kind soul, eh? And she has[n]the power of royalty behind her. She may well[n]see fit to reward your courage.",
    "at": [
     "4E01",
     "4E2B",
@@ -2504,7 +2504,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "メリィーヌ姫…？",
-   "en": "",
+   "en": "Princess Merine...?",
    "at": [
     "4F0A"
    ],
@@ -2531,7 +2531,7 @@
    "speaker": "町長リーベンダイク",
    "box": "dialogue",
    "jp": "ここエストリア大陸を…、[n]いや全世界を平和に導いた、[n]女帝国家、ラファール王国の若きお姫さまじゃ。",
-   "en": "",
+   "en": "The young princess of Rafale, the kingdom ruled[n]by queens that led Estoria here... nay, the[n]whole world, to peace.",
    "at": [
     "4FB1",
     "4FD5",
@@ -2562,7 +2562,7 @@
    "speaker": "町長リーベンダイク",
    "box": "dialogue",
    "jp": "メリィーヌ姫の所に行ってみなされ。[n]あのお方ならば、きっと君達の力になってくれる[n]じゃろうて。",
-   "en": "",
+   "en": "Go and see Princess Merine. If anyone will help[n]you, my boy, it's her, mark my words.",
    "at": [
     "50BE",
     "50EC",
@@ -2593,7 +2593,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うん、ありがとう町長さん。[n]僕たちそのラファールって[n]ところに行ってみるよ。",
-   "en": "",
+   "en": "We will. Thank you, sir! We'll go[n]and see this Rafale place.",
    "at": [
     "519F",
     "51C5",
@@ -2624,7 +2624,7 @@
    "speaker": "町長リーベンダイク",
    "box": "dialogue",
    "jp": "君達の勇気ある行動、[n]姫ならばきっと理解してくれるはずじゃ。",
-   "en": "",
+   "en": "You've been very brave, all of you. The princess[n]is sure to understand that.",
    "at": [
     "5296",
     "52B6"
@@ -2653,7 +2653,7 @@
    "speaker": "町長リーベンダイク",
    "box": "dialogue",
    "jp": "がんばれよ、少年達。",
-   "en": "",
+   "en": "Do your best, youngsters.",
    "at": [
     "5373"
    ],
@@ -2680,7 +2680,7 @@
    "speaker": "町長リーベンダイク",
    "box": "dialogue",
    "jp": "わしも君達の力になれるよう、[n]微力ならが協力させてもらうよ。",
-   "en": "",
+   "en": "I'll do what little I can to help you too, eh?",
    "at": [
     "5434",
     "545C"
@@ -2708,7 +2708,7 @@
    "speaker": "町長夫人ハーネル",
    "box": "dialogue",
    "jp": "町長？[n]…ああ、じい様なら２階におるよ。",
-   "en": "",
+   "en": "The mayor? ...Ah, if you want my old man, he's up[n]on the second floor.",
    "at": [
     "5522",
     "5534"
@@ -2737,7 +2737,7 @@
    "speaker": "町長夫人ハーネル",
    "box": "dialogue",
    "jp": "今日の夕食はじい様になにを作ろうかのぉ。[n]あの人も町長の仕事で疲れておるはずじゃ。[n]体に精のつくものを作ってやらなきゃの。",
-   "en": "",
+   "en": "Now, what shall I make my old man for supper[n]tonight? He must be worn out from all that[n]mayor's work. I'd best cook him something to[n]build up his strength.",
    "at": [
     "55FA",
     "562E",
@@ -2767,7 +2767,7 @@
    "speaker": "宿屋カネリー",
    "box": "dialogue",
    "jp": "ようこそカネリーの宿屋へ。[n]お泊まりは一晩５０ジェルになりますが、[n]よろしいですか？",
-   "en": "",
+   "en": "Welcome to Canary's Inn. A night's stay is 50 gel.[n]Is that all right with you?",
    "at": [
     "5725",
     "574B",
@@ -2784,7 +2784,7 @@
    "speaker": "宿屋カネリー",
    "box": "dialogue",
    "jp": "[!0][#70]所持金　　[%-5H024]　[#40]ジェル",
-   "en": "",
+   "en": "[!0][#70]Money　　[%-5H024]　[#40]gel",
    "at": [
     "57EF"
    ],
@@ -2797,7 +2797,7 @@
    "speaker": "宿屋カネリー",
    "box": "dialogue",
    "jp": "[!0][#70]　はい[@]　いいえ",
-   "en": "",
+   "en": "[!0][#70]　Yes[@]　No",
    "at": [
     "5871"
    ],
@@ -2824,7 +2824,7 @@
    "speaker": "宿屋カネリー",
    "box": "dialogue",
    "jp": "ありがとうございます、[n]では、どうぞごゆっくり。",
-   "en": "",
+   "en": "Thank you very much. Please have a good rest.",
    "at": [
     "598E",
     "59B0"
@@ -2853,7 +2853,7 @@
    "speaker": "宿屋カネリー",
    "box": "dialogue",
    "jp": "おはようございます。[n]それでは行ってらっしゃいませ。",
-   "en": "",
+   "en": "Good morning. Have a safe journey.",
    "at": [
     "5AAF",
     "5ACF"
@@ -2882,7 +2882,7 @@
    "speaker": "宿屋カネリー",
    "box": "dialogue",
    "jp": "そうですか、[n]ではまたのご来店をお待ちしております。",
-   "en": "",
+   "en": "I see. Well, we hope you'll come again.",
    "at": [
     "5B91",
     "5BA9"
@@ -2911,7 +2911,7 @@
    "speaker": "宿屋カネリー",
    "box": "dialogue",
    "jp": "お客様、まことに申し訳ありませんが、[n]お金が足りないようですのでお泊めするわけには[n]ございません。",
-   "en": "",
+   "en": "I'm terribly sorry, sir, but you don't seem to[n]have enough money, so I'm afraid I can't let[n]you stay.",
    "at": [
     "5C6C",
     "5C9C",
@@ -2942,7 +2942,7 @@
    "speaker": "スターム",
    "box": "dialogue",
    "jp": "オエッ……、[n]船旅がこんなに辛いものだったとは……。",
-   "en": "",
+   "en": "Urp... I never knew a sea voyage could be such[n]torture...",
    "at": [
     "5D7B",
     "5D93"
@@ -2971,7 +2971,7 @@
    "speaker": "スターム",
    "box": "dialogue",
    "jp": "……うううっ、気分がワリィ……。",
-   "en": "",
+   "en": "...Uuugh, I feel awful...",
    "at": [
     "5E4C"
    ],
@@ -2997,7 +2997,7 @@
    "speaker": "ハーイン",
    "box": "dialogue",
    "jp": "……はぁ、はぁ、はぁ。",
-   "en": "",
+   "en": "...Hahh, hahh, hahh.",
    "at": [
     "5F0C"
    ],
@@ -3024,7 +3024,7 @@
    "speaker": "ハーイン",
    "box": "dialogue",
    "jp": "俺はここからはるか南にある産業都市ハイラッド[n]から来たんだが、それにしても陸路を歩いて[n]来るのはさすがに疲れた。",
-   "en": "",
+   "en": "I came here from Hailad, the industrial city way[n]down south, and let me tell you, walking the[n]whole way overland sure wore me out.",
    "at": [
     "5FB5",
     "5FED",
@@ -3055,7 +3055,7 @@
    "speaker": "ハーイン",
    "box": "dialogue",
    "jp": "……いくら金がなかったとはいえ、[n]今回の旅行は無謀だった。[n]帰りは素直に船を使うとするか。",
-   "en": "",
+   "en": "...I may have been broke, but this trip was a[n]crazy idea. I'll just take a ship home like a[n]sensible person.",
    "at": [
     "60CC",
     "60F8",
@@ -3086,7 +3086,7 @@
    "speaker": "ハーイン",
    "box": "dialogue",
    "jp": "…確かもう春までは、[n]ハイラッド行きの船は出ないはずだ。",
-   "en": "",
+   "en": "...If I remember right, there won't be any ships[n]to Hailad until spring.",
    "at": [
     "61D8",
     "61F8"
@@ -3115,7 +3115,7 @@
    "speaker": "ハーイン",
    "box": "dialogue",
    "jp": "それまでにアルバイトでもして金を貯めておくか。",
-   "en": "",
+   "en": "I guess I'll find some part-time work and save[n]up some money till then.",
    "at": [
     "62AD"
    ],
@@ -3142,7 +3142,7 @@
    "speaker": "シオン",
    "box": "dialogue",
    "jp": "ここを出て南に下った所にある[n]ラファールという国は、それは美しく、[n]そして平和な国と聞く。",
-   "en": "",
+   "en": "They say that south of here lies a country[n]called Rafale, a beautiful and peaceful land.",
    "at": [
     "6372",
     "639A",
@@ -3173,7 +3173,7 @@
    "speaker": "シオン",
    "box": "dialogue",
    "jp": "そこで僕たち２人の新しい未来をつくろう、[n]……クレア。",
-   "en": "",
+   "en": "Let's build a new future there, just the two of[n]us... Claire.",
    "at": [
     "6471",
     "64A5"
@@ -3202,7 +3202,7 @@
    "speaker": "クレア",
    "box": "dialogue",
    "jp": "…うん、シオン。[n]私、あなたに一生ついていくわ…。",
-   "en": "",
+   "en": "...Yes, Sion. I'll stay by your side for the rest of[n]my life...",
    "at": [
     "6548",
     "6564"
@@ -3230,7 +3230,7 @@
    "speaker": "ランディス",
    "box": "dialogue",
    "jp": "さっき外で財布をすられちまった！[n]これじゃどこにも遊びに行けないどころか、[n]宿賃が払えないからここから出られん！",
-   "en": "",
+   "en": "Somebody picked my pocket outside just now![n]Forget going out for some fun, I can't even pay[n]my bill, so I can't leave this inn!",
    "at": [
     "6626",
     "6652",
@@ -3261,7 +3261,7 @@
    "speaker": "ランディス",
    "box": "dialogue",
    "jp": "……おそらく、俺が大通りを歩いている時に[n]ぶつかってきたあのバンダナの女の仕業だ！",
-   "en": "",
+   "en": "...I bet it was that woman in the bandana, the one[n]who bumped into me when I was walking down the[n]main street!",
    "at": [
     "673F",
     "6773"
@@ -3290,7 +3290,7 @@
    "speaker": "ランディス",
    "box": "dialogue",
    "jp": "ちくしょうあの女、[n]今度見つけたらただじゃすまねぇからな！！",
-   "en": "",
+   "en": "Damn that woman! Next time I find her, she's[n]gonna pay for this!!",
    "at": [
     "6830",
     "684E"
@@ -3319,7 +3319,7 @@
    "speaker": "ランディス",
    "box": "dialogue",
    "jp": "…ちくしょう、このままでは宿屋を[n]チェックアウトできない…。[n]どうすりゃいいんだ、俺は！",
-   "en": "",
+   "en": "...Damn it, at this rate I'll never be able to[n]check out of this inn... What the heck am I[n]supposed to do!?",
    "at": [
     "6916",
     "6942",
@@ -3349,7 +3349,7 @@
    "speaker": "マッチ",
    "box": "dialogue",
    "jp": "この町の宿屋に賭場があると聞いて、[n]はるばるラファールからやって来たのに、[n]それらしきものがどこにも見あたらない。",
-   "en": "",
+   "en": "I heard there was a gambling den in one of this[n]town's inns, so I came all the way from Rafale,[n]but I can't see anything like it anywhere.",
    "at": [
     "6A19",
     "6A47",
@@ -3380,7 +3380,7 @@
    "speaker": "マッチ",
    "box": "dialogue",
    "jp": "店員に聞いても何も教えてくれんしなぁ。[n]……ワシが店を間違えたのかなぁ？",
-   "en": "",
+   "en": "I asked the staff, but they won't tell me a[n]thing. ...Did I come to the wrong inn, eh?",
    "at": [
     "6B30",
     "6B62"
@@ -3408,7 +3408,7 @@
    "speaker": "ダディ",
    "box": "dialogue",
    "jp": "そこの魔法使い、[n]今だ、ファイアーボールだ！",
-   "en": "",
+   "en": "You there, wizard! Now! Hit him with a Fireball!",
    "at": [
     "6C23",
     "6C3F"
@@ -3436,7 +3436,7 @@
    "speaker": "ブァレ",
    "box": "dialogue",
    "jp": "ここでがっぽり儲けて、帰りには宝石でも[n]なんでも、山ほど買ってやるからな。[n]楽しみにしてなよ、カーロちゃん。",
-   "en": "",
+   "en": "I'm gonna win big here, and on the way home I'll[n]buy you jewels, or anything you want, a whole[n]mountain of 'em. Just you wait, Carlo-chan.",
    "at": [
     "6CF0",
     "6D22",
@@ -3466,7 +3466,7 @@
    "speaker": "カーロ",
    "box": "dialogue",
    "jp": "私のためにたくさん稼いでね。",
-   "en": "",
+   "en": "Win lots and lots of money for me, okay?",
    "at": [
     "6E07"
    ],
@@ -3492,7 +3492,7 @@
    "speaker": "ジョケル",
    "box": "dialogue",
    "jp": "がんばれぃ、左のオヤジ！[n]ワシはお前さんに１０００ジェルも[n]賭けとるんじゃからな！",
-   "en": "",
+   "en": "Give it all you've got, old man on the left! I've[n]bet a whole 1000 gel on you, you hear!?",
    "at": [
     "6EBC",
     "6EE0",
@@ -3522,7 +3522,7 @@
    "speaker": "駐在兵アッソ",
    "box": "dialogue",
    "jp": "私は賭事が大好きでね、暇を見ては[n]こうしてこの賭場に足を運んでいるんだ。",
-   "en": "",
+   "en": "I do love a good wager. Whenever I've got time[n]to spare, I drop by this gambling den.",
    "at": [
     "6FC6",
     "6FF2"
@@ -3551,7 +3551,7 @@
    "speaker": "駐在兵アッソ",
    "box": "dialogue",
    "jp": "…えっ、なんで鎧を着たままなのかって？[n]…い、いや、今日はたまたま着たかったのさ。",
-   "en": "",
+   "en": "...Huh? Why am I still in my armor, you ask?[n]...W-well, I just happened to feel like wearing[n]it today.",
    "at": [
     "70AF",
     "70E1"
@@ -3580,7 +3580,7 @@
    "speaker": "駐在兵アッソ",
    "box": "dialogue",
    "jp": "…決して警備の途中なんかじゃないぞ、[n]い、いや、本当に…！",
-   "en": "",
+   "en": "...I'm certainly not supposed to be on patrol[n]right now. N-no, really...!",
    "at": [
     "71A2",
     "71D2"
@@ -3609,7 +3609,7 @@
    "speaker": "駐在兵アッソ",
    "box": "dialogue",
    "jp": "さあて、今日こそは勝って帰るぞ！！",
-   "en": "",
+   "en": "All righty, today's the day I go home a winner!!",
    "at": [
     "7288"
    ],
@@ -3635,7 +3635,7 @@
    "speaker": "プレミオ",
    "box": "dialogue",
    "jp": "おじさん見てな、[n]僕の予想通り、右の魔法使いが勝つから。",
-   "en": "",
+   "en": "Watch and learn, mister. The wizard on the[n]right's gonna win, just like I predicted.",
    "at": [
     "7343",
     "735F"
@@ -3663,7 +3663,7 @@
    "speaker": "トレッファー",
    "box": "dialogue",
    "jp": "何を言っとるか、若造が。[n]勝つのは左の巨漢のオヤジに決まっとろうが！",
-   "en": "",
+   "en": "What's that, you young pup? It's the big old fella[n]on the left who's going to win, plain as day!",
    "at": [
     "7422",
     "7446"
@@ -3691,7 +3691,7 @@
    "speaker": "クオーリ",
    "box": "dialogue",
    "jp": "きゃ～ッ、そこ～ッ！！[n]いけ～ッ、やっちゃえ～ッ！！！",
-   "en": "",
+   "en": "Eeeek, right there!! Go, go! Get him, get hiiim!!!",
    "at": [
     "7509",
     "752B"
@@ -3719,7 +3719,7 @@
    "speaker": "ベット",
    "box": "dialogue",
    "jp": "し、しまった…[n]気がついたら今月の稼ぎ、[n]全部スッてしまった…。",
-   "en": "",
+   "en": "Oh no... Before I knew it, I'd gambled away[n]everything I earned this month...",
    "at": [
     "75E0",
     "75FA",
@@ -3750,7 +3750,7 @@
    "speaker": "ベット",
    "box": "dialogue",
    "jp": "明日から生活どうしよう…。",
-   "en": "",
+   "en": "How am I going to live from tomorrow on...?",
    "at": [
     "76C5"
    ],
@@ -3776,7 +3776,7 @@
    "speaker": "賭場店員ルレット",
    "box": "dialogue",
    "jp": "お客様、勝手に闘技場内に入らないでください。[n]闘技に出場なさるのであれば受け付けにて、[n]エントリーしております。",
-   "en": "",
+   "en": "Sir, please don't enter the arena without[n]permission. If you'd like to compete, you can[n]enter your name at the desk.",
    "at": [
     "7787",
     "77BF",
@@ -3807,7 +3807,7 @@
    "speaker": "賭場店員ルレット",
    "box": "dialogue",
    "jp": "それでは、張り切ってどうぞ！",
-   "en": "",
+   "en": "Now then, go out there and give it your all!",
    "at": [
     "78AC"
    ],
@@ -3834,7 +3834,7 @@
    "speaker": "賭場店員ルレット",
    "box": "dialogue",
    "jp": "おめでとうございます！[n]今回の対戦の栄冠は見事あなたの頭上に[n]輝きました！",
-   "en": "",
+   "en": "Congratulations! The crown of victory in this[n]match now shines upon your head!",
    "at": [
     "7F03",
     "7F25",
@@ -3865,7 +3865,7 @@
    "speaker": "賭場店員ルレット",
    "box": "dialogue",
    "jp": "これは優勝賞金です。[n]どうぞ、お受け取りください。",
-   "en": "",
+   "en": "Here is your prize money. Please take it.",
    "at": [
     "7FFC",
     "801C"
@@ -3880,7 +3880,7 @@
    "speaker": "賭場店員ルレット",
    "box": "dialogue",
    "jp": "[!0]　　[#50]セディ達[#70]は　[#40]賞金[#70]　を受け取った！　　",
-   "en": "",
+   "en": "[!0]　　[#50]Sedon and friends[#70] won the [#40]prize money[#70]!",
    "at": [
     "8072"
    ],
@@ -3907,7 +3907,7 @@
    "speaker": "賭場店員ルレット",
    "box": "dialogue",
    "jp": "なかなかいい腕ですね。[n]また来てくださいね。",
-   "en": "",
+   "en": "You're quite good, aren't you? Please[n]come again.",
    "at": [
     "8178",
     "819A"
@@ -3936,7 +3936,7 @@
    "speaker": "賭場店員ルレット",
    "box": "dialogue",
    "jp": "今回の対戦は、対戦相手の勝利となりました。",
-   "en": "",
+   "en": "The winner of this match is your opponent.",
    "at": [
     "838F"
    ],
@@ -3963,7 +3963,7 @@
    "speaker": "賭場店員ルレット",
    "box": "dialogue",
    "jp": "では、賭け金を徴収させて頂きます。[n]これに懲りずにまた挑戦してくださいね。",
-   "en": "",
+   "en": "Now then, I'll be collecting your stake. Don't let[n]this put you off, and do try your luck again!",
    "at": [
     "8454",
     "8482"
@@ -3978,7 +3978,7 @@
    "speaker": "賭場店員ルレット",
    "box": "dialogue",
    "jp": "[!0]　　[#50]セディ達[#70]は　[#40]掛け金[#70]　を支払った！　　",
-   "en": "",
+   "en": "[!0]　　[#50]Sedon and friends[#70] paid the [#40]stake[#70]!",
    "at": [
     "84E2"
    ],
@@ -4005,7 +4005,7 @@
    "speaker": "司会ディジェイ",
    "box": "dialogue",
    "jp": "レディ～ス、エンド、ジェントルメン！！",
-   "en": "",
+   "en": "Laaadies and gentlemen!!",
    "at": [
     "8654"
    ],
@@ -4032,7 +4032,7 @@
    "speaker": "司会ディジェイ",
    "box": "dialogue",
    "jp": "ただいまより、本日最後のイベント、[n]当店ＮＯ１の踊り娘、ニーナ嬢による、[n]ダンスショーを催させていだだきます。",
-   "en": "",
+   "en": "And now for the last event of the day! We[n]proudly present a dance show by the number one[n]dancer of the house, Miss Nina!",
    "at": [
     "875E",
     "878C",
@@ -4062,7 +4062,7 @@
    "speaker": "観客達",
    "box": "dialogue",
    "jp": "パチ、パチ、パチ、パチ……",
-   "en": "",
+   "en": "Clap, clap, clap, clap...",
    "at": [
     "8876"
    ],
@@ -4089,7 +4089,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……ねえ、レイン、[n]みんな拍手してるけど、[n]これから何が始まるの？",
-   "en": "",
+   "en": "...Hey, Layne,[n]everybody's clapping.[n]What's about to start?",
    "at": [
     "8A3A",
     "8A58",
@@ -4120,7 +4120,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "それは見ればわかるさ。[n]それよりも俺たちも[n]拍手しようぜ。",
-   "en": "",
+   "en": "You'll know it when you see[n]it. Never mind that, let's[n]clap too.",
    "at": [
     "8AFF",
     "8B21",
@@ -4151,7 +4151,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "パチ、パチ、パチ…。",
-   "en": "",
+   "en": "Clap, clap, clap...",
    "at": [
     "8BCB"
    ],
@@ -4178,7 +4178,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "（まさかこんな所に[n]入れるなんて……[n]……ラッキーッ）",
-   "en": "",
+   "en": "(Man, I never dreamed I'd get[n]into a place like this...[n]Lucky meee!)",
    "at": [
     "8C1C",
     "8C3A",
@@ -4209,7 +4209,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "パチ、パチ、パチ…。",
-   "en": "",
+   "en": "Clap, clap, clap...",
    "at": [
     "8CD5"
    ],
@@ -4236,7 +4236,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "（いったい何が[n]始まるのかな…）",
-   "en": "",
+   "en": "(I wonder what's going to[n]start...)",
    "at": [
     "8D26",
     "8D40"
@@ -4265,7 +4265,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "パチ、パチ、パチ…。",
-   "en": "",
+   "en": "Clap, clap, clap...",
    "at": [
     "8DBF"
    ],
@@ -4292,7 +4292,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "（ここ、男の人ばっかり…。[n]なぜかしら…？）",
-   "en": "",
+   "en": "(There are only men in here...[n]I wonder why that is...?)",
    "at": [
     "8E10",
     "8E36"
@@ -4321,7 +4321,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……おいセディ、[n]せっかくだから[n]前の席で見ようぜ。",
-   "en": "",
+   "en": "...Hey, Sedon, since we're[n]here, let's go watch from[n]the front row.",
    "at": [
     "9003",
     "901F",
@@ -4338,7 +4338,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "[#50]ハイド",
-   "en": "",
+   "en": "[#50]Hyde",
    "at": [
     "90B7"
    ],
@@ -4351,7 +4351,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "頼むから僕のことはそっとしておいておくれ……。",
-   "en": "",
+   "en": "Please, I'm begging you, just leave me in peace...",
    "at": [
     "90DA"
    ],
@@ -4389,7 +4389,7 @@
    "speaker": "賭博店員ルレット",
    "box": "dialogue",
    "jp": "お客さん、勝手にコロシアムから出られては[n]困ります。[n]闘技会にエントリーした方は最低１試合戦うまで[n]ここから出られませんよ。",
-   "en": "",
+   "en": "Sir, you can't just walk out of the Coliseum.[n]Anyone who has entered the tournament has to[n]fight at least one match before leaving.",
    "at": [
     "9978",
     "99AC",

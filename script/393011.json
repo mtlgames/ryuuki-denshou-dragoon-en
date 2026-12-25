@@ -19,7 +19,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "船長、[n]色々とありがとう。",
-   "en": "",
+   "en": "Captain, thank you for[n]everything.",
    "at": [
     "01C7",
     "01D9"
@@ -48,7 +48,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "いや、礼にはおよばんよ。[n]お前さんたちのような若者と航海が出来て、[n]私自身、とても満足しているのだからね。",
-   "en": "",
+   "en": "No, no, there's no need for thanks. Sailing with[n]young folk like you lads has been a real[n]pleasure for me, too.",
    "at": [
     "0282",
     "02A6",
@@ -79,7 +79,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……あの船長、[n]船賃なんだけど……。",
-   "en": "",
+   "en": "...Um, Captain, about[n]our fare...",
    "at": [
     "033D",
     "0357"
@@ -108,7 +108,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "いやいや、そんなものはいらんよ。[n]その気持ちだけで十分だ。",
-   "en": "",
+   "en": "Come now, I don't want any of that. The[n]thought's plenty for me.",
    "at": [
     "0402",
     "042E"
@@ -165,7 +165,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "いいから行きなさい。[n]私は君達のようないきいきした[n]目をしている若者を見ている[n]のが大好きなんじゃ。",
-   "en": "",
+   "en": "Go on, off with you. There's nothing I love more[n]than seeing young folk with that sparkle in[n]their eyes, eh?",
    "at": [
     "052C",
     "054C",
@@ -198,7 +198,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うん！[n]ありがとう、船長！！",
-   "en": "",
+   "en": "Okay! Thank you, Captain!!",
    "at": [
     "05EB",
     "05FD"
@@ -227,7 +227,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "またどこかで会えるといいな。[n]冒険心たぎらせる若者達よ！",
-   "en": "",
+   "en": "I hope we meet again somewhere, you young folk[n]with adventure burning in your hearts!",
    "at": [
     "06A8",
     "06D0"
@@ -255,7 +255,7 @@
    "speaker": "船員ガップ",
    "box": "dialogue",
    "jp": "よお、おまえらレムリアから来たのか？",
-   "en": "",
+   "en": "Hey there! You come over from Lemuria?",
    "at": [
     "078B"
    ],
@@ -268,7 +268,7 @@
    "speaker": "船員ガップ",
    "box": "dialogue",
    "jp": "[!0][#70]　はい[@]　いいえ",
-   "en": "",
+   "en": "[!0][#70]　Yes[@]　No",
    "at": [
     "0810"
    ],
@@ -295,7 +295,7 @@
    "speaker": "船員ガップ",
    "box": "dialogue",
    "jp": "ここ、エストリアはレムリアとは[n]比べものにならないほど広大な大陸だ。",
-   "en": "",
+   "en": "Well, this here's Estoria, and it's a continent so[n]vast that Lemuria doesn't even compare.",
    "at": [
     "091A",
     "0944"
@@ -324,7 +324,7 @@
    "speaker": "船員ガップ",
    "box": "dialogue",
    "jp": "それだけに、まだまだ開拓されていない地域も[n]数多いのさ。",
-   "en": "",
+   "en": "That's why there are still plenty of parts[n]nobody's settled yet.",
    "at": [
     "09FD",
     "0A33"
@@ -353,7 +353,7 @@
    "speaker": "船員ガップ",
    "box": "dialogue",
    "jp": "世界一優雅な水の都もあれば、[n]人が足を踏み入れることのない大秘境もある。",
-   "en": "",
+   "en": "It's got the most elegant city of water in the[n]world, and great wild lands where no one ever[n]sets foot.",
    "at": [
     "0AD4",
     "0AFC"
@@ -382,7 +382,7 @@
    "speaker": "船員ガップ",
    "box": "dialogue",
    "jp": "でもそれが、世界の半分を占める[n]エストリア大陸の魅力でもあるのさ！",
-   "en": "",
+   "en": "But that's all part of the charm of Estoria, the[n]continent that takes up half the world!",
    "at": [
     "0BBB",
     "0BE5"
@@ -411,7 +411,7 @@
    "speaker": "船員ガップ",
    "box": "dialogue",
    "jp": "それじゃあ工業都市ハイラッドから来たんだな？[n]俺っちも昔、仕事で１度行ったことがある。",
-   "en": "",
+   "en": "Then you must've come from Hailad, the[n]industrial city, huh? I went there on a job once[n]myself, way back.",
    "at": [
     "0CA3",
     "0CDB"
@@ -440,7 +440,7 @@
    "speaker": "船員ガップ",
    "box": "dialogue",
    "jp": "あそこは鉱物資源が豊富に採れるせいか、[n]銅や鉄を使ったへんちくりんな道具を作る工場が[n]いっぱいあるんだよな。",
-   "en": "",
+   "en": "Maybe it's 'cause they dig up so much ore there,[n]but the place is full of factories makin' weird[n]gadgets out of copper and iron.",
    "at": [
     "0D98",
     "0DCA",
@@ -470,7 +470,7 @@
    "speaker": "船員リック",
    "box": "dialogue",
    "jp": "この港に運ばれた食料や物資は、商人達に[n]競りにかけられ、[n]彼らの手によってエストリア全土に運ばれていく。",
-   "en": "",
+   "en": "The food and goods that come into this port[n]are auctioned off to the merchants, and they[n]carry them all over Estoria.",
    "at": [
     "0EB3",
     "0EE5",
@@ -501,7 +501,7 @@
    "speaker": "船員リック",
    "box": "dialogue",
    "jp": "そういう意味では、[n]この港はエストリアの生命線でもあるんだよ。",
-   "en": "",
+   "en": "In that sense, this port is Estoria's[n]lifeline, too.",
    "at": [
     "0FC4",
     "0FE2"
@@ -529,7 +529,7 @@
    "speaker": "管理員ウィリー",
    "box": "dialogue",
    "jp": "最近、へんてこな機械をこの国に持ち込む[n]ヤカラが多くてね…。[n]私がこうして荷物をひとつひとつチェックして[n]いるんだ。",
-   "en": "",
+   "en": "There are a lot of shady types bringing odd[n]machines into this country lately... So here I am,[n]checking the cargo piece by piece.",
    "at": [
     "10B2",
     "10E4",
@@ -562,7 +562,7 @@
    "speaker": "管理員ウィリー",
    "box": "dialogue",
    "jp": "この荷物はオッケーっと…。",
-   "en": "",
+   "en": "And this one is... okay.",
    "at": [
     "11E8"
    ],
@@ -588,7 +588,7 @@
    "speaker": "パンピー",
    "box": "dialogue",
    "jp": "クウゥ～ン…。",
-   "en": "",
+   "en": "Awooo...",
    "at": [
     "129B"
    ],
@@ -614,7 +614,7 @@
    "speaker": "船員エッソ",
    "box": "dialogue",
    "jp": "船は俺たち船乗りにとっては母親みたいなもの。",
-   "en": "",
+   "en": "To us sailors, a ship is like a mother.",
    "at": [
     "134B"
    ],
@@ -641,7 +641,7 @@
    "speaker": "船員エッソ",
    "box": "dialogue",
    "jp": "いつもは帆上げや舵取りなど、手の皮が剥けて[n]何重にも重なるほどの過酷な労働を俺たちに[n]強いる。",
-   "en": "",
+   "en": "Most days she works us to the bone, hoisting[n]sails and manning the helm till the skin peels off[n]our hands and grows back in layers.",
    "at": [
     "140C",
     "1442",
@@ -672,7 +672,7 @@
    "speaker": "船員エッソ",
    "box": "dialogue",
    "jp": "しかし、いざ海が怒り我々を襲う悪魔となった[n]時には彼女は自分の身をていして守ってくれる。",
-   "en": "",
+   "en": "But when the sea gets angry and turns into a[n]devil out to get us, she'll put her own body on[n]the line to protect us.",
    "at": [
     "1513",
     "1549"
@@ -701,7 +701,7 @@
    "speaker": "船員エッソ",
    "box": "dialogue",
    "jp": "だから無事港につくことが出来たら、俺は彼女の[n]身体を癒してやる意味でも、美しく磨いて[n]やるようにしてるのさ……。",
-   "en": "",
+   "en": "So whenever we make it safely into port, I[n]polish her up till she's beautiful. It's my way of[n]healing that body of hers...",
    "at": [
     "160A",
     "1642",
@@ -732,7 +732,7 @@
    "speaker": "船員エッソ",
    "box": "dialogue",
    "jp": "……ゴシ、ゴシ、ゴシ。[n]今回も無事港に連れて来てくれてありがとうな。[n]次の航海もよろしく頼むぜ……。",
-   "en": "",
+   "en": "...Scrub, scrub, scrub. Thanks for bringing us[n]safe to port again, girl. I'm counting on you[n]next voyage, too...",
    "at": [
     "172E",
     "1750",
@@ -762,7 +762,7 @@
    "speaker": "船長ガウリィ",
    "box": "dialogue",
    "jp": "私はこのワイルドグース号の船長、ガウリィじゃ。[n]この船は今、明朝レムリアに向けて出航する[n]ための準備をしている真っ最中なんじゃよ。",
-   "en": "",
+   "en": "I'm Gaury, captain of the Wild Goose here. We're[n]right in the middle of making her ready to sail[n]for Lemuria tomorrow morning, you see.",
    "at": [
     "184A",
     "1884",
@@ -793,7 +793,7 @@
    "speaker": "船長ガウリィ",
    "box": "dialogue",
    "jp": "とはいうものの、出航までにはまだまだ時間が[n]あるし、船員たちの邪魔をしないと約束して[n]くれるのならば、自由に見学してもいいぞ。",
-   "en": "",
+   "en": "That said, there's plenty of time before we[n]leave. Promise not to get in the crew's way, and[n]you're free to have a look around.",
    "at": [
     "1977",
     "19AD",
@@ -824,7 +824,7 @@
    "speaker": "船長ガウリィ",
    "box": "dialogue",
    "jp": "自由に見学してもよいが、[n]くれぐれも、仕事をしている船員たちの邪魔を[n]せんようにな。",
-   "en": "",
+   "en": "You're free to look around, but mind you don't[n]get in the way of the men at work, eh?",
    "at": [
     "1AAB",
     "1ACF",
@@ -854,7 +854,7 @@
    "speaker": "船員ベリィ",
    "box": "dialogue",
    "jp": "この船はもう２０年も使ってるからね。[n]いい加減あちこちガタがきてるんだ。",
-   "en": "",
+   "en": "We've been sailing this ship for 20 years now.[n]She's falling apart all over the place.",
    "at": [
     "1BB5",
     "1BE5"
@@ -883,7 +883,7 @@
    "speaker": "船員ベリィ",
    "box": "dialogue",
    "jp": "でもそれだけに、愛着ってモンがあるのよ……。[n]いくらガタがこようと、修理出来る限りは[n]いつまでもコイツと航海したい、[n]この船のクルーはみんなそう思ってるはずさ。",
-   "en": "",
+   "en": "But that's just why you get attached to her...[n]However rickety she gets, as long as she can be[n]fixed, we want to keep sailing with her. I bet[n]the whole crew feels that way.",
    "at": [
     "1C9C",
     "1CD4",
@@ -916,7 +916,7 @@
    "speaker": "船員ベリィ",
    "box": "dialogue",
    "jp": "あ～あ、こんな所にも穴が空いてやがる。[n]こりゃ、直すのには骨が折れそうだな……。",
-   "en": "",
+   "en": "Aw, man, there's a hole here, too. Fixing this[n]one's going to be a real pain...",
    "at": [
     "1DFA",
     "1E2C"
@@ -945,7 +945,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "君たちのような若者が旅をするのは大変なことだ。[n]しかし、どんな事があってもくじけずに最後まで[n]やり通すのだよ。",
-   "en": "",
+   "en": "A journey's a hard thing for young folk like you[n]lads. But whatever happens, don't lose heart,[n]and see it through to the end.",
    "at": [
     "1EF8",
     "1F32",
@@ -976,7 +976,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "そうすれば、君たちの旅はきっとかけがえの[n]ないものになるだろう。[n]大人になった時も色あせない、永遠のものに……。",
-   "en": "",
+   "en": "Do that, and I'm sure this journey of yours will[n]become something precious. Something that'll[n]never fade, even when you're grown...",
    "at": [
     "2011",
     "2045",
@@ -1007,7 +1007,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "縁があったらまたどこかで逢おう、若者たちよ！",
-   "en": "",
+   "en": "If fate wills it, we'll meet again somewhere,[n]young folk!",
    "at": [
     "212C"
    ],
@@ -1034,7 +1034,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "この船もそろそろ大がかりな整備が必要での。[n]それが終わるまで、私もこの町で少し骨を[n]休めるつもりだよ。",
-   "en": "",
+   "en": "This ship's about due for a big overhaul, you[n]see. I mean to rest these old bones in town a[n]while till it's done.",
    "at": [
     "21FA",
     "2230",
@@ -1065,7 +1065,7 @@
    "speaker": "船員ガッハ",
    "box": "dialogue",
    "jp": "……長髪のじいさん？[n]そんな奴は乗せてねぇぞ。",
-   "en": "",
+   "en": "...An old man with long hair? We didn't have[n]anybody like that aboard.",
    "at": [
     "230F",
     "232F"
@@ -1094,7 +1094,7 @@
    "speaker": "船員ガーダ",
    "box": "dialogue",
    "jp": "どうだい、[n]船の旅ってのもなかなかいいモンだろう？",
-   "en": "",
+   "en": "So, how was it? Travelin' by ship ain't half[n]bad, is it?",
    "at": [
     "23E2",
     "23F8"
@@ -1122,7 +1122,7 @@
    "speaker": "ウーフィ",
    "box": "dialogue",
    "jp": "ようこそ魅惑の大陸エストリアの入り口、[n]ノベールへ！",
-   "en": "",
+   "en": "Welcome to Nober, gateway to the enchanting[n]continent of Estoria!",
    "at": [
     "24B7",
     "24E9"
@@ -1150,7 +1150,7 @@
    "speaker": "チーチャ",
    "box": "dialogue",
    "jp": "左に見える船が中型旅客運搬船、サンライズ号ね。",
-   "en": "",
+   "en": "The vessel you see on the left is the Sunrise, a[n]mid-size passenger carrier.",
    "at": [
     "2595"
    ],
@@ -1177,7 +1177,7 @@
    "speaker": "チーチャ",
    "box": "dialogue",
    "jp": "排水量１８８０トン、最大航行速度８ノット。[n]ひと昔前の設計だから、性能的に見る所は[n]ないけど、そのアンティークな外観が、[n]娯楽旅行者に人気があるの。",
-   "en": "",
+   "en": "Displacement, 1,880 tons. Top speed, 8 knots.[n]The design's a bit dated, so she's nothing[n]special in performance, but pleasure travelers[n]love that antique look of hers.",
    "at": [
     "2656",
     "268C",
@@ -1210,7 +1210,7 @@
    "speaker": "チーチャ",
    "box": "dialogue",
    "jp": "寄港はここノベールとレムリアのブーイッド、[n]そしてエストリア南部にあるハイラッド。[n]この３つの港を２週間かけて行き来しているのよ。",
-   "en": "",
+   "en": "She calls here at Nober, at Booid in Lemuria,[n]and at Hailad in southern Estoria. It takes[n]her two weeks to make the rounds of all[n]three ports.",
    "at": [
     "279B",
     "27D1",
@@ -1241,7 +1241,7 @@
    "speaker": "チーチャ",
    "box": "dialogue",
    "jp": "えっ、なんでそんなに船に詳しいかですって？[n]だって私、船が大好きなんですもの……。",
-   "en": "",
+   "en": "Hm? How do I know so much about ships? Why,[n]because I just love them...",
    "at": [
     "28CF",
     "2905"
@@ -1270,7 +1270,7 @@
    "speaker": "チーチャ",
    "box": "dialogue",
    "jp": "私、母さんが私を男に生んでくれなかったのが、[n]残念でならないの。[n]……だって女だと船乗りになれないじゃない？",
-   "en": "",
+   "en": "I'll never get over the fact that Mother didn't[n]have me as a boy. ...I mean, a girl can't become a[n]sailor, can she?",
    "at": [
     "29BE",
     "29F6",
@@ -1301,7 +1301,7 @@
    "speaker": "チーチャ",
    "box": "dialogue",
    "jp": "私、子供の頃から船がスッゴク好きだったから、[n]ずっと船のお仕事がしたいって思ってたのに……。",
-   "en": "",
+   "en": "I've been crazy about ships since I was little,[n]and all I ever wanted was to work on one...",
    "at": [
     "2AD1",
     "2B09"
@@ -1329,7 +1329,7 @@
    "speaker": "船員パム",
    "box": "dialogue",
    "jp": "だから～っ、さっきから何度も言ってるでしょ、[n]本船の出航は明日なんですってば！",
-   "en": "",
+   "en": "Like I keep telling youuu, this ship doesn't sail[n]until tomorrow!",
    "at": [
     "2BD0",
     "2C08"
@@ -1357,7 +1357,7 @@
    "speaker": "行商クロック",
    "box": "dialogue",
    "jp": "なんとか今日中に船を出してはもらえんか？[n]明日ブーイッドで大事な商談があるんだがねぇ。",
-   "en": "",
+   "en": "Can't you find a way to set sail today? I have[n]an important business meeting in Booid[n]tomorrow, you see.",
    "at": [
     "2CC5",
     "2CF9"

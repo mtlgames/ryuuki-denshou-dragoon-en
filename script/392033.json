@@ -5,7 +5,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0]　　扉は内側から鍵がかけられている！　　",
-   "en": "",
+   "en": "[!0]　　The door is locked from the inside!",
    "at": [
     "0082"
    ],
@@ -60,7 +60,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "あれ、こんな所に[n]人が寝てる……。",
-   "en": "",
+   "en": "Huh? Somebody's[n]sleeping here...",
    "at": [
     "01DA",
     "01F6"
@@ -89,7 +89,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "おじさん、[n]こんな所で寝てると[n]風邪ひくよ！！",
-   "en": "",
+   "en": "Mister, you'll catch a cold if[n]you sleep in a place like this!!",
    "at": [
     "0243",
     "0259",
@@ -120,7 +120,7 @@
    "speaker": "船員サンドラ",
    "box": "dialogue",
    "jp": "ぐうぐうぐう……。",
-   "en": "",
+   "en": "Zzz... zzz... zzz...",
    "at": [
     "031C"
    ],
@@ -147,7 +147,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ダメだ、起きないや。",
-   "en": "",
+   "en": "It's no good. He won't wake up.",
    "at": [
     "036B"
    ],
@@ -376,7 +376,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "あれ、この人さっき下で[n]寝てなかったっけ……？",
-   "en": "",
+   "en": "Huh? Wasn't this man asleep[n]down below just now...?",
    "at": [
     "0819",
     "083B"
@@ -405,7 +405,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……おじいさん、[n]帽子をかぶった髪の長い女の子[n]見なかった？",
-   "en": "",
+   "en": "Excuse me, sir. Did you see a[n]girl with long hair and a hat?",
    "at": [
     "08E0",
     "08FC",
@@ -435,7 +435,7 @@
    "speaker": "謎の老人",
    "box": "dialogue",
    "jp": "……ほお、[n]お前さん、私が見えるのか。",
-   "en": "",
+   "en": "...Oh? So you can see me,[n]can you?",
    "at": [
     "09A1",
     "09B7"
@@ -492,7 +492,7 @@
    "speaker": "謎の老人",
    "box": "dialogue",
    "jp": "……その少女ならさっき、[n]甲板の上に上がっていったぞ。",
-   "en": "",
+   "en": "If you mean that young girl,[n]she went up on deck a little[n]while ago.",
    "at": [
     "0A5F",
     "0A83"
@@ -521,7 +521,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ありがとう、おじいさん！",
-   "en": "",
+   "en": "Thank you, sir!",
    "at": [
     "0ADC"
    ],
@@ -548,7 +548,7 @@
    "speaker": "謎の老人",
    "box": "dialogue",
    "jp": "……しかしあの少女、[n]生命の気を感じられなかった。",
-   "en": "",
+   "en": "...That girl, though. I[n]could sense no breath of[n]life in her.",
    "at": [
     "0B33",
     "0B53"
@@ -577,7 +577,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……えっ、[n]それってどういうこと！？",
-   "en": "",
+   "en": "...Huh? What do you mean[n]by that!?",
    "at": [
     "0BAC",
     "0BC2"
@@ -661,7 +661,7 @@
    "speaker": "謎の老人",
    "box": "dialogue",
    "jp": "……はて、この少女、[n]さっきは生命の息吹が[n]感じられんかったのに、[n]今は命が満ちみちておる。",
-   "en": "",
+   "en": "Now, that is strange. A while[n]ago I felt no breath of life in[n]this girl, and yet now she is[n]full to the brim with life.",
    "at": [
     "0D42",
     "0D62",
@@ -694,7 +694,7 @@
    "speaker": "謎の老人",
    "box": "dialogue",
    "jp": "……不思議な少女じゃ。",
-   "en": "",
+   "en": "...What a mysterious girl.",
    "at": [
     "0E00"
    ],
@@ -748,7 +748,7 @@
    "speaker": "謎の老人",
    "box": "dialogue",
    "jp": "少女よ、[n]この子を貰ってはくれんか？",
-   "en": "",
+   "en": "Young lady, would you take[n]this little one off my hands?",
    "at": [
     "0ED7",
     "0EEB"
@@ -819,7 +819,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "うわあっ、可愛いっ！！",
-   "en": "",
+   "en": "Oh, how cute!!",
    "at": [
     "1022"
    ],
@@ -845,7 +845,7 @@
    "speaker": "へんてこりんな生き物",
    "box": "dialogue",
    "jp": "ミャア、ミャア。",
-   "en": "",
+   "en": "Myaaay, myaaay.",
    "at": [
     "1080"
    ],
@@ -872,7 +872,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "ふふふ、ミャア、ミャアって鳴くんだ。[n]なんだか私の名前を呼んでくれてるみたい。",
-   "en": "",
+   "en": "Hee hee, it goes \"myaaay, myaaay\". It almost[n]sounds like it's calling my name.",
    "at": [
     "10CA",
     "10FA"
@@ -915,7 +915,7 @@
    "speaker": "謎の老人",
    "box": "dialogue",
    "jp": "この子はプティル、[n]見ての通り、獣の子供じゃ。[n]親とはぐれて独りぼっちの所を[n]拾ったんじゃよ。",
-   "en": "",
+   "en": "This is Petil. A young animal,[n]as you can see. I found the[n]poor thing all alone, parted[n]from its parents.",
    "at": [
     "124D",
     "126B",
@@ -948,7 +948,7 @@
    "speaker": "謎の老人",
    "box": "dialogue",
    "jp": "しかしワシのような年寄りでは[n]この子を満足に育てて[n]やれんでの。",
-   "en": "",
+   "en": "But an old man like me[n]cannot raise it the way it[n]should be raised.",
    "at": [
     "1308",
     "1330",
@@ -979,7 +979,7 @@
    "speaker": "謎の老人",
    "box": "dialogue",
    "jp": "どうじゃ、[n]貰ってはくれんかの。",
-   "en": "",
+   "en": "Well? Won't you take it[n]with you?",
    "at": [
     "139B",
     "13B1"
@@ -1008,7 +1008,7 @@
    "speaker": "プティル",
    "box": "dialogue",
    "jp": "ミャ～ア、ミャ～ア。",
-   "en": "",
+   "en": "Myaaay, myaaay.",
    "at": [
     "143B"
    ],
@@ -1035,7 +1035,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "本当によろしいんですか？",
-   "en": "",
+   "en": "Is it really all right?",
    "at": [
     "14C3"
    ],
@@ -1062,7 +1062,7 @@
    "speaker": "謎の老人",
    "box": "dialogue",
    "jp": "この子もお前さん達のような[n]若者と一緒の方が[n]楽しかろうて。",
-   "en": "",
+   "en": "I'm sure it will have more[n]fun with young people like[n]you, too.",
    "at": [
     "1551",
     "1577",
@@ -1093,7 +1093,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "ありがとう、お爺さま！[n]大切に育てますわっ！",
-   "en": "",
+   "en": "Thank you, Grandfather! I will[n]take good care of it!",
    "at": [
     "15E3",
     "1605"
@@ -1122,7 +1122,7 @@
    "speaker": "プティル",
    "box": "dialogue",
    "jp": "ミャアァ、ミャアァ。",
-   "en": "",
+   "en": "Myaaaay, myaaaay.",
    "at": [
     "168F"
    ],
@@ -1149,7 +1149,7 @@
    "speaker": "謎の老人",
    "box": "dialogue",
    "jp": "ほっほっほ、[n]ありがとう、お嬢さん。",
-   "en": "",
+   "en": "Ho ho ho. Thank you,[n]young lady.",
    "at": [
     "1719",
     "1731"
@@ -1178,7 +1178,7 @@
    "speaker": "謎の老人",
    "box": "dialogue",
    "jp": "おっと、そうじゃ。",
-   "en": "",
+   "en": "Oh, that reminds me.",
    "at": [
     "1803"
    ],
@@ -1205,7 +1205,7 @@
    "speaker": "謎の老人",
    "box": "dialogue",
    "jp": "おぬしにはこれをやろう。",
-   "en": "",
+   "en": "I have something for you,[n]too, my boy.",
    "at": [
     "1AFF"
    ],
@@ -1232,7 +1232,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "これは？",
-   "en": "",
+   "en": "What's this?",
    "at": [
     "1B8B"
    ],
@@ -1259,7 +1259,7 @@
    "speaker": "謎の老人",
    "box": "dialogue",
    "jp": "これは『希望のきのみ』と[n]言ってな……、",
-   "en": "",
+   "en": "It is called the 'Seed of Hope',[n]and it...",
    "at": [
     "1BD7",
     "1BFB"
@@ -1288,7 +1288,7 @@
    "speaker": "謎の老人",
    "box": "dialogue",
    "jp": "……いや、[n]その先は言わないでおこう。",
-   "en": "",
+   "en": "...No, I had better not say any[n]more than that.",
    "at": [
     "1C4D",
     "1C63"
@@ -1317,7 +1317,7 @@
    "speaker": "謎の老人",
    "box": "dialogue",
    "jp": "とにかくそのきのみを大切に[n]持っておいてくれ。",
-   "en": "",
+   "en": "Just keep that seed with you,[n]and take good care of it.",
    "at": [
     "1CC1",
     "1CE7"
@@ -1332,7 +1332,7 @@
    "speaker": "謎の老人",
    "box": "dialogue",
    "jp": "[!0]　[#50]セディ[#70]は[#40]希望のきのみ[#70]を手に入れた！　　",
-   "en": "",
+   "en": "[!0]　　　　[#50]Sedon[#70] got the [#40]Seed of Hope[#70]!",
    "at": [
     "1D3A"
    ],
@@ -1359,7 +1359,7 @@
    "speaker": "謎の老人",
    "box": "dialogue",
    "jp": "お嬢さん、[n]プティルを可愛がっておくれ。",
-   "en": "",
+   "en": "Be good to Petil, young lady.",
    "at": [
     "2050",
     "2066"
@@ -1388,7 +1388,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "はい、お爺さま。",
-   "en": "",
+   "en": "I will, Grandfather.",
    "at": [
     "20F6"
    ],
@@ -1415,7 +1415,7 @@
    "speaker": "プティル",
    "box": "dialogue",
    "jp": "ミャア、ミャア。",
-   "en": "",
+   "en": "Myaaay, myaaay.",
    "at": [
     "217C"
    ],
@@ -1442,7 +1442,7 @@
    "speaker": "謎の老人",
    "box": "dialogue",
    "jp": "それじゃあの、若者達よ。[n]またどこかで会いたいのう。",
-   "en": "",
+   "en": "Farewell, young ones. I hope[n]we meet again somewhere.",
    "at": [
     "2202",
     "2226"
@@ -1471,7 +1471,7 @@
    "speaker": "謎の老人",
    "box": "dialogue",
    "jp": "またどこかで会いたいのう。",
-   "en": "",
+   "en": "I hope we meet again.",
    "at": [
     "258B"
    ],
@@ -1498,7 +1498,7 @@
    "speaker": "謎の老人",
    "box": "dialogue",
    "jp": "……おぬし達、[n]ちょっと待ちたまえ。",
-   "en": "",
+   "en": "...You there. Wait just a[n]moment, please.",
    "at": [
     "2621",
     "263B"

@@ -18,7 +18,7 @@
    "speaker": "ジング",
    "box": "dialogue",
    "jp": "完成は目前だぜぇ！！[n]後はエンジンの微調整を残すのみとくらぁ！",
-   "en": "",
+   "en": "It's almost done!! Nothing left but to fine-tune[n]the engine!",
    "at": [
     "0280",
     "02A0"
@@ -47,7 +47,7 @@
    "speaker": "ジング",
    "box": "dialogue",
    "jp": "イエ～ィ！！！",
-   "en": "",
+   "en": "Yeaaah!!!",
    "at": [
     "0359"
    ],
@@ -73,7 +73,7 @@
    "speaker": "ウェットレイ",
    "box": "dialogue",
    "jp": "苦節２年。遂に我々は大空すらもテリトリーと[n]してしまう、機械の開発に成功してしまった。",
-   "en": "",
+   "en": "Two hard years... And at last we have succeeded[n]in building a machine that makes even the sky[n]our territory.",
    "at": [
     "0404",
     "043A"
@@ -102,7 +102,7 @@
    "speaker": "ウェットレイ",
    "box": "dialogue",
    "jp": "しかしその機械の発明そのものが、[n]今、我々の存在そのものを脅かし始めている…。",
-   "en": "",
+   "en": "But the very invention of that machine is now[n]beginning to threaten our existence...",
    "at": [
     "04FB",
     "0527"
@@ -131,7 +131,7 @@
    "speaker": "ウェットレイ",
    "box": "dialogue",
    "jp": "世界の終末はもう目の前だ。[n]我々にはもはや過去を振り返っている[n]余裕はないのだからな…。",
-   "en": "",
+   "en": "The end of the world is right before our[n]eyes. We no longer have time to look back on[n]the past...",
    "at": [
     "05EA",
     "0610",
@@ -162,7 +162,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "…おや、ジェノア、[n]どうしたんじゃ、こんな所で？",
-   "en": "",
+   "en": "Well, well, Genoa. What are you doing in a place[n]like this?",
    "at": [
     "06FA",
     "0718"
@@ -191,7 +191,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…い、いや、先生の開発した、[n]新しい飛行機械を見せて[n]もらおうかと思って…。",
-   "en": "",
+   "en": "W-well, I was hoping you could[n]show me the new flying machine[n]you developed, Teacher...",
    "at": [
     "07A5",
     "07CD",
@@ -222,7 +222,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "おう、遠慮せずに見て行け、見て行け！！[n]今回のはな、ワシの作品のなかでも[n]とびきりの自信作なんじゃ！！",
-   "en": "",
+   "en": "Oh, don't be shy, look, look all you like!! This[n]one's the proudest of all my works!!",
    "at": [
     "089C",
     "08CE",
@@ -253,7 +253,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…でも、機体の形がなんか[n]３年前の実験機と変わって[n]ないような…。",
-   "en": "",
+   "en": "But, um, the shape hasn't[n]really changed from the test[n]machine of three years ago...",
    "at": [
     "0955",
     "0979",
@@ -284,7 +284,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "ジェノア！[n]見た目でものを判断してはいかんと[n]あれほど教えたじゃろうがっ！！",
-   "en": "",
+   "en": "Genoa! How many times have I told you not to[n]judge things by their looks!!",
    "at": [
     "0A42",
     "0A58",
@@ -315,7 +315,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "は、はいっ！！",
-   "en": "",
+   "en": "Y-yes, sir!!",
    "at": [
     "0AE1"
    ],
@@ -342,7 +342,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "こんどの飛行機械はな、[n]プロペラ駆動に加え、圧搾空気による[n]揚力推進システムを加えてあるんじゃ！！",
-   "en": "",
+   "en": "This new flying machine, you see, has[n]propellers, and on top of that, a lift and[n]thrust system driven by compressed air!!",
    "at": [
     "0B86",
     "0BA8",
@@ -373,7 +373,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "えっ、遂にあのシステムが[n]完成したんですか！？",
-   "en": "",
+   "en": "What, so that system is[n]finally finished!?",
    "at": [
     "0C3B",
     "0C5F"
@@ -402,7 +402,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "うむ、これでガルバードのへっぽこ飛行機械に[n]脅かされることもなくなるじゃろうな。",
-   "en": "",
+   "en": "Indeed. Now we won't have to cower before[n]Galbard's rickety flying machines anymore.",
    "at": [
     "0D0A",
     "0D40"
@@ -431,7 +431,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "すごいですよ、先生っ！[n]やっぱり先生は大天才[n]だったんですね！",
-   "en": "",
+   "en": "That's amazing, Teacher! You[n]really are a great genius!",
    "at": [
     "0DA3",
     "0DC5",
@@ -462,7 +462,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "こらこらジェノア、本当のことをいうでない。[n]そちらの皆さんもワシのあまりの凄さに[n]驚いているではないか。",
-   "en": "",
+   "en": "Now, now, Genoa, don't go telling the truth like[n]that. Look, you've got these good people stunned[n]by how incredible I am.",
    "at": [
     "0E8C",
     "0EC2",
@@ -493,7 +493,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "い、いえ…[n]私たちは別に…。",
-   "en": "",
+   "en": "N-no, we're not really...",
    "at": [
     "0F77",
     "0F8D"
@@ -522,7 +522,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "さてそろそろ最後の仕上げといくかの。",
-   "en": "",
+   "en": "Well now, time I got on with the finishing[n]touches.",
    "at": [
     "1034"
    ],
@@ -549,7 +549,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "頑張ってください、[n]先生っ！",
-   "en": "",
+   "en": "Good luck, Teacher!",
    "at": [
     "10C9",
     "10E7"
@@ -578,7 +578,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "ジェノアや、街の者達にもワシの凄さを[n]しっかり伝えておくようにの。",
-   "en": "",
+   "en": "Genoa, my boy, be sure to tell the folks in town[n]how incredible I am, eh?",
    "at": [
     "1196",
     "11C6"
@@ -607,7 +607,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "はい、先生、[n]もちろんです！",
-   "en": "",
+   "en": "Yes, Teacher, of[n]course I will!",
    "at": [
     "1253",
     "126B"

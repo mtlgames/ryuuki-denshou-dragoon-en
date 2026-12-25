@@ -18,7 +18,7 @@
    "speaker": "衛兵ガプール",
    "box": "dialogue",
    "jp": "誇り高きラファールの兵たる者、[n]自分で使う武器は自分で手入れをする[n]くらいのことは常識ちゅうの常識だ。",
-   "en": "",
+   "en": "For a proud soldier of Rafale, taking care[n]of your own weapons is the most basic of[n]the basics.",
    "at": [
     "0107",
     "0131",
@@ -49,7 +49,7 @@
    "speaker": "衛兵ガプール",
    "box": "dialogue",
    "jp": "…とはいってもこの平和な時代、[n]いくさで再び剣を手に取ることはないだろうがね。",
-   "en": "",
+   "en": "...Though in these peaceful times, I doubt we'll[n]ever take up our swords in battle again.",
    "at": [
     "0218",
     "0242"
@@ -77,7 +77,7 @@
    "speaker": "兵士ハミット",
    "box": "dialogue",
    "jp": "ここは城を守る兵士達の兵舎。[n]いつもは多くの兵がここで寝泊まりしている。",
-   "en": "",
+   "en": "These are the barracks of the soldiers who[n]defend the castle. Usually a good many of them[n]sleep here.",
    "at": [
     "030D",
     "0335"
@@ -105,7 +105,7 @@
    "speaker": "衛兵ハミット",
    "box": "dialogue",
    "jp": "…しかし多くの兵がガーナの大釣り橋に[n]向かってしまったため、今ご覧の通りがら空きだ。",
-   "en": "",
+   "en": "But most of them have gone off to the Great[n]Bridge of Garna, so as you can see, it's all but[n]empty right now.",
    "at": [
     "03F6",
     "0426"
@@ -133,7 +133,7 @@
    "speaker": "兵士ビリル",
    "box": "dialogue",
    "jp": "…寝過ごして、集合時間に遅れてしまった…。[n]また隊長に怒鳴られちゃうよ…。",
-   "en": "",
+   "en": "I overslept, and now I'm late for muster... The[n]captain's going to chew me out again...",
    "at": [
     "04EF",
     "0525"
@@ -162,7 +162,7 @@
    "speaker": "兵士ビリル",
    "box": "dialogue",
    "jp": "…今度はなんていいわけしようかな…。",
-   "en": "",
+   "en": "What excuse should I use this time...?",
    "at": [
     "05D8"
    ],
@@ -188,7 +188,7 @@
    "speaker": "衛兵エバーソン",
    "box": "dialogue",
    "jp": "…おや、お前たちはいったい…？[n]今日は来客の予定はないはずだが…。",
-   "en": "",
+   "en": "Oh? And who might you be...? We aren't expecting[n]any visitors today...",
    "at": [
     "06A2",
     "06CC"
@@ -217,7 +217,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…えっ？[n]ええと僕たちは……",
-   "en": "",
+   "en": "...Huh? Um, well, we're...",
    "at": [
     "075D",
     "0771"
@@ -246,7 +246,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "私たちは旅の行商でさぁ。",
-   "en": "",
+   "en": "We're but humble travelin'[n]peddlers, good sir.",
    "at": [
     "07FC"
    ],
@@ -273,7 +273,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "以前頼まれていました、[n]お姫さまの即位式に使うという[n]上等な魔法石をお持ちいたした[n]次第でございます。",
-   "en": "",
+   "en": "We've brought that fine magic[n]stone you ordered a while[n]back, sir, the one for the[n]princess's coronation.",
    "at": [
     "0851",
     "0873",
@@ -306,7 +306,7 @@
    "speaker": "衛兵エバーソン",
    "box": "dialogue",
    "jp": "おお、そうだったか。[n]ならば早く女王陛下のもとに[n]届けてやってくれ。",
-   "en": "",
+   "en": "Oh, is that so? Then take it to Her Majesty the[n]queen right away, if you would.",
    "at": [
     "096E",
     "098E",
@@ -337,7 +337,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…へい、[n]承知いたしました。",
-   "en": "",
+   "en": "Aye, sir. As you wish, sir.",
    "at": [
     "0A03",
     "0A17"
@@ -394,7 +394,7 @@
    "speaker": "衛兵エバーソン",
    "box": "dialogue",
    "jp": "ここは由緒正しきラファールの宮殿。[n]世界の覇者であり、平和の象徴でもあらせられる、[n]ラファール女王ビネア様のお住まいに[n]なられるお城だ。",
-   "en": "",
+   "en": "This is the historic palace of Rafale. It is the[n]residence of Vinea-sama, queen of Rafale, leader[n]of the world and symbol of its peace.",
    "at": [
     "0B5D",
     "0B8B",
@@ -426,7 +426,7 @@
    "speaker": "侍女エリーネス",
    "box": "dialogue",
    "jp": "あら、お客様ですか？[n]ラファールの宮殿にようこそ。",
-   "en": "",
+   "en": "Oh, are you guests? Welcome to the palace[n]of Rafale.",
    "at": [
     "0CA2",
     "0CC2"
@@ -455,7 +455,7 @@
    "speaker": "侍女エリーネス",
    "box": "dialogue",
    "jp": "宮殿にいらっしゃられるのが初めてならば、[n]お部屋のご案内をさせて頂きますがどうします？",
-   "en": "",
+   "en": "If this is your first visit to the palace, may I[n]tell you about its rooms?",
    "at": [
     "0D77",
     "0DAB"
@@ -470,7 +470,7 @@
    "speaker": "侍女エリーネス",
    "box": "dialogue",
    "jp": "[!0][#70]　お願いします[@]",
-   "en": "",
+   "en": "[!0][#70]　Please do[@]",
    "at": [
     "0E38"
    ],
@@ -483,7 +483,7 @@
    "speaker": "侍女エリーネス",
    "box": "dialogue",
    "jp": "[!0][#70]　結構です",
-   "en": "",
+   "en": "[!0][#70]　No, thanks",
    "at": [
     "0E4F"
    ],
@@ -510,7 +510,7 @@
    "speaker": "侍女エリーネス",
    "box": "dialogue",
    "jp": "では、お部屋のご案内をさせて頂きます。",
-   "en": "",
+   "en": "Then allow me to tell you about the rooms.",
    "at": [
     "0F58"
    ],
@@ -537,7 +537,7 @@
    "speaker": "侍女エリーネス",
    "box": "dialogue",
    "jp": "この先、階段を上がってまっすぐ進まれれば、[n]女王様のおいでになる謁見の間があります。",
-   "en": "",
+   "en": "If you climb the stairs ahead and go straight[n]on, you will come to the audience chamber, where[n]the queen receives visitors.",
    "at": [
     "1017",
     "104D"
@@ -566,7 +566,7 @@
    "speaker": "侍女エリーネス",
    "box": "dialogue",
    "jp": "途中の大広間で、向かって左の階段を上れば[n]会食の間、右の階段を上れば蔵書の間へと[n]通じています。",
-   "en": "",
+   "en": "In the great hall on the way, the stairs to your[n]left lead up to the dining hall, and the stairs to[n]your right lead up to the library.",
    "at": [
     "110E",
     "1142",
@@ -597,7 +597,7 @@
    "speaker": "侍女エリーネス",
    "box": "dialogue",
    "jp": "…ちなみに左の入り口は、私達侍女の控え室、[n]そして宮殿で働く者たちが使う食堂を兼ねた[n]調理室ですが…",
-   "en": "",
+   "en": "The doorway on the left, by the way, leads to[n]our maids' waiting room, and to the kitchen,[n]which is also the mess hall for those who work[n]in the palace...",
    "at": [
     "121B",
     "1251",
@@ -628,7 +628,7 @@
    "speaker": "侍女エリーネス",
    "box": "dialogue",
    "jp": "…あまりお客様のおいでになる[n]場所ではありませんよね。",
-   "en": "",
+   "en": "...but those aren't really places our guests[n]would go, are they?",
    "at": [
     "132C",
     "1354"
@@ -657,7 +657,7 @@
    "speaker": "侍女エリーネス",
    "box": "dialogue",
    "jp": "…というふうに色々なお部屋がありますけど、[n]迷わないでくださいね。",
-   "en": "",
+   "en": "So as you see, there are all sorts of rooms.[n]Please take care not to get lost.",
    "at": [
     "1405",
     "143B"
@@ -686,7 +686,7 @@
    "speaker": "侍女エリーネス",
    "box": "dialogue",
    "jp": "そうですか、宮殿は初めてではないのですね。[n]ではごゆっくりしていってください。",
-   "en": "",
+   "en": "I see, so this isn't your first visit to the[n]palace. Then please, take your time and enjoy[n]your stay.",
    "at": [
     "14F1",
     "1527"
@@ -714,7 +714,7 @@
    "speaker": "侍女ルーイン",
    "box": "dialogue",
    "jp": "ここは私たち侍女の控え室。[n]お仕事の合間に休憩をとったり、[n]交代で仮眠をとったりするお部屋よ。",
-   "en": "",
+   "en": "This is our maids' waiting room. It's where we[n]take breaks between jobs, or take turns[n]having a nap.",
    "at": [
     "15E6",
     "160C",
@@ -745,7 +745,7 @@
    "speaker": "侍女ルーイン",
    "box": "dialogue",
    "jp": "…といってもそれは建て前で、[n]いつも井戸端会議室になってるんだけどね。",
-   "en": "",
+   "en": "...That's what it's for officially, anyway. In[n]practice, it's always our gossip parlor.",
    "at": [
     "16EF",
     "1717"
@@ -773,7 +773,7 @@
    "speaker": "侍女アリア",
    "box": "dialogue",
    "jp": "…侍女の仕事ってホント、大変。",
-   "en": "",
+   "en": "*Sigh* Being a maid is really hard work.",
    "at": [
     "17DA"
    ],
@@ -800,7 +800,7 @@
    "speaker": "侍女アリア",
    "box": "dialogue",
    "jp": "女王様や姫様のお世話から、[n]兵士様たちの食事の準備、果ては宮殿の掃除や[n]庭の水まき、雑草取りまでみんな私達の仕事。",
-   "en": "",
+   "en": "We look after the queen and the princess,[n]cook for the soldiers, clean the palace, water[n]the garden, and even pull the weeds. It's all[n]our job.",
    "at": [
     "188D",
     "18B3",
@@ -831,7 +831,7 @@
    "speaker": "侍女アリア",
    "box": "dialogue",
    "jp": "…それでも頑張って働けるのは、きっと[n]宮殿に仕えているという栄誉あるお仕事だからね。",
-   "en": "",
+   "en": "Still, I can keep at it. I guess that's because[n]it's such an honor to serve at the palace.",
    "at": [
     "19A8",
     "19D8"
@@ -859,7 +859,7 @@
    "speaker": "料理長グリム",
    "box": "dialogue",
    "jp": "戦士はその手に剣を持って戦いに挑むが、[n]料理人はその両手にフライパンと包丁を持って[n]戦っているのだ！！",
-   "en": "",
+   "en": "A warrior goes into battle with a sword in his[n]hand, but a chef does battle with a frying pan[n]in one hand and a kitchen knife in the other!!",
    "at": [
     "1AA3",
     "1AD5",
@@ -890,7 +890,7 @@
    "speaker": "料理長グリム",
    "box": "dialogue",
    "jp": "なんてったって食事時の厨房は戦場だからな！[n]ハラの減った兵士達の侵略に備えねば[n]ならんのだよ！",
-   "en": "",
+   "en": "After all, at mealtimes the kitchen is a[n]battlefield! We must stand ready for the[n]invasion of the hungry soldiers!",
    "at": [
     "1BB4",
     "1BEA",
@@ -920,7 +920,7 @@
    "speaker": "料理人マウント",
    "box": "dialogue",
    "jp": "いつもなら食堂は大勢の兵士で[n]ごったがえすのだが、今日はみんな出払って[n]しまい、静かなもんだ。",
-   "en": "",
+   "en": "Usually the mess hall is packed with[n]soldiers, but they've all gone out today, so[n]it's nice and quiet.",
    "at": [
     "1CC5",
     "1CED",
@@ -951,7 +951,7 @@
    "speaker": "料理人マウント",
    "box": "dialogue",
    "jp": "…まあ、たまにはこんな日もないと体が持たない。[n]休日だと思って休むとするか。",
-   "en": "",
+   "en": "Well, my body couldn't take it without a day like[n]this now and then. I'll call it a day off and get[n]some rest.",
    "at": [
     "1DD0",
     "1E0A"
@@ -979,7 +979,7 @@
    "speaker": "衛兵バンデル",
    "box": "dialogue",
    "jp": "…もぐもぐもぐ。",
-   "en": "",
+   "en": "*Munch munch munch*",
    "at": [
     "1ECA"
    ],
@@ -1006,7 +1006,7 @@
    "speaker": "衛兵バンデル",
    "box": "dialogue",
    "jp": "…あ、いや、[n]私はつまみ食いをしているんじゃないぞ！",
-   "en": "",
+   "en": "...Ah, no, I'm not sneaking a bite to eat!",
    "at": [
     "1F71",
     "1F89"
@@ -1035,7 +1035,7 @@
    "speaker": "衛兵バンデル",
    "box": "dialogue",
    "jp": "女王陛下にお出しする[n]お食事の毒味をしているのだ！",
-   "en": "",
+   "en": "I'm testing the food for poison before it's[n]served to Her Majesty the queen!",
    "at": [
     "2046",
     "2066"
@@ -1064,7 +1064,7 @@
    "speaker": "衛兵バンデル",
    "box": "dialogue",
    "jp": "もぐもぐもぐ…、[n]…うまい、うまい。",
-   "en": "",
+   "en": "*Munch munch munch* ...Mm, tasty, tasty.",
    "at": [
     "2119",
     "2135"
@@ -1093,7 +1093,7 @@
    "speaker": "衛兵バンデル",
    "box": "dialogue",
    "jp": "…もぐもぐもぐ。[n]グリム料理長のつくる料理は、[n]いつ食べても絶品だな。",
-   "en": "",
+   "en": "*Munch munch munch* Head Chef Grimm's cooking[n]is superb, no matter when you eat it.",
    "at": [
     "21E9",
     "2205",
@@ -1123,7 +1123,7 @@
    "speaker": "騎士トッドバルド",
    "box": "dialogue",
    "jp": "…多くの騎士達をガルバード国の視察に[n]向かわせたのだがいつまでたっても音沙汰がない。",
-   "en": "",
+   "en": "We sent many of our knights to inspect[n]Galbard, but no matter how long we wait, there's[n]no word from them.",
    "at": [
     "22EB",
     "231B"
@@ -1152,7 +1152,7 @@
    "speaker": "騎士トッドバルド",
    "box": "dialogue",
    "jp": "…ガルバードは遥か南西にある遠い国だからな。[n]そうそう行き来できないのはわかるが、[n]せめて定期連絡くらい入れて欲しいものだ。",
-   "en": "",
+   "en": "Galbard is a distant country, far to the[n]southwest. I understand that they can't come[n]and go so easily, but I wish they would at least[n]send regular reports.",
    "at": [
     "23E4",
     "241C",
@@ -1183,7 +1183,7 @@
    "speaker": "騎士トッドバルド",
    "box": "dialogue",
    "jp": "かつて世界侵略をもくろんだガルバード帝国。[n]しかし我々ラファール騎士団の力により、[n]その野望を打ち砕いた。",
-   "en": "",
+   "en": "The Galbard Empire once plotted to conquer the[n]world. But we, the Knights of Rafale, crushed[n]its ambition with our might.",
    "at": [
     "251A",
     "2550",
@@ -1214,7 +1214,7 @@
    "speaker": "騎士トッドバルド",
    "box": "dialogue",
    "jp": "…そして二度とあの惨事を繰り返させないため、[n]定期的にガルバード国に視察団を送り、[n]監視しているのだ。",
-   "en": "",
+   "en": "And so that such a calamity never happens[n]again, we regularly send inspectors to Galbard[n]to keep watch over it.",
    "at": [
     "2633",
     "266B",
@@ -1244,7 +1244,7 @@
    "speaker": "衛兵ダーウィン",
    "box": "dialogue",
    "jp": "この先は謁見の間に続いている。[n]女王陛下の謁見希望ならば、この先に進むがよい。",
-   "en": "",
+   "en": "The audience chamber lies ahead. If you wish for[n]an audience with Her Majesty the queen, you[n]may proceed.",
    "at": [
     "274C",
     "2776"
@@ -1272,7 +1272,7 @@
    "speaker": "守備兵ジルバ",
    "box": "dialogue",
    "jp": "我がラファール王国は永きにわたり、[n]王位は女性が受け継いでいる女帝国家である。",
-   "en": "",
+   "en": "Our kingdom of Rafale is a nation ruled by[n]queens. The throne has passed from woman to[n]woman since ages past.",
    "at": [
     "2841",
     "286F"
@@ -1301,7 +1301,7 @@
    "speaker": "守備兵ジルバ",
    "box": "dialogue",
    "jp": "そして女王陛下はこの先の謁見の間におられる。[n]陛下の許しを得ているのならば自由に入るがよい。",
-   "en": "",
+   "en": "Her Majesty the queen is in the audience[n]chamber ahead. If you have Her Majesty's leave,[n]you are free to enter.",
    "at": [
     "2930",
     "2968"
@@ -1329,7 +1329,7 @@
    "speaker": "守備兵ダンチェ",
    "box": "dialogue",
    "jp": "…謁見を希望する者のほとんどが[n]ビネア女王陛下のお美しさにその目を奪われる。",
-   "en": "",
+   "en": "Nearly everyone who seeks an audience is[n]captivated by the beauty of Her Majesty[n]Queen Vinea.",
    "at": [
     "2A35",
     "2A5F"
@@ -1358,7 +1358,7 @@
    "speaker": "守備兵ダンチェ",
    "box": "dialogue",
    "jp": "しかしそれもいたしかたないだろう。[n]ビネア様の美貌には、このラファールを囲む[n]水の流れすらも遠く及ばない。",
-   "en": "",
+   "en": "But who can blame them? Not even the flowing[n]waters that surround Rafale can begin to[n]compare with the loveliness of Vinea-sama.",
    "at": [
     "2B24",
     "2B52",
@@ -1389,7 +1389,7 @@
    "speaker": "守備兵ダンチェ",
    "box": "dialogue",
    "jp": "…だからといっていきなり[n]飛びかかったりしたら終身刑だからな。",
-   "en": "",
+   "en": "...Mind you, that's no excuse to go leaping on[n]her. That'll get you life in prison.",
    "at": [
     "2C3B",
     "2C5F"
@@ -1417,7 +1417,7 @@
    "speaker": "魔導師ガーリィ",
    "box": "dialogue",
    "jp": "北の橋が落ちて困っている時に、[n]南のガーナの大釣り橋まで壊されるなんて。",
-   "en": "",
+   "en": "As if it weren't bad enough with the northern[n]bridge down, now the Great Bridge of Garna to[n]the south has been destroyed, too.",
    "at": [
     "2D22",
     "2D4C"
@@ -1446,7 +1446,7 @@
    "speaker": "魔導師ガーリィ",
    "box": "dialogue",
    "jp": "…あと少しで建国祭だってのに、[n]困ったものだな…。",
-   "en": "",
+   "en": "And with the Founding Festival almost here...[n]What a mess...",
    "at": [
     "2E0D",
     "2E37"
@@ -1474,7 +1474,7 @@
    "speaker": "侍女ビビィ",
    "box": "dialogue",
    "jp": "我が国の王位は世襲によって行われています。[n]そして姫君が１８歳を迎えた建国の日、[n]その地位は娘に受け継がれます。",
-   "en": "",
+   "en": "Our country's throne is hereditary. On the[n]Founding Day of the year the princess turns[n]18, it passes from mother to daughter.",
    "at": [
     "2EE4",
     "2F1A",
@@ -1505,7 +1505,7 @@
    "speaker": "侍女ビビィ",
    "box": "dialogue",
    "jp": "…今年、メリィーヌ姫様は１８。[n]新たな女王の誕生を皆で祝いましょう。",
-   "en": "",
+   "en": "This year, Princess Merine is 18. Let us all[n]celebrate the birth of a new queen.",
    "at": [
     "2FFD",
     "3027"
@@ -1534,7 +1534,7 @@
    "speaker": "侍女ビビィ",
    "box": "dialogue",
    "jp": "…そして私は言いたいです。[n]この平和で豊かな時代を築いてくれた[n]ビネア女王様。今までありがとうございます、[n]本当にお疲れさま…と。",
-   "en": "",
+   "en": "And there is something I would like to say to[n]Queen Vinea, who built this age of peace and[n]plenty for us. Thank you for everything, and[n]well done.",
    "at": [
     "30E0",
     "3106",
@@ -1566,7 +1566,7 @@
    "speaker": "侍女キース",
    "box": "dialogue",
    "jp": "ここは会食の間。[n]要人のお客様などがいらしたときは、[n]ここでお食事しながらお話したりするのよ。",
-   "en": "",
+   "en": "This is the dining hall. When we have important[n]guests, this is where they talk things over[n]while they dine.",
    "at": [
     "321B",
     "3237",
@@ -1596,7 +1596,7 @@
    "speaker": "侍女ミリアム",
    "box": "dialogue",
    "jp": "…部屋がこんなに大きいとお掃除が大変！[n]始めてからもうずいぶん経つけど、[n]全然終わりそうな気がしないわ。",
-   "en": "",
+   "en": "Cleaning is such hard work in a room this big![n]It's been ages since I started, and I don't feel[n]like I'll ever be done.",
    "at": [
     "332A",
     "335C",
@@ -1626,7 +1626,7 @@
    "speaker": "軍事学者ハミルトン",
    "box": "dialogue",
    "jp": "…かつて、竜騎兵と呼ばれた軍隊を[n]組織しようとした国があった。",
-   "en": "",
+   "en": "There was once a country that tried to raise[n]an army of soldiers called dragoons.",
    "at": [
     "3450",
     "347C"
@@ -1655,7 +1655,7 @@
    "speaker": "軍事学者ハミルトン",
    "box": "dialogue",
    "jp": "火薬式のボウガンや小型の投石機などを武器とし、[n]剣や槍などが扱えない者までもが強力な戦力を[n]持つ兵団、それが竜騎兵団だ。",
-   "en": "",
+   "en": "Armed with gunpowder Crossbows, small[n]catapults and the like, even men who couldn't[n]handle a sword or spear became a mighty fighting[n]force. That was the dragoon corps.",
    "at": [
     "3535",
     "356F",
@@ -1686,7 +1686,7 @@
    "speaker": "軍事学者ハミルトン",
    "box": "dialogue",
    "jp": "…しかし火薬の暴発や、持ち運びに向かないほど[n]重い武器を持たなければならず、[n]思ったほど戦果が上がらない…",
-   "en": "",
+   "en": "But the gunpowder would go off by accident,[n]and the weapons were too heavy to carry[n]around. They didn't achieve as much as had been[n]hoped...",
    "at": [
     "365E",
     "3696",
@@ -1717,7 +1717,7 @@
    "speaker": "軍事学者ハミルトン",
    "box": "dialogue",
    "jp": "逆にその大きな武器が足かせとなり[n]自身の首を絞めてしまうこととなった。",
-   "en": "",
+   "en": "On the contrary, those big weapons became[n]shackles on their feet, and they ended up[n]strangling themselves.",
    "at": [
     "3779",
     "37A5"
@@ -1746,7 +1746,7 @@
    "speaker": "軍事学者ハミルトン",
    "box": "dialogue",
    "jp": "…その国の名はガルバード。[n]強力な力を持った軍事帝国だった国だ。",
-   "en": "",
+   "en": "The name of that country was Galbard. It was[n]once a military empire of tremendous power.",
    "at": [
     "3866",
     "388C"
@@ -1775,7 +1775,7 @@
    "speaker": "軍事学者ハミルトン",
    "box": "dialogue",
    "jp": "…『黄昏し週末』の時、彼らがあの過ちを[n]おかさなかったら、我が軍をもってしても[n]フェアルードを助けられんかったかもしれん。",
-   "en": "",
+   "en": "If they hadn't made that mistake during the[n]\"Twilight Weekend\", even our army might not have[n]been able to save Fairoud.",
    "at": [
     "394D",
     "397F",
@@ -1806,7 +1806,7 @@
    "speaker": "軍事学者ハミルトン",
    "box": "dialogue",
    "jp": "…戦争とは奥が深いものだ。[n]力の強い者が必ず勝つとは限らない。[n]様々な要素が勝敗を左右する…。",
-   "en": "",
+   "en": "War is a deep subject. The stronger side doesn't[n]always win. All sorts of factors decide the[n]outcome...",
    "at": [
     "3A83",
     "3AA9",
@@ -1837,7 +1837,7 @@
    "speaker": "軍事学者ハミルトン",
    "box": "dialogue",
    "jp": "作戦や武器といった人為的なものから、[n]季節や気候、地形といった自然の影響。",
-   "en": "",
+   "en": "There are the man-made ones, like strategy and[n]weapons, and the influences of nature, like[n]season, climate and terrain.",
    "at": [
     "3B92",
     "3BC2"
@@ -1866,7 +1866,7 @@
    "speaker": "軍事学者ハミルトン",
    "box": "dialogue",
    "jp": "…果ては時間や運といった目に見えぬ力[n]までが勝敗を左右する要素となる。",
-   "en": "",
+   "en": "And in the end, even forces we can't see, like[n]time and luck, become factors that decide who[n]wins and who loses.",
    "at": [
     "3C83",
     "3CB3"
@@ -1895,7 +1895,7 @@
    "speaker": "軍事学者ハミルトン",
    "box": "dialogue",
    "jp": "…だから私は戦争について研究するのだ。[n]いつか戦いを学問に昇華させる日まで。",
-   "en": "",
+   "en": "That is why I study war. Until the day I can raise[n]battle to the level of a science.",
    "at": [
     "3D70",
     "3DA2"
@@ -1923,7 +1923,7 @@
    "speaker": "学者ピート",
    "box": "dialogue",
    "jp": "…この蔵書の間には世界中、[n]ありとあらゆる国の本が保管されているんだ。",
-   "en": "",
+   "en": "This library holds books from every last country[n]in the whole world.",
    "at": [
     "3E68",
     "3E8E"
@@ -1952,7 +1952,7 @@
    "speaker": "学者ピート",
    "box": "dialogue",
    "jp": "僕みたいな本好きな人間には、[n]これほど楽しい場所はないよ。[n]ホント……、１日中ここにいてもちっとも[n]退屈しないよ！",
-   "en": "",
+   "en": "For a book lover like me, there's no place more[n]fun than this. Really, I could spend all day in[n]here and never get the least bit bored!",
    "at": [
     "3F4D",
     "3F75",
@@ -1985,7 +1985,7 @@
    "speaker": "学者ピート",
    "box": "dialogue",
    "jp": "…ふむふむ……。[n]世界の中央にあるといわれる天と地を結ぶ塔は、[n]星々の神が住む国へと続いているか…。",
-   "en": "",
+   "en": "Hmm, I see, I see... \"The tower that joins heaven[n]and earth, said to stand at the center of the[n]world, leads to the land where the gods of the[n]stars dwell...\"",
    "at": [
     "407D",
     "4099",
@@ -2015,7 +2015,7 @@
    "speaker": "魔導師ピューリン",
    "box": "dialogue",
    "jp": "…魔法都市ウェルディーンをご存じですか？",
-   "en": "",
+   "en": "...Do you know of Weldeen, the city of magic?",
    "at": [
     "4196"
    ],
@@ -2028,7 +2028,7 @@
    "speaker": "魔導師ピューリン",
    "box": "dialogue",
    "jp": "[!0][#70]　はい[@]　いいえ",
-   "en": "",
+   "en": "[!0][#70]　Yes[@]　No",
    "at": [
     "421F"
    ],
@@ -2055,7 +2055,7 @@
    "speaker": "魔導師ピューリン",
    "box": "dialogue",
    "jp": "…魔導師仲間から聞いた話では、[n]ウェルディーンの魔法都市が一晩で[n]消えてしまったとか…。",
-   "en": "",
+   "en": "According to what I heard from a fellow mage,[n]Weldeen, the city of magic, vanished in a single[n]night...",
    "at": [
     "432F",
     "4359",
@@ -2086,7 +2086,7 @@
    "speaker": "魔導師ピューリン",
    "box": "dialogue",
    "jp": "しかし、一晩で消えたっていうのは[n]いったいどういうことなのでしょうか…？",
-   "en": "",
+   "en": "But vanished in a single night? What on earth[n]could that mean...?",
    "at": [
     "4436",
     "4462"
@@ -2143,7 +2143,7 @@
    "speaker": "魔導師ピューリン",
    "box": "dialogue",
    "jp": "…そうですか。[n]いえ、ちょっと気になることがあったもので…。",
-   "en": "",
+   "en": "I see... Oh, it's nothing. There's just something[n]that's been on my mind...",
    "at": [
     "45B0",
     "45CA"

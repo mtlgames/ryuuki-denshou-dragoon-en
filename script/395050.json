@@ -19,7 +19,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "ああ、困った、困った…",
-   "en": "",
+   "en": "Oh, what to do, what to do...",
    "at": [
     "0242"
    ],
@@ -46,7 +46,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…どうしたの、[n]星の教会の神父様？",
-   "en": "",
+   "en": "What's wrong, Father from the[n]Star Church?",
    "at": [
     "02C7",
     "02E1"
@@ -102,7 +102,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "…しょ、少年、[n]今なんと言いました…！？",
-   "en": "",
+   "en": "Y-young man, what did you say just now...!?",
    "at": [
     "0423",
     "043D"
@@ -131,7 +131,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…えっ？[n]…星の教会の神父様って…",
-   "en": "",
+   "en": "Huh? I said \"Father from the[n]Star Church\"...",
    "at": [
     "0492",
     "04A6"
@@ -160,7 +160,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "…き、君、な、なぜ私が[n]星の教会の神父だってわかったのです？",
-   "en": "",
+   "en": "Y-you... H-how did you know that I am a priest[n]of the Star Church?",
    "at": [
     "054F",
     "0571"
@@ -189,7 +189,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "だって、その服装は[n]星の教会の神父様でしょ？",
-   "en": "",
+   "en": "Well, those are the clothes[n]a Star Church priest[n]wears, right?",
    "at": [
     "05D2",
     "05F0"
@@ -245,7 +245,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "…フィルソレイナ様っ！！[n]…つ、遂にガルバードの国にも私達を[n]理解してくれる少年、少女が現れましたっ！",
-   "en": "",
+   "en": "Filsoreina-sama!! A-at long last, a boy and girl[n]who understand us have appeared in the land of[n]Galbard!",
    "at": [
     "0BE1",
     "0C05",
@@ -276,7 +276,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "…苦節１０年、夢にまで見たこの日、この時…[n]ありがとうこざいます、フィルソレイナ様っ！",
-   "en": "",
+   "en": "Ten years of hardship! How I have dreamed of[n]this day, this very moment... Thank you,[n]Filsoreina-sama!",
    "at": [
     "0CEC",
     "0D22"
@@ -305,7 +305,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…違うよ。",
-   "en": "",
+   "en": "Um, that's not it.",
    "at": [
     "0DC0"
    ],
@@ -332,7 +332,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "…えっ？",
-   "en": "",
+   "en": "...Eh?",
    "at": [
     "0E5B"
    ],
@@ -359,7 +359,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "だって僕たち、[n]ここの人間じゃないもん。",
-   "en": "",
+   "en": "I mean, we're not from[n]around here.",
    "at": [
     "0FF8",
     "1012"
@@ -388,7 +388,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "…そ、それはいったいどういう…？",
-   "en": "",
+   "en": "Wh-what ever do you mean...?",
    "at": [
     "10BB"
    ],
@@ -415,7 +415,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "私たち、[n]エストリアから来んだ。",
-   "en": "",
+   "en": "We came from Estoria.",
    "at": [
     "1159",
     "116D"
@@ -444,7 +444,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "エストリア大陸の方なのですか？",
-   "en": "",
+   "en": "You are from the continent of Estoria?",
    "at": [
     "1214"
    ],
@@ -471,7 +471,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "そっ、このメガネの兄ちゃんが[n]つくった空飛ぶ機械が壊れた[n]おかげでね。",
-   "en": "",
+   "en": "Yup. All because the[n]flying machine this kid[n]with the glasses built[n]broke down on us.",
    "at": [
     "12A1",
     "12C9",
@@ -502,7 +502,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…むっ！",
-   "en": "",
+   "en": "Hmph!",
    "at": [
     "137B"
    ],
@@ -529,7 +529,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "…そ、それはまた遠いところから[n]いらっしゃったもんですな…。",
-   "en": "",
+   "en": "Th-that is a long way indeed to have come...",
    "at": [
     "1419",
     "1443"
@@ -558,7 +558,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ホント、参っちゃったわ。[n]少し飛んだと思ったら、[n]すぐさままっ逆さま。",
-   "en": "",
+   "en": "Honestly, what a disaster. We[n]flew for a bit, and then it[n]was straight down, headfirst.",
    "at": [
     "14CE",
     "14F4",
@@ -589,7 +589,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…気がついたら、地面に[n]ドッカーーーーン！よ。",
-   "en": "",
+   "en": "Next thing we knew, we hit the[n]ground. KABOOOOOM!",
    "at": [
     "1567",
     "1589"
@@ -618,7 +618,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…まったくこの兄ちゃんが[n]未熟なせいでエライ目に[n]合ったわ。",
-   "en": "",
+   "en": "We went through hell, and all[n]because this kid's still wet[n]behind the ears.",
    "at": [
     "15DC",
     "1600",
@@ -649,7 +649,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "そ、そんな言い方は[n]ないじゃないですか！",
-   "en": "",
+   "en": "Y-you don't have to put it[n]like that!",
    "at": [
     "16A7",
     "16C5"
@@ -678,7 +678,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "もとはといえば君たちが[n]ボクが止めるのも聞かずに[n]船を揺するからだろ？",
-   "en": "",
+   "en": "It's your fault in the first[n]place for rocking the ship[n]when I told you to stop!",
    "at": [
     "1870",
     "1892",
@@ -709,7 +709,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…まぁ、そんなことも[n]あったわね。",
-   "en": "",
+   "en": "Well, I guess something like[n]that did happen.",
    "at": [
     "1939",
     "1959"
@@ -738,7 +738,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…き、君っ！自分の過ちを棚に[n]あげて、ボクの非だけ追求しよ[n]うというのですか！？",
-   "en": "",
+   "en": "Y-you! You ignore your[n]own mistakes and go[n]after mine alone!?",
    "at": [
     "19A9",
     "19D1",
@@ -769,7 +769,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…うるさいわねぇ、[n]そんくらいのことで[n]男がグダグダ言わないの。",
-   "en": "",
+   "en": "Oh, pipe down. A man[n]shouldn't whine over a[n]little thing like that.",
    "at": [
     "1A81",
     "1A9F",
@@ -800,7 +800,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "いいえっ！ボクは自分で[n]納得いかないことはトコトン[n]追求するタチなんです！",
-   "en": "",
+   "en": "No! When something doesn't[n]satisfy me, I'm the type who[n]pursues it to the bitter end!",
    "at": [
     "1B19",
     "1B3B",
@@ -831,7 +831,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "か～っ！[n]ホントにムカッ腹立つ奴！",
-   "en": "",
+   "en": "Argh! You really tick me off!",
    "at": [
     "1BB9",
     "1BCD"
@@ -860,7 +860,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "さあ、さっきの発言、[n]ボクが納得いくよう[n]説明してくださいっ！",
-   "en": "",
+   "en": "Now then, please explain what[n]you just said until I'm[n]satisfied!",
    "at": [
     "1C29",
     "1C49",
@@ -891,7 +891,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "…まあまあ、[n]おふたりしゃん。",
-   "en": "",
+   "en": "Now, now, you two.",
    "at": [
     "1ED1",
     "1EE9"
@@ -920,7 +920,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "ここはマールにめんじて、[n]ケンカをやめて[n]もらえましぇん？",
-   "en": "",
+   "en": "Won't you shtop fighting, for[n]Marl'sh shake?",
    "at": [
     "1F36",
     "1F5A",
@@ -951,7 +951,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そうだよ、[n]今はケンカなんかしてる[n]場合じゃないだろ？",
-   "en": "",
+   "en": "Yeah, this is no time for[n]fighting, is it?",
    "at": [
     "1FF3",
     "200B",
@@ -982,7 +982,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "わかってるよ、[n]そんなこと言われなくても…",
-   "en": "",
+   "en": "I know that. You don't have to[n]tell me...",
    "at": [
     "20BD",
     "20D7"
@@ -1011,7 +1011,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "ボクだって。",
-   "en": "",
+   "en": "So do I.",
    "at": [
     "2162"
    ],
@@ -1038,7 +1038,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "じゃあ２人ともケンカは[n]終わり、仲直りっと！",
-   "en": "",
+   "en": "Then the fight's over, and you[n]two have made up!",
    "at": [
     "21EC",
     "220E"
@@ -1067,7 +1067,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "よかったでしゅ！[n]ケンカは終わりでしゅ！",
-   "en": "",
+   "en": "Marl ish sho glad! The fight[n]ish over!",
    "at": [
     "2291",
     "22AD"
@@ -1096,7 +1096,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "（ちっ、どうもこのガキとは、[n]ウマが合わねぇなあ…）",
-   "en": "",
+   "en": "(Tch. This brat and I just[n]don't get along...)",
    "at": [
     "2341",
     "2369"
@@ -1125,7 +1125,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "（…リリスの奴め、[n]いつか謝らせてやる！！）",
-   "en": "",
+   "en": "(That Lilith... I'll make her[n]apologize someday!!)",
    "at": [
     "23F0",
     "240E"
@@ -1154,7 +1154,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ところで神父様、[n]なにか困ってたみたいだけど、[n]いったいどうしたの…？",
-   "en": "",
+   "en": "By the way, Father, you looked[n]like you were in trouble.[n]What's wrong?",
    "at": [
     "28C2",
     "28E0",
@@ -1212,7 +1212,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…神父さまっ！",
-   "en": "",
+   "en": "...Father!",
    "at": [
     "2B53"
    ],
@@ -1239,7 +1239,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "…おっと、活き活きとした若者を見たのが[n]あまりにも久しぶりなものだから、[n]あっけにとられてしまった。",
-   "en": "",
+   "en": "Oh, pardon me. It has been so long since I saw[n]such lively young people that I was quite[n]taken aback.",
    "at": [
     "2BF2",
     "2C24",
@@ -1270,7 +1270,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "神父様、なんで困ってたの？[n]僕たちで出来ることなら[n]協力させてよ。",
-   "en": "",
+   "en": "Father, what was troubling[n]you? If there's anything we[n]can do, let us help.",
    "at": [
     "2CA7",
     "2CCD",
@@ -1301,7 +1301,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…また発病したか、[n]セディの親切押し売り[n]症候群が…",
-   "en": "",
+   "en": "He's come down with it again...[n]Sedon's Pushy Kindness[n]Syndrome...",
    "at": [
     "2D6C",
     "2D8A",
@@ -1332,7 +1332,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…なんか言った、[n]リリス？",
-   "en": "",
+   "en": "Did you say something, Lilith?",
    "at": [
     "2EC0",
     "2EDC"
@@ -1361,7 +1361,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…別になんにも。",
-   "en": "",
+   "en": "Nope, not a thing.",
    "at": [
     "2F53"
    ],
@@ -1388,7 +1388,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "…オホン…、[n]ところで私の話なのですが…",
-   "en": "",
+   "en": "*Ahem*... Now, as to my story...",
    "at": [
     "3003",
     "301B"
@@ -1417,7 +1417,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "はいっ。",
-   "en": "",
+   "en": "Yes, sir.",
    "at": [
     "313C"
    ],
@@ -1444,7 +1444,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "…数日前、何人かのラファールの騎士たちが、[n]ここ、ガルバード国を視察しに訪れたのです。",
-   "en": "",
+   "en": "A few days ago, several knights of Rafale came[n]here to Galbard on an inspection.",
    "at": [
     "31D5",
     "320B"
@@ -1473,7 +1473,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "…しかし、彼らが城の中に招き入れられてから[n]もう３日程経ちますが、一向に戻ってくる気配が[n]ないのです。",
-   "en": "",
+   "en": "But three days have passed since they were[n]invited into the castle, and there is no sign at[n]all of them coming back.",
    "at": [
     "32C6",
     "32FC",
@@ -1504,7 +1504,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "…視察に訪れた騎士団が、[n]何日も城の中に滞在するはずがありません。[n]…これはいくらなんでもおかしすぎる…",
-   "en": "",
+   "en": "Knights here on an inspection would never stay[n]in the castle for days on end. No, this is far[n]too strange...",
    "at": [
     "33D1",
     "33F5",
@@ -1535,7 +1535,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "…しかし私のように、この国の者でない人間が[n]そう簡単に城の中に入れてもらえるはずもなく、[n]その真相を確かめる術はありません…。",
-   "en": "",
+   "en": "But a foreigner like me will not be let into the[n]castle so easily, and I have no way to learn the[n]truth...",
    "at": [
     "34DE",
     "3514",
@@ -1566,7 +1566,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "…それに最近城下に流れている噂も気になって…",
-   "en": "",
+   "en": "The rumors going around the castle town lately[n]worry me as well...",
    "at": [
     "3601"
    ],
@@ -1593,7 +1593,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…うわさ…？",
-   "en": "",
+   "en": "Rumors...?",
    "at": [
     "369C"
    ],
@@ -1620,7 +1620,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "…ガルバードが水面下で軍備を整え、[n]軍事帝国としての復活を目論んでいる…[n]…という噂です。",
-   "en": "",
+   "en": "They say Galbard is building up its arms[n]beneath the surface, plotting its revival as a[n]military empire.",
    "at": [
     "373E",
     "376C",
@@ -1651,7 +1651,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "…それら不安が重なって…[n]ついつい昼間から落ち込んでいた次第で…",
-   "en": "",
+   "en": "With all these worries piling up, I ended up[n]moping about in broad daylight...",
    "at": [
     "383D",
     "3861"
@@ -1680,7 +1680,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "…まったく面目ありません…。",
-   "en": "",
+   "en": "I am truly ashamed of myself...",
    "at": [
     "3918"
    ],
@@ -1707,7 +1707,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…わかった！",
-   "en": "",
+   "en": "I get it!",
    "at": [
     "39A3"
    ],
@@ -1734,7 +1734,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "じゃあ、僕たちが城に行って、[n]その騎士様たちの様子を見て[n]来ればいいんだね。",
-   "en": "",
+   "en": "Then we just have to go to[n]the castle and see how those[n]knights are doing, right?",
    "at": [
     "39EC",
     "3A14",
@@ -1765,7 +1765,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "…えっ、君たちが[n]行くのですか……？",
-   "en": "",
+   "en": "What? You mean to go yourselves...?",
    "at": [
     "3ADD",
     "3AF9"
@@ -1794,7 +1794,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "しかしこの地に１０年も住む私たちですら、[n]門前払いなのですよ？",
-   "en": "",
+   "en": "But even we who have lived here for ten years[n]are turned away at the gate, you know?",
    "at": [
     "3B9C",
     "3BD0"
@@ -1823,7 +1823,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "君たちのような少年が、[n]すんなり入れてもらえるとも思えませんが…。",
-   "en": "",
+   "en": "I hardly think they would simply let in a boy[n]like you...",
    "at": [
     "3C75",
     "3C97"
@@ -1852,7 +1852,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "まかせといてよ、神父様、[n]そのくらいのことなら[n]なんとかなるって！",
-   "en": "",
+   "en": "Leave it to us, Father. We'll[n]manage something like that[n]somehow!",
    "at": [
     "3CFE",
     "3D22",
@@ -1883,7 +1883,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "…し、しかし…",
-   "en": "",
+   "en": "B-but...",
    "at": [
     "3DE5"
    ],
@@ -1910,7 +1910,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "大丈夫ですっ！！[n]セディなら！！",
-   "en": "",
+   "en": "It will be all right!! Sedon[n]can do it!!",
    "at": [
     "3E62",
     "3E7E"
@@ -1939,7 +1939,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "……なんですと？",
-   "en": "",
+   "en": "...I beg your pardon?",
    "at": [
     "3F1D"
    ],
@@ -1966,7 +1966,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…じいさん、まかせてみなよ。[n]こいつが大丈夫だってんなら、[n]きっとうまくいくさ。",
-   "en": "",
+   "en": "Leave it to him, old man. If[n]this kid says it'll be all[n]right, then I'm sure it'll[n]work out.",
    "at": [
     "3F9C",
     "3FC4",
@@ -1997,7 +1997,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "私らがセディと旅してきたのは[n]こいつのまっすぐな生き方に[n]惚れたから…。",
-   "en": "",
+   "en": "We've traveled with Sedon[n]because we fell for the[n]straightforward way he[n]lives...",
    "at": [
     "403D",
     "4065",
@@ -2028,7 +2028,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "そして、どんなに苦しい時も、[n]セディと一緒ならなんとか[n]なった。",
-   "en": "",
+   "en": "And however bad things got, as[n]long as we were with Sedon, we[n]always pulled through.",
    "at": [
     "40D6",
     "40FE",
@@ -2059,7 +2059,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "こいつは[n]そう思わせてくれるんだ。",
-   "en": "",
+   "en": "This kid makes you believe[n]you can.",
    "at": [
     "4167",
     "417B"
@@ -2088,7 +2088,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "思わせてくれるでしゅ！",
-   "en": "",
+   "en": "He makesh you believe it!",
    "at": [
     "4202"
    ],
@@ -2115,7 +2115,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…そう、だから私たちは[n]セディを信じられる。",
-   "en": "",
+   "en": "Yes. That's why we can[n]trust Sedon.",
    "at": [
     "4287",
     "42A9"
@@ -2171,7 +2171,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "…そうですか、[n]その少年は君たちの“絆”なのですね…。",
-   "en": "",
+   "en": "I see. That boy is the \"bond\" that ties you all[n]together...",
    "at": [
     "4400",
     "441A"
@@ -2200,7 +2200,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "…わかりました、では頼ませて頂きます。[n]私もその少年を信じて。",
-   "en": "",
+   "en": "Very well, then I shall ask this of you. I, too,[n]will put my faith in that boy.",
    "at": [
     "44D1",
     "4503"
@@ -2229,7 +2229,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うん！まかせて、[n]神父様！！",
-   "en": "",
+   "en": "Okay! Leave it to us, Father!!",
    "at": [
     "4588",
     "45A4"
@@ -2258,7 +2258,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "帝国の城塞はこの城下町の北方にそびえる、[n]断崖絶壁の上に建てられています。",
-   "en": "",
+   "en": "The Empire's fortress is built atop a sheer[n]cliff that towers to the north of this[n]castle town.",
    "at": [
     "463F",
     "4673"
@@ -2287,7 +2287,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "…少年たちよ、無理をなさらぬように。[n]危なくなったら退くことも勇気のうちですよ。",
-   "en": "",
+   "en": "Young ones, please do not push yourselves too[n]hard. To retreat when in danger is also a kind[n]of courage.",
    "at": [
     "4724",
     "4754"
@@ -2316,7 +2316,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "…おや？",
-   "en": "",
+   "en": "...Oh?",
    "at": [
     "4A09"
    ],
@@ -2343,7 +2343,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "こんな時間に教会においでとは…[n]…いったいどうなされたのですか？",
-   "en": "",
+   "en": "To come to the church at such an hour...[n]Whatever is the matter?",
    "at": [
     "4CFB",
     "4D25"
@@ -2371,7 +2371,7 @@
    "speaker": "初老の男",
    "box": "dialogue",
    "jp": "…神父殿、[n]何も聞かず私に祈らせてはもらえぬか…。",
-   "en": "",
+   "en": "Father, will you let me pray, and ask me[n]nothing...?",
    "at": [
     "4DD8",
     "4DEE"
@@ -2400,7 +2400,7 @@
    "speaker": "初老の男",
    "box": "dialogue",
    "jp": "…私はこれから、取り返しのつかぬ罪を犯す…[n]それを一言謝っておきたいのだ…。",
-   "en": "",
+   "en": "I am about to commit a sin that can never be[n]undone... I wish to offer one word of apology[n]for it...",
    "at": [
     "4EA7",
     "4EDD"
@@ -2429,7 +2429,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "…その罪とやら、己の意思で抑えることは[n]できないのですか？",
-   "en": "",
+   "en": "This sin of yours... can you not hold it back by[n]your own will?",
    "at": [
     "4F8E",
     "4FC0"
@@ -2458,7 +2458,7 @@
    "speaker": "初老の男",
    "box": "dialogue",
    "jp": "…残念ながら…。",
-   "en": "",
+   "en": "...I regret that I cannot...",
    "at": [
     "5065"
    ],
@@ -2485,7 +2485,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "…そうですか…。",
-   "en": "",
+   "en": "I see...",
    "at": [
     "5106"
    ],
@@ -2512,7 +2512,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "…わかりました。[n]では、偉大なる大天空に輝く星をつかさどる神、[n]フィルソレイナ様に誓い、祈りなさい。",
-   "en": "",
+   "en": "Very well. Then make your vow to[n]Filsoreina-sama, the goddess who rules[n]the stars that shine in the great[n]heavens, and pray.",
    "at": [
     "51B6",
     "51D2",
@@ -2543,7 +2543,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "…そしてすべてを告白し、懺悔するのです。[n]さすればあなたの意思は万物を司る星々の神、[n]フィルソレイナ様の元に届くでしょう…。",
-   "en": "",
+   "en": "Confess everything and repent. Then your will[n]shall surely reach Filsoreina-sama, goddess of[n]the stars that govern all things...",
    "at": [
     "52BF",
     "52F3",
@@ -2574,7 +2574,7 @@
    "speaker": "初老の男",
    "box": "dialogue",
    "jp": "…わかりました…。",
-   "en": "",
+   "en": "...I understand...",
    "at": [
     "53E2"
    ],
@@ -2601,7 +2601,7 @@
    "speaker": "初老の男",
    "box": "dialogue",
    "jp": "…私は生命のひとつとして最も罪深き行為を、[n]いままで幾度となく繰り返してきた…。",
-   "en": "",
+   "en": "Time and time again, I have repeated the most[n]sinful act that any living being can commit...",
    "at": [
     "54A3",
     "54D9"
@@ -2630,7 +2630,7 @@
    "speaker": "初老の男",
    "box": "dialogue",
    "jp": "…星を砕き、生命を奪い、命の営みを破壊し…[n]そして全てを永遠の闇へと葬った…。",
-   "en": "",
+   "en": "I have shattered stars, stolen lives, destroyed[n]the very workings of life... and buried it all in[n]eternal darkness...",
    "at": [
     "558A",
     "55C0"
@@ -2659,7 +2659,7 @@
    "speaker": "初老の男",
    "box": "dialogue",
    "jp": "…そして私は再び、決して償えぬ罪を[n]犯そうとしている…。",
-   "en": "",
+   "en": "And now, once more, I am about to commit a sin[n]that can never be atoned for...",
    "at": [
     "566F",
     "569D"
@@ -2688,7 +2688,7 @@
    "speaker": "初老の男",
    "box": "dialogue",
    "jp": "…主よ、すべての天罰は[n]この私にお与えなさい。",
-   "en": "",
+   "en": "O Lord, let all of heaven's punishment fall[n]upon me.",
    "at": [
     "5748",
     "576A"
@@ -2717,7 +2717,7 @@
    "speaker": "初老の男",
    "box": "dialogue",
    "jp": "…全ては科学という幻想にとり憑かれた[n]この私の愚行が原因なのだから…。",
-   "en": "",
+   "en": "For the cause of it all is my own folly,[n]possessed as I was by the illusion called[n]science...",
    "at": [
     "580D",
     "583D"
@@ -2746,7 +2746,7 @@
    "speaker": "初老の男",
    "box": "dialogue",
    "jp": "…しかし…、[n]…しかしマリア、…そしてミュウに、[n]私の業を背負う必要はない…",
-   "en": "",
+   "en": "But... But Maria... and May... They have no need[n]to bear the burden of my sins...",
    "at": [
     "58EA",
     "5902",
@@ -2777,7 +2777,7 @@
    "speaker": "初老の男",
    "box": "dialogue",
    "jp": "…せめて彼女達には[n]普通の生き方をさせてやりたい…",
-   "en": "",
+   "en": "I wish to let them, at least, live ordinary[n]lives...",
    "at": [
     "59D7",
     "59F5"
@@ -2806,7 +2806,7 @@
    "speaker": "初老の男",
    "box": "dialogue",
    "jp": "…主よ、私は人の創りし力を[n]この時代で消滅させるつもりだ…",
-   "en": "",
+   "en": "O Lord, I mean to wipe out the power that man[n]created, here in this age...",
    "at": [
     "5AA0",
     "5AC6"
@@ -2835,7 +2835,7 @@
    "speaker": "初老の男",
    "box": "dialogue",
    "jp": "…それまでのわずかな時間…、[n]…野に咲く一輪の花のごとき彼女らに[n]ひとときの安らぎと小さな幸福を与えられん…",
-   "en": "",
+   "en": "For the short time until then... grant them, who[n]are like single flowers blooming in the field, a[n]moment's peace and a little happiness...",
    "at": [
     "5B71",
     "5B99",

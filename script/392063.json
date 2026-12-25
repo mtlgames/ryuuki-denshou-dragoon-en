@@ -19,7 +19,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "大変だったな、君たち。",
-   "en": "",
+   "en": "You guys sure had a[n]rough time.",
    "at": [
     "00F2"
    ],
@@ -76,7 +76,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "……本当にありがとうございました。",
-   "en": "",
+   "en": "...Thank you so very much.",
    "at": [
     "023C"
    ],
@@ -231,7 +231,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "それを聞いて[n]まさかとは思ったんだけど、[n]妙に胸がざわめいてさ。",
-   "en": "",
+   "en": "When I heard them, I thought,[n]\"It can't be,\" but I had this[n]strange stirring in my chest.",
    "at": [
     "055A",
     "0572",
@@ -262,7 +262,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "いてもたってもいられなくって[n]来てみたら、いやな予感が的中、[n]君たちが牢屋に閉じこめられてた[n]ってわけさ。",
-   "en": "",
+   "en": "I couldn't sit still, so I came[n]to look, and my bad feeling[n]was right: there you were,[n]locked up in jail.",
    "at": [
     "05F0",
     "0618",
@@ -295,7 +295,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "じゃあ、ここはお城の[n]中なのね！？",
-   "en": "",
+   "en": "Then this is inside the[n]castle!?",
    "at": [
     "06BA",
     "06DA"
@@ -324,7 +324,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "……でもなんで、あんたが[n]お城に？",
-   "en": "",
+   "en": "...But what are you doing in[n]the castle?",
    "at": [
     "0728",
     "074C"
@@ -353,7 +353,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "ん？[n]……だってオレ、この城の[n]王子だもん。",
-   "en": "",
+   "en": "Hm? ...Well, I'm the prince of[n]this castle.",
    "at": [
     "0796",
     "07A6",
@@ -652,7 +652,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "おいおい、[n]様なんてつけないでくれよ。[n]そんな呼び方されると寒気がするんだ。",
-   "en": "",
+   "en": "Whoa now, drop the \"-sama.\" It[n]gives me the chills when[n]people call me that.",
    "at": [
     "0E68",
     "0E7E",
@@ -713,7 +713,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "レインさんは、ど、どうして僕たちのこと、助けてくれたの？",
-   "en": "",
+   "en": "Layne-san, wh-why did you[n]help us?",
    "at": [
     "0F72"
    ],
@@ -826,7 +826,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "い、いや、[n]そんなことどうでもいいじゃないか、[n]みんな助かったんだし。",
-   "en": "",
+   "en": "N-Never mind, who cares about[n]that? Everybody's safe, right?",
    "at": [
     "1286",
     "129C",
@@ -857,7 +857,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "ランドール様、奴らがいません！！",
-   "en": "",
+   "en": "Randall-sama, they're gone!!",
    "at": [
     "1392"
    ],
@@ -970,7 +970,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "バカ者！[n]そんな奴などどうでもよい！！",
-   "en": "",
+   "en": "You fool! Who cares about the[n]likes of him!?",
    "at": [
     "1974",
     "1988"
@@ -1085,7 +1085,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "くそーっ、よくも僕たちをだましてくれたな！",
-   "en": "",
+   "en": "Darn it, how dare he trick us[n]like that!",
    "at": [
     "1CB6"
    ],
@@ -1112,7 +1112,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "よし、ちょっと僕、文句言ってくるよ！",
-   "en": "",
+   "en": "All right, I'm going to go give[n]him a piece of my mind!",
    "at": [
     "1D1D"
    ],
@@ -1195,7 +1195,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ランドールは、この国では絶対的な権限を持つ男だ。[n]今、[ ]フェアルードで奴とやり合っても勝ち目はないぜ。",
-   "en": "",
+   "en": "Randall holds absolute power[n]in this country. Right now,[ ] in[n]Fairoud, we can't win a fight[n]with him.",
    "at": [
     "20B2",
     "20EE"
@@ -1224,7 +1224,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "それよりも、今はここから逃げるのが先決だ。",
-   "en": "",
+   "en": "Getting out of here[n]comes first.",
    "at": [
     "215E"
    ],
@@ -1251,7 +1251,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "そうね、また捕まって牢屋に逆戻りなんてごめんだし、[n]今は逃げた方がいいかもね。",
-   "en": "",
+   "en": "Good point. Millie doesn't[n]wanna get caught and go[n]back to jail. Maybe we'd[n]better run for now.",
    "at": [
     "220D",
     "224B"
@@ -1398,7 +1398,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "話は後だ、[n]とりあえずこの場から離れるぞ！",
-   "en": "",
+   "en": "We'll talk later. For now, let's[n]get away from here!",
    "at": [
     "27C5",
     "27DB"

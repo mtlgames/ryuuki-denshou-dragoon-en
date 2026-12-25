@@ -19,7 +19,7 @@
    "speaker": "司会ディジェイ",
    "box": "dialogue",
    "jp": "それでは、ごゆるりとお楽しみください。",
-   "en": "",
+   "en": "And now, please sit back and enjoy the show.",
    "at": [
     "0CCE"
    ],
@@ -46,7 +46,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……な、なんだ！？[n]急に部屋が暗くなったぞ！",
-   "en": "",
+   "en": "...Wh-what's going on!? The room[n]just went dark!",
    "at": [
     "258C",
     "25AA"
@@ -75,7 +75,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……い、いよいよ……、[n]いよいよ見れる……！！",
-   "en": "",
+   "en": "...F-finally... I'm finally gonna[n]see it...!!",
    "at": [
     "2631",
     "2653"
@@ -104,7 +104,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "王子という立場上、今まで観れ[n]なかった「怪しい踊り」を！！[n]今……！！！！",
-   "en": "",
+   "en": "The \"naughty dancing\" a prince[n]like me was never allowed to[n]watch! And now...!!!",
    "at": [
     "26A6",
     "26CE",
@@ -163,7 +163,7 @@
    "speaker": "観客達",
    "box": "dialogue",
    "jp": "ひゅ～っ、ひゅ～っ！！",
-   "en": "",
+   "en": "Whee-whew! Whee-whew!!",
    "at": [
     "4FA8"
    ],

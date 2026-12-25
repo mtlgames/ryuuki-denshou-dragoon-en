@@ -19,7 +19,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "相変わらず、ここは[n]化け物の巣だな…。",
-   "en": "",
+   "en": "Still a nest of monsters in[n]here, same as ever...",
    "at": [
     "08D6",
     "08F4"
@@ -48,7 +48,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "は～あ、またか…。[n]…これだけ戦いが続くと[n]さすがの私もうんざりだわ…。",
-   "en": "",
+   "en": "Haaah, not again... With this[n]much fighting, even I'm[n]getting sick of it...",
    "at": [
     "0975",
     "0993",
@@ -79,7 +79,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…でもこの道を通らなきゃ、[n]ラファール行けないんだよね？",
-   "en": "",
+   "en": "But we can't get to[n]Rafale unless we take[n]this road, right?",
    "at": [
     "0A40",
     "0A66"
@@ -108,7 +108,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…なら、あの魔獣を[n]倒してでも先に進まなきゃ！",
-   "en": "",
+   "en": "Then we have to keep going,[n]even if it means fighting[n]those beasts!",
    "at": [
     "0B62",
     "0B80"
@@ -137,7 +137,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…でも、セディ、[n]あの数相手にするには、[n]ちと戦力不足じゃないか？",
-   "en": "",
+   "en": "But Sedon, aren't we a bit[n]short on muscle to take on[n]that many?",
    "at": [
     "0C75",
     "0C91",
@@ -168,7 +168,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そ、それは[n]そうだけど…。",
-   "en": "",
+   "en": "W-well, that's true, but...",
    "at": [
     "0D3A",
     "0D52"
@@ -197,7 +197,7 @@
    "speaker": "キュイ",
    "box": "dialogue",
    "jp": "ボク、ミュウの[n]ためだったら戦うよ！",
-   "en": "",
+   "en": "If it's for May, I'll fight!",
    "at": [
     "0DDE",
     "0DF8"
@@ -226,7 +226,7 @@
    "speaker": "プティル",
    "box": "dialogue",
    "jp": "ミャア、ミャア、ミャア！！",
-   "en": "",
+   "en": "Myaaay! Myaaay! Myaaay!!",
    "at": [
     "0E87"
    ],
@@ -253,7 +253,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…ありがとう、キュイ君、[n]プティル。",
-   "en": "",
+   "en": "Thank you, Kyui-kun, Petil.",
    "at": [
     "0F7C",
     "0FA0"
@@ -282,7 +282,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…でも、私のためだったら[n]そんな危険なことしないで…。",
-   "en": "",
+   "en": "But please, do not do anything[n]so dangerous for my sake...",
    "at": [
     "0FE7",
     "100B"
@@ -311,7 +311,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…これ以上、私のせいで[n]みんなを傷つけたくないの…。",
-   "en": "",
+   "en": "I do not want anyone else to[n]be hurt because of me...",
    "at": [
     "1064",
     "1086"
@@ -340,7 +340,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…そんなことなら[n]気にしなくてもいいんだぜ。",
-   "en": "",
+   "en": "Hey, if that's what's[n]bothering you, don't let it.",
    "at": [
     "1116",
     "1132"
@@ -369,7 +369,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "みんなそれぞれ目的があって[n]旅してるんだ、ミュウさん[n]だけのせいじゃない。",
-   "en": "",
+   "en": "We've all got our own reasons[n]for being on this journey. It's[n]not just because of you,[n]May-san.",
    "at": [
     "1189",
     "11AF",
@@ -400,7 +400,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そうだよ、ミュウだけが[n]責任を感じることなんか[n]ないんだ！",
-   "en": "",
+   "en": "That's right! You don't have to[n]feel like it's all on you, May!",
    "at": [
     "12C7",
     "12E9",
@@ -431,7 +431,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…ありがとう、セディ、[n]レインさん…。",
-   "en": "",
+   "en": "Thank you, Sedon, Layne-san...",
    "at": [
     "13F5",
     "1417"
@@ -460,7 +460,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…でも確かにこんな所で[n]いつまでも足止め喰ってる[n]わけにはいかないわな。",
-   "en": "",
+   "en": "Still, she's got a point. We[n]can't stay stuck in a place like[n]this forever.",
    "at": [
     "149E",
     "14C0",
@@ -491,7 +491,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…そろそろシャバの空気も[n]吸いたいしね。",
-   "en": "",
+   "en": "And I'm just about itching to[n]breathe the air on the[n]outside.",
    "at": [
     "15DA",
     "15FE"
@@ -520,7 +520,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "吸いてぇぞ！！",
-   "en": "",
+   "en": "Itchin' to breathe it!!",
    "at": [
     "167F"
    ],
@@ -547,7 +547,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…う～ん、やはりここは[n]危険を承知で行くしかないか。",
-   "en": "",
+   "en": "Hmm... Guess we've got no[n]choice but to go for it,[n]danger and all.",
    "at": [
     "16CA",
     "16EC"
@@ -576,7 +576,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…しかしこれだけの戦力で、[n]あの魔獣を倒せるかどうか…",
-   "en": "",
+   "en": "But can we really beat[n]those beasts with just[n]the few of us...?",
    "at": [
     "1777",
     "179D"
@@ -632,7 +632,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…私に手伝わせて[n]くれないか？",
-   "en": "",
+   "en": "Will you let me help?",
    "at": [
     "18E7",
     "1903"
@@ -661,7 +661,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…シルバ！！",
-   "en": "",
+   "en": "Silva!!",
    "at": [
     "1CF8"
    ],
@@ -688,7 +688,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…私も一緒に旅させて[n]くれないか？",
-   "en": "",
+   "en": "Will you let me travel with[n]you, too?",
    "at": [
     "1D73",
     "1D93"
@@ -717,7 +717,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "今回の事件で痛感させられた。[n]…私がいかに無知だったか…",
-   "en": "",
+   "en": "What happened in the village[n]taught me a hard lesson... how[n]little I really know.",
    "at": [
     "1E0E",
     "1E36"
@@ -746,7 +746,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "お願いだ、[n]私、この世界のこと、[n]もっともっと知りたいんだ！",
-   "en": "",
+   "en": "Please. I want to know[n]more about this world. So[n]much more!",
    "at": [
     "1EBF",
     "1ED5",
@@ -777,7 +777,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…だから！！",
-   "en": "",
+   "en": "So...!!",
    "at": [
     "1F4C"
    ],
@@ -804,7 +804,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…シルバ……",
-   "en": "",
+   "en": "Silva...",
    "at": [
     "1FE9"
    ],
@@ -831,7 +831,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ああもちろんＯＫさ！[n]こちらこそよろしく、[n]シルバ！！",
-   "en": "",
+   "en": "Of course it's okay! We're glad[n]to have you, Silva!!",
    "at": [
     "2064",
     "2086",
@@ -862,7 +862,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…セディ！！",
-   "en": "",
+   "en": "Sedon!!",
    "at": [
     "211F"
    ],
@@ -889,7 +889,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "魔獣と戦いなれてるシルバが[n]いればこの森も怖くないな。",
-   "en": "",
+   "en": "With Silva around, who's[n]used to fighting beasts,[n]this forest's nothing to be[n]scared of.",
    "at": [
     "219A",
     "21C0"
@@ -918,7 +918,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ああ、それに仲間が多いほど[n]旅は楽しいってモンよ！",
-   "en": "",
+   "en": "Yeah! And the more friends[n]you've got along, the more fun[n]the trip!",
    "at": [
     "2249",
     "226F"
@@ -947,7 +947,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…みんな……。",
-   "en": "",
+   "en": "Everyone...",
    "at": [
     "22C2"
    ],
@@ -974,7 +974,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…シルバさん、[n]ごめんなさい…。",
-   "en": "",
+   "en": "Silva-san, I am so sorry...",
    "at": [
     "2344",
     "235E"
@@ -1003,7 +1003,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "私、あなたの気持ちも[n]知らないであんな[n]酷いことを…",
-   "en": "",
+   "en": "I said such cruel things[n]to you, without knowing[n]how you felt...",
    "at": [
     "23AB",
     "23CB",
@@ -1034,7 +1034,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…ミュウ……。",
-   "en": "",
+   "en": "May...",
    "at": [
     "2462"
    ],
@@ -1061,7 +1061,7 @@
    "speaker": "キュイ",
    "box": "dialogue",
    "jp": "一緒に行こ、お姉ちゃん！",
-   "en": "",
+   "en": "Come with us, Big Sis!",
    "at": [
     "24F4"
    ],
@@ -1088,7 +1088,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…キュイ君まで……",
-   "en": "",
+   "en": "Even you, Kyui-kun...",
    "at": [
     "2549"
    ],
@@ -1115,7 +1115,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "ありがとう、みんな…。",
-   "en": "",
+   "en": "Thank you, all of you...",
    "at": [
     "25CA"
    ],
@@ -1142,7 +1142,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…さあて、シルバがいれば[n]この道を切り開くのも[n]楽勝だな。",
-   "en": "",
+   "en": "Well now, with Silva here,[n]cutting a way through this[n]road'll be a breeze.",
    "at": [
     "265E",
     "2682",
@@ -1173,7 +1173,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "よしセディ、[n]いっちょ行くか！！",
-   "en": "",
+   "en": "All right, Sedon, let's[n]get to it!!",
    "at": [
     "271B",
     "2733"
@@ -1202,7 +1202,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うん、目の前の[n]魔獣どもを蹴散らして、[n]王都ラファールに！！",
-   "en": "",
+   "en": "Yeah! Let's send those beasts[n]flying and get to the royal[n]capital, Rafale!!",
    "at": [
     "27B4",
     "27CE",

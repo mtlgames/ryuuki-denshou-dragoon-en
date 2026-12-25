@@ -3861,7 +3861,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "オレみたいに腕っ節だけで[n]弓や魔法の使えないヤツでも、[n]簡単に遠距離攻撃ができる[n]って代物でさァ。",
-   "en": "",
+   "en": "Even a guy like me, all muscle[n]and no good with bows or[n]magic, can hit stuff from way[n]off, easy as pie.",
    "at": [
     "9027",
     "904B",
@@ -3894,7 +3894,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…なるほどね…。",
-   "en": "",
+   "en": "I see...",
    "at": [
     "90E4"
    ],
@@ -3921,7 +3921,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ところでディン、[n]なんで僕らを…？",
-   "en": "",
+   "en": "By the way, Din, why did you[n]help us...?",
    "at": [
     "9172",
     "918E"
@@ -3950,7 +3950,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "別に深い理由はねぇよ。[n]あの門番が邪魔だったんで[n]とっととご退場願ったのさ。",
-   "en": "",
+   "en": "Ain't no deep reason. That[n]guard was in my way, so I had[n]him make a quick exit.",
    "at": [
     "928B",
     "92AD",
@@ -3981,7 +3981,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…邪魔…？",
-   "en": "",
+   "en": "In your way...?",
    "at": [
     "935A"
    ],
@@ -4008,7 +4008,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…ところでテメエら、見た[n]ところこの国の人間じゃ[n]ねぇな。",
-   "en": "",
+   "en": "Say, from the look of ya, you[n]punks ain't from this country.",
    "at": [
     "93E2",
     "9406",
@@ -4039,7 +4039,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "よそモンがいったい[n]こんなところで何してんだ？",
-   "en": "",
+   "en": "What the hell are outsiders[n]doin' in a place like this?",
    "at": [
     "946D",
     "948B"
@@ -4068,7 +4068,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ちょっとわけあってね、[n]この胡散臭いお城の見学にでも[n]行こうかと思って。",
-   "en": "",
+   "en": "We've got our reasons. Thought[n]we'd go take a tour of this[n]shady castle.",
    "at": [
     "9514",
     "9538",
@@ -4099,7 +4099,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…そりゃ偶然だな、[n]実はオレもそうなんだョ。",
-   "en": "",
+   "en": "Now there's a coincidence.[n]Truth is, so did I.",
    "at": [
     "95E1",
     "95FF"
@@ -4128,7 +4128,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ふ～ん…",
-   "en": "",
+   "en": "Hmmm...",
    "at": [
     "9654"
    ],
@@ -4155,7 +4155,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…じゃあ、[n]一緒に行く？",
-   "en": "",
+   "en": "So, want to go together?",
    "at": [
     "9699",
     "96AF"
@@ -4184,7 +4184,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…テメェらのような[n]ガキや女とか…？",
-   "en": "",
+   "en": "With a bunch of brats and[n]women like you...?",
    "at": [
     "97AD",
     "97CB"
@@ -4213,7 +4213,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "別に私はいいんだぜ。",
-   "en": "",
+   "en": "Hey, it's all the same to me.",
    "at": [
     "984A"
    ],
@@ -4240,7 +4240,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ただ、この大魔導士リリス様の[n]同伴付なら、楽しい見学ツアー[n]になること請け合いなんだけど[n]なぁ。",
-   "en": "",
+   "en": "But with the great sorceress[n]Lilith-sama along, it's[n]guaranteed to be one fun[n]sightseeing tour, you know?",
    "at": [
     "989B",
     "98C3",
@@ -4273,7 +4273,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "くっ、おもしれぇ女だな。[n]わかったよ、ついてきたきゃ[n]勝手についてきな。",
-   "en": "",
+   "en": "Heh, you're a funny woman. All[n]right, if ya wanna tag along,[n]suit yourselves.",
    "at": [
     "9988",
     "99AC",
@@ -4304,7 +4304,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "なに言ってんの、[n]ついてくんのはアンタだろ？",
-   "en": "",
+   "en": "What are you talking about?[n]You're the one tagging along.",
    "at": [
     "9A21",
     "9A3D"
@@ -4333,7 +4333,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "へっ？",
-   "en": "",
+   "en": "Huh?",
    "at": [
     "9A94"
    ],
@@ -4360,7 +4360,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "こっちのほうが人数多いんだ、[n]アンタが私らについて来るって[n]のが筋じゃないのかい？",
-   "en": "",
+   "en": "There are more of us. By[n]rights, you should be the one[n]following us, shouldn't you?",
    "at": [
     "9AD7",
     "9AFF",
@@ -4391,7 +4391,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…がはははははっ！！",
-   "en": "",
+   "en": "...Gahahahaha!!",
    "at": [
     "9B7A"
    ],
@@ -4418,7 +4418,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ん？[n]なにがおかしいんだよ？",
-   "en": "",
+   "en": "Hm? What's so funny?",
    "at": [
     "9BFD",
     "9C0F"
@@ -4447,7 +4447,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "気に入ったよ、[n]アンタのその態度がよぉ。",
-   "en": "",
+   "en": "I like ya. I like that attitude[n]of yours.",
    "at": [
     "9C62",
     "9C7C"
@@ -4476,7 +4476,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "わかったよ、[n]オレがついていってやる。",
-   "en": "",
+   "en": "All right, I'll tag along[n]with ya.",
    "at": [
     "9CD1",
     "9CE9"
@@ -4505,7 +4505,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ありがとう、ディン！",
-   "en": "",
+   "en": "Thank you, Din!",
    "at": [
     "9D7A"
    ],
@@ -4532,7 +4532,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "別に構わねぇさ。それにテメェ[n]ら、なにをしようとしてんのか[n]見てみてぇしな。",
-   "en": "",
+   "en": "Don't mention it. 'Sides, I[n]kinda wanna see what you punks[n]are up to.",
    "at": [
     "9E80",
     "9EA8",
@@ -4563,7 +4563,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "テメェらみたいなガキンちょが[n]この城に乗り込もうってんだ、[n]訳アリなんだろ？",
-   "en": "",
+   "en": "Li'l squirts like you, tryin' to[n]storm this castle? Ya gotta[n]have your reasons, right?",
    "at": [
     "9F1D",
     "9F45",
@@ -4594,7 +4594,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…まあね。",
-   "en": "",
+   "en": "Yeah, I guess so.",
    "at": [
     "9FEC"
    ],
@@ -4621,7 +4621,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "よし、じゃあ行くか！[n]怪しいお城の見学ツアーに！",
-   "en": "",
+   "en": "All right, let's go! Off on our[n]tour of the shady castle!",
    "at": [
     "A033",
     "A053"
@@ -4678,7 +4678,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "わ～い、わ～い、[n]ディンしゃんが仲間に[n]なったでしゅ～っ！",
-   "en": "",
+   "en": "Yaaay, yaaay! Din-shan ish one[n]of ush now!",
    "at": [
     "A132",
     "A14E",
@@ -4709,7 +4709,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…警備がきついな。[n]これは城に入るだけでも[n]骨が折れそうだ。",
-   "en": "",
+   "en": "Security's tight. Just getting[n]into the castle looks like it'll[n]be a real pain.",
    "at": [
     "A4AC",
     "A4CA",
@@ -4740,7 +4740,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "いや、あの城への入り口は[n]ひとつじゃなかったはずだ。",
-   "en": "",
+   "en": "Nah, I'm pretty sure there[n]was more than one way into[n]that castle.",
    "at": [
     "A56B",
     "A58F"
@@ -4769,7 +4769,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…本城に通じる見張りの塔、[n]あそこからなら…",
-   "en": "",
+   "en": "The watchtower connects to[n]the main castle. If we go in[n]from there...",
    "at": [
     "A5E6",
     "A60C"
@@ -4798,7 +4798,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "見張りの塔…？",
-   "en": "",
+   "en": "The watchtower...?",
    "at": [
     "A68B"
    ],
@@ -4864,7 +4864,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "やっぱりダメか…。",
-   "en": "",
+   "en": "I knew it wouldn't work...",
    "at": [
     "B2A6"
    ],
@@ -4891,7 +4891,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…駄目だった[n]みたいですわね。",
-   "en": "",
+   "en": "It seems that it did not work.",
    "at": [
     "B33B",
     "B353"
@@ -4920,7 +4920,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ちっ、[n]ダメだったか…。",
-   "en": "",
+   "en": "Tch. No good, huh...",
    "at": [
     "B3DA",
     "B3EE"
@@ -4949,7 +4949,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "ふ～っ、[n]失敗か…。",
-   "en": "",
+   "en": "*Sigh*... I failed.",
    "at": [
     "B475",
     "B489"
@@ -4978,7 +4978,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "ダメだった[n]みたいでしゅね…。",
-   "en": "",
+   "en": "It looksh like it didn't work...",
    "at": [
     "B50A",
     "B520"
@@ -5007,7 +5007,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "やっぱりボクには、[n]こんな役目向かないよ…。",
-   "en": "",
+   "en": "I knew it. I'm just not cut out[n]for this kind of job...",
    "at": [
     "B5AB",
     "B5C9"
@@ -5036,7 +5036,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "ちっ、[n]オレとしたことが…。",
-   "en": "",
+   "en": "Tch. Can't believe I blew it...",
    "at": [
     "B658",
     "B66A"

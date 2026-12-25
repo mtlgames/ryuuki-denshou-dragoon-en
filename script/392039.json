@@ -19,7 +19,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "…あら、あれは……？",
-   "en": "",
+   "en": "...Oh? Is that...?",
    "at": [
     "0290"
    ],
@@ -86,7 +86,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "・・・男の子・・・！？",
-   "en": "",
+   "en": "...A boy...!?",
    "at": [
     "047C"
    ],
@@ -126,7 +126,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "…大変、すごい怪我……！！",
-   "en": "",
+   "en": "...Oh no, he's badly hurt...!!",
    "at": [
     "06EC"
    ],
@@ -153,7 +153,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "はやくお家に連れて帰って[n]手当しないと…！！",
-   "en": "",
+   "en": "I have to get him home and[n]tend to his wounds,[n]quickly...!!",
    "at": [
     "0746",
     "076A"

@@ -33,7 +33,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……セディ、港を探そう。[n]この国を一刻も早く離れた[n]ほうがいい！",
-   "en": "",
+   "en": "...Sedon, let's find the harbor.[n]We'd better leave this country[n]as soon as we can!",
    "at": [
     "02AF",
     "02D3",
@@ -64,7 +64,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……う、うん。",
-   "en": "",
+   "en": "...O-okay.",
    "at": [
     "0372"
    ],
@@ -90,7 +90,7 @@
    "speaker": "ミシェル",
    "box": "dialogue",
    "jp": "ようこそブーイッドへ！[n]ここはレムリアで唯一、他国との航路を[n]つなぐ港がある町。",
-   "en": "",
+   "en": "Welcome to Booid! We have the only port in[n]Lemuria with sea routes to other lands.",
    "at": [
     "0446",
     "0468",
@@ -121,7 +121,7 @@
    "speaker": "ミシェル",
    "box": "dialogue",
    "jp": "だから、いつもたくさんの旅行者で[n]賑わっているのよ。",
-   "en": "",
+   "en": "That's why it's always bustling with travelers.",
    "at": [
     "053D",
     "0569"
@@ -150,7 +150,7 @@
    "speaker": "ミシェル",
    "box": "dialogue",
    "jp": "ブーイッドの町民は皆働き者ですわ。",
-   "en": "",
+   "en": "Everyone in Booid is a hard worker.",
    "at": [
     "0619"
    ],
@@ -177,7 +177,7 @@
    "speaker": "ミシェル",
    "box": "dialogue",
    "jp": "…しかしいくら旅人が外貨をこの町に[n]もたらしてくれても、我々の手元には[n]生きていくのがやっとのお金しか入らない。",
-   "en": "",
+   "en": "...But however much foreign money the travelers[n]bring in, all that reaches us is barely enough[n]to live on.",
    "at": [
     "06CE",
     "06FC",
@@ -208,7 +208,7 @@
    "speaker": "ミシェル",
    "box": "dialogue",
    "jp": "……アークランドさん、[n]いったいどうしてこんなことを……。",
-   "en": "",
+   "en": "...Arkland-san, why on earth would you do this...?",
    "at": [
     "07E5",
     "0807"
@@ -237,7 +237,7 @@
    "speaker": "ミシェル",
    "box": "dialogue",
    "jp": "大変なの、大変なの！[n]さっきアークランドさんが大勢の警備兵を連れて[n]ミレムさんの家に入っていったの！",
-   "en": "",
+   "en": "It's terrible, just terrible! Arkland-san just[n]went into Mirem-san's house with a whole crowd[n]of guards!",
    "at": [
     "08C2",
     "08E2",
@@ -268,7 +268,7 @@
    "speaker": "ミシェル",
    "box": "dialogue",
    "jp": "大変なの、大変なの！[n]さっきアークランドさんが大勢の警備兵と[n]タップ君を連れてミレムさんの家から出て[n]行ったの！",
-   "en": "",
+   "en": "It's terrible, just terrible! Arkland-san just[n]came out of Mirem-san's house with Tapp-kun[n]and a whole crowd of guards!",
    "at": [
     "09D3",
     "09F3",
@@ -301,7 +301,7 @@
    "speaker": "ミシェル",
    "box": "dialogue",
    "jp": "しかもその後を追ってミレムさんも出て[n]行ったってんだから、もう大変だったら[n]ありゃしない！",
-   "en": "",
+   "en": "And then Mirem-san went running after them![n]Oh, it's too terrible for words!",
    "at": [
     "0AF4",
     "0B24",
@@ -332,7 +332,7 @@
    "speaker": "ミシェル",
    "box": "dialogue",
    "jp": "ピンク色の髪をした女の子？[n]いえ、私はずっとここにいたけど、[n]そのような娘が町の外に出て行くのは[n]見なかったわよ。",
-   "en": "",
+   "en": "A girl with pink hair? No, I've been here the[n]whole time, but I haven't seen a girl like that[n]leave town.",
    "at": [
     "0BFB",
     "0C21",
@@ -365,7 +365,7 @@
    "speaker": "ミシェル",
    "box": "dialogue",
    "jp": "大変なの、大変なの！[n]さっき大勢の兵隊さんたちが町にやって来たの！",
-   "en": "",
+   "en": "It's terrible, just terrible! A whole crowd of[n]soldiers just came into town!",
    "at": [
     "0D24",
     "0D44"
@@ -394,7 +394,7 @@
    "speaker": "ミシェル",
    "box": "dialogue",
    "jp": "しかもそれが、フェアルードから[n]来たってんだから、もう大変だったら[n]ありゃしない！",
-   "en": "",
+   "en": "And they've come from Fairoud, of all places![n]Oh, it's too terrible for words!",
    "at": [
     "0E03",
     "0E2D",
@@ -424,7 +424,7 @@
    "speaker": "ロディ",
    "box": "dialogue",
    "jp": "最近エストリアの港町、ノベールからの輸送船が[n]ほとんど毎日のように来ているんだ。",
-   "en": "",
+   "en": "Lately, transport ships from Nober, the port in[n]Estoria, have been coming in almost every day.",
    "at": [
     "0F2D",
     "0F65"
@@ -453,7 +453,7 @@
    "speaker": "ロディ",
    "box": "dialogue",
    "jp": "でも僕たちの国って、他国に頼らなきゃ[n]ならない程食べ物に困っている訳でもないし、[n]いったいあれだけの物資、どうするつもり[n]なんだろう……？",
-   "en": "",
+   "en": "But our country isn't so short of food that we[n]need to rely on others. What do they plan to do[n]with all those supplies...?",
    "at": [
     "1018",
     "1048",
@@ -486,7 +486,7 @@
    "speaker": "ロディ",
    "box": "dialogue",
    "jp": "アークランドさん、いったいどうしたんだろ？[n]あんなにたくさんの警備兵を連れて。",
-   "en": "",
+   "en": "What's going on with Arkland-san? And with so[n]many guards, too.",
    "at": [
     "1157",
     "118D"
@@ -515,7 +515,7 @@
    "speaker": "ロディ",
    "box": "dialogue",
    "jp": "ピンクの髪の女の子？[n]……いや、見かけなかったなぁ。",
-   "en": "",
+   "en": "A girl with pink hair? ...No, haven't seen her.",
    "at": [
     "1246",
     "1266"
@@ -543,7 +543,7 @@
    "speaker": "コーディ",
    "box": "dialogue",
    "jp": "アークランドさんのお屋敷の庭にニワトリが[n]いるだろ？[n]あれは金のタマゴを産む幻のニワトリだぜ。",
-   "en": "",
+   "en": "You know the chickens in Arkland-san's yard?[n]Those are the legendary chickens that lay[n]golden eggs.",
    "at": [
     "1358",
     "138C",
@@ -574,7 +574,7 @@
    "speaker": "コーディ",
    "box": "dialogue",
    "jp": "この前アークランドと執事のガモンがそんな話を[n]しているのを耳にしたんだ。[n]間違いないぜ。",
-   "en": "",
+   "en": "I overheard Arkland and his butler Gamon talking[n]about it the other day. No doubt about it.",
    "at": [
     "145D",
     "1495",
@@ -605,7 +605,7 @@
    "speaker": "コーディ",
    "box": "dialogue",
    "jp": "庭に２羽ニワトリがいる……[n]金を産むニワトリが２羽庭に……。",
-   "en": "",
+   "en": "Two chickens in the yard... How much gold could[n]two gold chickens lay, if two gold chickens[n]could lay gold...?",
    "at": [
     "1567",
     "158D"
@@ -634,7 +634,7 @@
    "speaker": "コーディ",
    "box": "dialogue",
    "jp": "よし、なんだか知らんが屋敷の警備が[n]手薄になった。[n]金のニワトリを頂くなら今のうちだな！",
-   "en": "",
+   "en": "All right, I dunno why, but the mansion's hardly[n]guarded now. If I want those golden chickens,[n]now's my chance!",
    "at": [
     "1646",
     "1674",
@@ -665,7 +665,7 @@
    "speaker": "コーディ",
    "box": "dialogue",
    "jp": "アークランドさん家の庭のニワトリを調べたけど、[n]普通のニワトリだったよ……。",
-   "en": "",
+   "en": "I checked the chickens in Arkland-san's yard,[n]but they were just ordinary chickens...",
    "at": [
     "174B",
     "1785"
@@ -694,7 +694,7 @@
    "speaker": "コーディ",
    "box": "dialogue",
    "jp": "……でもおかしいなぁ、[n]絶対金のタマゴを生むニワトリのはず[n]なんだけどなぁ。",
-   "en": "",
+   "en": "...But that's weird. I was sure those chickens[n]were the ones that lay golden eggs.",
    "at": [
     "1834",
     "1856",
@@ -725,7 +725,7 @@
    "speaker": "コーディ",
    "box": "dialogue",
    "jp": "うーん、ピンク色の髪をしたタマゴねぇ？",
-   "en": "",
+   "en": "Hmm, an egg with pink hair, you say?",
    "at": [
     "192D"
    ],
@@ -752,7 +752,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "タマゴじゃなくて女の子！",
-   "en": "",
+   "en": "Not an egg, a girl!",
    "at": [
     "19C2"
    ],
@@ -779,7 +779,7 @@
    "speaker": "コーディ",
    "box": "dialogue",
    "jp": "いや、そんな奇怪なタマゴは見たことないなぁ。",
-   "en": "",
+   "en": "Nope, never seen a freaky egg like that.",
    "at": [
     "1A6D"
    ],
@@ -833,7 +833,7 @@
    "speaker": "警備兵",
    "box": "dialogue",
    "jp": "ここはブーイッドの大富豪、アークランド様の[n]お屋敷だ。",
-   "en": "",
+   "en": "This is the mansion of Arkland-sama, the great[n]tycoon of Booid.",
    "at": [
     "1BAA",
     "1BE0"
@@ -862,7 +862,7 @@
    "speaker": "警備兵",
    "box": "dialogue",
    "jp": "お前たち、アークランド様に何か用でも[n]あるのか？",
-   "en": "",
+   "en": "You there. Do you have some business with[n]Arkland-sama?",
    "at": [
     "1C7B",
     "1CAB"
@@ -877,7 +877,7 @@
    "speaker": "警備兵",
    "box": "dialogue",
    "jp": "[!0][#70]　はい[@]　いいえ",
-   "en": "",
+   "en": "[!0][#70]　Yes[@]　No",
    "at": [
     "1D17"
    ],
@@ -904,7 +904,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "すみません、彼女のことでちょっと相談が[n]あるんです。",
-   "en": "",
+   "en": "Excuse me, we'd like to ask him[n]for some advice about her.",
    "at": [
     "1DFB",
     "1E2D"
@@ -961,7 +961,7 @@
    "speaker": "警備兵",
    "box": "dialogue",
    "jp": "ふん、そんな金にもならぬような相談を、[n]アークランド様がお受けになるとでも思ったか？",
-   "en": "",
+   "en": "Hmph. Did you really think Arkland-sama would[n]bother with something there's no money in?",
    "at": [
     "1F41",
     "1F73"
@@ -990,7 +990,7 @@
    "speaker": "警備兵",
    "box": "dialogue",
    "jp": "さあ帰った、帰った。[n]ここはお前達のような子供の来るところでは[n]ないぞ。",
-   "en": "",
+   "en": "Go on, get out of here. This is no place for[n]children like you.",
    "at": [
     "202A",
     "204A",
@@ -1021,7 +1021,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "い、いえ……",
-   "en": "",
+   "en": "N-no...",
    "at": [
     "2106"
    ],
@@ -1048,7 +1048,7 @@
    "speaker": "警備兵",
    "box": "dialogue",
    "jp": "アークランド様はお忙しいのだ。[n]用がないのなら、さっさと邸内から出ていけ。",
-   "en": "",
+   "en": "Arkland-sama is a busy man. If you have no[n]business here, get off the grounds at once.",
    "at": [
     "219D",
     "21C7"
@@ -1077,7 +1077,7 @@
    "speaker": "警備兵",
    "box": "dialogue",
    "jp": "さあ帰った、帰った。[n]ここはお前たちのような子供の来るところでは[n]ないぞ。",
-   "en": "",
+   "en": "Go on, get out of here. This is no place for[n]children like you.",
    "at": [
     "2292",
     "22B2",
@@ -1108,7 +1108,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "わ～あっ、これがニワトリか。[n]ミリィ初めて見たよ！",
-   "en": "",
+   "en": "Ooooh, so this is a[n]chicken! Millie's never seen[n]one before!",
    "at": [
     "237A",
     "23A2"
@@ -1136,7 +1136,7 @@
    "speaker": "ニワトリ",
    "box": "dialogue",
    "jp": "コケッ…コケコケッ、コケッコ。",
-   "en": "",
+   "en": "Bawk... bawk-bawk, ba-gawk.",
    "at": [
     "244E"
    ],
@@ -1163,7 +1163,7 @@
    "speaker": "警備兵",
    "box": "dialogue",
    "jp": "こらっ、そこのガキども！[n]ニワトリに触るんじゃない！！",
-   "en": "",
+   "en": "Hey, you brats! Hands off the chickens!!",
    "at": [
     "2501",
     "2525"
@@ -1192,7 +1192,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ちぇっ、ちょっと[n]触っただけなのに、[n]そんなに怒らなくたって…。",
-   "en": "",
+   "en": "Boo, Millie only touched it a[n]little. You don't have to[n]get so mad...",
    "at": [
     "25B0",
     "25CC",
@@ -1223,7 +1223,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……触るのはやめとこう。[n]また警備の人に怒られちゃう。",
-   "en": "",
+   "en": "...Better not touch it.[n]The guard would get mad at[n]us again.",
    "at": [
     "26B5",
     "26D9"
@@ -1310,7 +1310,7 @@
    "speaker": "ニワトリ",
    "box": "dialogue",
    "jp": "コケコケッ…、コケッコ、コケッ。",
-   "en": "",
+   "en": "Bawk-bawk... ba-gawk, bawk.",
    "at": [
     "290E"
    ],
@@ -1367,7 +1367,7 @@
    "speaker": "ニワトリ",
    "box": "dialogue",
    "jp": "コッ…コケッ…コケッコ。",
-   "en": "",
+   "en": "Buk... bawk... ba-gawk.",
    "at": [
     "2A8C"
    ],
@@ -1394,7 +1394,7 @@
    "speaker": "ニワトリ",
    "box": "dialogue",
    "jp": "コケッ…コッ、コケコケ……",
-   "en": "",
+   "en": "Bawk... buk, bawk-bawk...",
    "at": [
     "2B47"
    ],
@@ -1421,7 +1421,7 @@
    "speaker": "ニーチャ",
    "box": "dialogue",
    "jp": "またね、東のたいりくからおふねがきたの。[n]あとでママにおふねを見につれていって[n]もらうんだよ。",
-   "en": "",
+   "en": "Guess what! A big boat came from the[n]east continent. Mommy's gonna take me to[n]see it later.",
    "at": [
     "2BFA",
     "2C2E",
@@ -1452,7 +1452,7 @@
    "speaker": "ニーチャ",
    "box": "dialogue",
    "jp": "へへへ、いいでしょう。",
-   "en": "",
+   "en": "Tee-hee-hee, jealous?",
    "at": [
     "2CFF"
    ],
@@ -1506,7 +1506,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "………？[n]おじさん、なにしてるの？",
-   "en": "",
+   "en": "...? Mister, what are you doing?",
    "at": [
     "2E2D",
     "2E41"
@@ -1562,7 +1562,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…あれ、[n]行っちゃった…。",
-   "en": "",
+   "en": "...Huh, he's gone...",
    "at": [
     "2FF1",
     "3005"
@@ -1591,7 +1591,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "あのおじさん、[n]なにしてたんだろう？",
-   "en": "",
+   "en": "What was that man[n]doing, I wonder?",
    "at": [
     "3052",
     "306C"
@@ -1620,7 +1620,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…怪しい奴だな。",
-   "en": "",
+   "en": "...That's one shady guy.",
    "at": [
     "30EF"
    ],
@@ -1646,7 +1646,7 @@
    "speaker": "カーリッシュ",
    "box": "dialogue",
    "jp": "どうやらエストリアからの観光客が訪れた[n]みたいだな。",
-   "en": "",
+   "en": "Looks like some tourists have come in from[n]Estoria.",
    "at": [
     "31C4",
     "31F6"
@@ -1675,7 +1675,7 @@
    "speaker": "カーリッシュ",
    "box": "dialogue",
    "jp": "よし、また山から拾ってきた北クヌギの実、[n]白ドングリを「宝石」だと言って、おみやげ用に[n]高い値段で売りつけてやるか。",
-   "en": "",
+   "en": "Right, I'll take the white acorns I picked off the[n]northern oaks in the hills, call them 'jewels',[n]and sell them as souvenirs at a fat price again.",
    "at": [
     "3299",
     "32CD",
@@ -1706,7 +1706,7 @@
    "speaker": "カーリッシュ",
    "box": "dialogue",
    "jp": "白ドングリはいりませんか～っ。",
-   "en": "",
+   "en": "White acorns! Get your white acorns!",
    "at": [
     "33C3"
    ],
@@ -1733,7 +1733,7 @@
    "speaker": "カーリッシュ",
    "box": "dialogue",
    "jp": "新雪のごとき純白、可憐な山の宝石、[n]レムリア名物、白ドングリはいりませんか～っ。",
-   "en": "",
+   "en": "White as fresh snow, the dainty gem of the[n]mountains! Lemuria's specialty! Get your[n]white acorns!",
    "at": [
     "3478",
     "34A6"
@@ -1762,7 +1762,7 @@
    "speaker": "カーリッシュ",
    "box": "dialogue",
    "jp": "もうびっくり、びっくり！[n]だって、突然たくさんの警備兵がこっちに[n]向かって来るんだもん。",
-   "en": "",
+   "en": "Boy, did I get a shock! All of a sudden a whole[n]crowd of guards came marching my way.",
    "at": [
     "356F",
     "3593",
@@ -1793,7 +1793,7 @@
    "speaker": "カーリッシュ",
    "box": "dialogue",
    "jp": "白ドングリ路上販売の取り締まりかと[n]思ったよ。",
-   "en": "",
+   "en": "I thought they were cracking down on street[n]sales of white acorns.",
    "at": [
     "3672",
     "36A0"
@@ -1822,7 +1822,7 @@
    "speaker": "カーリッシュ",
    "box": "dialogue",
    "jp": "アークランドの警備兵達はみんな屋敷に帰ったな。[n]これでまた、安心して白ドングリが売れるぞ。",
-   "en": "",
+   "en": "Arkland's guards have all gone back to the[n]mansion. Now I can sell my white acorns in[n]peace again.",
    "at": [
     "3747",
     "3781"
@@ -1851,7 +1851,7 @@
    "speaker": "カーリッシュ",
    "box": "dialogue",
    "jp": "ピンクの髪の女の子を見なかったかって……？",
-   "en": "",
+   "en": "Have I seen a girl with pink hair...?",
    "at": [
     "3851"
    ],
@@ -1878,7 +1878,7 @@
    "speaker": "カーリッシュ",
    "box": "dialogue",
    "jp": "いや、白ドングリ売りに熱中してて[n]気づかなかったよ。",
-   "en": "",
+   "en": "Nah, I was so busy selling white acorns that I[n]didn't notice.",
    "at": [
     "3912",
     "393E"
@@ -1907,7 +1907,7 @@
    "speaker": "カーリッシュ",
    "box": "dialogue",
    "jp": "アークランドお抱えの警備兵達が屋敷に[n]戻ったと思ったら、[n]今度はフェアルードから来た兵士達が屋敷に[n]入って行った。",
-   "en": "",
+   "en": "No sooner had Arkland's guards gone back to[n]the mansion than soldiers from Fairoud went[n]marching in.",
    "at": [
     "3A03",
     "3A33",
@@ -1940,7 +1940,7 @@
    "speaker": "カーリッシュ",
    "box": "dialogue",
    "jp": "まったく今日はどうなってんだ！？[n]これじゃおちおち商売ができやしねぇ！",
-   "en": "",
+   "en": "What is going on today!? I can't do business in[n]peace like this!",
    "at": [
     "3B2A",
     "3B56"
@@ -1968,7 +1968,7 @@
    "speaker": "船員デリット",
    "box": "dialogue",
    "jp": "上に見える大きなお屋敷の主って、[n]昔は船乗りだったんだって。",
-   "en": "",
+   "en": "They say the owner of that big mansion up[n]there used to be a sailor.",
    "at": [
     "3C33",
     "3C5F"
@@ -1996,7 +1996,7 @@
    "speaker": "デリット",
    "box": "dialogue",
    "jp": "おいらも早く立派な船乗りになって、[n]こんなお屋敷に住めるようになりたいなぁ。",
-   "en": "",
+   "en": "I wanna be a fine sailor soon too, and get to live[n]in a mansion like this.",
    "at": [
     "3D0C",
     "3D3A"
@@ -2025,7 +2025,7 @@
    "speaker": "船員デリット",
    "box": "dialogue",
    "jp": "よ～し、おいらもバンバンバリバリ働いて、[n]こんなお屋敷に住めるくらい稼いでやるぞっ！",
-   "en": "",
+   "en": "All right, I'm gonna work, work, work, and earn[n]enough to live in a mansion like this!",
    "at": [
     "3E04",
     "3E38"
@@ -2054,7 +2054,7 @@
    "speaker": "船員デリット",
    "box": "dialogue",
    "jp": "今、たくさんの警備兵が、[n]すごい形相で屋敷から出てきたんだ！",
-   "en": "",
+   "en": "A whole bunch of guards just came out of the[n]mansion with scary looks on their faces!",
    "at": [
     "3EFF",
     "3F23"
@@ -2083,7 +2083,7 @@
    "speaker": "船員デリット",
    "box": "dialogue",
    "jp": "みんな町の南の方へと向かっていったけど、[n]いったいこれから何が始まるんだろうねぇ？",
-   "en": "",
+   "en": "They all headed for the south side of town. What[n]do you suppose is about to happen?",
    "at": [
     "3FDC",
     "4010"
@@ -2112,7 +2112,7 @@
    "speaker": "船員デリット",
    "box": "dialogue",
    "jp": "今、屋敷にたくさんの警備兵達が戻って来たけど、[n]なぜかみんな傷だらけだったぞ。",
-   "en": "",
+   "en": "A whole bunch of guards just came back to[n]the mansion, but they were all banged up for[n]some reason.",
    "at": [
     "40D5",
     "410F"
@@ -2141,7 +2141,7 @@
    "speaker": "船員デリット",
    "box": "dialogue",
    "jp": "う～ん、なんだか知らないけど、[n]町を牛耳るってのも大変なんだな。",
-   "en": "",
+   "en": "Hmm, I don't really get it, but I guess running a[n]whole town is hard work too.",
    "at": [
     "41C4",
     "41EE"
@@ -2170,7 +2170,7 @@
    "speaker": "船員デリット",
    "box": "dialogue",
    "jp": "さっき、数人の兵士がこの屋敷の中に入って[n]行ったんだ。",
-   "en": "",
+   "en": "A few soldiers went into this mansion a little[n]while ago.",
    "at": [
     "42B0",
     "42E4"
@@ -2199,7 +2199,7 @@
    "speaker": "船員デリット",
    "box": "dialogue",
    "jp": "なんでもフェアルードからやってきた軍隊って[n]話だけど……。",
-   "en": "",
+   "en": "They say it's an army from Fairoud...",
    "at": [
     "4387",
     "43BD"
@@ -2228,7 +2228,7 @@
    "speaker": "船員デリット",
    "box": "dialogue",
    "jp": "でもフェアルードの兵隊さんが、[n]なんでこのブーイッドに……？",
-   "en": "",
+   "en": "But what would Fairoud soldiers be doing here in[n]Booid...?",
    "at": [
     "4462",
     "448C"
@@ -2256,7 +2256,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "今、ペットのクックちゃんのお散歩してる[n]ところなの。",
-   "en": "",
+   "en": "I'm just taking my pet Cluck-chan for a walk.",
    "at": [
     "4575",
     "45A7"
@@ -2285,7 +2285,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "やっぱり今、いちばんおしゃれなペットは[n]ニワトリちゃんよね。",
-   "en": "",
+   "en": "A chicken-chan is totally the most stylish pet[n]right now, don't you think?",
    "at": [
     "4646",
     "4678"
@@ -2314,7 +2314,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "可愛いし、おとなしいし、[n]それになんてったってタマゴを産むし！",
-   "en": "",
+   "en": "They're cute, they're quiet, and best of all,[n]they lay eggs!",
    "at": [
     "471F",
     "4743"
@@ -2343,7 +2343,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "まさに一石二鳥って感じ～っ！",
-   "en": "",
+   "en": "It's like killing two birds with one stone!",
    "at": [
     "47FA"
    ],
@@ -2370,7 +2370,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "さあクックちゃん、いっぱい運動して、美味しい[n]タマゴを産むんですよ～っ！",
-   "en": "",
+   "en": "Come on, Cluck-chan, get lots of exercise and[n]lay some yummy eggs!",
    "at": [
     "48B4",
     "48EC"
@@ -2399,7 +2399,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "……な、なんでアークランド様がこんな所に？",
-   "en": "",
+   "en": "...Wh-what is Arkland-sama doing in a place[n]like this?",
    "at": [
     "499F"
    ],
@@ -2426,7 +2426,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "ピンクの髪の女の子？[n]……いいえ、そんな娘は見ませんでしたけど。",
-   "en": "",
+   "en": "A girl with pink hair? ...No, I haven't seen[n]anyone like that.",
    "at": [
     "4A62",
     "4A82"
@@ -2454,7 +2454,7 @@
    "speaker": "クック",
    "box": "dialogue",
    "jp": "コッコッ…コケッ…コケコケッ！",
-   "en": "",
+   "en": "Buk-buk... bawk... bawk-bawk!",
    "at": [
     "4B62"
    ],
@@ -2481,7 +2481,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ねぇ、おじさん、釣れてる？",
-   "en": "",
+   "en": "Hey, mister, catching any?",
    "at": [
     "4C11"
    ],
@@ -2507,7 +2507,7 @@
    "speaker": "フェイル",
    "box": "dialogue",
    "jp": "おいおい、そんな愚問はよしてくれないか。",
-   "en": "",
+   "en": "Come now, spare me such a foolish question.",
    "at": [
     "4CBE"
    ],
@@ -2534,7 +2534,7 @@
    "speaker": "フェイル",
    "box": "dialogue",
    "jp": "……釣りとは一日千秋の思いを楽しむもの。[n]こうやって竿を降ろすことそのものを楽しめれば[n]それでいいのさ……。",
-   "en": "",
+   "en": "...Fishing is savoring each day as if it were a[n]thousand autumns. If you can enjoy the simple[n]act of lowering your rod, that is enough...",
    "at": [
     "4D79",
     "4DAD",
@@ -2565,7 +2565,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……ようするになにも釣れてないんだな。",
-   "en": "",
+   "en": "...So in other words, you haven't caught[n]a thing.",
    "at": [
     "4E68"
    ],
@@ -2592,7 +2592,7 @@
    "speaker": "フェイル",
    "box": "dialogue",
    "jp": "日がな一日、仕事もせずに釣りをする。[n]これこそ究極の贅沢だと思わないか、[n]なあ、君たち？",
-   "en": "",
+   "en": "To fish all day long without doing a lick of work.[n]Don't you think that's the ultimate luxury, my[n]young friends?",
    "at": [
     "4F31",
     "4F61",
@@ -2623,7 +2623,7 @@
    "speaker": "フェイル",
    "box": "dialogue",
    "jp": "ぐ～っ、ぐ～っ……。",
-   "en": "",
+   "en": "Zzz... zzz...",
    "at": [
     "5036"
    ],
@@ -2650,7 +2650,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……この人、釣り糸垂らしたままで寝てるよ……。",
-   "en": "",
+   "en": "...This man's asleep with his line still in the[n]water...",
    "at": [
     "50B9"
    ],
@@ -2676,7 +2676,7 @@
    "speaker": "エストナ",
    "box": "dialogue",
    "jp": "ニワトリのタマゴが１００ジェルに、[n]じゃがいもが６０ジェル……。",
-   "en": "",
+   "en": "100 gel for chicken eggs, 60 gel for potatoes...",
    "at": [
     "51B9",
     "51E7"
@@ -2705,7 +2705,7 @@
    "speaker": "エストナ",
    "box": "dialogue",
    "jp": "あ～あ、食べるものにこんなにお金を使ってたら、[n]今月もまた赤字だわ。",
-   "en": "",
+   "en": "Oh dear, spending this much on food, I'll be in[n]the red again this month.",
    "at": [
     "5296",
     "52D0"
@@ -2734,7 +2734,7 @@
    "speaker": "エストナ",
    "box": "dialogue",
    "jp": "それにしても、なんでこの町はこんなに物価が[n]高いのかしら？",
-   "en": "",
+   "en": "But why are prices so high in this town, anyway?",
    "at": [
     "5377",
     "53AD"
@@ -2763,7 +2763,7 @@
    "speaker": "エストナ",
    "box": "dialogue",
    "jp": "もう、びっくりしたったらありゃしない！[n]だって突然アークランドさんとたくさんの[n]警備兵が屋敷から出て来るんですもの。",
-   "en": "",
+   "en": "My, what a fright I got! All of a sudden[n]Arkland-san and a whole crowd of guards came[n]out of the mansion!",
    "at": [
     "5454",
     "5486",
@@ -2794,7 +2794,7 @@
    "speaker": "エストナ",
    "box": "dialogue",
    "jp": "アークランドさんがお屋敷に入っていった後を[n]ミレムさんが追いかけていったわ。",
-   "en": "",
+   "en": "When Arkland-san went back into the mansion,[n]Mirem-san went running after him.",
    "at": [
     "5575",
     "55AB"
@@ -2823,7 +2823,7 @@
    "speaker": "エストナ",
    "box": "dialogue",
    "jp": "……いったいどうなっているのかしら？",
-   "en": "",
+   "en": "...What in the world is going on?",
    "at": [
     "565E"
    ],
@@ -2850,7 +2850,7 @@
    "speaker": "エストナ",
    "box": "dialogue",
    "jp": "ピンク色の髪のお嬢さん？[n]いいえ、あたしゃそんな変な娘は見なかったわ。",
-   "en": "",
+   "en": "A young lady with pink hair? No, can't say I've[n]seen an odd girl like that.",
    "at": [
     "571B",
     "573F"
@@ -2878,7 +2878,7 @@
    "speaker": "リネル",
    "box": "dialogue",
    "jp": "なるほど……、ここがどいなか大陸として名高い[n]レムリアか。[n]それにしてもほんと、見れば見るほどいなかだな。",
-   "en": "",
+   "en": "I see... So this is Lemuria, famed as the[n]backwater continent. And really, the more I look[n]at it, the more backwater it gets.",
    "at": [
     "583D",
     "5875",
@@ -2909,7 +2909,7 @@
    "speaker": "リネル",
    "box": "dialogue",
    "jp": "まあ、たまにはこんないなかに旅行にくるのも[n]悪くないな。[n]いなかにはいなかの良さがあるしね。",
-   "en": "",
+   "en": "Well, a trip to a backwater like this isn't so[n]bad once in a while. Backwaters do have their[n]own charm.",
    "at": [
     "594C",
     "5982",
@@ -2940,7 +2940,7 @@
    "speaker": "リネル",
    "box": "dialogue",
    "jp": "ああ、いなか町よ、せいぜい我々都会人を[n]楽しませておくれ。",
-   "en": "",
+   "en": "Ah, backwater town, do your best to amuse us[n]city folk.",
    "at": [
     "5A4D",
     "5A7F"
@@ -2969,7 +2969,7 @@
    "speaker": "リネル",
    "box": "dialogue",
    "jp": "……ねぇ君、あれはこの町の名物行事かね？",
-   "en": "",
+   "en": "...Say, you there. Is that one of this town's[n]famous festivities?",
    "at": [
     "5B28"
    ],
@@ -2996,7 +2996,7 @@
    "speaker": "リネル",
    "box": "dialogue",
    "jp": "さっきの男達、泣き叫ぶ少年をかつぎ上げ、[n]屋敷の方に戻って行ったが……",
-   "en": "",
+   "en": "Those men just now hoisted up a screaming,[n]crying boy and went back to the mansion[n]with him...",
    "at": [
     "5BE7",
     "5C1B"
@@ -3025,7 +3025,7 @@
    "speaker": "リネル",
    "box": "dialogue",
    "jp": "……これも何かのイベントなのかね？",
-   "en": "",
+   "en": "...Is that some sort of event, too?",
    "at": [
     "5CC8"
    ],
@@ -3052,7 +3052,7 @@
    "speaker": "リネル",
    "box": "dialogue",
    "jp": "ピンク色の髪の少女かい？[n]ああ、見かけたよ。[n]あんなド派手な髪をした娘だ、１度見たら忘れる[n]訳がない。",
-   "en": "",
+   "en": "A girl with pink hair? Ah yes, I saw her. Hair as[n]loud as that? See it once and you could never[n]forget it.",
    "at": [
     "5D81",
     "5DA5",
@@ -3085,7 +3085,7 @@
    "speaker": "リネル",
    "box": "dialogue",
    "jp": "彼女ならそこの家を出るなり、すごい勢いで[n]港の方へと走り去って行ったぞ。",
-   "en": "",
+   "en": "She came out of that house over there and went[n]tearing off toward the harbor.",
    "at": [
     "5E96",
     "5ECA"
@@ -3114,7 +3114,7 @@
    "speaker": "リネル",
    "box": "dialogue",
    "jp": "今度は兵士の行進か……。[n]いなかの行事ってのは色々とイベントがあるねぇ。",
-   "en": "",
+   "en": "And now a soldiers' parade... These backwater[n]festivals do put on a lot of events.",
    "at": [
     "5F9E",
     "5FC2"
@@ -3142,7 +3142,7 @@
    "speaker": "カッツ",
    "box": "dialogue",
    "jp": "この町の人間は、みんなタマゴが大好きなんだ。[n]たとえ肉や野菜がなくったって、[n]タマゴさえあれば、全然平気さ！",
-   "en": "",
+   "en": "Everybody in this town loves eggs. We could run[n]out of meat and veggies, and as long as we had[n]eggs, we'd be totally fine!",
    "at": [
     "60A3",
     "60DB",
@@ -3173,7 +3173,7 @@
    "speaker": "カッツ",
    "box": "dialogue",
    "jp": "オムレツにスクランブルエッグに目玉焼き……[n]うううっ、考えただけでよだれがあふれて[n]止まらないよ。",
-   "en": "",
+   "en": "Omelets, scrambled eggs, fried eggs... Oooh,[n]just thinking about it makes my mouth water[n]nonstop.",
    "at": [
     "61BF",
     "61F5",
@@ -3204,7 +3204,7 @@
    "speaker": "カッツ",
    "box": "dialogue",
    "jp": "ミレムさん、大丈夫かなぁ……。",
-   "en": "",
+   "en": "I hope Mirem-san's okay...",
    "at": [
     "62CC"
    ],
@@ -3231,7 +3231,7 @@
    "speaker": "カッツ",
    "box": "dialogue",
    "jp": "ピンク色の髪の女の子が町の外に出て[n]いかなかったって？[n]いや、さっきから町の外に出て行った者は[n]ひとりも見てないけど。",
-   "en": "",
+   "en": "Did a girl with pink hair leave town? Nah, I[n]haven't seen a single person leave for a[n]while now.",
    "at": [
     "6381",
     "63AF",
@@ -3264,7 +3264,7 @@
    "speaker": "カッツ",
    "box": "dialogue",
    "jp": "知ってる知ってる？[n]この町に兵隊さん達が来てるんだよ！",
-   "en": "",
+   "en": "Did you hear, did you hear? There are soldiers[n]here in town!",
    "at": [
     "64CB",
     "64E9"
@@ -3292,7 +3292,7 @@
    "speaker": "カーポ",
    "box": "dialogue",
    "jp": "……あれ、あれ？[n]僕たちが泊まる宿はどこだったかなぁ？",
-   "en": "",
+   "en": "...Huh? Huh? Where was the inn we're staying[n]at again?",
    "at": [
     "65B7",
     "65D3"
@@ -3321,7 +3321,7 @@
    "speaker": "カーポ",
    "box": "dialogue",
    "jp": "せっかく彼女の為にどんぐり型の真っ白な宝石を[n]買ってきたのに、宿の場所がわかんなく[n]なっちゃったよ……。",
-   "en": "",
+   "en": "I went and bought her a pure white jewel shaped[n]like an acorn, and now I can't find the inn...",
    "at": [
     "6688",
     "66C0",
@@ -3352,7 +3352,7 @@
    "speaker": "カーポ",
    "box": "dialogue",
    "jp": "早く宿屋に戻らないと、[n]部屋で待ってるネーティアに怒られちゃうよ。[n]ああ、僕ってなんでいつも[n]こう間が抜けてるんだろ……。",
-   "en": "",
+   "en": "Natia's waiting in our room. If I don't get back[n]to the inn soon, she'll be mad at me. Oh, why am I[n]always such a scatterbrain...",
    "at": [
     "67A0",
     "67C2",
@@ -3385,7 +3385,7 @@
    "speaker": "カーポ",
    "box": "dialogue",
    "jp": "ああ～、町中探したのに宿の場所がわからない！[n]ネーティア、もうカンカンだろうな……。",
-   "en": "",
+   "en": "Aaah, I've searched the whole town and I[n]still can't find the inn! Natia must be[n]furious by now...",
    "at": [
     "68CF",
     "6907"
@@ -3414,7 +3414,7 @@
    "speaker": "カーポ",
    "box": "dialogue",
    "jp": "で、でも人に聞くのは恥ずかしいし……[n]あ～あ、なんで僕って何をやってもさっぱり[n]なんだろう……。",
-   "en": "",
+   "en": "B-but it's embarrassing to ask people... Oh, why[n]can't I ever do anything right...",
    "at": [
     "69BE",
     "69EE",
@@ -3445,7 +3445,7 @@
    "speaker": "カーポ",
    "box": "dialogue",
    "jp": "ピンクの髪の女の子？[n]そんなの知らないよ！",
-   "en": "",
+   "en": "A girl with pink hair? How should I know!",
    "at": [
     "6AC9",
     "6AE9"
@@ -3474,7 +3474,7 @@
    "speaker": "カーポ",
    "box": "dialogue",
    "jp": "だいたい僕自身迷子になってるんだよ！[n]たにんのことまで気にとめる余裕があるわけ[n]ないじゃないか！",
-   "en": "",
+   "en": "I'm lost myself, you know! You think I have time[n]to worry about other people!?",
    "at": [
     "6B8E",
     "6BBE",
@@ -3504,7 +3504,7 @@
    "speaker": "アルス",
    "box": "dialogue",
    "jp": "うわっ！！",
-   "en": "",
+   "en": "Whoa!!",
    "at": [
     "6CD4"
    ],
@@ -3531,7 +3531,7 @@
    "speaker": "アルス",
    "box": "dialogue",
    "jp": "ボ、ボクは悪いことなんかしてないよ！[n]タ、タマゴを取ろうなんて絶対にして[n]ないんだから！！",
-   "en": "",
+   "en": "I-I'm not doing anything bad! I'm d-definitely not[n]trying to steal any eggs!!",
    "at": [
     "6DC4",
     "6DF4",
@@ -3562,7 +3562,7 @@
    "speaker": "アルス",
    "box": "dialogue",
    "jp": "も、もう、早くあっち行ってよ、[n]ボクはタマゴを取るためにニワトリを[n]見張ってるんじゃないんだから……。",
-   "en": "",
+   "en": "C-come on, go away already. I'm not watching the[n]chickens so I can take their eggs, okay...?",
    "at": [
     "6EE9",
     "6F13",
@@ -3593,7 +3593,7 @@
    "speaker": "アルス",
    "box": "dialogue",
    "jp": "タマゴ、タマゴ……。",
-   "en": "",
+   "en": "Eggs, eggs...",
    "at": [
     "6FFA"
    ],
@@ -3620,7 +3620,7 @@
    "speaker": "アルス",
    "box": "dialogue",
    "jp": "なんだか町中が騒がしいな。[n]これじゃニワトリが怯えてタマゴを[n]生まなくなっちゃうよ。",
-   "en": "",
+   "en": "The whole town's so noisy. The chickens will get[n]scared and stop laying eggs.",
    "at": [
     "70A5",
     "70CB",
@@ -3651,7 +3651,7 @@
    "speaker": "アルス",
    "box": "dialogue",
    "jp": "ハピネスハピネス、ニワトリニワトリ～。[n]ラブリーラブリー、タマゴタマゴ～。",
-   "en": "",
+   "en": "Happiness, happiness, chicken, chicken! Lovely,[n]lovely, eggy, eggy!",
    "at": [
     "71A4",
     "71D6"
@@ -3680,7 +3680,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "あれっ、警備の人がいないよ。",
-   "en": "",
+   "en": "Huh? There's no guard here.",
    "at": [
     "728C"
    ],
@@ -3707,7 +3707,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "屋敷の中にはランドールの手の者がいるはずだ。",
-   "en": "",
+   "en": "Randall's people must be[n]inside the mansion.",
    "at": [
     "7322"
    ],
@@ -3734,7 +3734,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "今は下手に事をおこしたくない。[n]屋敷に入るのはやめておいたほうがいいな。",
-   "en": "",
+   "en": "I don't want to stir up[n]trouble right now. We'd better[n]not go in.",
    "at": [
     "738B",
     "73B5"
@@ -3763,7 +3763,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "セディ、急げ！[n]早くしないと船の出港時刻に間に合わない！",
-   "en": "",
+   "en": "Sedon, hurry! If we don't[n]move, we'll miss the ship!",
    "at": [
     "7457",
     "7471"
@@ -3792,7 +3792,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "セディ、もう出港時間だ！[n]取り敢えず港に行こう！！",
-   "en": "",
+   "en": "Sedon, it's time for the ship to[n]leave! Let's get to the[n]harbor!!",
    "at": [
     "7513",
     "7537"
@@ -3821,7 +3821,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "お兄ちゃ～んっ！！",
-   "en": "",
+   "en": "Big Brotheeer!!",
    "at": [
     "77EA"
    ],
@@ -3848,7 +3848,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ねえ、おじさん、[n]ここにアークランド[n]って人いる？",
-   "en": "",
+   "en": "Hey, mister, is there a man[n]called Arkland in here?",
    "at": [
     "790A",
     "7926",
@@ -3879,7 +3879,7 @@
    "speaker": "警備兵",
    "box": "dialogue",
    "jp": "うるさいっ、関係のない者は引っ込んでろっ！！",
-   "en": "",
+   "en": "Shut up! If it's none of your business, stay[n]out of it!!",
    "at": [
     "79DB"
    ],
@@ -3906,7 +3906,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そ、そんな、[n]頭ごなしに怒らなくても…。",
-   "en": "",
+   "en": "H-hey, you don't have to bite[n]my head off...",
    "at": [
     "7A44",
     "7A5C"
@@ -3935,7 +3935,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "セディ、戻ろう…。[n]こんな奴等に関わっている[n]暇はないぜ。",
-   "en": "",
+   "en": "Sedon, let's go back... We[n]don't have time to waste on[n]these guys.",
    "at": [
     "7AE5",
     "7B03",
@@ -3966,7 +3966,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "う、うん…。",
-   "en": "",
+   "en": "O-okay...",
    "at": [
     "7BA2"
    ],
@@ -3979,7 +3979,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0]　　[#50]子供の声[#70]『おかあさ～ん！！！！』　",
-   "en": "",
+   "en": "[!0]　　[#50]Child's voice[#70] 'Mommyyyy!!!'",
    "at": [
     "7C53"
    ],
@@ -4033,7 +4033,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "なんだ、今の声は…！！",
-   "en": "",
+   "en": "What was that voice just now...!?",
    "at": [
     "7DD4"
    ],
@@ -4060,7 +4060,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "子供の声…！？",
-   "en": "",
+   "en": "A child's voice...!?",
    "at": [
     "7E59"
    ],
@@ -4087,7 +4087,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…お母さんって…！",
-   "en": "",
+   "en": "...It said 'Mommy'...!",
    "at": [
     "7ED6"
    ],
@@ -4114,7 +4114,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "おいっ、今の声はなんだっ！",
-   "en": "",
+   "en": "Hey, what was that voice!?",
    "at": [
     "7F57"
    ],
@@ -4141,7 +4141,7 @@
    "speaker": "警備兵",
    "box": "dialogue",
    "jp": "うるさい、うるさい！[n]お前たちには関係ないことだ！！",
-   "en": "",
+   "en": "Shut up, shut up! It's none of your business!!",
    "at": [
     "7FFC",
     "801C"
@@ -4170,7 +4170,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "今のは叫び声じゃないか！[n]それも子供の！！",
-   "en": "",
+   "en": "That was a scream! And it was a child!!",
    "at": [
     "80A9",
     "80CD"
@@ -4199,7 +4199,7 @@
    "speaker": "警備兵",
    "box": "dialogue",
    "jp": "え～い、それがどうした！",
-   "en": "",
+   "en": "Hah, so what if it was!",
    "at": [
     "8168"
    ],
@@ -4226,7 +4226,7 @@
    "speaker": "警備兵",
    "box": "dialogue",
    "jp": "たとえこの中で人が殺されたとしても、[n]それがアークランド様のしたことならば[n]許されるのだっ！",
-   "en": "",
+   "en": "Even if someone gets killed in there, as long as[n]it's Arkland-sama's doing, it's allowed!",
    "at": [
     "820B",
     "823B",
@@ -4257,7 +4257,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "やはりこの中に[n]アークランドがいるのか…！",
-   "en": "",
+   "en": "So Arkland is in there after all...!",
    "at": [
     "82EA",
     "8304"
@@ -4314,7 +4314,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "私はフェアルード王国第１７代[n]国王ガウェインの息子",
-   "en": "",
+   "en": "I am the son of Gawain, 17th[n]king of the Kingdom of[n]Fairoud...",
    "at": [
     "83B6",
     "83DE"
@@ -4343,7 +4343,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…レイン＝デューク[n]フェアルードだ。",
-   "en": "",
+   "en": "...Layne Duke Fairoud.",
    "at": [
     "842F",
     "844D"
@@ -4372,7 +4372,7 @@
    "speaker": "警備兵",
    "box": "dialogue",
    "jp": "くっ、何を言い出すかと思えばこれはまた滑稽な。[n]言うに事欠いてフェアルードの王子だと？",
-   "en": "",
+   "en": "Heh, I wondered what you'd say, and it's a joke.[n]The prince of Fairoud? Is that the best you can[n]come up with?",
    "at": [
     "84E8",
     "8522"
@@ -4401,7 +4401,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…これを見ても、[n]同じ口がきけるかな？",
-   "en": "",
+   "en": "...Can you still talk like that[n]after you see this?",
    "at": [
     "8585",
     "85A1"
@@ -4416,7 +4416,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "[!0]　[#50]レイン[#70]は[#40]王家の紋章[#70]を[#50]警備兵[#70]に見せた！　",
-   "en": "",
+   "en": "[!0]　[#50]Layne[#70] showed the [#50]guard[#70] the [#40]royal crest[#70]!",
    "at": [
     "85F1"
    ],
@@ -4443,7 +4443,7 @@
    "speaker": "警備兵",
    "box": "dialogue",
    "jp": "そ、それはまさしく王家の紋章…！",
-   "en": "",
+   "en": "Th-that really is the royal crest...!",
    "at": [
     "86CF"
    ],
@@ -4470,7 +4470,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "死にたくなければ、[n]我々をこの中に通せ！",
-   "en": "",
+   "en": "If you don't want to die, let us in!",
    "at": [
     "875E",
     "877C"
@@ -4499,7 +4499,7 @@
    "speaker": "警備兵",
    "box": "dialogue",
    "jp": "…ひいぃっ！！",
-   "en": "",
+   "en": "...Eeeek!!",
    "at": [
     "881B"
    ],
@@ -4526,7 +4526,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "通せといっているのだ！",
-   "en": "",
+   "en": "I said, let us in!",
    "at": [
     "8866"
    ],
@@ -4553,7 +4553,7 @@
    "speaker": "警備兵",
    "box": "dialogue",
    "jp": "…は、はいっ！！",
-   "en": "",
+   "en": "...Y-yes, sir!!",
    "at": [
     "8907"
    ],
@@ -4580,7 +4580,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…出来ればこんな方法は[n]使いたくなかったのだが…。",
-   "en": "",
+   "en": "...I was hoping I wouldn't have[n]to do it that way...",
    "at": [
     "89B5",
     "89D7"
@@ -4609,7 +4609,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "なに言ってるのよ、[n]王子様ッ！",
-   "en": "",
+   "en": "What are you talking about,[n]Mr. Prince!",
    "at": [
     "8A60",
     "8A7E"
@@ -4638,7 +4638,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "レインから王子を取ったら[n]何も残らないじゃない！",
-   "en": "",
+   "en": "Take the prince out of Layne[n]and there's nothing left!",
    "at": [
     "8AC5",
     "8AE9"
@@ -4667,7 +4667,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…おいおい、ミリィちゃん、[n]こんな容姿端麗、頭脳明晰な[n]男に向かってそれはないだろ？",
-   "en": "",
+   "en": "...Whoa now, Millie-chan, is[n]that any way to treat a man[n]with dashing looks and a[n]brilliant mind?",
    "at": [
     "8B7C",
     "8BA2",
@@ -4698,7 +4698,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ようしたんれい…？[n]ずのうめいせき…？？",
-   "en": "",
+   "en": "Dashing looks...? Brilliant[n]mind...??",
    "at": [
     "8C21",
     "8C3F"
@@ -4727,7 +4727,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "[!4][#70]…なにそれ、",
-   "en": "",
+   "en": "[!4][#70]...What's that?",
    "at": [
     "8C88"
    ],
@@ -4740,7 +4740,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "[!4][#70]美味しい？",
-   "en": "",
+   "en": "[!4][#70]Is it yummy?",
    "at": [
     "8CA2"
    ],
@@ -4767,7 +4767,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "くううっ、オレの素晴らしさも[n]この子の前では猫に小判か…。",
-   "en": "",
+   "en": "Argh, showing this kid how[n]great I am is just pearls[n]before swine...",
    "at": [
     "8D20",
     "8D48"
@@ -4796,7 +4796,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "レインさんバ～カでい。[n]猫は小判は食べないよ。",
-   "en": "",
+   "en": "Layne-san, you dummy. Pigs[n]don't eat pearls!",
    "at": [
     "8DA1",
     "8DC3"
@@ -4825,7 +4825,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ピクッ…！！！",
-   "en": "",
+   "en": "Twitch...!!!",
    "at": [
     "8E48"
    ],
@@ -4852,7 +4852,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "レイン、ミリィ、[n]遊んでないで早く中に入るよ！",
-   "en": "",
+   "en": "Layne, Millie, quit fooling[n]around and let's get inside!",
    "at": [
     "8EC5",
     "8EE1"
@@ -4881,7 +4881,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "がああああああっ…！",
-   "en": "",
+   "en": "Gaaaaaah...!",
    "at": [
     "8F3A"
    ],
@@ -4908,7 +4908,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "あの……[n]どうかなされたのですか、[n]レインさん？",
-   "en": "",
+   "en": "Um... is something the matter,[n]Layne-san?",
    "at": [
     "8FBD",
     "8FD1",
@@ -4939,7 +4939,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……い、いや…、[n]なんでもない…。",
-   "en": "",
+   "en": "...N-no... it's nothing...",
    "at": [
     "9070",
     "908C"
@@ -4968,7 +4968,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "は、早く中に…[n]…入ろう……。",
-   "en": "",
+   "en": "L-let's just... ...go inside...",
    "at": [
     "90D9",
     "90F3"
@@ -5024,7 +5024,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "屋敷の中にはランドールの[n]手の者がいるぞっ！",
-   "en": "",
+   "en": "Randall's people are inside[n]the mansion!",
    "at": [
     "92E9",
     "930D"
@@ -5053,7 +5053,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "船の出航時刻が迫っている！[n]セディ、急ごう！！",
-   "en": "",
+   "en": "The ship's about to leave![n]Sedon, let's hurry!!",
    "at": [
     "9DCB",
     "9DF1"
@@ -5082,7 +5082,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "待ってレイン、まだミリィが[n]ミレムさん家に残ってる！",
-   "en": "",
+   "en": "Wait, Layne, Millie's still at[n]Mirem-san's house!",
    "at": [
     "9E72",
     "9E98"
@@ -5111,7 +5111,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "くわっ、ミリィちゃんのこと、[n]すっかり忘れてた！",
-   "en": "",
+   "en": "Gah, I clean forgot about[n]Millie-chan!",
    "at": [
     "9EED",
     "9F15"
@@ -5140,7 +5140,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "よし、急いで迎えに行こう！[n]時間はあまり残ってないぞ！",
-   "en": "",
+   "en": "Okay, let's go get her, quick![n]We don't have much time left!",
    "at": [
     "9F64",
     "9F8A"
@@ -5169,7 +5169,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "船の出航時刻が迫っている。[n]今から町の外に出てたら間に[n]合わなくなるぞ！",
-   "en": "",
+   "en": "The ship's about to leave. If we[n]go out of town now, we won't[n]make it!",
    "at": [
     "A179",
     "A19F",

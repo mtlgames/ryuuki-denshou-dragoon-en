@@ -21,3 +21,5 @@ D1-D9 are the owner's standing answers for unattended runs (harness prompt), not
 | D11 | 2026-12-26 | 黄昏し週末 / 永遠の週末 | keep the "weekend", use "end of days" | Twilight Weekend / Eternal Weekend: 392067 explains that the war fell on a weekend, and the pun on 終末 is lost either way. |
 | D12 | 2026-12-26 | Kinship words as address (お兄ちゃん) | keep Japanese, English | English (Big Brother, Granny); name honorifics stay (D1). |
 | D13 | 2026-12-26 | Line breaks | translators, tool | The tool wraps (`batches.py arrange`); four rows a box is the limit, because a full box scrolls without waiting. |
+| D14 | 2026-12-26 | Bathing-scene jokes about the teenage cast (393015 lake scenes) | literal, toned down | Toned down: the jokes and plot stay, remarks on the characters' bodies are mild. They are minors. |
+| D15 | 2026-12-26 | Marl's lisp | plain English, lisp | Lisp: "Shedon-shan", "Shilva-shan", "cashtle"; `batches.py` accepts those forms. |

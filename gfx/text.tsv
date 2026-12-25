@@ -1,0 +1,155 @@
+image	rect	align	font	ink	outline	bg	text
+400000	160,55,32,17	c	6x12	15	s14		Total
+400000	32,131,7,12	l	6x12	11			G
+400001	160,55,32,17	c	6x12	15	s14		Total
+400001	32,131,7,12	l	6x12	11			G
+400000	32,216,32,16	c	6x12	15	8		Move
+400000	64,216,32,16	c	6x12	15	8		Fight
+400000	96,216,32,16	c	6x12	15	8		Skill
+400000	128,216,32,16	c	6x12	15	8		Item
+400000	160,216,32,16	c	6x12	15	8		End
+400001	33,57,13,13	c	6x13B	7	6	1	M
+400001	33,74,13,13	c	6x13B	14	13	8	M
+400001	49,57,13,13	c	6x13B	7	6	1	A
+400001	49,74,13,13	c	6x13B	14	13	8	A
+400001	65,57,13,13	c	6x13B	7	6	1	S
+400001	65,74,13,13	c	6x13B	14	13	8	S
+400001	81,57,13,13	c	6x13B	7	6	1	I
+400001	81,74,13,13	c	6x13B	14	13	8	I
+400001	97,57,13,13	c	6x13B	7	6	1	W
+400001	97,74,13,13	c	6x13B	14	13	8	W
+409852	0,0,96,16	c	6x12	2	3		2 minutes passed
+409852	0,16,96,16	c	6x12	2	3		5 minutes passed
+409853	0,95,104,17	l	8x13B	2	4		[Victory]
+409853	0,112,104,16	l	8x13B	2	3		[Defeat]
+409853	0,128,256,16	l	6x13B	2	1		Defeat all the enemies.
+409853	0,144,256,16	l	6x13B	2	1		Defeat the enemy leader.
+409853	0,160,256,16	l	6x13B	2	1		All your allies fall.
+409853	0,176,256,16	l	6x13B	2	1		Shoot down the Muttergottes.
+409853	32,192,224,16	l	6x13B	2	1		turns pass.
+409853	32,208,224,16	l	6x13B	2	1		turns survived.
+409854	0,32,160,17	c	8x13B	4	3		The battle is won!!
+409995	0,0,256,256	l	6x12	0		12	
+409995	0,0,256,64	c	CrimsonText-SemiBold:30	0		12	Captain, target|sighted ahead!!
+409995	0,64,320,32	c	CrimsonText-SemiBold:23	0		12	Good. All craft, spread out!
+409855	0,0,48,12	l	6x12	15			Sword
+409855	48,0,32,12	l	6x12	15			Claw
+409855	80,0,88,12	l	6x12	15			Other Weapon
+409855	168,0,48,12	l	6x12	15			Clothes
+409855	0,16,48,12	l	6x12	15			Knife
+409855	48,16,32,12	l	6x12	15			Staff
+409855	80,16,48,12	l	6x12	15			Armor
+409855	128,16,40,12	l	6x12	15			Bomb
+409855	168,16,48,12	l	6x12	15			Food
+409855	0,32,48,12	l	6x12	15			Spear
+409855	48,32,32,12	l	6x12	15			Bow
+409855	80,32,48,12	l	6x12	15			Robe
+409855	128,32,40,12	l	6x12	15			Jewelry
+409855	168,32,48,12	l	6x12	15			Other
+409855	0,48,48,12	l	6x12	15			Mace
+409855	48,48,32,12	l	6x12	15			Gun
+409855	80,48,48,12	l	6x12	15			Medicine
+409855	128,48,88,12	l	6x12	15			Other Armor
+409855	0,72,48,16	c	6x12	15	4		Weapons
+409855	48,72,48,16	c	6x12	15	4		Armor
+409855	96,72,48,16	c	6x12	15	4		Items
+409855	144,72,48,16	c	6x12	15	4		Guns
+409855	0,88,40,12	l	6x12	15			Power
+409855	0,120,150,12	l	6x12	15			Cures poison
+409855	0,136,150,12	l	6x12	15			Cures poison, paralysis
+409855	0,152,150,12	l	6x12	15			Restores HP
+408000	0,0,256,240	c	8x13O	0		15	
+408000	0,64,256,112	c	8x13O	0		15	Sedon found a girl collapsed|at the edge of the forest.|He carried her back|to his mountain cabin...
+408001	0,0,256,240	c	8x13O	0		15	
+408001	0,64,256,112	c	8x13O	0		15	Her body was chilled through|from lying buried in the snow.|To warm her again,|he nursed her...
+408002	0,0,256,240	c	8x13O	0		15	
+408002	0,64,256,112	c	8x13O	0		15	...But the mysterious girl|lay in a deep sleep|and did not wake,|and night came to the forest...
+408003	0,0,256,240	c	8x13O	0		15	
+408003	0,92,256,56	c	8x13O	0		15	Sedon nursed the girl|all through the night.
+408004	0,0,256,240	c	8x13O	0		15	
+408004	0,92,256,56	c	8x13O	0		15	...But there was no sign|that the girl would ever wake.
+408005	0,0,256,240	c	8x13O	0		15	
+408005	0,64,256,112	c	8x13O	0		15	...At last the hours|when pitch darkness|filled the forest|drew to an end,
+408006	0,0,256,240	c	8x13O	0		15	
+408006	0,78,256,84	c	8x13O	0		15	and in the eastern sky|rose a light that breathes|new life into all things.
+409971	0,0,256,256	l	8x13B	15			
+409971	0,1,256,14	l	8x13B	15			Voice Cast
+409971	118,25,138,14	l	7x13B	15			Akira Ishida
+409971	118,45,138,14	l	7x13B	15			Mariko Kouda
+409971	118,65,138,14	l	7x13B	15			Yuko Miyamura
+409971	118,85,138,14	l	7x13B	15			Yuka Imai
+409971	118,105,138,14	l	7x13B	15			Toshihiko Seki
+409971	118,125,138,14	l	7x13B	15			Mie Sonozaki
+409971	118,145,138,14	l	7x13B	15			Koichi Tochika
+409971	118,165,138,14	l	7x13B	15			Takehiro Murozono
+409971	118,185,138,14	l	7x13B	15			Eiji Yanagisawa
+409971	118,205,138,14	l	7x13B	15			Akiko Nakagawa
+409971	118,224,138,14	l	7x13B	15			Chizuko Hoshino
+409971	118,242,138,14	l	7x13B	15			Soichiro Hoshi
+409972	0,0,256,256	l	8x13B	15			
+409972	118,9,138,14	l	7x13B	15			Miwa Yanagihara
+409972	118,29,138,14	l	7x13B	15			Hiroko Kajimura
+409972	118,49,138,14	l	7x13B	15			Kiichiro Murase
+409972	118,69,138,14	l	7x13B	15			Ryoka Shima
+409972	118,89,138,14	l	7x13B	15			Jin Horikawa
+409972	118,109,138,14	l	7x13B	15			Miyuki Matsushita
+409972	118,129,138,14	l	7x13B	15			Kentaro Ito
+409972	0,161,256,14	l	8x13B	15			Executive Producer
+409972	118,185,138,14	l	7x13B	15			Hideo Takano
+409972	0,217,256,14	l	8x13B	15			Supervisor
+409972	118,240,138,14	l	7x13B	15			Isao Kato
+409973	0,0,256,256	l	8x13B	15			
+409973	0,16,256,14	l	8x13B	15			Producer
+409973	118,41,138,14	l	7x13B	15			Junichi Toda
+409973	0,65,256,14	l	8x13B	15			Planning and Script
+409973	118,89,138,14	l	7x13B	15			Ichiro Beppu
+409973	0,120,256,14	l	8x13B	15			Character Design
+409973	118,145,138,14	l	7x13B	15			Takeshi Goda
+409973	0,177,256,14	l	8x13B	15			Programming
+409973	118,201,138,14	l	7x13B	15			Takao Ike
+409973	118,221,138,14	l	7x13B	15			Manabu Kobayashi
+409974	0,0,256,256	l	8x13B	15			
+409974	0,1,256,14	l	8x13B	15			Graphics
+409974	118,22,138,14	l	7x13B	15			Minoru Tomonaga
+409974	118,41,138,14	l	7x13B	15			Sadao Kobayashi
+409974	118,61,138,14	l	7x13B	15			Nobukazu Nakabayashi
+409974	118,81,138,14	l	7x13B	15			Hisanobu Ito
+409974	118,101,138,14	l	7x13B	15			Masakazu Takeishi
+409974	118,121,138,14	l	7x13B	15			Daigoro Kikuta
+409974	118,141,138,14	l	7x13B	15			Takahito Amada
+409974	118,161,138,14	l	7x13B	15			Noriyuki Kuraba
+409974	118,181,138,14	l	7x13B	15			Norifumi Tomita
+409974	118,195,138,14	l	7x13B	15			(Studio Norusoru)
+409974	118,213,138,14	l	7x13B	15			Kazuya Yokochi
+409974	118,227,138,14	l	7x13B	15			(Studio Norusoru)
+409975	0,0,256,256	l	8x13B	15			
+409975	0,1,256,14	l	8x13B	15			Music
+409975	118,25,138,14	l	7x13B	15			Hideki Higuchi
+409975	0,57,256,14	l	8x13B	15			Music Arrangement
+409975	118,81,138,14	l	7x13B	15			Satoshi Sato
+409975	0,113,256,14	l	8x13B	15			Sound Producer
+409975	118,137,138,14	l	7x13B	15			Koichi Iizuka
+409975	0,168,256,14	l	8x13B	15			Sound Director
+409975	118,193,138,14	l	7x13B	15			Hajime Takakuwa
+409975	0,217,256,14	l	8x13B	15			Publicity
+409975	118,240,138,14	l	7x13B	15			Naoya Ito
+409976	0,0,256,256	l	8x13B	15			
+409976	118,5,138,14	l	7x13B	15			Hidehiko Chida
+409976	0,57,256,14	l	8x13B	15			Special Thanks
+409976	118,81,138,14	l	7x13B	15			Masanori Kida
+409976	118,101,138,14	l	7x13B	15			Shoichi Suzuki
+409976	118,121,138,14	l	7x13B	15			Tamotsu Kondo
+409976	118,141,138,14	l	7x13B	15			Yuji Maruyama
+409976	118,161,138,14	l	7x13B	15			Masahiro Sano
+409976	118,181,138,14	l	7x13B	15			Pole To Win
+409976	0,213,256,14	l	8x13B	15			Opening Animation
+409976	118,237,138,14	l	7x13B	15			Magic Bus Co., Ltd.
+409977	0,0,256,256	l	8x13B	15			
+409977	0,13,256,14	l	8x13B	15			Theme Song
+409977	52,37,204,14	l	7x13B	15			"The First Courage"
+409977	52,65,204,14	l	7x13B	15			Lyrics: Alice Sato
+409977	52,85,204,14	l	7x13B	15			Music: Yumiko Arase
+409977	52,105,204,14	l	7x13B	15			Arrangement: Anri Sekine
+409977	52,125,204,14	l	7x13B	15			Vocals: Yuka Imai
+409977	0,206,256,28	l	8x13B	15			Produced, Copyrighted|and Published by
+409977	52,240,204,14	l	7x13B	15			KSS Inc.

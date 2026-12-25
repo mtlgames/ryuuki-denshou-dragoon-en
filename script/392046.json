@@ -19,7 +19,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "おお、君たちか。[n]今度はどこに行きたいのだね？",
-   "en": "",
+   "en": "Ah, it's you lads. Where would you like to go this[n]time, eh?",
    "at": [
     "00D6",
     "00F2"
@@ -34,7 +34,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "[!0][#70]　ハイラッドに行く",
-   "en": "",
+   "en": "[!0][#70]　Go to Hailad",
    "at": [
     "017F"
    ],
@@ -47,7 +47,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "[!0][#70]　アザンドラに行く",
-   "en": "",
+   "en": "[!0][#70]　Go to Azandra",
    "at": [
     "0199"
    ],
@@ -60,7 +60,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "[!0][#70]　もう少しここにいる",
-   "en": "",
+   "en": "[!0][#70]　Stay for now",
    "at": [
     "01B3"
    ],
@@ -87,7 +87,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "聞いたよ、[n]君たちの活躍でフェアルードを[n]解放したんだってな。",
-   "en": "",
+   "en": "I've heard the news! They say it was your doing[n]that set Fairoud free!",
    "at": [
     "0274",
     "028A",
@@ -118,7 +118,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "ハイラッドに戻る前に、そのことを[n]アークランドさんに報告してあげなさい。",
-   "en": "",
+   "en": "Before you head back to Hailad, go and report[n]that to Arkland-san, eh?",
    "at": [
     "035D",
     "0389"
@@ -147,7 +147,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "ハイラッドに行くのか？[n]おやすいご用だ。[n]さあみんな、早く船に乗りたまえ。",
-   "en": "",
+   "en": "Off to Hailad, are you? Nothing to it! Come on,[n]lads, hurry aboard!",
    "at": [
     "044D",
     "046F",
@@ -178,7 +178,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "アザンドラに行くのか？[n]おやすいご用だ。[n]さあみんな、早く船に乗りたまえ。",
-   "en": "",
+   "en": "Off to Azandra, are you? Nothing to it! Come[n]on, lads, hurry aboard!",
    "at": [
     "0554",
     "0576",
@@ -209,7 +209,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "そうか、もう少しここにいるか。",
-   "en": "",
+   "en": "Aye, you'll stay here a bit longer, then.",
    "at": [
     "065B"
    ],
@@ -236,7 +236,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "ならワシらはここに待機しておるから、[n]ほかの大陸に行きたくなったらここに来なさい。",
-   "en": "",
+   "en": "We'll be standing by right here. When you feel[n]like crossing to another continent, come and[n]see me, eh?",
    "at": [
     "0710",
     "0740"
@@ -265,7 +265,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "他の大陸に行きたくなったらいつでもワシに声を[n]かけてくれ。",
-   "en": "",
+   "en": "Whenever you feel like crossing to another[n]continent, just give me a shout.",
    "at": [
     "092A",
     "0962"
@@ -294,7 +294,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "…さすがに現在のガルバード本国である[n]エストリア北部には連れていってやれんが、[n]それ以外のところならなんとか船を出してやるぞ。",
-   "en": "",
+   "en": "...I can't very well take you to northern Estoria,[n]mind. That's Galbard's home ground now. But[n]anywhere else, I'll get you there by ship[n]somehow!",
    "at": [
     "09FF",
     "0A2F",
@@ -325,7 +325,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "戦況がどうなってるのか[n]知りたいわ。",
-   "en": "",
+   "en": "I want to know how the war[n]is going.",
    "at": [
     "0B12",
     "0B34"
@@ -354,7 +354,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "一度アークランドさんの所に戻りましょう。",
-   "en": "",
+   "en": "Let's go back to Arkland-san[n]for now.",
    "at": [
     "0B7D"
    ],
@@ -381,7 +381,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "キュイ君の様子も気になるし。",
-   "en": "",
+   "en": "I'm worried about how Kyui-kun[n]is doing, too.",
    "at": [
     "0BE2"
    ],
@@ -408,7 +408,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "おいおい君たち、[n]船に乗るときはまず船長である私に声を[n]かけてくれ。",
-   "en": "",
+   "en": "Whoa there, lads! When you want to board, have a[n]word with me first. I'm the captain, eh?",
    "at": [
     "0CA1",
     "0CBD",
@@ -439,7 +439,7 @@
    "speaker": "マリン",
    "box": "dialogue",
    "jp": "最近たまに海の色が赤く染まることがあるの……。[n]水平線の向こうに見えるエストリア大陸の方から[n]次第に海面が薄黒い赤に包まれていって、[n]いつしか辺り一面血の色に染まる……。",
-   "en": "",
+   "en": "Every so often lately, the sea turns red... From[n]Estoria, over beyond the horizon, a dark, murky[n]red slowly spreads across the water, until[n]everything around is the color of blood...",
    "at": [
     "0D90",
     "0DCA",
@@ -472,7 +472,7 @@
    "speaker": "マリン",
    "box": "dialogue",
    "jp": "次の日には元通り綺麗な青い海に戻って[n]いるんだけど、１度あの赤色の海を見るたびに、[n]あの美しい海原がもう見れなくなってしまうん[n]じゃないかって、不安になってしまうの……。",
-   "en": "",
+   "en": "By the next day it's gone back to its lovely[n]blue. But each time I see that red sea, I get[n]scared that one day I'll never see that[n]beautiful ocean again...",
    "at": [
     "0EE9",
     "0F19",
@@ -505,7 +505,7 @@
    "speaker": "船員ディール",
    "box": "dialogue",
    "jp": "そろそろ物資を買い付けにハイラッドに向け[n]船を出港させねばならんのだが、[n]帝国軍が内海をうろうろしているため、[n]うかつに港を出ることができん。",
-   "en": "",
+   "en": "It's about time we set sail for Hailad to buy[n]supplies, but with the Imperial army prowling[n]the inland sea, we can't just head out of port.",
    "at": [
     "104E",
     "1082",
@@ -538,7 +538,7 @@
    "speaker": "船員ディール",
    "box": "dialogue",
    "jp": "…奴らの飛行哨戒艇に見つかったら、[n]まず助からないからな。",
-   "en": "",
+   "en": "...If one of their patrol airships spots us, we're[n]as good as dead.",
    "at": [
     "1191",
     "11BF"
@@ -567,7 +567,7 @@
    "speaker": "船員ディール",
    "box": "dialogue",
    "jp": "自分達の命、そしてこの船が運んでくる食料を[n]心待ちにしている町の人達のためにも、[n]出港のタイミングは慎重に選ばねば。",
-   "en": "",
+   "en": "For our own lives, and for the townspeople who[n]are waiting for the food this ship brings, we[n]have to choose our moment to sail with care.",
    "at": [
     "126C",
     "12A2",
@@ -598,7 +598,7 @@
    "speaker": "ハウエル",
    "box": "dialogue",
    "jp": "ここはブーイッド自慢の港だが…[n]今では肝心の船の出入りはほとんどない。",
-   "en": "",
+   "en": "This is the harbor, the pride of Booid... but[n]these days there's hardly a ship coming in or[n]going out.",
    "at": [
     "138D",
     "13B7"
@@ -627,7 +627,7 @@
    "speaker": "ハウエル",
    "box": "dialogue",
    "jp": "ああ…、あの大きな船が次々に入港してきては、[n]町がお祭り騒ぎになるあの日々は[n]もう戻らないのかな…。",
-   "en": "",
+   "en": "Ahh... Those big ships would come in one after[n]another, and the whole town would turn into a[n]festival. Will those days never come back...?",
    "at": [
     "1470",
     "14A8",
@@ -658,7 +658,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "こんにちは、船長！",
-   "en": "",
+   "en": "Hello, Captain!",
    "at": [
     "156B"
    ],
@@ -685,7 +685,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "…おや、君は？",
-   "en": "",
+   "en": "...Oh? And who might you be?",
    "at": [
     "1614"
    ],
@@ -712,7 +712,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…僕だよ、[n]セディだよ。",
-   "en": "",
+   "en": "...It's me. It's Sedon!",
    "at": [
     "165F",
     "1675"
@@ -741,7 +741,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "…セディ？",
-   "en": "",
+   "en": "...Sedon?",
    "at": [
     "1718"
    ],
@@ -768,7 +768,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……ほら、昔無理言って[n]タダで船長の船に乗せて[n]もらったことがあった[n]でしょ？",
-   "en": "",
+   "en": "...You know, I begged and[n]begged, and you let us ride on[n]your ship for free once,[n]remember?",
    "at": [
     "175F",
     "1781",
@@ -801,7 +801,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "…おおそうか、君はあの時の少年か！？",
-   "en": "",
+   "en": "...Ahh, of course! You're that lad from[n]back then!?",
    "at": [
     "1862"
    ],
@@ -828,7 +828,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "…しかし大きくなったなぁ、[n]今の君のその立派な出で立ちからは、[n]あの時のあどけない少年の姿は[n]想像できんかったよ。",
-   "en": "",
+   "en": "...But my, how you've grown! Looking at the fine[n]figure you cut now, I'd never have pictured that[n]innocent little lad.",
    "at": [
     "191D",
     "1943",
@@ -861,7 +861,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そうかなぁ、[n]俺はちっとも変わって[n]ないんだけどなぁ。",
-   "en": "",
+   "en": "You think so? I don't feel like[n]I've changed one bit.",
    "at": [
     "19EA",
     "1A02",
@@ -892,7 +892,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "そう思っているのは君だけだ。[n]いやいや、あの時の少年がこんな立派な[n]大人になっておるとはのぉ。",
-   "en": "",
+   "en": "You're the only one who thinks that. Well, well,[n]to think that lad would grow into such a fine[n]man, eh?",
    "at": [
     "1ACB",
     "1AF3",
@@ -923,7 +923,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "本当に時が経つのは早いもんだ。",
-   "en": "",
+   "en": "Time truly does fly.",
    "at": [
     "1BD4"
    ],
@@ -950,7 +950,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "…ところでお前さん、ワシになにか用かのぉ？[n]せっかくワシのような老人に会いに[n]来てくれたんだ、たいていの相談には乗って[n]やるぞ。",
-   "en": "",
+   "en": "...So, lad, is there something you need from me,[n]eh? You've come all this way to see an old man[n]like me. I'll lend an ear to most any trouble.",
    "at": [
     "1C89",
     "1CBF",
@@ -983,7 +983,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "いや、別に用はないんだ。[n]ただ船長を見かけて、[n]とっても懐かしかったから…。",
-   "en": "",
+   "en": "No, I don't need anything. I[n]just saw you there, Captain,[n]and it really took me back...",
    "at": [
     "1D64",
     "1D88",
@@ -1014,7 +1014,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "…そうなのか、ありがとうセディ君。[n]ワシなんぞを覚えていてくれて…。",
-   "en": "",
+   "en": "...Is that so? Thank you, Sedon-kun, for[n]remembering an old salt like me...",
    "at": [
     "1E5B",
     "1E89"
@@ -1043,7 +1043,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "…なにかワシに出来ることがあったら[n]いつでも言ってくれ。[n]見ての通り老いぼれだが、まだまだ現役の船長だ。[n]できるだけのことはさせてもらうよ。",
-   "en": "",
+   "en": "...If there's ever anything I can do, just say[n]the word. I'm a worn-out old man, as you see,[n]but I'm a working captain yet. I'll do all I can[n]for you.",
    "at": [
     "1F40",
     "1F6E",
@@ -1076,7 +1076,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "ワシに出来ることがあったらなんでも言ってくれ、[n]出来るだけのことはさせてもらうよ。",
-   "en": "",
+   "en": "If there's anything at all I can do, just say the[n]word. I'll do all I can for you.",
    "at": [
     "2091",
     "20CB"
@@ -1105,7 +1105,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "私たち、アークランドさんに[n]言われてハイラッドに[n]行かなくちゃいけないんだけど…。",
-   "en": "",
+   "en": "Arkland-san says we have to go[n]to Hailad...",
    "at": [
     "22F5",
     "231B",
@@ -1136,7 +1136,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "…ああ、聞いておるよ。[n]船の準備はできておる。[n]さあさあ早く中に入りたまえ。",
-   "en": "",
+   "en": "...Aye, so I've heard. The ship's all ready. Come[n]on, come on, hurry aboard!",
    "at": [
     "23F2",
     "2414",
@@ -1167,7 +1167,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うん、ありがとう、船長！",
-   "en": "",
+   "en": "Yeah, thanks, Captain!",
    "at": [
     "24C1"
    ],
@@ -1194,7 +1194,7 @@
    "speaker": "船員ガーダ",
    "box": "dialogue",
    "jp": "いつ船を出すことがあっても万全に航海が[n]できるように、出港予定がなくてもいつも[n]準備だけはしておくのが解放軍の一員でもある[n]俺達の仕事さ。",
-   "en": "",
+   "en": "Keeping her ready so we can put to sea at[n]any time, even with no sailing planned: that's[n]our job. We're part of the Liberation Army[n]too, you know.",
    "at": [
     "2595",
     "25C7",
@@ -1227,7 +1227,7 @@
    "speaker": "船員ガーダ",
    "box": "dialogue",
    "jp": "帝国の目を逃れつつ航海するには、夜中の、[n]…それもガルバードの飛行哨戒艇が[n]飛べないくらい波風の強い日でなくては駄目だ。",
-   "en": "",
+   "en": "To sail without the Empire spotting us, it has[n]to be the dead of night... and with the wind and[n]waves so rough that Galbard's patrol airships[n]can't fly.",
    "at": [
     "26D2",
     "2706",
@@ -1258,7 +1258,7 @@
    "speaker": "船員ガーダ",
    "box": "dialogue",
    "jp": "我々はいつその状況になってもいいよう、[n]こうして出港準備を整えつつ、待機しているのさ。",
-   "en": "",
+   "en": "So that we're ready whenever that chance[n]comes, we keep the ship set to sail and stand by[n]like this.",
    "at": [
     "27F3",
     "2825"

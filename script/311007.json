@@ -18,7 +18,7 @@
    "speaker": "ゲイト",
    "box": "dialogue",
    "jp": "私はこの勝利だけを[n]信じて今日まで生きてきた…。",
-   "en": "",
+   "en": "I have lived to this day[n]believing in this victory, and[n]nothing else...",
    "at": [
     "08A5",
     "08C3"
@@ -47,7 +47,7 @@
    "speaker": "ゲイト",
    "box": "dialogue",
    "jp": "…ラ、ランドールッ！[n]聞け！邪悪の化身よ…！！",
-   "en": "",
+   "en": "...R-Randall! Hear me, evil[n]incarnate...!!",
    "at": [
     "0984",
     "09A4"
@@ -76,7 +76,7 @@
    "speaker": "ゲイト",
    "box": "dialogue",
    "jp": "…こ、この命、尽きても、[n]必ず貴様を倒す者が現れる！",
-   "en": "",
+   "en": "...Th-though my life may end[n]here, someone will surely come[n]to strike you down!",
    "at": [
     "09F9",
     "0A1D"
@@ -105,7 +105,7 @@
    "speaker": "ゲイト",
    "box": "dialogue",
    "jp": "…私の意思を継ぐ、[n]心に光を宿すものが、[n]必ず貴様の野望を打ち砕く！",
-   "en": "",
+   "en": "...One who inherits my will,[n]with light in their heart, will[n]surely shatter your ambition!",
    "at": [
     "0A79",
     "0A97",

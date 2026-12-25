@@ -19,7 +19,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…よしっ、[n]山賊たちを蹴散らしたぞ！",
-   "en": "",
+   "en": "All right! We sent those[n]bandits packing!",
    "at": [
     "0845",
     "085B"
@@ -48,7 +48,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "思い知ったか、ガモン！[n]俺たちの力を！！",
-   "en": "",
+   "en": "Now do you see, Gamon!? That's[n]how strong we are!!",
    "at": [
     "0CE5",
     "0D07"
@@ -76,7 +76,7 @@
    "speaker": "ガモン",
    "box": "dialogue",
    "jp": "…この私が負けるトハ！！[n]なんでデスカァ～ァ！！",
-   "en": "",
+   "en": "That I should LOSE!! Oh, WHYYY[n]is thiiis!?",
    "at": [
     "0D8B",
     "0DAF"
@@ -105,7 +105,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…この私がこんなザコどもに[n]やられるなんて…！！",
-   "en": "",
+   "en": "How could I lose... to small fry[n]like these...!!",
    "at": [
     "0E7B",
     "0EA1"
@@ -134,7 +134,7 @@
    "speaker": "ガモン",
    "box": "dialogue",
    "jp": "弱い、弱すぎマスネ～ッ！[n]アンタ達！！",
-   "en": "",
+   "en": "Weak! You are all much too[n]weeeak, YES!?",
    "at": [
     "0F40",
     "0F64"
@@ -163,7 +163,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…ちくしょうっ！！[n]よ、よりによって、[n]こんなヤツに…！！",
-   "en": "",
+   "en": "Damn it!! O-Of all people, it[n]had to be this guy...!!",
    "at": [
     "0FDF",
     "0FFD",

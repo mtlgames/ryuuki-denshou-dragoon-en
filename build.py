@@ -18,6 +18,7 @@ import codec  # noqa: E402
 import disc  # noqa: E402
 import exe  # noqa: E402
 import extract  # noqa: E402
+import gfx  # noqa: E402
 import insert  # noqa: E402
 import lzik  # noqa: E402
 
@@ -61,7 +62,7 @@ def translated(entries_by_file):
 def packed_script(job):
     fid, raw, texts = job
     try:
-        return fid, lzik.compress(insert.rebuild(lzik.decompress(raw), texts))
+        return fid, lzik.compress(insert.rebuild(gfx.patch(fid, lzik.decompress(raw)), texts))
     except (ValueError, AssertionError) as e:
         raise ValueError(f"script {fid}: {e}") from None
 
@@ -90,6 +91,7 @@ def english_layout(texts, tree):
     jobs = [(int(name), raw[int(name)], t) for name, t in texts.items() if name != "exe" and t]
     with ProcessPoolExecutor(6) as pool:
         changed = dict(pool.map(packed_script, jobs, chunksize=4))
+        changed |= zip(pictures := gfx.pictures(), pool.map(gfx.Picture.raw, pictures.values()))
     (tree / "RYUKI.BIN").write_bytes(disc.replace(archive, changed))
     layout = (disc.WORK / "layout.xml").read_text(encoding="utf-8")
     for name in ("SLPS_010.35", "RYUKI.BIN"):

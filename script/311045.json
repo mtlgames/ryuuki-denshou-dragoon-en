@@ -19,7 +19,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…お前のような奴は！[n]お前のような奴は許さないっ！",
-   "en": "",
+   "en": "Someone like you...! I'll never[n]forgive someone like you!",
    "at": [
     "01E6",
     "0206"
@@ -47,7 +47,7 @@
    "speaker": "マーシュ",
    "box": "dialogue",
    "jp": "…なぜだ！！[n]なぜ私がこんな時代の奴らに負けなければ[;][n]ならんのだっ！！",
-   "en": "",
+   "en": "Why!?[n]Why must I lose to[;][n]the likes of this age!!",
    "at": [
     "0298",
     "02B0",
@@ -78,7 +78,7 @@
    "speaker": "アルファ",
    "box": "dialogue",
    "jp": "私は地上から醜い人間を[n]滅亡させるために[n]生まれた存在。",
-   "en": "",
+   "en": "I was born to wipe the[n]ugly humans off the face[n]of the earth.",
    "at": [
     "0398",
     "03BA",
@@ -109,7 +109,7 @@
    "speaker": "アルファ",
    "box": "dialogue",
    "jp": "…愚かな魂たちよ、[n]今すぐこの世から[n]消し去ってやるっ！！",
-   "en": "",
+   "en": "Foolish souls, I'll erase you[n]from this world right now!!",
    "at": [
     "0455",
     "0473",
@@ -140,7 +140,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ミュ、ミュウ…！[n]目を覚まして、ミュウ！！",
-   "en": "",
+   "en": "M-May...! Wake up, May!!",
    "at": [
     "0512",
     "0530"
@@ -155,7 +155,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0][#DD]セディ[n][>]…ミュウゥ～ッ！！[<]",
-   "en": "",
+   "en": "[!0][#DD]Sedon[n][>]MAAAAAY!![<]",
    "at": [
     "056E",
     "0585"
@@ -194,7 +194,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "…さあ、かかってくるがいい！[n]愚かな人間どもよ！！",
-   "en": "",
+   "en": "Now, come at me! You foolish[n]humans!!",
    "at": [
     "0667",
     "068F"
@@ -223,7 +223,7 @@
    "speaker": "アルファ",
    "box": "dialogue",
    "jp": "…ふふふふふっ、みんな、[n]みんな消してあげるっ！！",
-   "en": "",
+   "en": "Hee hee hee hee! I'll erase you[n]all, every last one of you!!",
    "at": [
     "0719",
     "073D"

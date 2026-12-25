@@ -6,9 +6,9 @@ import disc
 import font
 
 KANJI_FREE = (0x80071D74, 0x800757E4)  # level-2 glyphs 2000-2679: where text.asm puts its payload
-# the EXE ranges asm/text.asm may change: hooks, number formatter, shadow fix, payload
+# the EXE ranges asm/text.asm may change: hooks, number formatter, shadow fix, shop item line, payload
 ALLOWED = ((0x800235F4, 0x800235F8), (0x8001C1D0, 0x8001C1D8), (0x8001DF04, 0x8001E224), (0x80025B60, 0x80025DF8),
-           KANJI_FREE)
+           (0x80020AD4, 0x80020F6C), KANJI_FREE)
 BASE = 0x8000F800
 
 

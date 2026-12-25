@@ -19,7 +19,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…みんな…、そして魔導都市[n]ウェルディーンよ…、[n]安らかに眠れ…。",
-   "en": "",
+   "en": "Everyone... and you, Weldeen,[n]city of magic... Rest in[n]peace...",
    "at": [
     "064F",
     "0675",
@@ -50,7 +50,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…私もこいつらのように[n]幽霊になっちまうのか…。",
-   "en": "",
+   "en": "Am I going to end up a ghost,[n]just like them...?",
    "at": [
     "074F",
     "0771"

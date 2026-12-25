@@ -19,7 +19,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "ふぁ～っ、飲んだ飲んだ！[n]まったく、酒のない世の中[n]なんて考えられねぇな！",
-   "en": "",
+   "en": "Whew, now that was a drink![n]Man, I can't even imagine a[n]world without booze!",
    "at": [
     "04E0",
     "0504",
@@ -50,7 +50,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "さあて、今日もたらふく[n]飲んだし、たらふく遊んだし、[n]そろそろ帰るとするかな。",
-   "en": "",
+   "en": "Well now, I've had my fill of[n]drink and my fill of fun again[n]today, so I guess I'll be[n]heading home.",
    "at": [
     "0580",
     "05A2",
@@ -81,7 +81,7 @@
    "speaker": "ボルガン",
    "box": "dialogue",
    "jp": "おい、ちょっと待ってくれ、[n]お客さん。",
-   "en": "",
+   "en": "Hey, hold on a minute, mister.",
    "at": [
     "0727",
     "074D"
@@ -110,7 +110,7 @@
    "speaker": "ボルガン",
    "box": "dialogue",
    "jp": "お客さん、[n]まだあんたの飲んだ分の、[n]勘定もらってないぜ。",
-   "en": "",
+   "en": "Mister, you still haven't paid me for what[n]you drank.",
    "at": [
     "093E",
     "0954",
@@ -141,7 +141,7 @@
    "speaker": "ボルガン",
    "box": "dialogue",
    "jp": "まさか飲み逃げするわけじゃ[n]ないだろうね？",
-   "en": "",
+   "en": "You wouldn't be thinking of skipping out on the[n]bill, now would you?",
    "at": [
     "0A19",
     "0A3F"
@@ -170,7 +170,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "えっ？オレまだ勘定[n]払ってなかったっけ？[n]わりぃ、わりぃ。",
-   "en": "",
+   "en": "Huh? Didn't I pay my bill yet?[n]Sorry, my bad.",
    "at": [
     "0AC1",
     "0ADF",
@@ -201,7 +201,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0]うわわわっ！",
-   "en": "",
+   "en": "[!0]Whoa-oa-oa!",
    "at": [
     "0CEA"
    ],
@@ -228,7 +228,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "つうっ、[n]いたたた…！",
-   "en": "",
+   "en": "Oof! Ow ow ow...!",
    "at": [
     "1042",
     "1056"
@@ -257,7 +257,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "いった～い！！",
-   "en": "",
+   "en": "Owwwie!!",
    "at": [
     "10D6"
    ],
@@ -284,7 +284,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "くう～っ[n]いてててて…！",
-   "en": "",
+   "en": "Urgh! Ow-ow-ow...!",
    "at": [
     "1162",
     "1176"
@@ -313,7 +313,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ねえ、ちょっと！！",
-   "en": "",
+   "en": "Hey, you!!",
    "at": [
     "139C"
    ],
@@ -340,7 +340,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "もお～っ、痛いじゃないのっ！！[<]",
-   "en": "",
+   "en": "Sheesh, that huuurt!![<]",
    "at": [
     "1462"
    ],
@@ -366,7 +366,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "な、なに言ってんだ！[n]ぶつかって来たのは、そっちじゃないか！！[<]",
-   "en": "",
+   "en": "Wh-what are you talking about!? You're the ones[n]who ran into me!![<]",
    "at": [
     "14BC",
     "14DC"
@@ -395,7 +395,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "あなたが入り口の前で[n]ボ～ッと突っ立ってるからでしょ！[<]",
-   "en": "",
+   "en": "That's 'cause you were standing around in the[n]doorway like a dope![<]",
    "at": [
     "1540",
     "1560"
@@ -424,7 +424,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "うっ、うるさいな！[n]だいたい、お前達みたいなガキが酒場をうろちょろ[n]しているほうが、非常識なんじゃないのか！？[<]",
-   "en": "",
+   "en": "Sh-shut up! Anyway, brats like you hanging[n]around a tavern are the ones with no[n]common sense!![<]",
    "at": [
     "15BC",
     "15DA",
@@ -455,7 +455,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "いたたた……。",
-   "en": "",
+   "en": "Ow, ow...",
    "at": [
     "19B0"
    ],
@@ -482,7 +482,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "大丈夫、ミュウ！？",
-   "en": "",
+   "en": "Are you all right, May!?",
    "at": [
     "1A32"
    ],
@@ -509,7 +509,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "ええ、大丈夫です…。[n]ちょっと足をひねっただけ[n]ですし、このくらいの痛みなら[n]どうって事ありません。",
-   "en": "",
+   "en": "Yes, I am all right... I[n]only twisted my ankle a[n]little. A pain like this is[n]nothing at all.",
    "at": [
     "1BAA",
     "1BCA",
@@ -542,7 +542,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "本当に？",
-   "en": "",
+   "en": "Really?",
    "at": [
     "1CA0"
    ],
@@ -569,7 +569,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "ありがとう、セディさん、[n]気遣ってくれて。[n]でも私ならぜんぜん大丈夫。[n]…だから、心配しないで。",
-   "en": "",
+   "en": "Thank you for your[n]concern, Sedon-san. But I am[n]perfectly fine... so please[n]do not worry.",
    "at": [
     "1CEA",
     "1D0E",
@@ -602,7 +602,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ほっ…、よかった、[n]ミュウがなんともなくて。[n]もしミュウが怪我でもしたら[n]どうしようかと思っちゃった。",
-   "en": "",
+   "en": "Phew... I'm glad you're okay,[n]May. I didn't know what I'd do[n]if you got hurt.",
    "at": [
     "1DAA",
     "1DC8",
@@ -635,7 +635,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "むす～っ！！！",
-   "en": "",
+   "en": "Hmmmph!!!",
    "at": [
     "1F94"
    ],
@@ -662,7 +662,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "おい、チビ！",
-   "en": "",
+   "en": "Hey, squirt!",
    "at": [
     "2016"
    ],
@@ -689,7 +689,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "むす、むす～っ！！！",
-   "en": "",
+   "en": "Hmph, hmmmph!!!",
    "at": [
     "2064"
    ],
@@ -716,7 +716,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "おい、チビったら！[n]聞いてんのか、おい！！",
-   "en": "",
+   "en": "Hey, I said, squirt! Are you[n]listening to me, hey!!",
    "at": [
     "20BA",
     "20D8"
@@ -745,7 +745,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "お兄ちゃんっ！",
-   "en": "",
+   "en": "Big Brother!",
    "at": [
     "22E3"
    ],
@@ -772,7 +772,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ん？",
-   "en": "",
+   "en": "Hm?",
    "at": [
     "23D9"
    ],
@@ -785,7 +785,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "どうしたの、ミリィ？",
-   "en": "",
+   "en": "What is it, Millie?",
    "at": [
     "23EE"
    ],
@@ -812,7 +812,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "あ、あのねぇ！[n]ミリィだって転んでんだよ！[n]心配くらいしてくれたって、[n]いいじゃないっ！！",
-   "en": "",
+   "en": "L-listen, you! Millie fell down[n]too, you know! You could at[n]least worry about her a[n]little!!",
    "at": [
     "2476",
     "2490",
@@ -845,7 +845,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "だってお前、いつも、[n]テーブルの足につまずいたり、[n]椅子に飛び乗ろうとして[n]転んだりしてるだろう？",
-   "en": "",
+   "en": "But you're always tripping[n]over table legs, or trying to[n]jump up on a chair and falling[n]off, aren't you?",
    "at": [
     "2530",
     "2550",
@@ -878,7 +878,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "それでいつも[n]ケロッとしてるじゃないか。",
-   "en": "",
+   "en": "And you always just shrug it[n]off like it's nothing.",
    "at": [
     "25F2",
     "260A"
@@ -907,7 +907,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "それとこれとは[n]話が別でしょ！",
-   "en": "",
+   "en": "This is totally different!",
    "at": [
     "2666",
     "2680"
@@ -936,7 +936,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "別に違わないよ、[n]ミリィは心配しなくても[n]いつもピンピンしてるだろ？",
-   "en": "",
+   "en": "No, it isn't. You're always full[n]of pep, Millie, even if nobody[n]worries about you.",
    "at": [
     "26D0",
     "26EC",
@@ -967,7 +967,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "…お、おい、君達。",
-   "en": "",
+   "en": "...H-hey, you kids.",
    "at": [
     "27AB"
    ],
@@ -994,7 +994,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ひっど～いっ！！",
-   "en": "",
+   "en": "You're so meeean!!",
    "at": [
     "283B"
    ],
@@ -1021,7 +1021,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "だいたい、[n]お兄ちゃんって、昔っから[n]ミリィにだけ冷たいのよ。",
-   "en": "",
+   "en": "You know what? You've always[n]been cold to Millie, Big[n]Brother, and only to Millie!",
    "at": [
     "288D",
     "28A3",
@@ -1052,7 +1052,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そんな事ないさ。[n]僕はミリィの事だって、[n]大切に思ってるよ。",
-   "en": "",
+   "en": "That's not true. I care about[n]you too, Millie.",
    "at": [
     "2953",
     "296F",
@@ -1083,7 +1083,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "ちょ、ちょっと…君達、[n]オレの話も聞いてくれよ。",
-   "en": "",
+   "en": "H-hang on... Hey, you kids,[n]listen to me for a second too.",
    "at": [
     "2A26",
     "2A48"
@@ -1112,7 +1112,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "うそっ！　じゃあ、この前[n]ミリィのぬいぐるみがなく[n]なった時、なんで一緒に探して[n]くれなかったのよ！！",
-   "en": "",
+   "en": "Liar! Then how come you[n]didn't help look for Millie's[n]stuffed toy when it got lost[n]the other day!?",
    "at": [
     "2ADE",
     "2B02",
@@ -1145,7 +1145,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "だって、あのときは、[n]グレッグと魚釣りに行く[n]約束してたから…",
-   "en": "",
+   "en": "Well, that time I'd promised to[n]go fishing with Greg...",
    "at": [
     "2BD6",
     "2BF6",
@@ -1176,7 +1176,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "じゃあ、先週、[n]お洗濯頼んだ時は[n]なんで逃げたのよ！",
-   "en": "",
+   "en": "Then how come you ran away[n]last week when I asked you to[n]do the laundry!?",
    "at": [
     "2C6A",
     "2C84",
@@ -1207,7 +1207,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "あ、あの時は…",
-   "en": "",
+   "en": "W-well, that time, I...",
    "at": [
     "2CF4"
    ],
@@ -1220,7 +1220,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そ、そうだ、[n]ジル村長に借りた本を[n]返しに行ったんだよ。",
-   "en": "",
+   "en": "...O-oh yeah, I went to give[n]back a book I'd borrowed from[n]Village Chief Jill.",
    "at": [
     "2D13",
     "2D2D",
@@ -1251,7 +1251,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "あ～っ、また適当なこと言って[n]ごまかそうとしてるっ！",
-   "en": "",
+   "en": "Ahh! You're making stuff up to[n]get out of it again!",
    "at": [
     "2DA3",
     "2DCB"
@@ -1280,7 +1280,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "こ、こら、そこの少年少女！[n]たのむからオレの話を[n]聞いてくれぇっ！！",
-   "en": "",
+   "en": "H-hey, boys and girls over[n]there! I'm begging you, listen[n]to meee!!",
    "at": [
     "2E64",
     "2E8A",
@@ -1311,7 +1311,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "う、うるさいな！[n]だいたいなんでミリィは[n]いつもいつも僕に突っかかって[n]くるのさ！",
-   "en": "",
+   "en": "Y-you're so noisy! Why do you[n]always, always have to pick a[n]fight with me, Millie!?",
    "at": [
     "2F3A",
     "2F56",
@@ -1344,7 +1344,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "それはお兄ちゃんが[n]しっかりしてないからでしょ！",
-   "en": "",
+   "en": "Because you're so hopeless,[n]Big Brother!",
    "at": [
     "301E",
     "303C"
@@ -1373,7 +1373,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そ、そんな事ないよ！",
-   "en": "",
+   "en": "N-no, I'm not!",
    "at": [
     "309A"
    ],
@@ -1400,7 +1400,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "あります！！",
-   "en": "",
+   "en": "Yes, you are!!",
    "at": [
     "30F0"
    ],
@@ -1427,7 +1427,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ない！！！",
-   "en": "",
+   "en": "Am not!!!",
    "at": [
     "313E"
    ],
@@ -1454,7 +1454,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ある！！！！",
-   "en": "",
+   "en": "Are too!!!",
    "at": [
     "318A"
    ],
@@ -1481,7 +1481,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "おまえらっ！[n]いい加減にしろっ！！",
-   "en": "",
+   "en": "You two! Cut it out already!!",
    "at": [
     "3395",
     "33AD"
@@ -1510,7 +1510,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "なによっ、うるさいわね！[n]ミリィは今忙しいのっ、[n]用事なら後にしてっ！",
-   "en": "",
+   "en": "What? Pipe down, will you!?[n]Millie's busy right now! If[n]you want something, save it[n]for later!",
    "at": [
     "351D",
     "3541",
@@ -1541,7 +1541,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "あのなぁ……",
-   "en": "",
+   "en": "Now look here...",
    "at": [
     "35EB"
    ],
@@ -1568,7 +1568,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "先に言いがかりつけて[n]きたのはそっちだろ！[n]チビ！！",
-   "en": "",
+   "en": "You're the one who picked a[n]fight with me in the first[n]place! Squirt!!",
    "at": [
     "366B",
     "368B",
@@ -1599,7 +1599,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "あ～っ、ミリィのこと[n]チビって言ったぁ！",
-   "en": "",
+   "en": "Ahh! He called Millie a squirt!",
    "at": [
     "36F5",
     "3715"
@@ -1641,7 +1641,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "…やっぱり、オレの話、[n]ひとつも聞いてなかったのね。",
-   "en": "",
+   "en": "...So you really weren't[n]listening to a word I said.",
    "at": [
     "37BC",
     "37DE"
@@ -1670,7 +1670,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "あっ、あなたは、[n]僕たちとぶつかった人！",
-   "en": "",
+   "en": "Oh, you're the man we[n]bumped into!",
    "at": [
     "3B3B",
     "3B57"
@@ -1699,7 +1699,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "ここにもいたか、[n]人の話を聞いてない奴が…。",
-   "en": "",
+   "en": "And here's another one who[n]doesn't listen to people...",
    "at": [
     "3C5A",
     "3C76"
@@ -1728,7 +1728,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "そういえばあなたとの話、[n]まだ途中だったよね！",
-   "en": "",
+   "en": "That reminds me, Millie wasn't[n]done talking to you yet!",
    "at": [
     "3D04",
     "3D28"
@@ -1757,7 +1757,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "だいたいあなたが入り口の[n]前に突っ立ってたりする[n]からいけないんでしょ！",
-   "en": "",
+   "en": "Anyway, it's all your fault for[n]standing around in front of[n]the doorway!",
    "at": [
     "3D7E",
     "3DA2",
@@ -1788,7 +1788,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "…はぁ。[n]ここで話をふりだしに[n]戻すのか。",
-   "en": "",
+   "en": "...Haah. So now we go right back[n]to square one, do we?",
    "at": [
     "3E1C",
     "3E30",
@@ -1819,7 +1819,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "…もう、いいよ。[n]オレが悪かった。",
-   "en": "",
+   "en": "...All right, enough. It was[n]my fault.",
    "at": [
     "3F4C",
     "3F68"
@@ -1848,7 +1848,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "そう。[n]わかればよろしい。",
-   "en": "",
+   "en": "Good. As long as you[n]understand.",
    "at": [
     "3FEC",
     "3FFE"
@@ -1877,7 +1877,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "…へいへい。",
-   "en": "",
+   "en": "...Yeah, yeah.",
    "at": [
     "4084"
    ],
@@ -1904,7 +1904,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "（お前、苦労してるだろ？）",
-   "en": "",
+   "en": "(You've got it rough,[n]don't you?)",
    "at": [
     "4182"
    ],
@@ -1931,7 +1931,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "（えっ、なんで分かるの？）",
-   "en": "",
+   "en": "(Huh? How can you tell?)",
    "at": [
     "4210"
    ],
@@ -1958,7 +1958,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "（……ああ、わかるわかる。[n]君の苦労が手に取るようにな）",
-   "en": "",
+   "en": "(...Oh, I can tell, all right. I[n]know exactly how rough you've[n]got it.)",
    "at": [
     "429E",
     "42C4"
@@ -1987,7 +1987,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "なに、２人で[n]うなずき合ってんの！",
-   "en": "",
+   "en": "What are you two nodding at[n]each other for!?",
    "at": [
     "4363",
     "437B"
@@ -2016,7 +2016,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "い、いや…君って、お淑やかに[n]してれば、とってもチャーミン[n]グな可愛い女の子になるんじゃ[n]ないかって話してたんだよ。",
-   "en": "",
+   "en": "N-no, uh... We were just saying[n]you'd be a really charming,[n]cute girl if you acted more[n]ladylike.",
    "at": [
     "447C",
     "44A4",
@@ -2077,7 +2077,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "えっ、えっ…！？[n]うそっ…？",
-   "en": "",
+   "en": "Huh? Huh...!? No way...",
    "at": [
     "45CC",
     "45E8"
@@ -2106,7 +2106,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "ホント、ホント。[n]…なあ、少年？",
-   "en": "",
+   "en": "It's true, it's true. ...Right,[n]young man?",
    "at": [
     "4634",
     "4650"
@@ -2163,7 +2163,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "可愛い女の子…[n]ミリィが可愛い女の子だって。",
-   "en": "",
+   "en": "A cute girl... He says Millie's a[n]cute girl.",
    "at": [
     "4B03",
     "4B1D"
@@ -2192,7 +2192,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ふふふっ…。",
-   "en": "",
+   "en": "Hee hee hee...",
    "at": [
     "4B80"
    ],
@@ -2219,7 +2219,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "あ、あの…[n]ごめんなさい、",
-   "en": "",
+   "en": "U-um... I am so sorry.",
    "at": [
     "4E63",
     "4E79"
@@ -2248,7 +2248,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "私達がちゃんと注意して[n]なかったから[n]こんな事になっちゃって…。",
-   "en": "",
+   "en": "This all happened because we[n]were not paying proper[n]attention...",
    "at": [
     "4EC9",
     "4EEB",
@@ -2306,7 +2306,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "私達がお店に入る時に、[n]もっと気をつけていれば[n]よかったのですが…",
-   "en": "",
+   "en": "If only we had been more[n]careful when we went into the[n]tavern...",
    "at": [
     "4FE1",
     "5003",
@@ -2377,7 +2377,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "あの…[n]どうかなさったのですか？",
-   "en": "",
+   "en": "Um... Is something the matter?",
    "at": [
     "50EB",
     "50FD"
@@ -2406,7 +2406,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "…い、い、いや、[n]なんでもないです、ハイ。",
-   "en": "",
+   "en": "...N-n-no, it's nothing at[n]all, ma'am.",
    "at": [
     "5157",
     "5173"
@@ -2435,7 +2435,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "べ、別にぶつかった事なら[n]気にしないでください…[n]オ、オレも[n]不注意だった訳だし…。",
-   "en": "",
+   "en": "P-please don't worry about the[n]bump... I-I mean, I wasn't[n]looking where I was going[n]either...",
    "at": [
     "51CD",
     "51F1",
@@ -2468,7 +2468,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "…じゃ、じゃあな、少年。[n]これからは店に入る時には、[n]十分に注意したまえ。",
-   "en": "",
+   "en": "...W-well, so long, young man.[n]In future, do take great care[n]when entering a tavern.",
    "at": [
     "5331",
     "5355",
@@ -2499,7 +2499,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "この世の中、どこに危険が[n]転がっているかなんて、[n]予測できないのだからね。",
-   "en": "",
+   "en": "In this world, one can never[n]predict where danger may be[n]lurking, you see.",
    "at": [
     "53D1",
     "53F5",
@@ -2530,7 +2530,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "…あっ、そうだ。",
-   "en": "",
+   "en": "...Oh, right.",
    "at": [
     "57BB"
    ],
@@ -2557,7 +2557,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "オヤジさん、[n]勘定はここに置いとくよ。",
-   "en": "",
+   "en": "Barkeep, I'll leave the[n]money here.",
    "at": [
     "5996",
     "59AE"
@@ -2586,7 +2586,7 @@
    "speaker": "ボルガン",
    "box": "dialogue",
    "jp": "へい、毎度あり～っ！",
-   "en": "",
+   "en": "Thank you kindly! Come again!",
    "at": [
     "5A58"
    ],
@@ -2613,7 +2613,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "で、では、また縁があったら[n]どこかで会おう。",
-   "en": "",
+   "en": "W-well then, let us meet again[n]somewhere, if fate allows.",
    "at": [
     "5D5B",
     "5D81"
@@ -2642,7 +2642,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "…いや、会いたい…！！",
-   "en": "",
+   "en": "...No, I WANT to meet you[n]again...!!",
    "at": [
     "5E0A"
    ],
@@ -2669,7 +2669,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…どうしたのかなあの人。[n]顔真っ赤にして？",
-   "en": "",
+   "en": "...I wonder what's up with him.[n]His face was bright red.",
    "at": [
     "5F58",
     "5F7C"
@@ -2698,7 +2698,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…なっ、ミリィ？",
-   "en": "",
+   "en": "...Right, Millie?",
    "at": [
     "5FCE"
    ],
@@ -2725,7 +2725,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "あれっ、[n]ミリィも顔が真っ赤っかだ。",
-   "en": "",
+   "en": "Huh? Millie's face is bright[n]red too.",
    "at": [
     "60BE",
     "60D2"
@@ -2740,7 +2740,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "お酒も飲んでないのに変なの。",
-   "en": "",
+   "en": "And she hasn't even had any[n]booze. That's weird.",
    "at": [
     "60FD"
    ],
@@ -2767,7 +2767,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "[!4][#70]ミリィって可愛い…[@]",
-   "en": "",
+   "en": "[!4][#70]Millie is so cute...[@]",
    "at": [
     "61F6"
    ],
@@ -2780,7 +2780,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "[!4][#70]よね？",
-   "en": "",
+   "en": "[!4][#70]right?",
    "at": [
     "621C"
    ],

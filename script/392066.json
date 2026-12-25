@@ -85,7 +85,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ディーン、お願いだ。[n]なにも聞かずここを通して[n]くれないか？",
-   "en": "",
+   "en": "Dean, I'm asking you. Could you[n]let us through here, no[n]questions asked?",
    "at": [
     "06D9",
     "06F9",
@@ -116,7 +116,7 @@
    "speaker": "衛兵ディーン",
    "box": "dialogue",
    "jp": "……し、しかし王子、[n]そのようなことをすれば、[n]私は王妃様に……。",
-   "en": "",
+   "en": "...B-But, my prince, if I were to do such a thing,[n]what would I say to Her Majesty...?",
    "at": [
     "07C0",
     "07E0",
@@ -147,7 +147,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "頼む、ディーン。[n]オレとお前の仲じゃないか…、",
-   "en": "",
+   "en": "Please, Dean. We go way back,[n]you and me...",
    "at": [
     "0853",
     "086F"
@@ -176,7 +176,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "幼き時、同じ師のもとで槍術を[n]修行した仲間だろ？[n]苦しみも楽しみも[n]わかちあった……。",
-   "en": "",
+   "en": "We learned the spear under[n]the same master as kids,[n]right? We shared the good[n]times and the bad...",
    "at": [
     "08C8",
     "08F0",
@@ -297,7 +297,7 @@
    "speaker": "衛兵ディーン",
    "box": "dialogue",
    "jp": "……わかったよ、レイン。[n]お前は昔から自ら面倒ごとに首を[n]突っ込みたがる奴だったからな。",
-   "en": "",
+   "en": "...All right, Layne. You always did love to stick[n]your neck into trouble.",
    "at": [
     "0BB0",
     "0BD4",
@@ -328,7 +328,7 @@
    "speaker": "衛兵ディーン",
    "box": "dialogue",
    "jp": "……さあ行きな、レイン。[n]オレの目になにも映っていない間に。",
-   "en": "",
+   "en": "...Now go, Layne. While my eyes aren't seeing[n]a thing.",
    "at": [
     "0F06",
     "0F2A"
@@ -385,7 +385,7 @@
    "speaker": "衛兵ディーン",
    "box": "dialogue",
    "jp": "必ず帰って来いよ、レイン……。",
-   "en": "",
+   "en": "You'd better come back, Layne...",
    "at": [
     "13C7"
    ],

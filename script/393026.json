@@ -19,7 +19,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "……ありがとう、[n]君たちのおかげで[n]村を救うことができた。",
-   "en": "",
+   "en": "Thank you. Because of you, the[n]village is saved.",
    "at": [
     "00FF",
     "011B",
@@ -50,7 +50,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "お礼なんていいよ、[n]……それに、僕たちもシルバが[n]いてくれくれなきゃ、ミュウ達[n]を助けられたかどうか……。",
-   "en": "",
+   "en": "There's no need to thank us.[n]Without you, Silva, I don't know[n]if we could've saved May and[n]Lilith...",
    "at": [
     "01C1",
     "01DF",
@@ -83,7 +83,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……お互い様ってことさ。[n]気にするな、シルバ。",
-   "en": "",
+   "en": "We helped each other,[n]that's all. Don't give it a[n]thought, Silva.",
    "at": [
     "02BD",
     "02E1"
@@ -112,7 +112,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…ありがとう、レイン…。",
-   "en": "",
+   "en": "Thank you, Layne...",
    "at": [
     "0337"
    ],
@@ -139,7 +139,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "しかし、蒼い目の竜様の正体[n]がこんな子供だって知ったら、[n]村人達は驚くだろうな。",
-   "en": "",
+   "en": "Still, the villagers would get a[n]shock if they knew the great[n]Blue-Eyed Dragon was just[n]this kid.",
    "at": [
     "0391",
     "03B7",
@@ -197,7 +197,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…お願い、シルバさん。[n]キュイくんのことは、[n]村の皆さんには…",
-   "en": "",
+   "en": "Please, Silva-san. About[n]Kyui-kun... The people of the[n]village...",
    "at": [
     "04F1",
     "0513",
@@ -228,7 +228,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…わかってる、[n]誰にも言わない。",
-   "en": "",
+   "en": "I know. I won't tell anyone.",
    "at": [
     "05B7",
     "05D1"
@@ -257,7 +257,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "村のみんなには適当なことを[n]言ってごまかしておくよ。",
-   "en": "",
+   "en": "I'll make up some story for[n]the villagers.",
    "at": [
     "061E",
     "0644"
@@ -286,7 +286,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "本当ですか！[n]ありがとう、シルバさん！",
-   "en": "",
+   "en": "Do you mean it!? Thank you,[n]Silva-san!",
    "at": [
     "0699",
     "06B1"
@@ -315,7 +315,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "よかったね、キュイ！",
-   "en": "",
+   "en": "Isn't that wonderful, Kyui!",
    "at": [
     "070B"
    ],
@@ -342,7 +342,7 @@
    "speaker": "キュイ",
    "box": "dialogue",
    "jp": "…うん！！",
-   "en": "",
+   "en": "Uh-huh!!",
    "at": [
     "0793"
    ],
@@ -369,7 +369,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "それじゃ、[n]私は一足先に村に戻る。",
-   "en": "",
+   "en": "Right. I'm going back to the[n]village ahead of you.",
    "at": [
     "0820",
     "0836"
@@ -398,7 +398,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "村を出る前に、一度家寄りな。[n]オヤジがお礼くらい[n]くれるだろう。",
-   "en": "",
+   "en": "Stop by my house before[n]you leave the village. My[n]old man should at least give[n]you some reward.",
    "at": [
     "088E",
     "08B6",
@@ -429,7 +429,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "……じゃあな、みんな。",
-   "en": "",
+   "en": "See you later, everyone.",
    "at": [
     "091F"
    ],

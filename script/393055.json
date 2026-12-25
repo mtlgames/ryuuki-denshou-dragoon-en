@@ -19,7 +19,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…君達は、[n]森で魔獣に襲われていた…",
-   "en": "",
+   "en": "You're the ones the demon[n]beasts attacked in the[n]forest...",
    "at": [
     "010F",
     "0125"
@@ -48,7 +48,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…僕はセディ、訳あって[n]旅しています。",
-   "en": "",
+   "en": "I'm Sedon. We have our reasons[n]for traveling.",
    "at": [
     "01AC",
     "01CE"
@@ -77,7 +77,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "レインだ、[n]よろしくな。",
-   "en": "",
+   "en": "Name's Layne. Nice to[n]meet you.",
    "at": [
     "024B",
     "0261"
@@ -106,7 +106,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "おいらはバブレート、[n]みんなからはバブって[n]呼ばれてる。",
-   "en": "",
+   "en": "I'm Bubbrett. Everybody just[n]calls me Bubb.",
    "at": [
     "02E0",
     "0300",
@@ -137,7 +137,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "あんた…[n]確かシルバとか[n]言ったよな…。",
-   "en": "",
+   "en": "You're... Silva, wasn't it?",
    "at": [
     "039B",
     "03AF",
@@ -168,7 +168,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ここに一緒に旅をしてる[n]ミュウさんとリリス…",
-   "en": "",
+   "en": "We're traveling with May-san[n]and Lilith...",
    "at": [
     "0414",
     "0436"
@@ -197,7 +197,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…女の子２人が来てるはず[n]なんだが、どこにも見あたら[n]ないんだ。",
-   "en": "",
+   "en": "Two girls. They should be[n]around here, but we can't find[n]them anywhere.",
    "at": [
     "0487",
     "04AB",
@@ -228,7 +228,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…もし心当たりがあったら[n]教えてくれないか…？",
-   "en": "",
+   "en": "If you've got any idea where[n]they are, could you tell us?",
    "at": [
     "0518",
     "053C"
@@ -257,7 +257,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…そうか、[n]彼女ら２人は君らの…",
-   "en": "",
+   "en": "So those two girls were[n]with you...",
    "at": [
     "05BF",
     "05D5"
@@ -286,7 +286,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…えっ、[n]何か知ってるの？",
-   "en": "",
+   "en": "Huh? Do you know something?",
    "at": [
     "0658",
     "066C"
@@ -315,7 +315,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…彼女達は[n]蒼い目の竜の奴に[n]連れ去られてしまった…。",
-   "en": "",
+   "en": "The Blue-Eyed Dragon carried[n]them off...",
    "at": [
     "06B9",
     "06CF",
@@ -374,7 +374,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "連れ去られただと！？[n]それってリリスもか！？",
-   "en": "",
+   "en": "Carried 'em off!? You mean[n]Lilith too!?",
    "at": [
     "087A",
     "089A"
@@ -403,7 +403,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "ああ…、[n]残念ながら２人とも…。",
-   "en": "",
+   "en": "Yes... Both of them, I'm[n]afraid...",
    "at": [
     "091F",
     "0933"
@@ -432,7 +432,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…やはり嫌な予感[n]的中か…。",
-   "en": "",
+   "en": "So my bad feeling was right on[n]the mark...",
    "at": [
     "0A43",
     "0A5F"
@@ -461,7 +461,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミュウが[n]連れ去られただって！",
-   "en": "",
+   "en": "It carried May off!?",
    "at": [
     "0AD8",
     "0AEC"
@@ -490,7 +490,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…すまない、[n]私がいながら[n]こんなことになるなんて。",
-   "en": "",
+   "en": "I'm sorry. I was right there,[n]and still I let this happen.",
    "at": [
     "0B6F",
     "0B87",
@@ -521,7 +521,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "シルバ、[n]ひとつ聞きたいんだが、[n]その蒼い目の竜って奴は[n]いったい何者なんだ…？",
-   "en": "",
+   "en": "Silva, let me ask you one[n]thing. This Blue-Eyed Dragon,[n]what the heck is it...?",
    "at": [
     "0C26",
     "0C3A",
@@ -554,7 +554,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "その名の通り、[n]蒼い目をした竜…。",
-   "en": "",
+   "en": "Just what the name says. A[n]dragon with blue eyes...",
    "at": [
     "0CD1",
     "0CEB"
@@ -583,7 +583,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "いや、そんなんじゃなくて、[n]…もっと具体的に……。",
-   "en": "",
+   "en": "No, that's not what I mean...[n]Something a bit more[n]specific...",
    "at": [
     "0D3A",
     "0D60"
@@ -612,7 +612,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "“蒼い目の竜”ってのは、[n]この村をおびやかす盗賊団か[n]何かの名前なんだろ…？",
-   "en": "",
+   "en": "\"The Blue-Eyed Dragon\" is the[n]name of some gang of thieves[n]threatening the village,[n]right...?",
    "at": [
     "0DB3",
     "0DD7",
@@ -643,7 +643,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…何か勘違いを[n]しているようだな。",
-   "en": "",
+   "en": "You seem to have the[n]wrong idea.",
    "at": [
     "0E50",
     "0E6A"
@@ -672,7 +672,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "この村を苦しめているのは[n]正真正銘、伝承の神、[n]蒼い目をした竜だ…。",
-   "en": "",
+   "en": "What torments this village[n]is the real thing, the god[n]of legend: a dragon with[n]blue eyes...",
    "at": [
     "0EB9",
     "0EDD",
@@ -703,7 +703,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…う、嘘だろ…？",
-   "en": "",
+   "en": "Y-you're kidding, right...?",
    "at": [
     "0F4E"
    ],
@@ -730,7 +730,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "信じられないのも[n]無理はない…",
-   "en": "",
+   "en": "I don't blame you for not[n]believing it...",
    "at": [
     "0F9B",
     "0FB7"
@@ -759,7 +759,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "私自身、その姿を[n]この目で見るまでは[n]信じられなかった…。",
-   "en": "",
+   "en": "I couldn't believe it[n]myself, until I saw it with[n]my own eyes...",
    "at": [
     "1000",
     "101C",
@@ -790,7 +790,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…そ、そんな…。",
-   "en": "",
+   "en": "N-no way...",
    "at": [
     "108B"
    ],
@@ -817,7 +817,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "じゃあ、ミュウ達は竜に…！[n]竜に食べられちゃったの！？",
-   "en": "",
+   "en": "Then the dragon's got May[n]and Lilith...! Did the dragon[n]eat them!?",
    "at": [
     "110A",
     "1130"
@@ -846,7 +846,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…わからない。[n]生きているのかも、[n]死んでいるのかも…。",
-   "en": "",
+   "en": "I don't know. They may be alive,[n]or they may be dead...",
    "at": [
     "1187",
     "11A1",
@@ -877,7 +877,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そ、そんな…！",
-   "en": "",
+   "en": "N-no...!",
    "at": [
     "1210"
    ],
@@ -904,7 +904,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "それじゃあミュウ達は…",
-   "en": "",
+   "en": "Then May and Lilith are...",
    "at": [
     "128D"
    ],
@@ -958,7 +958,7 @@
    "speaker": "村人デイビィ",
    "box": "dialogue",
    "jp": "しかしよかったよな、[n]シルバが犠牲にならなくて。",
-   "en": "",
+   "en": "Still, it's a good thing Silva didn't end up a[n]victim, huh.",
    "at": [
     "1595",
     "15B5"
@@ -987,7 +987,7 @@
    "speaker": "村人デイビィ",
    "box": "dialogue",
    "jp": "これでまた暫くは[n]蒼い目の竜も出てこないだろう。",
-   "en": "",
+   "en": "Now the Blue-Eyed Dragon won't be back for a[n]good while.",
    "at": [
     "1666",
     "1682"
@@ -1016,7 +1016,7 @@
    "speaker": "村人デイビィ",
    "box": "dialogue",
    "jp": "旅人なんかでも、[n]たまには役に立つ時があるんだな。",
-   "en": "",
+   "en": "Guess even travelers come in handy once in[n]a while.",
    "at": [
     "1839",
     "1855"
@@ -1072,7 +1072,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "なんてことを言うんだ、[n]バカヤロウ！！！",
-   "en": "",
+   "en": "How can you say such a thing,[n]you damn fool!!!",
    "at": [
     "195F",
     "1981"
@@ -1129,7 +1129,7 @@
    "speaker": "村人デイビィ",
    "box": "dialogue",
    "jp": "…けっ！！[n]どうせオレ達は死んでいくんだ！！",
-   "en": "",
+   "en": "Bah!! We're all gonna die anyway!!",
    "at": [
     "1BAA",
     "1BC0"
@@ -1186,7 +1186,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "恐怖と悲しみの日々が続き、[n]村人の心は荒んで[n]しまっている…。",
-   "en": "",
+   "en": "Day after day of fear and[n]grief has left the villagers'[n]hearts bitter and savage...",
    "at": [
     "1FE2",
     "2008",
@@ -1217,7 +1217,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "このままでは蒼い目の竜が[n]村を襲わなくとも、私たち[n]自身の弱さが村を滅ぼす…。",
-   "en": "",
+   "en": "At this rate, the Blue-Eyed[n]Dragon need not even[n]attack. Our own weakness[n]will destroy us...",
    "at": [
     "2071",
     "2095",
@@ -1248,7 +1248,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…やはり私が、[n]私がなんとかしなければ！！",
-   "en": "",
+   "en": "It has to be me. I have to do[n]something!!",
    "at": [
     "2110",
     "212A"
@@ -1277,7 +1277,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "…おまちなさい、シルバ！！！",
-   "en": "",
+   "en": "Stop right there, Silva!!!",
    "at": [
     "2572"
    ],
@@ -1304,7 +1304,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "…いかんのだ、シルバ！！[n]蒼い目の竜様に手を出しては！！",
-   "en": "",
+   "en": "You must not, Silva!! You must not raise a hand[n]against the great Blue-Eyed Dragon!!",
    "at": [
     "2904",
     "2928"
@@ -1333,7 +1333,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "いかなる理由があろうとも、[n]蒼い目の竜様に手を出してはいかんのだあぁっ！",
-   "en": "",
+   "en": "Whatever the reason may be, you must[n]never raise a hand against the great[n]Blue-Eyed Dragon!",
    "at": [
     "29D7",
     "29FD"
@@ -1362,7 +1362,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…村長、シルバは[n]いったいどこに…？",
-   "en": "",
+   "en": "Village Chief, where on earth[n]is Silva going...?",
    "at": [
     "2A98",
     "2AB4"
@@ -1391,7 +1391,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "アインホルンの湖の底深くに[n]蒼い目の竜様が眠る神殿が存在する…",
-   "en": "",
+   "en": "Deep at the bottom of Lake Einhorn, there is a[n]temple where the great Blue-Eyed Dragon[n]sleeps...",
    "at": [
     "2BC8",
     "2BEE"
@@ -1420,7 +1420,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "…そして村の裏手の絶壁にできた洞窟は、[n]その神殿と地上とを結ぶ道という[n]言い伝えがある…。",
-   "en": "",
+   "en": "And the cave in the sheer cliff behind our[n]village is, so the old tales say, the path that[n]joins that temple to the world above...",
    "at": [
     "2CA1",
     "2CD3",
@@ -1451,7 +1451,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "おそらくシルバは湖底の神殿を目指し、[n]絶壁の洞窟に向かったに違いない。",
-   "en": "",
+   "en": "Silva must be making for the temple at the[n]bottom of the lake. She has surely gone to the[n]cave in the cliff.",
    "at": [
     "2DA0",
     "2DD0"
@@ -1480,7 +1480,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "…蒼い目の竜様から、[n]奪われた娘たちを取り戻すために…！",
-   "en": "",
+   "en": "To take back the girls who were stolen by the[n]great Blue-Eyed Dragon...!",
    "at": [
     "2E81",
     "2EA1"
@@ -1509,7 +1509,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "しかし、蒼い目の竜様は伝承通りならば、[n]神の使いとして地上を見守る存在…",
-   "en": "",
+   "en": "But if the legend is true, the great Blue-Eyed[n]Dragon is a messenger of the gods, who watches[n]over the world above...",
    "at": [
     "2F54",
     "2F86"
@@ -1538,7 +1538,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "…それを我々人間が、[n]どうこうすることなどできる筈がない…！",
-   "en": "",
+   "en": "There is nothing that we mere humans could[n]ever do against such a being...!",
    "at": [
     "3037",
     "3057"
@@ -1567,7 +1567,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "もし蒼い目の竜様の怒りにふれるような[n]ことがあれば、それこそ村そのものを[n]失うことになりかねない…！",
-   "en": "",
+   "en": "And should we anger the great Blue-Eyed[n]Dragon, we could well lose the very village[n]itself...!",
    "at": [
     "310E",
     "313E",
@@ -1598,7 +1598,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "…誰か、誰かシルバを止めてくれっ！！",
-   "en": "",
+   "en": "Someone, please, someone stop Silva!!",
    "at": [
     "3217"
    ],
@@ -1679,7 +1679,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…わかった、[n]俺たちが止めに行く。",
-   "en": "",
+   "en": "All right, we'll go and[n]stop her.",
    "at": [
     "33AF",
     "33C7"
@@ -1708,7 +1708,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "…行ってくれるのか、君たちっ？",
-   "en": "",
+   "en": "You would go for us?",
    "at": [
     "346C"
    ],
@@ -1735,7 +1735,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "こうなった責任の一端は、[n]俺たちにもあるからな。",
-   "en": "",
+   "en": "We're partly to blame for[n]things turning out like this.",
    "at": [
     "34C7",
     "34EB"
@@ -1764,7 +1764,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…レイン！！",
-   "en": "",
+   "en": "Layne!!",
    "at": [
     "3570"
    ],
@@ -1791,7 +1791,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…セディは黙ってな！",
-   "en": "",
+   "en": "Keep quiet, Sedon!",
    "at": [
     "35EB"
    ],
@@ -1818,7 +1818,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…どうする、[n]俺たちにまかせるか？",
-   "en": "",
+   "en": "So what'll it be? Will you leave[n]it to us?",
    "at": [
     "366E",
     "3686"
@@ -1847,7 +1847,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "…わかった、[n]この村の未来、そして…娘シルバのこと……",
-   "en": "",
+   "en": "Very well. The future of this village, and... my[n]daughter Silva...",
    "at": [
     "372B",
     "3743"
@@ -1876,7 +1876,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "それら全て君らに託そう。[n]お願いいたしましたぞ、旅の人。",
-   "en": "",
+   "en": "I shall entrust it all to you. I beg this of you,[n]travelers.",
    "at": [
     "37FC",
     "3820"
@@ -1905,7 +1905,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…よし、そうと決まれば、[n]行動は早いほうがいい。",
-   "en": "",
+   "en": "Okay, now that that's[n]settled, the sooner we move,[n]the better.",
    "at": [
     "387B",
     "389F"
@@ -1934,7 +1934,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "洞窟へと続く道は通れるようにしておく。",
-   "en": "",
+   "en": "I will see to it that you can pass along the[n]road to the cave.",
    "at": [
     "3946"
    ],
@@ -1961,7 +1961,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "…必ずシルバを止めてくれ。[n]この村の為にも、そして娘の為にも…。[n]頼んだぞ、旅の人…。",
-   "en": "",
+   "en": "Stop Silva, whatever it takes. For the sake of[n]this village, and for my daughter's sake... I am[n]counting on you, travelers...",
    "at": [
     "39FD",
     "3A23",
@@ -1992,7 +1992,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…いったいどういう[n]つもりなんだよレイン！！",
-   "en": "",
+   "en": "What do you think you're[n]doing, Layne!!",
    "at": [
     "3B50",
     "3B6E"
@@ -2021,7 +2021,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "僕はたとえ…",
-   "en": "",
+   "en": "Even if it's...",
    "at": [
     "3BC3"
    ],
@@ -2048,7 +2048,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…たとえ相手が竜だとしても、[n]ミュウさんとリリスを助ける…",
-   "en": "",
+   "en": "Even if it's a dragon we're up[n]against, you'll save May-san[n]and Lilith...",
    "at": [
     "3C3E",
     "3C66"
@@ -2077,7 +2077,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…そうだろ、セディ？",
-   "en": "",
+   "en": "Isn't that right, Sedon?",
    "at": [
     "3CF1"
    ],
@@ -2132,7 +2132,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "お前の思ってることくらい、[n]わかっているつもりさ。",
-   "en": "",
+   "en": "I like to think I know that much[n]about what's on your mind.",
    "at": [
     "3DBB",
     "3DE1"
@@ -2161,7 +2161,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "じゃあ、[n]さっきはなぜ…？",
-   "en": "",
+   "en": "Then why did you say that[n]before...?",
    "at": [
     "3E34",
     "3E48"
@@ -2190,7 +2190,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…駆け引き…ってヤツさ。[n]よそ者の俺たちがシルバを[n]追いかける大義名分を[n]つくる為のね。",
-   "en": "",
+   "en": "It's called strategy. We're[n]outsiders, so we needed a[n]good excuse to go chasing[n]after Silva.",
    "at": [
     "3E95",
     "3EB9",
@@ -2223,7 +2223,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そうだったんだ…。",
-   "en": "",
+   "en": "So that's what it was...",
    "at": [
     "3F48"
    ],
@@ -2250,7 +2250,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "俺は王子だったが、[n]まったく世間を[n]知らないわけじゃない。",
-   "en": "",
+   "en": "I may have been a prince, but[n]I'm not completely ignorant of[n]the world.",
    "at": [
     "3F99",
     "3FB7",
@@ -2281,7 +2281,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "毎日城下町で社会勉強を[n]していた成果という奴かな。",
-   "en": "",
+   "en": "Guess it paid off, going down[n]to the castle town every day[n]to study society.",
    "at": [
     "4024",
     "4046"
@@ -2310,7 +2310,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…な、なるほど…。",
-   "en": "",
+   "en": "I-I see...",
    "at": [
     "409D"
    ],
@@ -2337,7 +2337,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "それにシルバの話だと、[n]ミュウさん達は渦に巻かれ、[n]湖に沈んでいったという…。",
-   "en": "",
+   "en": "Besides, from what Silva says,[n]May-san and Lilith got caught[n]in a whirlpool and sank into[n]the lake...",
    "at": [
     "40EC",
     "410E",
@@ -2368,7 +2368,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ということは、[n]ミュウ達は竜と一緒に[n]湖底の神殿に…？",
-   "en": "",
+   "en": "So that means May and Lilith[n]are with the dragon, in the[n]temple at the bottom of the[n]lake...?",
    "at": [
     "418B",
     "41A7",
@@ -2399,7 +2399,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…そう、２人はまだ[n]死んだと決まった[n]わけじゃない！",
-   "en": "",
+   "en": "Right. Nobody's said for sure[n]that those two are dead yet!",
    "at": [
     "4214",
     "4232",
@@ -2430,7 +2430,7 @@
    "speaker": "バブ",
    "box": "dialogue",
    "jp": "…リリスは[n]生きてるのか！？",
-   "en": "",
+   "en": "Lilith's alive!?",
    "at": [
     "42C9",
     "42DF"
@@ -2459,7 +2459,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "可能性は低いがな…。",
-   "en": "",
+   "en": "The odds aren't good,[n]though...",
    "at": [
     "432C"
    ],
@@ -2486,7 +2486,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…しかし、僅かでも[n]可能性があればそれに[n]賭ける…",
-   "en": "",
+   "en": "But if there's even the[n]slightest chance, we bet[n]on it...",
    "at": [
     "437D",
     "439B",
@@ -2517,7 +2517,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "そうだよな、セディ？",
-   "en": "",
+   "en": "Isn't that right, Sedon?",
    "at": [
     "4400"
    ],
@@ -2544,7 +2544,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ああ、レイン！！",
-   "en": "",
+   "en": "Yeah, Layne!!",
    "at": [
     "4483"
    ],
@@ -2571,7 +2571,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "よし、いこう！！[n]湖底にあるという[n]竜の神殿に！",
-   "en": "",
+   "en": "All right, let's go!! To the[n]dragon's temple at the bottom[n]of the lake!",
    "at": [
     "44D0",
     "44EC",

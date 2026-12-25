@@ -33,7 +33,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…あなたは？",
-   "en": "",
+   "en": "Who are you?",
    "at": [
     "01BA"
    ],
@@ -60,7 +60,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…地の民が[n]なぜこんなところへ…。",
-   "en": "",
+   "en": "People of the earth... Why[n]have they come to this[n]place...?",
    "at": [
     "0233",
     "0249"
@@ -75,7 +75,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "[!0][#50][>]メル[n]・・・貴方達はさきほど空から落ちて来たもので[n]ここへ・・・？[<]",
-   "en": "",
+   "en": "[!0][#50][>]Mel[n]Are you the ones who fell from the sky a short[n]while ago...?[<]",
    "at": [
     "030D",
     "0323",
@@ -92,7 +92,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "[!0][#50][>]シルバ[n]そ、そうだけど・・・。[n]それよりここはいったい・・・？[<]",
-   "en": "",
+   "en": "[!0][#50][>]Silva[n]Y-yes, that's us...[n]But what is this place...?[<]",
    "at": [
     "0388",
     "03A0",
@@ -109,7 +109,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "[!0][#50][>]メル[n]・・・それは、[@]貴方達は知らなくていいことです・・・。[<]",
-   "en": "",
+   "en": "[!0][#50][>]Mel[n]That is...[@]something you do not need to know...[<]",
    "at": [
     "03FF",
     "0415"
@@ -124,7 +124,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "[!0][#50][>]セディ[n]お願いだ、ここがどこか教えてくれ！！[<]",
-   "en": "",
+   "en": "[!0][#50][>]Sedon[n]Please, tell us where we are!![<]",
    "at": [
     "0469",
     "0481"
@@ -139,7 +139,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "[!0][#50][>]セディ[n]俺達は一刻も早く、あの空飛ぶ船のことを[n]メリィーヌさんに知らせなきゃ、いけないんだ！[<]",
-   "en": "",
+   "en": "[!0][#50][>]Sedon[n]We have to warn Merine-san about that flying[n]ship as soon as we can![<]",
    "at": [
     "04C4",
     "04DC",
@@ -156,7 +156,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "[!0][#50][>]メル[n]・・・メリィーヌ姫をご存じなのですか？",
-   "en": "",
+   "en": "[!0][#50][>]Mel[n]You are acquainted with Princess Merine?",
    "at": [
     "0559",
     "056F"
@@ -171,7 +171,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "[!0][#50][>]セディ[n]俺たちはメリィーヌさんをリーダーとし、[n]帝国と戦うソルフォルスの戦士だ！[<]",
-   "en": "",
+   "en": "[!0][#50][>]Sedon[n]We're fighters of the Solfors! Merine-san is our[n]leader, and we're at war with the Empire![<]",
    "at": [
     "05B3",
     "05CB",
@@ -188,7 +188,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "[!0][#50][>]メル[n]・・・そうなのですか。[n]メリィーヌ姫と共にラファールを一夜で滅ぼした[n]ガルバード帝国と・・・。",
-   "en": "",
+   "en": "[!0][#50][>]Mel[n]I see. So, at Princess Merine's side, you fight[n]the Galbard Empire, which destroyed Rafale in a[n]single night...",
    "at": [
     "063C",
     "0652",
@@ -207,7 +207,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "[!0][#50][>]セディ[n]教えてくれ、ここがどこなのか！！[<]",
-   "en": "",
+   "en": "[!0][#50][>]Sedon[n]Tell us! Where are we!?[<]",
    "at": [
     "06E2",
     "06FA"
@@ -222,7 +222,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "[!0][#50][>]セディ[n]早くしないとハイラッドのみんなが[n]あの空飛ぶ城に・・・！！[<]",
-   "en": "",
+   "en": "[!0][#50][>]Sedon[n]If we don't hurry, that flying castle will get[n]everyone in Hailad...!![<]",
    "at": [
     "0739",
     "0751",
@@ -239,7 +239,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "[!0][#50][>]メル[n]・・・・・・・・・・・・。[<]",
-   "en": "",
+   "en": "[!0][#50][>]Mel[n]............[<]",
    "at": [
     "07B4",
     "07CA"
@@ -268,7 +268,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…勇敢な男ですね、[n]セディ、あなたは。",
-   "en": "",
+   "en": "You are a brave man, Sedon.",
    "at": [
     "08FB",
     "0919"
@@ -297,7 +297,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…なぜ俺の名を！？",
-   "en": "",
+   "en": "How do you know my name!?",
    "at": [
     "099F"
    ],
@@ -324,7 +324,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "この地のことで、[n]私が知らぬことはありません。",
-   "en": "",
+   "en": "There is nothing in this land[n]that I do not know.",
    "at": [
     "09F1",
     "0A0D"
@@ -353,7 +353,7 @@
    "speaker": "ゲイト",
    "box": "dialogue",
    "jp": "風の噂で聞いたことがある…。[n]もしやあなたは……？",
-   "en": "",
+   "en": "I have heard whispers on[n]the wind... Could it be that[n]you are...?",
    "at": [
     "0C73",
     "0C9B"
@@ -382,7 +382,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…あなたの考えてる[n]通りです…。",
-   "en": "",
+   "en": "It is just as you think...",
    "at": [
     "0D21",
     "0D3F"
@@ -411,7 +411,7 @@
    "speaker": "ゲイト",
    "box": "dialogue",
    "jp": "…そ、それでは…！",
-   "en": "",
+   "en": "Th-then you truly are...!",
    "at": [
     "0D8D"
    ],
@@ -438,7 +438,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…ゲイト、[n]それは言ってはなりません。",
-   "en": "",
+   "en": "Gate. You must not[n]speak of it.",
    "at": [
     "0DDF",
     "0DF5"
@@ -467,7 +467,7 @@
    "speaker": "ゲイト",
    "box": "dialogue",
    "jp": "…は、はい……。",
-   "en": "",
+   "en": "Y-yes, of course...",
    "at": [
     "0E51"
    ],
@@ -494,7 +494,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…キュイ、お母様が亡くなって[n]さぞかし悲しい思いを[n]したでしょう？",
-   "en": "",
+   "en": "Kyui, you must have been so[n]very sad when your mother[n]passed away.",
    "at": [
     "0EE2",
     "0F0A",
@@ -525,7 +525,7 @@
    "speaker": "キュイ",
    "box": "dialogue",
    "jp": "うん…、[n]でもみんなと出会えたから[n]寂しくないよ。",
-   "en": "",
+   "en": "Yeah... But then I met[n]everybody, so I'm not lonely.",
    "at": [
     "1203",
     "1217",
@@ -556,7 +556,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…そうですか、[n]それはよかったですね。",
-   "en": "",
+   "en": "Is that so? I am glad to[n]hear it.",
    "at": [
     "12BB",
     "12D5"
@@ -585,7 +585,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…キュイ君もこの人を[n]知ってるの？",
-   "en": "",
+   "en": "Do you know this lady too,[n]Kyui-kun?",
    "at": [
     "135F",
     "137F"
@@ -614,7 +614,7 @@
    "speaker": "キュイ",
    "box": "dialogue",
    "jp": "…ううん、知らないよ。",
-   "en": "",
+   "en": "Uh-uh, I don't.",
    "at": [
     "14D2"
    ],
@@ -641,7 +641,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…でもまるで昔から[n]知り合いみたい…。",
-   "en": "",
+   "en": "But it's as if you two have[n]known each other for ages...",
    "at": [
     "155C",
     "157A"
@@ -670,7 +670,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…セディさん、[n]あなたは自分の命をかけても[n]この大地を守りたいですか？",
-   "en": "",
+   "en": "Sedon-san, do you wish to[n]protect this land, even at the[n]cost of your own life?",
    "at": [
     "16CC",
     "16E6",
@@ -701,7 +701,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "もちろんだ！",
-   "en": "",
+   "en": "Of course I do!",
    "at": [
     "179A"
    ],
@@ -728,7 +728,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "どんなに悲しい想いを[n]してもですか…？",
-   "en": "",
+   "en": "No matter how much sorrow it[n]may bring you...?",
    "at": [
     "17E6",
     "1806"
@@ -757,7 +757,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "それで世界が救えるなら！",
-   "en": "",
+   "en": "If it'll save the world, yes!",
    "at": [
     "1858"
    ],
@@ -784,7 +784,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…わかりました。[n]やはり地の民の招いた災いは[n]己の力で解決すべきこと。",
-   "en": "",
+   "en": "I understand. The people of[n]the earth must indeed undo by[n]their own strength the ruin[n]they invited.",
    "at": [
     "18E2",
     "18FE",
@@ -815,7 +815,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "では私とこの塔を[n]登りましょう。[n]真実はそこにあります。",
-   "en": "",
+   "en": "Then climb this tower with me.[n]The truth awaits you there.",
    "at": [
     "197C",
     "1998",
@@ -846,7 +846,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…わかった。[n]それで世界が救えるのなら[n]喜んで行くよ。",
-   "en": "",
+   "en": "All right. If it'll save the[n]world, I'll gladly go.",
    "at": [
     "1A05",
     "1A1D",
@@ -877,7 +877,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…姉さんよ、[n]あんたいったい…？",
-   "en": "",
+   "en": "Hey, sister... just who the heck[n]are you...?",
    "at": [
     "1ABE",
     "1AD6"
@@ -906,7 +906,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…私はメル。[n]メル＝スターダストと[n]言います。",
-   "en": "",
+   "en": "I am Mel. My name is Mel[n]Stardust.",
    "at": [
     "1B55",
     "1B6D",
@@ -937,7 +937,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…メルさん、それで本当に[n]世界が救えるんだろうな！？",
-   "en": "",
+   "en": "Mel-san, this is really gonna[n]save the world, right!?",
    "at": [
     "1C06",
     "1C2A"
@@ -966,7 +966,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…それはあなた方次第です。",
-   "en": "",
+   "en": "That depends upon all of you.",
    "at": [
     "1C7F"
    ],
@@ -993,7 +993,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "では共に参りましょう。[n]みなさん。",
-   "en": "",
+   "en": "Now let us go together,[n]everyone.",
    "at": [
     "1CD4",
     "1CF6"
@@ -1022,7 +1022,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "ちょっとお待ちになって……。",
-   "en": "",
+   "en": "One moment, please...",
    "at": [
     "1E08"
    ],

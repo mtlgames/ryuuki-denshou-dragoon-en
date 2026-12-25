@@ -18,7 +18,7 @@
    "speaker": "レシカ",
    "box": "dialogue",
    "jp": "いらっしゃいませ。[n]宿泊料は一晩３０ジェルになります。[n]お泊まりになりますか？",
-   "en": "",
+   "en": "Welcome. A room is 30 gel per night. Will you be[n]staying with us?",
    "at": [
     "00F6",
     "0114",
@@ -35,7 +35,7 @@
    "speaker": "レシカ",
    "box": "dialogue",
    "jp": "[!0][#70]所持金　　[%-5H024]　[#40]ジェル",
-   "en": "",
+   "en": "[!0][#70]Money　　[%-5H024]　[#40]gel",
    "at": [
     "01BA"
    ],
@@ -48,7 +48,7 @@
    "speaker": "レシカ",
    "box": "dialogue",
    "jp": "[!0][#70]　はい[@]　いいえ",
-   "en": "",
+   "en": "[!0][#70]　Yes[@]　No",
    "at": [
     "023C"
    ],
@@ -75,7 +75,7 @@
    "speaker": "レシカ",
    "box": "dialogue",
    "jp": "ありがとうございます、[n]では、どうぞごゆっくり。",
-   "en": "",
+   "en": "Thank you very much. Please enjoy your stay.",
    "at": [
     "0353",
     "0375"
@@ -104,7 +104,7 @@
    "speaker": "レシカ",
    "box": "dialogue",
    "jp": "おはようございます。[n]それでは行ってらっしゃいませ。",
-   "en": "",
+   "en": "Good morning. Have a pleasant day.",
    "at": [
     "044E",
     "046E"
@@ -133,7 +133,7 @@
    "speaker": "レシカ",
    "box": "dialogue",
    "jp": "そうですか、[n]ではまたのご来店をお待ちしております。",
-   "en": "",
+   "en": "I see. We look forward to your next visit.",
    "at": [
     "052A",
     "0542"
@@ -162,7 +162,7 @@
    "speaker": "レシカ",
    "box": "dialogue",
    "jp": "お客様、まことに申し訳ありませんが、[n]宿賃が足りないようですわ。",
-   "en": "",
+   "en": "I am terribly sorry, but it seems you do not[n]have enough to pay for the room.",
    "at": [
     "05FF",
     "062F"
@@ -190,7 +190,7 @@
    "speaker": "カーチャ",
    "box": "dialogue",
    "jp": "いらっしゃいませ～っ！[n]お泊まりは１晩３０ジェルですが、[n]どうなされますか～っ？",
-   "en": "",
+   "en": "Welcooome! A room's 30 gel a night! What would you[n]like to dooo?",
    "at": [
     "06E2",
     "0704",
@@ -207,7 +207,7 @@
    "speaker": "カーチャ",
    "box": "dialogue",
    "jp": "[!0][#70]所持金　　[%-5H024]　[#40]ジェル",
-   "en": "",
+   "en": "[!0][#70]Money　　[%-5H024]　[#40]gel",
    "at": [
     "07A8"
    ],
@@ -220,7 +220,7 @@
    "speaker": "カーチャ",
    "box": "dialogue",
    "jp": "[!0][#70]　はい[@]　いいえ",
-   "en": "",
+   "en": "[!0][#70]　Yes[@]　No",
    "at": [
     "082A"
    ],
@@ -247,7 +247,7 @@
    "speaker": "カーチャ",
    "box": "dialogue",
    "jp": "ありがとうございます、[n]では、どうぞごゆっくり。",
-   "en": "",
+   "en": "Thank you very much! Please enjoy your stay!",
    "at": [
     "0943",
     "0965"
@@ -276,7 +276,7 @@
    "speaker": "カーチャ",
    "box": "dialogue",
    "jp": "おはようございます。[n]それでは行ってらっしゃいませ。",
-   "en": "",
+   "en": "Good morning! Have a lovely day!",
    "at": [
     "0A44",
     "0A64"
@@ -305,7 +305,7 @@
    "speaker": "カーチャ",
    "box": "dialogue",
    "jp": "そうですか、[n]ではまたのご来店をお待ちしております。",
-   "en": "",
+   "en": "Oh, I see! Well, we hope you'll come and see[n]us again!",
    "at": [
     "0B22",
     "0B3A"
@@ -334,7 +334,7 @@
    "speaker": "カーチャ",
    "box": "dialogue",
    "jp": "お客様、まことに申し訳ありませんが、[n]宿賃が足りないようですわ。",
-   "en": "",
+   "en": "I'm awfully sorry, but it looks like you don't[n]have enough for the room!",
    "at": [
     "0BF9",
     "0C29"
@@ -362,7 +362,7 @@
    "speaker": "バンデル",
    "box": "dialogue",
    "jp": "おいおい君達、[n]ここは宿泊部屋ではないぞ。",
-   "en": "",
+   "en": "Hey now, you kids. This isn't one of the[n]guest rooms.",
    "at": [
     "0CE3",
     "0CFD"
@@ -391,7 +391,7 @@
    "speaker": "バンデル",
    "box": "dialogue",
    "jp": "宿に泊まりたいのなら[n]受付のレシカの所で宿泊料を払って[n]２階の宿泊部屋で休んでおくれ。",
-   "en": "",
+   "en": "If you want to stay the night, pay Lesica at the[n]front desk, then go and rest in a guest room on[n]the second floor.",
    "at": [
     "0DAA",
     "0DCA",
@@ -422,7 +422,7 @@
    "speaker": "バンデル",
    "box": "dialogue",
    "jp": "帝国軍に占拠されていた間、[n]ここは奴らに好き勝手に寝泊まりされ、[n]ワシらは召使いのようにこき使われておった…。",
-   "en": "",
+   "en": "While the Imperial army held the town, they[n]slept here whenever they pleased and worked us[n]like servants...",
    "at": [
     "0EAD",
     "0ED3",
@@ -453,7 +453,7 @@
    "speaker": "バンデル",
    "box": "dialogue",
    "jp": "それがこうして再び宿屋として開業することが[n]できる日が来るとはなぁ。[n]ワシは嬉しくて、嬉しくて…。",
-   "en": "",
+   "en": "And now the day's come when I can open up as an[n]inn again. I'm so happy, I just... I just...",
    "at": [
     "0FC2",
     "0FF8",
@@ -483,7 +483,7 @@
    "speaker": "警備兵ガガル",
    "box": "dialogue",
    "jp": "現在議事堂内は、国家予算会議中につき、[n]関係者以外の方にはお引き取り願っております。",
-   "en": "",
+   "en": "The national budget session is now under way in[n]the Assembly Hall. We must ask all those without[n]official business to leave.",
    "at": [
     "10CF",
     "1101"
@@ -512,7 +512,7 @@
    "speaker": "警備兵ガガル",
    "box": "dialogue",
    "jp": "会議は閉会いたしました。[n]首相は向かって右側のお部屋にいらっしゃいます。",
-   "en": "",
+   "en": "The session has closed. The Prime Minister is in[n]the room to your right.",
    "at": [
     "11C4",
     "11E8"
@@ -540,7 +540,7 @@
    "speaker": "警備兵デニス",
    "box": "dialogue",
    "jp": "申し訳ありませんが、ただ今議事堂内は、[n]関係者以外立ち入り禁止となっております。",
-   "en": "",
+   "en": "I'm very sorry, but the Assembly Hall is[n]currently off-limits to all those without[n]official business.",
    "at": [
     "12AD",
     "12DF"
@@ -569,7 +569,7 @@
    "speaker": "警備兵デニス",
    "box": "dialogue",
    "jp": "まもなく会議が閉会すると思いますので、[n]ご用の方は時間を改めてご来館ください。",
-   "en": "",
+   "en": "The session should be closing shortly. If you[n]have business here, please come back later.",
    "at": [
     "1398",
     "13CA"
@@ -598,7 +598,7 @@
    "speaker": "警備兵デニス",
    "box": "dialogue",
    "jp": "ランドール様はとてもお忙しいかたゆえ、[n]会ってくれるかどうかまでは保証できないなぁ。",
-   "en": "",
+   "en": "Randall-sama is a very busy man, so I can't[n]promise you he'll see you.",
    "at": [
     "1487",
     "14B9"
@@ -627,7 +627,7 @@
    "speaker": "警備兵デニス",
    "box": "dialogue",
    "jp": "それでも首相と面会希望したいなら、[n]右の部屋の前で警備をしている[n]係員に聞いてみな。",
-   "en": "",
+   "en": "If you still want to meet the Prime Minister,[n]try asking the man on guard outside the room[n]on the right.",
    "at": [
     "1576",
     "15A4",
@@ -657,7 +657,7 @@
    "speaker": "警備兵アドン",
    "box": "dialogue",
    "jp": "この先は会議室につき、[n]議員以外の入室は一切禁止になっている。",
-   "en": "",
+   "en": "The council chamber is just ahead. No one but[n]council members may enter, without exception.",
    "at": [
     "167B",
     "169D"
@@ -745,7 +745,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "ここは君達、子供のくる場所ではありませんよ。[n]それとも議事堂になにか御用でも？",
-   "en": "",
+   "en": "This is no place for children like you. Or do[n]you have some sort of business at the[n]Assembly Hall?",
    "at": [
     "196D",
     "19A5"
@@ -774,7 +774,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ねぇ、おじさん、[n]ランドールさんって人[n]どこにいるか知ってる？",
-   "en": "",
+   "en": "Hey, mister, do you know where[n]somebody named Randall-san is?",
    "at": [
     "1A34",
     "1A50",
@@ -805,7 +805,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "もちろんです。なぜなら私は首相の片腕と[n]ほまれ高いランドール卿の第一秘書、[n]キートン様なのですからね。",
-   "en": "",
+   "en": "Naturally. For I am none other than[n]Keaton-sama, First Secretary to Lord[n]Randall, and renowned as the Prime Minister's[n]right-hand man.",
    "at": [
     "1B17",
     "1B49",
@@ -836,7 +836,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ふ～ん、じゃあ、[n]ちょっと呼んできて。",
-   "en": "",
+   "en": "Hmm. Well then, go get[n]him for us.",
    "at": [
     "1BCE",
     "1BEA"
@@ -865,7 +865,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "ダメ、ダメ、ランドール様はお忙しいのだ。[n]お前らのような子供の戯言に[n]つきあっている暇はない。",
-   "en": "",
+   "en": "No, no, no! Randall-sama is a busy man. He has no[n]time for the silly prattle of children like you.",
    "at": [
     "1C8F",
     "1CC3",
@@ -896,7 +896,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "僕たちランドールさんに[n]お願いがあるんだ！",
-   "en": "",
+   "en": "We've got a favor to ask[n]Randall-san!",
    "at": [
     "1D70",
     "1D92"
@@ -925,7 +925,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "お願い？[n]子供のくせに偉そうに。[n]ランドール様に嘆願書でも出すつもりですか？",
-   "en": "",
+   "en": "A favor? How presumptuous, for a child. Do you[n]mean to submit a petition to Randall-sama?",
    "at": [
     "1E35",
     "1E49",
@@ -956,7 +956,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "まったく、ばかばかしい。[n]さあ帰った帰った。首相はお忙しいんです！",
-   "en": "",
+   "en": "Utterly ridiculous. Now off you go, off you go.[n]The Prime Minister is a busy man!",
    "at": [
     "1F26",
     "1F4A"
@@ -985,7 +985,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "なんでよっ！[n]ちょっとくらい会わせて[n]くれたっていいでしょ！",
-   "en": "",
+   "en": "Why not!? You could at least[n]let us see him for a minute!",
    "at": [
     "1FE1",
     "1FF9",
@@ -1016,7 +1016,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "ダメなものはダメです。[n]ほらほら、さっさとお帰りなさい！",
-   "en": "",
+   "en": "When I say no, I mean no. Come, come, run[n]along home!",
    "at": [
     "20C2",
     "20E4"
@@ -1044,7 +1044,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "お待ちなさい、キートン！",
-   "en": "",
+   "en": "That will do, Keaton!",
    "at": [
     "21A3"
    ],
@@ -1071,7 +1071,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "ラ、ランドール様！",
-   "en": "",
+   "en": "R-Randall-sama!",
    "at": [
     "2547"
    ],
@@ -1098,7 +1098,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "初めまして。[n]私はこの町の首相を[n]務めさせて戴いている、[n]ランドールというものだ。",
-   "en": "",
+   "en": "How do you do? I am Randall,[n]and I have the honor of[n]serving as this town's Prime[n]Minister.",
    "at": [
     "29A3",
     "29BB",
@@ -1131,7 +1131,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "以後、お見知りおきを。",
-   "en": "",
+   "en": "I am pleased to make your[n]acquaintance.",
    "at": [
     "2A59"
    ],
@@ -1158,7 +1158,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "こんにちはっ、[n]ミリィです。",
-   "en": "",
+   "en": "Hello! I'm Millie.",
    "at": [
     "2AE3",
     "2AFD"
@@ -1187,7 +1187,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "はははは、ハジメまして！[n]セセ、セディです。",
-   "en": "",
+   "en": "Ha ha ha, p-pleased to meet[n]you! I'm S-S-Sedon.",
    "at": [
     "2B7D",
     "2BA1"
@@ -1216,7 +1216,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "どうしたの、お兄ちゃん？[n]声が震えてるよ。",
-   "en": "",
+   "en": "What's wrong, Big Brother?[n]Your voice is shaking.",
    "at": [
     "2C8E",
     "2CB2"
@@ -1245,7 +1245,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "い、いや、[n]なんか偉い人みたいだから、[n]緊張しちゃってつい…",
-   "en": "",
+   "en": "N-no, it's just, he seems like[n]somebody really important, so[n]I got nervous...",
    "at": [
     "2D98",
     "2DAE",
@@ -1276,7 +1276,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "そんなに固くならないでくれ。[n]私は王でもなんでもないの[n]だから。",
-   "en": "",
+   "en": "Please, there is no need to be[n]so stiff. I am no king or[n]anything of the kind.",
    "at": [
     "2E60",
     "2E88",
@@ -1307,7 +1307,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "もっと肩の力を抜いて、[n]気を楽にしてくれればいい。",
-   "en": "",
+   "en": "Just relax your shoulders and[n]put yourself at ease.",
    "at": [
     "2EFA",
     "2F1C"
@@ -1336,7 +1336,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "は、はい、ありがとう、[n]ランドールさん。",
-   "en": "",
+   "en": "Y-yes, sir. Thank you,[n]Randall-san.",
    "at": [
     "3011",
     "3033"
@@ -1365,7 +1365,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "ランドール様っ！",
-   "en": "",
+   "en": "Randall-sama!",
    "at": [
     "30DE"
    ],
@@ -1392,7 +1392,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "なんだ、キートン？",
-   "en": "",
+   "en": "What is it, Keaton?",
    "at": [
     "31CD"
    ],
@@ -1419,7 +1419,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "ランドール様は一国の首相なのですよ。[n]このようなどこの馬の骨ともわからぬ、[n]ガキどものお相手などする必要はないのでは…？",
-   "en": "",
+   "en": "You are the Prime Minister of a nation,[n]Randall-sama. Surely there is no need for you to[n]deal with brats from who knows where...?",
    "at": [
     "327B",
     "32AB",
@@ -1450,7 +1450,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "馬鹿者！！",
-   "en": "",
+   "en": "You fool!!",
    "at": [
     "334D"
    ],
@@ -1477,7 +1477,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "…はっ？",
-   "en": "",
+   "en": "...Sir?",
    "at": [
     "33F3"
    ],
@@ -1504,7 +1504,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "お前は私の秘書でありながら、[n]城からの伝書も読んで[n]いないのか？",
-   "en": "",
+   "en": "You are my own secretary, and[n]you have not even read the[n]message from the castle?",
    "at": [
     "3441",
     "3469",
@@ -1535,7 +1535,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "も、申し訳ありません！！",
-   "en": "",
+   "en": "M-my deepest apologies, sir!!",
    "at": [
     "3531"
    ],
@@ -1562,7 +1562,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "秘書の無礼は[n]私から謝らせてもらう。[n]本当にすまなかったな、[n]諸君。",
-   "en": "",
+   "en": "Allow me to apologize for my[n]secretary's rudeness. I am[n]truly sorry, my friends.",
    "at": [
     "3628",
     "3640",
@@ -1595,7 +1595,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "い、いえ、[n]別にいいんですよ、[n]そんなこと。",
-   "en": "",
+   "en": "N-no, it's all right, really.[n]Don't worry about it.",
    "at": [
     "36FE",
     "3714",
@@ -1626,7 +1626,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "それより僕たち、[n]ランドールさんに[n]お願いがあるんだ。",
-   "en": "",
+   "en": "Actually, we've got a favor to[n]ask you, Randall-san.",
    "at": [
     "3780",
     "379C",
@@ -1657,7 +1657,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "うむ、そのことについては、[n]エリーネ王妃から戴いた手紙で[n]およその主旨は聞いている。",
-   "en": "",
+   "en": "Ah, yes. I have the gist of[n]that matter from the letter[n]Queen Eline sent me.",
    "at": [
     "3810",
     "3836",
@@ -1688,7 +1688,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "なんでも[#40]ミュウ[#70]とかいう[n]少女の生まれ故郷を探す[n]手伝いをして欲しいとか…。",
-   "en": "",
+   "en": "I believe you want help in[n]finding the birthplace of a[n]girl by the name of [#40]May[#70]...",
    "at": [
     "38BE",
     "38E6",
@@ -1719,7 +1719,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "エリーネ王妃が[n]伝えてくれたんですか！？",
-   "en": "",
+   "en": "Queen Eline told you[n]about us!?",
    "at": [
     "3996",
     "39B0"
@@ -1748,7 +1748,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "うむ。",
-   "en": "",
+   "en": "Indeed.",
    "at": [
     "3A0E"
    ],
@@ -1775,7 +1775,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "それで私も君達に協力できる[n]よう色々と考えていたのだが、[n]知っての通りこの国は国民が[n]政治の主導権を持つ民主国。",
-   "en": "",
+   "en": "I have thought about how to[n]help you. But as you know,[n]this is a democracy: the[n]people hold political power.",
    "at": [
     "3A5A",
     "3A80",
@@ -1808,7 +1808,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "首相の地位を預かっている[n]とはいえ、国の代表にすぎん。[n]私の一存で君達に協力するかど[n]うか決める訳にはいかんのだ。",
-   "en": "",
+   "en": "I may be Prime Minister, but I[n]only represent the nation. I[n]cannot decide on my own[n]whether to help you.",
    "at": [
     "3B2E",
     "3B52",
@@ -1841,7 +1841,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ふ～ん面倒なのね、[n]その“みんしゅこく”[n]…っての。",
-   "en": "",
+   "en": "Hmm, sounds like a pain, that[n]\"dem-ock-a-see\" thingy.",
    "at": [
     "3C00",
     "3C1E",
@@ -1872,7 +1872,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "そういうことなので、[n]他の議員にそれを承諾[n]させる時間が欲しい。",
-   "en": "",
+   "en": "That being so, I will need time[n]to gain the consent of the[n]other council members.",
    "at": [
     "3C8E",
     "3CAE",
@@ -1903,7 +1903,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "なに、心配するな。[n]話し合いと説得は私の仕事、[n]きっと君達の力になれる[n]だろう。",
-   "en": "",
+   "en": "Now, do not worry. Discussion[n]and persuasion are my job. I am[n]sure we can be of help to you.",
    "at": [
     "3D28",
     "3D46",
@@ -1936,7 +1936,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うんっ、ありがとう、[n]ランドールさん！",
-   "en": "",
+   "en": "Great! Thank you, Randall-san!",
    "at": [
     "3E0A",
     "3E2A"
@@ -1965,7 +1965,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "秘書に宿を用意させる。",
-   "en": "",
+   "en": "My secretary will arrange an[n]inn for you.",
    "at": [
     "3E80"
    ],
@@ -1992,7 +1992,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "君達の処遇が決まったら、[n]すぐに使いの者を呼びに[n]やらせるから、それまで、[n]そこで休んでいてくれたまえ。",
-   "en": "",
+   "en": "I will send someone for you as[n]soon as your case has been[n]decided. Until then, please[n]rest there.",
    "at": [
     "3EDC",
     "3F00",
@@ -2025,7 +2025,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "えっ、ほんとうに！？[n]やった～♪",
-   "en": "",
+   "en": "Huh, really!? Yaaay!",
    "at": [
     "3FD6",
     "3FF6"
@@ -2054,7 +2054,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ホントにありがとう、[n]ランドールさん。",
-   "en": "",
+   "en": "Thank you so much,[n]Randall-san.",
    "at": [
     "43A6",
     "43C6"
@@ -2083,7 +2083,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "いやいや、私はまだ何もしては[n]いない…礼なら、ミュウさんの[n]力になることができてからに[n]してくれたまえ。",
-   "en": "",
+   "en": "No, no, I have done nothing[n]yet... Save your thanks until[n]I have been of some help to[n]May-san.",
    "at": [
     "444E",
     "4476",
@@ -2116,7 +2116,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "…君がミュウさんだね？",
-   "en": "",
+   "en": "...You must be May-san?",
    "at": [
     "4786"
    ],
@@ -2143,7 +2143,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "は、はい…。",
-   "en": "",
+   "en": "Y-yes...",
    "at": [
     "4810"
    ],
@@ -2170,7 +2170,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "安心しなさい、[n]きっと我々も協力できる。[n]そうすれば君の故郷も[n]すぐ見つかるだろう。",
-   "en": "",
+   "en": "Rest assured, I am sure we can[n]help you. Then your home will[n]soon be found.",
    "at": [
     "4862",
     "487C",
@@ -2203,7 +2203,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…え、ええ。[n]ありがとうございます…。",
-   "en": "",
+   "en": "...Y-yes. Thank you[n]very much...",
    "at": [
     "4916",
     "492E"
@@ -2232,7 +2232,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "キートン、この方々を[n]バンデルの宿屋まで[n]ご案内してあげなさい。",
-   "en": "",
+   "en": "Keaton, show these good[n]people to Bandel's inn.",
    "at": [
     "4A98",
     "4AB8",
@@ -2263,7 +2263,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "はっ！",
-   "en": "",
+   "en": "Yes, sir!",
    "at": [
     "4B88"
    ],
@@ -2290,7 +2290,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "それでは皆さん、[n]お宿の方へ参りましょうか。",
-   "en": "",
+   "en": "Well then, everyone, shall we make our way to[n]the inn?",
    "at": [
     "4D94",
     "4DB0"
@@ -2346,7 +2346,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "３階の奥の部屋を使ってください。[n]宿泊料は私が払っておきましたので[n]遠慮せずどうぞ。",
-   "en": "",
+   "en": "Please use the room at the far end of the third[n]floor. I have paid for your stay, so do not[n]hesitate.",
    "at": [
     "66BF",
     "66EB",
@@ -2377,7 +2377,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ありがとう、[n]キートンさん！",
-   "en": "",
+   "en": "Thank you, Keaton-san!",
    "at": [
     "6796",
     "67AE"
@@ -2406,7 +2406,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "いえいえ、これも仕事ですので。",
-   "en": "",
+   "en": "Not at all. This, too, is part of my job.",
    "at": [
     "6853"
    ],
@@ -2433,7 +2433,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "では私はこれで帰りますが、くれぐれも、[n]あちこちうろうろなさらぬようお願いします。",
-   "en": "",
+   "en": "Now, I shall take my leave, but I must ask you[n]most firmly not to go wandering about.",
    "at": [
     "6908",
     "693A"
@@ -2462,7 +2462,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "せっかく使いの者を送っても君達が部屋に[n]いなければ手伝いようがありませんからね。",
-   "en": "",
+   "en": "If we go to the trouble of sending a messenger[n]and you are not in your room, we can hardly help[n]you, can we?",
    "at": [
     "69FB",
     "6A2D"
@@ -2491,7 +2491,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "どうやらここが、[n]僕たちの部屋のようだね。",
-   "en": "",
+   "en": "Looks like this is our room.",
    "at": [
     "6E71",
     "6E8D"
@@ -2520,7 +2520,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "はやく入ろっ、[n]はやく入ろっ！！",
-   "en": "",
+   "en": "Let's go in, let's go in!!",
    "at": [
     "6F59",
     "6F73"
@@ -2576,7 +2576,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…なんか、[n]ちっちゃい部屋だね。",
-   "en": "",
+   "en": "...It's kinda teeny, isn't it?",
    "at": [
     "7911",
     "7927"
@@ -2605,7 +2605,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "しょうがないよ。[n]ただで泊めて[n]もらってるわけだし。",
-   "en": "",
+   "en": "Can't be helped. They're letting[n]us stay for free, after all.",
    "at": [
     "79AA",
     "79C6",
@@ -2636,7 +2636,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "それにしてもよかったね、[n]ランドールさんがいい人で。",
-   "en": "",
+   "en": "Still, I'm glad[n]Randall-san turned out[n]to be a nice person.",
    "at": [
     "7A2F",
     "7A53"
@@ -2665,7 +2665,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ねぇ、ミュウ？",
-   "en": "",
+   "en": "Right, May?",
    "at": [
     "7B26"
    ],
@@ -2719,7 +2719,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ミュウ？",
-   "en": "",
+   "en": "...May?",
    "at": [
     "7BEE"
    ],
@@ -2746,7 +2746,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…えっ？[n]…な、なんですか、[n]セディさん？",
-   "en": "",
+   "en": "...Oh? Wh-what is it,[n]Sedon-san?",
    "at": [
     "7C67",
     "7C7B",
@@ -2777,7 +2777,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…どうかしたの、[n]ミュウ？",
-   "en": "",
+   "en": "...Is something wrong, May?",
    "at": [
     "7CE2",
     "7CFE"
@@ -2806,7 +2806,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "なんかあんまり元気が[n]ないみたいだけど…",
-   "en": "",
+   "en": "You don't seem to be feeling[n]very well...",
    "at": [
     "7D43",
     "7D63"
@@ -2835,7 +2835,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…そ、そうですか？[n]でもご心配なく…。",
-   "en": "",
+   "en": "...D-do I not? Please, do not[n]worry about me...",
    "at": [
     "7DB2",
     "7DD0"
@@ -2864,7 +2864,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "別になんとも[n]ありませんから…。",
-   "en": "",
+   "en": "It is nothing, really...",
    "at": [
     "7E1F",
     "7E37"
@@ -2893,7 +2893,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "本当に？[n]なんか顔色悪いよ…。",
-   "en": "",
+   "en": "Are you sure? You look kind[n]of pale...",
    "at": [
     "7E86",
     "7E9A"
@@ -2922,7 +2922,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…ありがとう、[n]でも本当に大丈夫だから…。",
-   "en": "",
+   "en": "...Thank you, but I really am[n]all right...",
    "at": [
     "7EEB",
     "7F05"
@@ -2951,7 +2951,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うん……。[n]まぁ、ミュウが[n]そう言うんなら。",
-   "en": "",
+   "en": "Okay... Well, if you say[n]so, May.",
    "at": [
     "7F5C",
     "7F72",
@@ -2982,7 +2982,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミリィ、ミュウも[n]疲れてるみたいだし、[n]少し休もうか？",
-   "en": "",
+   "en": "Millie, May looks tired too.[n]Shall we rest a little?",
    "at": [
     "8055",
     "8071",
@@ -3013,7 +3013,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "うん、そうだね。[n]ミリィも今日１日歩き[n]すぎでもう足パンパン！",
-   "en": "",
+   "en": "Yeah, let's. Millie walked way[n]too much today, and her legs[n]are all swollen up!",
    "at": [
     "810E",
     "812A",
@@ -3044,7 +3044,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミュウも少し[n]休んだほうがいいよ。",
-   "en": "",
+   "en": "You should get a little rest[n]too, May.",
    "at": [
     "8219",
     "8231"
@@ -3073,7 +3073,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "うん…、[n]ありがとうセディさん。",
-   "en": "",
+   "en": "Yes... Thank you, Sedon-san.",
    "at": [
     "82B4",
     "82C8"
@@ -3102,7 +3102,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "それじゃ、お言葉に甘えて、[n]少しだけ休ませて戴きますわ。",
-   "en": "",
+   "en": "Then I will accept your kind[n]offer, and rest for just a[n]little while.",
    "at": [
     "831B",
     "8341"
@@ -3131,7 +3131,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うん、じゃあ[n]ランドールさんの[n]使いの人が呼びに来るまで、[n]休憩時間にしよう。",
-   "en": "",
+   "en": "Okay, then let's take a break[n]until Randall-san's messenger[n]comes to get us.",
    "at": [
     "839A",
     "83B2",
@@ -3164,7 +3164,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "賛成ッ！！",
-   "en": "",
+   "en": "Millie's all for it!!",
    "at": [
     "8475"
    ],
@@ -3191,7 +3191,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "おい君達、この先は立ち入り禁止です。[n]勝手に入らないでもらえますか。",
-   "en": "",
+   "en": "You there, children. No one is allowed past this[n]point. Would you kindly not barge in?",
    "at": [
     "8827",
     "8857"
@@ -3220,7 +3220,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "首相に御用がお有りなら[n]まず第一秘書のこの私を通してもらえますかな？",
-   "en": "",
+   "en": "If you have business with the Prime Minister,[n]you will go through me, his First Secretary,[n]first, hmm?",
    "at": [
     "890C",
     "892E"
@@ -3337,7 +3337,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ん？[n]なんだいミュウ？",
-   "en": "",
+   "en": "Hm? What is it, May?",
    "at": [
     "8C37",
     "8C47"
@@ -3366,7 +3366,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "い、いえ、やっぱり[n]なんでもありません…。",
-   "en": "",
+   "en": "N-no, it is nothing after all...",
    "at": [
     "8C94",
     "8CB2"
@@ -3422,7 +3422,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…ううん、[n]きっと私の考えすぎ…。",
-   "en": "",
+   "en": "...No, I am sure I am only[n]imagining things...",
    "at": [
     "8D8B",
     "8DA1"
@@ -3451,7 +3451,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…どうかしたの？",
-   "en": "",
+   "en": "...Is something wrong?",
    "at": [
     "8E26"
    ],
@@ -3478,7 +3478,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ミリィ、せっかく城下町に[n]来たんだから、[n]もっと綺麗なお部屋に[n]泊まりたかったナ…。",
-   "en": "",
+   "en": "We came all the way to the[n]castle town, so Millie wanted[n]to stay in a prettier room...",
    "at": [
     "8EAB",
     "8ECF",
@@ -3511,7 +3511,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "おいおい、タダで泊まらせてもらってるのに、[n]ぜいたく言っちゃだめだよ。",
-   "en": "",
+   "en": "Hey now, they're letting us[n]stay for free. Don't ask for[n]too much.",
    "at": [
     "8F8C",
     "8FC2"
@@ -3539,7 +3539,7 @@
    "speaker": "バーバ",
    "box": "dialogue",
    "jp": "俺は食料などの生活物資をこの町に運び込むのを[n]生業にしているバイヤーなのだが、最近その量が[n]ハンパじゃない。",
-   "en": "",
+   "en": "I'm a buyer. I make my living bringing food and[n]other supplies into this town, but lately the[n]amounts have been off the charts.",
    "at": [
     "9087",
     "90BF",
@@ -3570,7 +3570,7 @@
    "speaker": "バーバ",
    "box": "dialogue",
    "jp": "いくら城下町といっても、[n]１週間に３隻もの大型船で運び込むほどの食料が[n]必要だとはとても思えんのだが…。",
-   "en": "",
+   "en": "Castle town or not, I can't believe it needs so[n]much food that it takes three big ships a week[n]to bring it in...",
    "at": [
     "9198",
     "91BC",
@@ -3601,7 +3601,7 @@
    "speaker": "バーバ",
    "box": "dialogue",
    "jp": "まぁ、俺としては仕事が増えて嬉しいことなのだ[n]が、それにしてもあの量は尋常じゃないよな…。",
-   "en": "",
+   "en": "Well, more work's fine by me, but still, that much[n]just isn't normal...",
    "at": [
     "92B8",
     "92F0"
@@ -3629,7 +3629,7 @@
    "speaker": "エリーナ",
    "box": "dialogue",
    "jp": "…ねえ、[n]トキめいてる？",
-   "en": "",
+   "en": "...Say, is your heart aflutter?",
    "at": [
     "93C3",
     "93D7"
@@ -3644,7 +3644,7 @@
    "speaker": "エリーナ",
    "box": "dialogue",
    "jp": "[!0][#70]　はい[@]　いいえ",
-   "en": "",
+   "en": "[!0][#70]　Yes[@]　No",
    "at": [
     "9451"
    ],
@@ -3671,7 +3671,7 @@
    "speaker": "エリーナ",
    "box": "dialogue",
    "jp": "わ～っ、よかった、トキめいてるのね！[n]そ～よ、やっぱり青春時代はトキめいてなんぼ！",
-   "en": "",
+   "en": "Oh, I'm so glad! Your heart's aflutter![n]That's right, what's youth for if not a[n]fluttering heart!",
    "at": [
     "9559",
     "9589"
@@ -3700,7 +3700,7 @@
    "speaker": "エリーナ",
    "box": "dialogue",
    "jp": "これからもしっかり恋をして、甘酸っぱい[n]思い出をしっかり胸に焼きつけてね！",
-   "en": "",
+   "en": "Keep on falling in love, and burn those[n]bittersweet memories deep into your heart!",
    "at": [
     "9648",
     "967A"
@@ -3756,7 +3756,7 @@
    "speaker": "エリーナ",
    "box": "dialogue",
    "jp": "え～っ、トキめいてないの…？[n]せっかくの青春時代を無駄に過ごしてるのね。",
-   "en": "",
+   "en": "Whaaat? It isn't aflutter...? You're letting your[n]precious youth go to waste.",
    "at": [
     "97C1",
     "97E9"
@@ -3785,7 +3785,7 @@
    "speaker": "エリーナ",
    "box": "dialogue",
    "jp": "年を重ねた時に後悔しないようにいっぱい恋して[n]いっぱいトキめいたほうがいいわよ。",
-   "en": "",
+   "en": "Fall in love lots and let your heart[n]flutter lots, so you won't have regrets[n]when you're older.",
    "at": [
     "98A6",
     "98DE"
@@ -3814,7 +3814,7 @@
    "speaker": "エリーナ",
    "box": "dialogue",
    "jp": "これからは、しっかりトキめくようにしなさいね。[n]お姉さんとのお・や・く・そ・くよ！",
-   "en": "",
+   "en": "From now on, you make sure that heart of yours[n]flutters. That's a pro-mise with your Big Sis!",
    "at": [
     "9993",
     "99CD"
@@ -3871,7 +3871,7 @@
    "speaker": "エリーナ",
    "box": "dialogue",
    "jp": "私の職業は愛の伝道師。[n]世界中の人達に愛の素晴らしさを伝えるのが、[n]私の使命なの。",
-   "en": "",
+   "en": "I'm an evangelist of love. My mission is to tell[n]people all over the world how wonderful love is.",
    "at": [
     "9B13",
     "9B35",
@@ -3902,7 +3902,7 @@
    "speaker": "エリーナ",
    "box": "dialogue",
    "jp": "…愛する人を守りたい、[n]たったそれだけの気持ちが何かを成し遂げる[n]大きな力になる時だってあります。",
-   "en": "",
+   "en": "...The wish to protect the one you love:[n]sometimes that feeling alone can become a[n]great power that gets things done.",
    "at": [
     "9C12",
     "9C34",
@@ -3933,7 +3933,7 @@
    "speaker": "エリーナ",
    "box": "dialogue",
    "jp": "それほど人を愛するということは、[n]強大なエネルギーなのです。",
-   "en": "",
+   "en": "That's how mighty an energy it is to love[n]someone.",
    "at": [
     "9D1B",
     "9D47"
@@ -3962,7 +3962,7 @@
    "speaker": "エリーナ",
    "box": "dialogue",
    "jp": "あなたも愛する者がいるのなら、[n]その気持ちを大切にしてください。",
-   "en": "",
+   "en": "If there's someone you love too, please treasure[n]that feeling.",
    "at": [
     "9DF4",
     "9E1E"
@@ -3991,7 +3991,7 @@
    "speaker": "エリーナ",
    "box": "dialogue",
    "jp": "それさえ忘れなければ、いつの日かきっと[n]その心があなた自身を守ってくれる[n]時が来るでしょう。",
-   "en": "",
+   "en": "Just don't forget that, and someday the time[n]will surely come when that heart of yours[n]protects you in turn.",
    "at": [
     "9ED1",
     "9F03",
@@ -4021,7 +4021,7 @@
    "speaker": "ベウィン",
    "box": "dialogue",
    "jp": "んが～っ！　ぐは～っ！！",
-   "en": "",
+   "en": "Snrrrk! Ghaaah!!",
    "at": [
     "9FDA"
    ],
@@ -4047,7 +4047,7 @@
    "speaker": "テディ",
    "box": "dialogue",
    "jp": "すみませんお客様、当フロアは[n]ただいまベッドメイキングの最中です。",
-   "en": "",
+   "en": "I'm sorry, dear guests, but we're making up the[n]beds on this floor right now.",
    "at": [
     "A090",
     "A0B8"
@@ -4076,7 +4076,7 @@
    "speaker": "テディ",
    "box": "dialogue",
    "jp": "あまりうろうろなさらず、[n]下のフロアでお待ちください。",
-   "en": "",
+   "en": "Please don't wander around too much, and wait on[n]the floor below.",
    "at": [
     "A16D",
     "A191"
@@ -4105,7 +4105,7 @@
    "speaker": "テディ",
    "box": "dialogue",
    "jp": "帝国の兵士の野郎が[n]使ったシーツは全部捨てなくっちゃ！",
-   "en": "",
+   "en": "Every last sheet those Imperial bastards slept[n]on has got to go!",
    "at": [
     "A244",
     "A262"
@@ -4134,7 +4134,7 @@
    "speaker": "テディ",
    "box": "dialogue",
    "jp": "大切なお客様にあんな奴らが使ったベッドで[n]お休み頂くことなんてできないわ！",
-   "en": "",
+   "en": "I can't have our precious guests sleeping in[n]beds that lot has used!",
    "at": [
     "A315",
     "A349"
@@ -4162,7 +4162,7 @@
    "speaker": "冒険者ラーディ",
    "box": "dialogue",
    "jp": "おや、…君達旅をしてるのかい？",
-   "en": "",
+   "en": "Well now... Are you kids on a journey?",
    "at": [
     "A40F"
    ],
@@ -4175,7 +4175,7 @@
    "speaker": "冒険者ラーディ",
    "box": "dialogue",
    "jp": "[!0][#70]　はい[@]　いいえ",
-   "en": "",
+   "en": "[!0][#70]　Yes[@]　No",
    "at": [
     "A48E"
    ],
@@ -4202,7 +4202,7 @@
    "speaker": "冒険者ラーディ",
    "box": "dialogue",
    "jp": "ほほう、子供達だけで世界を旅してるのか。[n]なかなか見上げたもんだ。",
-   "en": "",
+   "en": "Oho, children traveling the world all on their[n]own! Now that's something to admire.",
    "at": [
     "A59C",
     "A5D0"
@@ -4231,7 +4231,7 @@
    "speaker": "冒険者ラーディ",
    "box": "dialogue",
    "jp": "しかしそれだけに辛いこともあるだろう？[n]よし、ここはひとつおじさんが旅のコツって奴を[n]教えてやろう。",
-   "en": "",
+   "en": "But that must make it hard at times, too, right?[n]All right, let this old hand teach you a trick or[n]two about traveling.",
    "at": [
     "A681",
     "A6B3",
@@ -4262,7 +4262,7 @@
    "speaker": "冒険者ラーディ",
    "box": "dialogue",
    "jp": "旅の途中で困ったらとにかく、その土地の人から[n]出来るだけの情報を集めるんだ。",
-   "en": "",
+   "en": "If you run into trouble on the road, the first[n]thing to do is gather all the information you[n]can from the locals.",
    "at": [
     "A792",
     "A7CA"
@@ -4291,7 +4291,7 @@
    "speaker": "冒険者ラーディ",
    "box": "dialogue",
    "jp": "なんといってもその土地に一番詳しいのは、[n]そこに住む人々なんだからね。",
-   "en": "",
+   "en": "After all, nobody knows a place better than the[n]people who live there.",
    "at": [
     "A881",
     "A8B5"
@@ -4320,7 +4320,7 @@
    "speaker": "冒険者ラーディ",
    "box": "dialogue",
    "jp": "旅は道連れ世は情けと言うだろう？[n]人の助けなくては、旅なんてできないぞ。",
-   "en": "",
+   "en": "You know the saying: \"On the road, a companion;[n]in life, kindness.\" You can't travel without other[n]people's help.",
    "at": [
     "A96A",
     "A996"
@@ -4349,7 +4349,7 @@
    "speaker": "冒険者ラーディ",
    "box": "dialogue",
    "jp": "そうか、まさかとは思ったが、[n]やはり君達のような女子供が旅人なわけないか…。",
-   "en": "",
+   "en": "I see. I did wonder, but of course a bunch of[n]women and children like you wouldn't be[n]travelers...",
    "at": [
     "AA61",
     "AA89"
@@ -4378,7 +4378,7 @@
    "speaker": "冒険者ラーディ",
    "box": "dialogue",
    "jp": "旅って奴を甘く考えちゃいけないぞ。[n]この世の中には未踏の秘境や未知なる魔物が[n]まだまだたくさん存在する。",
-   "en": "",
+   "en": "Never take travel lightly. This world is still[n]full of uncharted lands and unknown monsters.",
    "at": [
     "AB56",
     "AB84",
@@ -4409,7 +4409,7 @@
    "speaker": "冒険者ラーディ",
    "box": "dialogue",
    "jp": "しかし危険を冒した数と同じ喜びもある。[n]それは達成感だ。",
-   "en": "",
+   "en": "But for every danger you brave, there's a joy[n]to match it. The feeling that you've achieved[n]something.",
    "at": [
     "AC6B",
     "AC9D"
@@ -4438,7 +4438,7 @@
    "speaker": "冒険者ラーディ",
    "box": "dialogue",
    "jp": "君達も素晴らしい達成感を感じて欲しい。[n]でなければ旅などする意味はないからな。",
-   "en": "",
+   "en": "I hope you kids get to feel that wonderful sense[n]of achievement too. Without it, there's no point[n]in traveling.",
    "at": [
     "AD46",
     "AD78"
@@ -4466,7 +4466,7 @@
    "speaker": "ガガール",
    "box": "dialogue",
    "jp": "ランドール様の使いの者です。[n]皆さんをお迎えにまいりました。[n]私と一緒に議事堂までいらしてください。",
-   "en": "",
+   "en": "I am a messenger from Randall-sama. I have come[n]to fetch you all. Please come with me to the[n]Assembly Hall.",
    "at": [
     "B09B",
     "B0C3",
@@ -4497,7 +4497,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…あっ、わかりました。",
-   "en": "",
+   "en": "...Oh, all right.",
    "at": [
     "B182"
    ],
@@ -4524,7 +4524,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "おーい、ミュウ、ミリィ、[n]ランドールさんの所に行くよ！",
-   "en": "",
+   "en": "Hey, May, Millie, we're going to see Randall-san!",
    "at": [
     "B2AB",
     "B2CF"
@@ -4552,7 +4552,7 @@
    "speaker": "兵士セデュン",
    "box": "dialogue",
    "jp": "ここはかつては議事堂と呼ばれていた建物。",
-   "en": "",
+   "en": "This building was once called the Assembly Hall.",
    "at": [
     "B3A8"
    ],
@@ -4579,7 +4579,7 @@
    "speaker": "兵士セデュン",
    "box": "dialogue",
    "jp": "国民の中から選出された特定の者が集まり、[n]その者達の力によって国を動かそうと[n]していた場所だ。",
-   "en": "",
+   "en": "Certain people chosen from among the citizens[n]would gather here, and try to run the country[n]by their own power.",
    "at": [
     "B467",
     "B49B",
@@ -4610,7 +4610,7 @@
    "speaker": "兵士セデュン",
    "box": "dialogue",
    "jp": "…しかし限られた者が密室で政治を行うことで、[n]結果的に国は彼らの野望を叶えるための[n]道具となってしまった。",
-   "en": "",
+   "en": "...But with a select few doing politics behind[n]closed doors, the country ended up as a tool for[n]fulfilling their ambitions.",
    "at": [
     "B570",
     "B5A8",
@@ -4641,7 +4641,7 @@
    "speaker": "兵士セデュン",
    "box": "dialogue",
    "jp": "我々はこのような愚かな過ちを繰り返さぬ為にも[n]この建物を閉鎖することにする。",
-   "en": "",
+   "en": "We are closing this building, so that we never[n]repeat such a foolish mistake.",
    "at": [
     "B685",
     "B6BD"
@@ -4670,7 +4670,7 @@
    "speaker": "兵士セデュン",
    "box": "dialogue",
    "jp": "そしてこれからはもっと明るく開かれた場所で、[n]この国の未来を決めていくのだ！",
-   "en": "",
+   "en": "And from now on, we'll decide this country's[n]future somewhere brighter and more open!",
    "at": [
     "B772",
     "B7AA"
@@ -4698,7 +4698,7 @@
    "speaker": "兵士カチュアル",
    "box": "dialogue",
    "jp": "我々フェアルードの人間は結局[n]ランドールという男一人に翻弄されていた…。",
-   "en": "",
+   "en": "In the end, we people of Fairoud were all[n]dancing to the tune of one man, Randall...",
    "at": [
     "B867",
     "B88F"
@@ -4727,7 +4727,7 @@
    "speaker": "兵士カチュアル",
    "box": "dialogue",
    "jp": "…しかしそれというのも我々が他人をあてにし、[n]本来自分で考えねばならぬことまでも[n]任せてしまったからに他ならない。",
-   "en": "",
+   "en": "...But that's only because we relied on others,[n]and left them even the things we should have[n]been thinking about for ourselves.",
    "at": [
     "B952",
     "B98A",
@@ -4758,7 +4758,7 @@
    "speaker": "兵士カチュアル",
    "box": "dialogue",
    "jp": "今になって思えばランドールは[n]そんな私達の弱い心を知り、それを利用する[n]ことで己の野望を叶えようとしたのかもしれんな。",
-   "en": "",
+   "en": "Looking back now, maybe Randall knew how weak[n]our hearts were, and tried to use that to[n]fulfill his own ambitions.",
    "at": [
     "BA71",
     "BA99",
@@ -4788,7 +4788,7 @@
    "speaker": "兵士ベイン",
    "box": "dialogue",
    "jp": "…今になってわかったことだが、[n]ランドールは元々この国の人間ではなかったのだ。",
-   "en": "",
+   "en": "...We've only learned this now, but Randall wasn't[n]from this country in the first place.",
    "at": [
     "BB96",
     "BBC0"
@@ -4817,7 +4817,7 @@
    "speaker": "兵士ベイン",
    "box": "dialogue",
    "jp": "奴はウェルディーンという名の魔導都市から[n]追放された魔導師で、世界の到るところで[n]詐欺を重ねては人の金や地位を奪っていた[n]大悪党だそうだ。",
-   "en": "",
+   "en": "They say he's a mage banished from a city of[n]magic called Weldeen, a real villain who went all[n]over the world swindling people out of their[n]money and rank.",
    "at": [
     "BC83",
     "BCB7",
@@ -4850,7 +4850,7 @@
    "speaker": "兵士ベイン",
    "box": "dialogue",
    "jp": "そんな奴に騙されいたなんて、[n]思い出しただけでも腹が立ってくる。",
-   "en": "",
+   "en": "To think we were fooled by a man like that...[n]Just remembering it makes my blood boil.",
    "at": [
     "BDC0",
     "BDE8"
@@ -4879,7 +4879,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そういえばキートンさんに[n]部屋にいるように[n]言われてたっけ。",
-   "en": "",
+   "en": "Come to think of it,[n]Keaton-san told us to stay in[n]our room.",
    "at": [
     "C234",
     "C258",
@@ -4910,7 +4910,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "使いの人が来るかも[n]しれないし、あまりうろうろ[n]するのはやめとこう。",
-   "en": "",
+   "en": "The messenger might come, so[n]we'd better not wander around[n]too much.",
    "at": [
     "C2C1",
     "C2DF",
@@ -4941,7 +4941,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うう、落ち着かない…。[n]何故だ！？",
-   "en": "",
+   "en": "Ugh, I can't settle down...[n]But why!?",
    "at": [
     "C398",
     "C3BA"

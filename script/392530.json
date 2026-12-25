@@ -19,7 +19,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "では只今より、このサンライズ号を[n]エストリアに向けて出航させる。",
-   "en": "",
+   "en": "Right then! The Sunrise now sets sail for[n]Estoria.",
    "at": [
     "0278",
     "02A4"
@@ -48,7 +48,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "今は皆、出港準備で忙しいゆえ、[n]君達の部屋は出航後に係の船員に案内させる。[n]しばらくここで待っていてくれ。",
-   "en": "",
+   "en": "All hands are busy making ready, so a crewman[n]will show you lads to your cabin once we're[n]under way. Wait here a while, eh?",
    "at": [
     "0353",
     "037D",
@@ -79,7 +79,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "サンライズ号、出港準備ィ～ッ！[n]野郎ども、帆を上げろ！！",
-   "en": "",
+   "en": "Make the Sunrise ready to saaail! Hoist the[n]canvas, ye rascals!!",
    "at": [
     "0C27",
     "0C51"
@@ -108,7 +108,7 @@
    "speaker": "船員ガーダ",
    "box": "dialogue",
    "jp": "帆上げ完了しやしたっ！！",
-   "en": "",
+   "en": "Sails are up, Cap'n!!",
    "at": [
     "0FD0"
    ],
@@ -135,7 +135,7 @@
    "speaker": "船員カーポ",
    "box": "dialogue",
    "jp": "こっちもＯＫでっせ、船長！",
-   "en": "",
+   "en": "All set over here too, Cap'n!",
    "at": [
     "1213"
    ],
@@ -162,7 +162,7 @@
    "speaker": "船員ディール",
    "box": "dialogue",
    "jp": "船首前方異常なし！[n]いつでも出港可能ですぜ、船長！",
-   "en": "",
+   "en": "All clear off the bow! We can leave whenever you[n]say, Cap'n!",
    "at": [
     "1615",
     "1633"
@@ -191,7 +191,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "よし、サンライズ号、出港する！",
-   "en": "",
+   "en": "Aye! The Sunrise is putting to sea!",
    "at": [
     "16E2"
    ],
@@ -218,7 +218,7 @@
    "speaker": "船員ディール",
    "box": "dialogue",
    "jp": "了解しました、船長！！[n]サンライズ号、出港ーーっ！！",
-   "en": "",
+   "en": "Aye aye, Cap'n!! The Sunrise is putting to seaaa!!",
    "at": [
     "1797",
     "17B9"
@@ -247,7 +247,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "うおおーっ、建物が瞬く間に[n]小さくなっていくぜ！",
-   "en": "",
+   "en": "Whoooa, look how fast those[n]buildings are shrinking!",
    "at": [
     "2050",
     "2076"
@@ -276,7 +276,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "それにしてもすごいよな、[n]こんな木の塊が海に浮いている[n]なんて。",
-   "en": "",
+   "en": "It's really something, though.[n]A big hunk of wood like this,[n]floating on the sea.",
    "at": [
     "20C7",
     "20EB",
@@ -307,7 +307,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "自分も乗ってるとはいえ、[n]いまだに信じられないぜ。",
-   "en": "",
+   "en": "I'm standing on it, and I still[n]can't believe it.",
    "at": [
     "2158",
     "217C"
@@ -336,7 +336,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "お前もそう思わないか、[n]セディ？",
-   "en": "",
+   "en": "Don't you think so too, Sedon?",
    "at": [
     "2248",
     "226A"
@@ -393,7 +393,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミリィ、大丈夫かな……。",
-   "en": "",
+   "en": "I hope Millie's all right...",
    "at": [
     "234F"
    ],

@@ -19,7 +19,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…ルーミッ！！",
-   "en": "",
+   "en": "Lumi!!",
    "at": [
     "00DD"
    ],
@@ -46,7 +46,7 @@
    "speaker": "ルーミ",
    "box": "dialogue",
    "jp": "シルバッ！！[n]あなたもキュイ君に…！？",
-   "en": "",
+   "en": "Silva!! Did Kyui-kun bring you here, too...!?",
    "at": [
     "017C",
     "0194"
@@ -75,7 +75,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "キュイ君…！？[n]どういうことだ、[n]それは！？",
-   "en": "",
+   "en": "Kyui-kun...!? What do you[n]mean? Who is that!?",
    "at": [
     "01E9",
     "0203",
@@ -106,7 +106,7 @@
    "speaker": "ルーミ",
    "box": "dialogue",
    "jp": "あなた、[n]自分でここまで来たのっ！？",
-   "en": "",
+   "en": "You mean you came here on your own!?",
    "at": [
     "02BA",
     "02CE"
@@ -135,7 +135,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "ああ、君たちを[n]助けようと思って…。",
-   "en": "",
+   "en": "Yes. I came to save you all...",
    "at": [
     "0325",
     "033F"
@@ -164,7 +164,7 @@
    "speaker": "ルーミ",
    "box": "dialogue",
    "jp": "シルバ、逃げて！[n]今すぐに！！",
-   "en": "",
+   "en": "Silva, run! Right now!!",
    "at": [
     "03E4",
     "0400"
@@ -193,7 +193,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "駄目だ、[n]ルーミを置いては[n]逃げられないよ…！",
-   "en": "",
+   "en": "No. I can't run and leave you[n]behind, Lumi...!",
    "at": [
     "0449",
     "045D",
@@ -224,7 +224,7 @@
    "speaker": "ルーミ",
    "box": "dialogue",
    "jp": "…私のことはいいのっ！！[n]だから早くこの神殿から逃げてっ！！",
-   "en": "",
+   "en": "Don't worry about me!! Just hurry and get out of[n]this temple!!",
    "at": [
     "051C",
     "0540"
@@ -253,7 +253,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…ルーミ……",
-   "en": "",
+   "en": "Lumi...",
    "at": [
     "059F"
    ],
@@ -280,7 +280,7 @@
    "speaker": "ルーミ",
    "box": "dialogue",
    "jp": "シルバ、早くこの神殿から逃げてっ！[n]じゃないと大変なことになっちゃう！！",
-   "en": "",
+   "en": "Silva, hurry, get out of this temple! If you[n]don't, something terrible will happen!!",
    "at": [
     "064C",
     "067A"
@@ -309,7 +309,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…ん、[n]…あれはなんだ…？",
-   "en": "",
+   "en": "Hm? What is that...?",
    "at": [
     "0723",
     "0735"
@@ -337,7 +337,7 @@
    "speaker": "男の子",
    "box": "dialogue",
    "jp": "きゃははははっ！！[n]楽しいね、[n]お姉ちゃんたちっ！",
-   "en": "",
+   "en": "Ahahahaha!! This is fun, isn't[n]it, Big Sis!",
    "at": [
     "0BF2",
     "0C10",
@@ -368,7 +368,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "うんっ、[n]楽しいねっ。",
-   "en": "",
+   "en": "Yes, it is so much fun!",
    "at": [
     "0CAC",
     "0CC0"
@@ -397,7 +397,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…まったく、ミュウは[n]はしゃぎすぎだよ。",
-   "en": "",
+   "en": "Honestly, May, you're getting[n]way too carried away.",
    "at": [
     "0DD2",
     "0DF2"
@@ -426,7 +426,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ここがどこかも[n]わからないってのに…。",
-   "en": "",
+   "en": "We don't even know where we[n]are, and here you are...",
    "at": [
     "0E46",
     "0E60"
@@ -455,7 +455,7 @@
    "speaker": "男の子",
    "box": "dialogue",
    "jp": "…そっちのお姉ちゃん[n]にもそおれっ！！",
-   "en": "",
+   "en": "Here's some for you too, Big[n]Sis! Take thaaat!!",
    "at": [
     "0EEA",
     "0F0A"
@@ -470,7 +470,7 @@
    "speaker": "男の子",
    "box": "dialogue",
    "jp": "[!0][#70]　　　　　　バシャアアッ！！　　　　　　",
-   "en": "",
+   "en": "[!0][#70]　　　　　　　KA-SPLAAASH!!",
    "at": [
     "0F56"
    ],
@@ -497,7 +497,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…あああっ、やったなっ！[n]このガキがっ！！",
-   "en": "",
+   "en": "Aaagh! Now you've done it! You[n]little brat!!",
    "at": [
     "108C",
     "10B0"
@@ -526,7 +526,7 @@
    "speaker": "男の子",
    "box": "dialogue",
    "jp": "…へへへへへ、[n]悔しかったらお姉ちゃんも[n]やってみな！",
-   "en": "",
+   "en": "Hee hee hee! If you're mad, then[n]come and get me, Big Sis!",
    "at": [
     "1134",
     "114E",
@@ -557,7 +557,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…あれはミュウ！！",
-   "en": "",
+   "en": "That's May!!",
    "at": [
     "12CA"
    ],
@@ -584,7 +584,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "それにリリスもいるっ！！",
-   "en": "",
+   "en": "And Lilith's there too!!",
    "at": [
     "134F"
    ],
@@ -611,7 +611,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…おいおい、シルバ、[n]竜なんてどこにも[n]いないぞ…！？",
-   "en": "",
+   "en": "Whoa now, Silva, I don't see a[n]dragon anywhere...!?",
    "at": [
     "13D6",
     "13F6",
@@ -642,7 +642,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…ああ、それにあの少年は[n]いったいなんなんだ…？",
-   "en": "",
+   "en": "No... And who on earth is[n]that boy...?",
    "at": [
     "148F",
     "14B3"
@@ -671,7 +671,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "何がどうなってるんだ、[n]いったい…",
-   "en": "",
+   "en": "What is going on here...?",
    "at": [
     "1506",
     "1528"
@@ -700,7 +700,7 @@
    "speaker": "男の子",
    "box": "dialogue",
    "jp": "…誰なのっ！！？",
-   "en": "",
+   "en": "Who's there!!?",
    "at": [
     "15B5"
    ],
@@ -754,7 +754,7 @@
    "speaker": "男の子",
    "box": "dialogue",
    "jp": "…誰なの君たちはっ！？[n]なぜボクが呼んでないのに[n]ここにいるのっ！？",
-   "en": "",
+   "en": "Who are you!? I didn't call you,[n]so why are you here!?",
    "at": [
     "1776",
     "1798",
@@ -785,7 +785,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…セディさん、[n]レインさんっ！！",
-   "en": "",
+   "en": "Sedon-san! Layne-san!!",
    "at": [
     "1847",
     "1861"
@@ -814,7 +814,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…バブッ、[n]どうしてここにっ！？",
-   "en": "",
+   "en": "Bubb! What are you[n]doing here!?",
    "at": [
     "18E5",
     "18FB"
@@ -843,7 +843,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "助けに来たんだよ！[n]ミュウとリリスを！！",
-   "en": "",
+   "en": "We came to save you! You and[n]Lilith both, May!!",
    "at": [
     "1983",
     "19A1"
@@ -872,7 +872,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…ところでそこの[n]蒼い髪のガキはなんなんだ？",
-   "en": "",
+   "en": "So, who's the brat with the[n]blue hair?",
    "at": [
     "1A29",
     "1A45"
@@ -901,7 +901,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ああ、この子？[n]この子はね……",
-   "en": "",
+   "en": "Oh, this kid? He's, well...",
    "at": [
     "1AA1",
     "1ABD"
@@ -930,7 +930,7 @@
    "speaker": "男の子",
    "box": "dialogue",
    "jp": "…君たち、[n]ここに何しに来たのっ！",
-   "en": "",
+   "en": "You! What did you come[n]here for!?",
    "at": [
     "1B4E",
     "1B64"
@@ -959,7 +959,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…キュイ君ッ！！",
-   "en": "",
+   "en": "Kyui-kun!!",
    "at": [
     "1BEE"
    ],
@@ -1000,7 +1000,7 @@
    "speaker": "男の子",
    "box": "dialogue",
    "jp": "・・・いや、[n]聞かなくてもボクにはわかっているんだ・・・",
-   "en": "",
+   "en": "No... you don't have to tell me. I already know...",
    "at": [
     "1CCA",
     "1CE2"
@@ -1029,7 +1029,7 @@
    "speaker": "男の子",
    "box": "dialogue",
    "jp": "せっかくお姉ちゃん達と友達になったのに・・・",
-   "en": "",
+   "en": "I only just made friends with everybody...",
    "at": [
     "1D41"
    ],
@@ -1056,7 +1056,7 @@
    "speaker": "男の子",
    "box": "dialogue",
    "jp": "やっと独りぼっちじゃなくなったのに・・・！",
-   "en": "",
+   "en": "I finally wasn't all alone anymore...!",
    "at": [
     "1DAC"
    ],
@@ -1083,7 +1083,7 @@
    "speaker": "男の子",
    "box": "dialogue",
    "jp": "・・・それをボクから奪いに来たんでしょう！？",
-   "en": "",
+   "en": "And you came to take that away, didn't you!?",
    "at": [
     "1E10"
    ],
@@ -1110,7 +1110,7 @@
    "speaker": "男の子",
    "box": "dialogue",
    "jp": "そんな奴らは・・・",
-   "en": "",
+   "en": "People like that...",
    "at": [
     "1E76"
    ],
@@ -1137,7 +1137,7 @@
    "speaker": "男の子",
    "box": "dialogue",
    "jp": "・・・そんな奴らは絶対許さないっ！！",
-   "en": "",
+   "en": "I'll never, ever forgive people like that!!",
    "at": [
     "1EC2"
    ],
@@ -1177,7 +1177,7 @@
    "speaker": "男の子",
    "box": "dialogue",
    "jp": "…殺してやるっ！！[n]ボクの友達を奪う奴は[n]みんな殺してやるっ！！",
-   "en": "",
+   "en": "I'll kill you!! I'll kill[n]everybody who tries to[n]take my friends away!!",
    "at": [
     "24B7",
     "24D5",
@@ -1208,7 +1208,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…しょ、[n]少年が竜にっ！！",
-   "en": "",
+   "en": "Th-the boy turned into a[n]dragon!!",
    "at": [
     "276C",
     "2780"
@@ -1237,7 +1237,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…キュイ君ッ！！！",
-   "en": "",
+   "en": "Kyui-kun!!!",
    "at": [
     "2804"
    ],
@@ -1264,7 +1264,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…遂に現れたなっ！[n]蒼い目の竜っ！！！",
-   "en": "",
+   "en": "So you show yourself at[n]last, Blue-Eyed Dragon!!!",
    "at": [
     "2894",
     "28B2"
@@ -1293,7 +1293,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "今までお前が私たち村の民に[n]与え続けてきた恐怖、[n]今ここで断ち切ってやる！！",
-   "en": "",
+   "en": "All the terror you have put[n]our village through... I will[n]end it here and now!!",
    "at": [
     "2906",
     "292C",
@@ -1324,7 +1324,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…で、でもあの竜は[n]人間の男の子じゃ…！",
-   "en": "",
+   "en": "B-but that dragon's a[n]human boy...!",
    "at": [
     "29E4",
     "2A02"
@@ -1353,7 +1353,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "しかし竜になった！[n]ならば私は奴を倒すだけっ！",
-   "en": "",
+   "en": "He turned into a dragon! So I[n]will bring him down. That's all!",
    "at": [
     "2A8F",
     "2AAD"
@@ -1382,7 +1382,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "いくぞ、[n]蒼い目の竜っ！！",
-   "en": "",
+   "en": "Here I come, Blue-Eyed[n]Dragon!!",
    "at": [
     "2B09",
     "2B1D"
@@ -1411,7 +1411,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…やっと…、[n]やっと憎き竜を[n]倒すことができた…。",
-   "en": "",
+   "en": "At last... At last I've brought[n]down that hateful dragon...",
    "at": [
     "344B",
     "3463",
@@ -1442,7 +1442,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "これで村に[n]平和が戻る…",
-   "en": "",
+   "en": "Now the village will have[n]peace again...",
    "at": [
     "34D3",
     "34E9"
@@ -1471,7 +1471,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ミュウ、[n]大丈夫だった？",
-   "en": "",
+   "en": "May, are you all right?",
    "at": [
     "356E",
     "3584"
@@ -1528,7 +1528,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…キュイ君、[n]キュイ君っ、[n]しっかりしてっ！！",
-   "en": "",
+   "en": "Kyui-kun! Kyui-kun! Please,[n]hold on!!",
    "at": [
     "3CA2",
     "3CBA",
@@ -1559,7 +1559,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ミュウ……！？",
-   "en": "",
+   "en": "May...!?",
    "at": [
     "3D58"
    ],
@@ -1586,7 +1586,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "キュイ君っ、[n]お願い、目を覚まして！！",
-   "en": "",
+   "en": "Kyui-kun! Please, open[n]your eyes!!",
    "at": [
     "3DAA",
     "3DC2"
@@ -1642,7 +1642,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…あなた、なんで…[n]なんでこんな酷いことを！！",
-   "en": "",
+   "en": "You... Why? Why would you do such a cruel thing!?",
    "at": [
     "4028",
     "4046"
@@ -1671,7 +1671,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…おい、おい、[n]酷いことったって、[n]相手は竜だぞ！？",
-   "en": "",
+   "en": "Hey, hey. Cruel? That's a dragon!",
    "at": [
     "40D4",
     "40EE",
@@ -1702,7 +1702,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…それにお前もこいつに[n]捕まって、ひどい目に[n]あったんだろ？",
-   "en": "",
+   "en": "It carried you off, too. Didn't it do cruel[n]things to you?",
    "at": [
     "415E",
     "4180",
@@ -1733,7 +1733,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…ひどい目になんか[n]あっていません！！[n]私も、他の娘達も…！",
-   "en": "",
+   "en": "Nobody did anything cruel to[n]us!! Not to me, and not to the[n]other girls...!",
    "at": [
     "41F0",
     "420E",
@@ -1764,7 +1764,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…えっ？[n]じゃあなぜコイツは[n]村の娘達を生け贄に[n]要求したりしたんだ…！？",
-   "en": "",
+   "en": "What? Then why did it demand the village girls[n]as sacrifices...!?",
    "at": [
     "4282",
     "4296",
@@ -1797,7 +1797,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…甘えん坊なのさ。",
-   "en": "",
+   "en": "He's a spoiled little baby, that's all.",
    "at": [
     "4368"
    ],
@@ -1824,7 +1824,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "甘えん坊？",
-   "en": "",
+   "en": "A spoiled little baby?",
    "at": [
     "43BC"
    ],
@@ -1851,7 +1851,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…この子、[n]少し前に母さんを[n]亡くしたらしいんだ…。",
-   "en": "",
+   "en": "It sounds like this kid lost his[n]mother a little while back...",
    "at": [
     "4408",
     "441E",
@@ -1882,7 +1882,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…で、この神殿に[n]ひとりになって寂しい[n]思いをしてた…。",
-   "en": "",
+   "en": "So he was all alone in this[n]temple, and he was lonely...",
    "at": [
     "4492",
     "44AE",
@@ -1913,7 +1913,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…きっとそんな時、[n]偶然村で楽しそうに遊んでる[n]娘の姿でも見たんだろう…。",
-   "en": "",
+   "en": "Then one day he must've[n]happened to see some girls in[n]the village, having fun[n]together...",
    "at": [
     "4520",
     "453E",
@@ -1944,7 +1944,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…自分もその仲間に入りたい。[n]でもどうすればいいのか[n]わからない…。",
-   "en": "",
+   "en": "He wanted to join in, too. But[n]he didn't know how...",
    "at": [
     "45C0",
     "45E8",
@@ -1975,7 +1975,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "だからあんなやり方で[n]自分と遊んでくれる者を探し、[n]ここに連れ去ったんだろうな。",
-   "en": "",
+   "en": "So he went looking for someone[n]to play with him the only way[n]he could think of, and carried[n]them off here.",
    "at": [
     "465A",
     "467A",
@@ -2006,7 +2006,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…キュイ君は友達が[n]欲しかっただけ[n]だったのに！",
-   "en": "",
+   "en": "All Kyui-kun wanted was some[n]friends!",
    "at": [
     "473C",
     "475A",
@@ -2037,7 +2037,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "なのにあなたは…！！",
-   "en": "",
+   "en": "And you...!!",
    "at": [
     "47C2"
    ],
@@ -2092,7 +2092,7 @@
    "speaker": "男の子",
    "box": "dialogue",
    "jp": "……んんんっ…",
-   "en": "",
+   "en": "Nnnngh...",
    "at": [
     "48E8"
    ],
@@ -2119,7 +2119,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…キュイ君っ！！",
-   "en": "",
+   "en": "Kyui-kun!!",
    "at": [
     "4A82"
    ],
@@ -2146,7 +2146,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…キュイ君、[n]無事だったのねっ…！！",
-   "en": "",
+   "en": "Kyui-kun, you are alive...!!",
    "at": [
     "4C1E",
     "4C36"
@@ -2175,7 +2175,7 @@
    "speaker": "男の子",
    "box": "dialogue",
    "jp": "…ミュウ…[n]お姉ちゃん…？",
-   "en": "",
+   "en": "May...? Big Sis...?",
    "at": [
     "4DD8",
     "4DEE"
@@ -2204,7 +2204,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…そうよ、[n]ミュウお姉ちゃんよ！",
-   "en": "",
+   "en": "Yes, that's right. It's your Big Sis May!",
    "at": [
     "4E70",
     "4E86"
@@ -2233,7 +2233,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "キュイ君、体は大丈夫？[n]…ケガはない？",
-   "en": "",
+   "en": "Kyui-kun, are you all right? You aren't hurt?",
    "at": [
     "4EDC",
     "4EFE"
@@ -2262,7 +2262,7 @@
    "speaker": "男の子",
    "box": "dialogue",
    "jp": "うん…、[n]どこも痛くないよ…。",
-   "en": "",
+   "en": "Uh-uh... Nothing hurts...",
    "at": [
     "4F4E",
     "4F62"
@@ -2291,7 +2291,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…そう、[n]よかった…。",
-   "en": "",
+   "en": "Oh, thank goodness...",
    "at": [
     "4FB8",
     "4FCC"
@@ -2320,7 +2320,7 @@
    "speaker": "男の子",
    "box": "dialogue",
    "jp": "…お姉ちゃん、ボクね、[n]とっても恐い夢を見たんだ…。",
-   "en": "",
+   "en": "Big Sis, you know what? I had a really scary[n]dream...",
    "at": [
     "504C",
     "506E"
@@ -2349,7 +2349,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…夢？",
-   "en": "",
+   "en": "A dream?",
    "at": [
     "50CC"
    ],
@@ -2376,7 +2376,7 @@
    "speaker": "男の子",
    "box": "dialogue",
    "jp": "大きな樹が空を飛んで[n]くるんだ。[n]そしてその樹が僕たちを[n]焼き尽くそうとするんだ…。",
-   "en": "",
+   "en": "A great big tree comes flying[n]through the sky. And then the[n]tree tries to burn us all up...",
    "at": [
     "5114",
     "5134",
@@ -2409,7 +2409,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…そうなの…。[n]よっぽど恐い思いを[n]したのね…。",
-   "en": "",
+   "en": "I see... That must have been so scary for you...",
    "at": [
     "51C8",
     "51E2",
@@ -2468,7 +2468,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…悪い、セディ。[n]私は村娘たちを連れて、[n]一足先に帰るよ…。",
-   "en": "",
+   "en": "Sorry, Sedon. I'll take the village girls and go[n]on ahead...",
    "at": [
     "5420",
     "543C",
@@ -2527,7 +2527,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…わかってます。[n]私がみなさんにご迷惑を[n]おかけしたこと…。",
-   "en": "",
+   "en": "I know... I know that I have[n]caused everyone trouble...",
    "at": [
     "5B17",
     "5B33",
@@ -2558,7 +2558,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…そして、[n]いつまでもここに[n]いられないことは…。",
-   "en": "",
+   "en": "And I know that I cannot stay[n]here forever...",
    "at": [
     "5CC2",
     "5CD8",
@@ -2589,7 +2589,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…でも私…、[n]この子を置いては[n]行けない…。",
-   "en": "",
+   "en": "But I... I cannot go and leave[n]this child behind...",
    "at": [
     "5D4A",
     "5D62",
@@ -2620,7 +2620,7 @@
    "speaker": "男の子",
    "box": "dialogue",
    "jp": "…ミュウお姉ちゃん、[n]どこかに行っちゃうの…？",
-   "en": "",
+   "en": "Big Sis May, are you going[n]away...?",
    "at": [
     "5EE5",
     "5F05"
@@ -2649,7 +2649,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ミュウ……",
-   "en": "",
+   "en": "May...",
    "at": [
     "5F91"
    ],
@@ -2676,7 +2676,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そうだ、ミュウ、[n]その少年も僕たちと[n]一緒に来ればいいんだよ！",
-   "en": "",
+   "en": "I know, May! He can just come along with us!",
    "at": [
     "5FED",
     "6009",
@@ -2707,7 +2707,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…いいの、セディ！？",
-   "en": "",
+   "en": "Can he really, Sedon!?",
    "at": [
     "60B3"
    ],
@@ -2734,7 +2734,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "もちろん構わないさ！",
-   "en": "",
+   "en": "Of course he can!",
    "at": [
     "6109"
    ],
@@ -2761,7 +2761,7 @@
    "speaker": "男の子",
    "box": "dialogue",
    "jp": "…ボク、お姉ちゃんと[n]一緒にいられるんなら[n]どこにでも行くよ！",
-   "en": "",
+   "en": "If I can be with my Big Sis, I'll go anywhere!",
    "at": [
     "627D",
     "629D",
@@ -2792,7 +2792,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…じゃあ決まりだね！",
-   "en": "",
+   "en": "Then it's settled!",
    "at": [
     "6343"
    ],
@@ -2819,7 +2819,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…ありがとう、[n]セディ。",
-   "en": "",
+   "en": "Thank you, Sedon.",
    "at": [
     "63D5",
     "63EF"
@@ -2848,7 +2848,7 @@
    "speaker": "キュイ",
    "box": "dialogue",
    "jp": "ボクの名前はキュイ、[n]ヨロシクねっ！",
-   "en": "",
+   "en": "My name's Kyui! Nice to meet you!",
    "at": [
     "6475",
     "6495"
@@ -2877,7 +2877,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "それじゃ、[n]村に戻ろうか。",
-   "en": "",
+   "en": "Well, shall we go back to the village?",
    "at": [
     "6558",
     "656E"
@@ -2906,7 +2906,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "うん、セディ！！",
-   "en": "",
+   "en": "Yes, Sedon!!",
    "at": [
     "65F0"
    ],

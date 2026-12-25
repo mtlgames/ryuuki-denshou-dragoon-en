@@ -32,7 +32,7 @@
    "speaker": "サニー",
    "box": "dialogue",
    "jp": "あら、あなたがたは旅の方ですか？[n]ということは、また船が無事港に戻って来たのね。",
-   "en": "",
+   "en": "Oh, are you travelers? Then that means another[n]ship made it back to port safely.",
    "at": [
     "032E",
     "035A"
@@ -61,7 +61,7 @@
    "speaker": "サニー",
    "box": "dialogue",
    "jp": "ここノベールは、エストリア北部と他の大陸を[n]結ぶ唯一の港。",
-   "en": "",
+   "en": "Nober here is the only port linking northern[n]Estoria with the other continents.",
    "at": [
     "0424",
     "045A"
@@ -90,7 +90,7 @@
    "speaker": "サニー",
    "box": "dialogue",
    "jp": "新しい出会いもあれば、辛い別れもある……[n]そんな、人と人とがすれ違う町。",
-   "en": "",
+   "en": "There are new meetings, and there are painful[n]partings... It's a town where people pass each[n]other by.",
    "at": [
     "04F9",
     "052D"
@@ -119,7 +119,7 @@
    "speaker": "サニー",
    "box": "dialogue",
    "jp": "君たちもたくさんの人と出会いなさいな。",
-   "en": "",
+   "en": "You should meet lots and lots of people, too.",
    "at": [
     "05DC"
    ],
@@ -146,7 +146,7 @@
    "speaker": "サニー",
    "box": "dialogue",
    "jp": "だって、巡り会いは運命のイベント。[n]どうせ１度しかない人生なんだモン、[n]たくさんのイベントがあったほうが[n]楽しいじゃない！",
-   "en": "",
+   "en": "I mean, a chance meeting is an event set up by[n]fate. You only get one life anyway, y'know? So[n]the more events, the more fun it is!",
    "at": [
     "0693",
     "06C1",
@@ -165,7 +165,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]ジェイン",
-   "en": "[!0][#50]Jane",
+   "en": "[!0][#50]Jayne",
    "at": [
     "079D"
    ],
@@ -178,7 +178,7 @@
    "speaker": "ジェイン",
    "box": "dialogue",
    "jp": "オメェら、王都に行くのか？",
-   "en": "",
+   "en": "You guys headin' for the royal capital?",
    "at": [
     "07C4"
    ],
@@ -191,7 +191,7 @@
    "speaker": "ジェイン",
    "box": "dialogue",
    "jp": "[!0][#70]　はい[@]　いいえ",
-   "en": "",
+   "en": "[!0][#70]　Yes[@]　No",
    "at": [
     "083F"
    ],
@@ -218,7 +218,7 @@
    "speaker": "ジェイン",
    "box": "dialogue",
    "jp": "そうか、それならいいことを教えてやろう。",
-   "en": "",
+   "en": "That right? Then lemme tell ya somethin' useful.",
    "at": [
     "094E"
    ],
@@ -245,7 +245,7 @@
    "speaker": "ジェイン",
    "box": "dialogue",
    "jp": "ここノベールの町から南にある王都ラファールに[n]通じる道のりは２つある。",
-   "en": "",
+   "en": "There are two ways to get from Nober here to[n]Rafale, the royal capital down south.",
    "at": [
     "0A09",
     "0A41"
@@ -274,7 +274,7 @@
    "speaker": "ジェイン",
    "box": "dialogue",
    "jp": "１つは西回りの道。[n]この道路は２つの町をつなぐ陸路を確保するため、[n]１０年ほど前に作られた。",
-   "en": "",
+   "en": "One's the West Road. They built it about ten[n]years back, to make sure there was a land[n]route between the two towns.",
    "at": [
     "0AEC",
     "0B0A",
@@ -305,7 +305,7 @@
    "speaker": "ジェイン",
    "box": "dialogue",
    "jp": "途中、特に危険な場所もないので、[n]旅を平穏無事なものにしたいのなら[n]こちらの道がお勧めだ。",
-   "en": "",
+   "en": "There's nothin' very dangerous along the way, so[n]if ya want a nice, quiet trip, that's the one I'd[n]recommend.",
    "at": [
     "0BEF",
     "0C1B",
@@ -336,7 +336,7 @@
    "speaker": "ジェイン",
    "box": "dialogue",
    "jp": "いっぽう東回りの道は『サプライズロード』の[n]異名を持つ難所だ。",
-   "en": "",
+   "en": "The East Road, on the other hand, is a rough[n]one. They've got another name for it: the[n]'Surprise Road'.",
    "at": [
     "0CF0",
     "0D26"
@@ -365,7 +365,7 @@
    "speaker": "ジェイン",
    "box": "dialogue",
    "jp": "その名の通り、いつ魔獣に襲われてもおかしく[n]ないほどの森林や峡谷を越えていかねばならない。",
-   "en": "",
+   "en": "And it lives up to the name. Ya gotta get[n]through forests and gorges where a demon beast[n]could jump ya any time.",
    "at": [
     "0DCB",
     "0E01"
@@ -394,7 +394,7 @@
    "speaker": "ジェイン",
    "box": "dialogue",
    "jp": "昔は多くの旅人がこの険しい道のりを歩き王都へ[n]向かったが、西回りの道が出来てからは物好きな[n]冒険者くらいしか使うことはなくなった。",
-   "en": "",
+   "en": "Lots of travelers used to walk that rugged[n]road to the capital. But since the West Road was[n]built, nobody takes it but a few oddball[n]adventurers.",
    "at": [
     "0EC2",
     "0EFA",
@@ -425,7 +425,7 @@
    "speaker": "ジェイン",
    "box": "dialogue",
    "jp": "君たちも王都を目指すなら素直に西の道を[n]選んだほうがいいぜ。",
-   "en": "",
+   "en": "If you're headin' for the capital too, just be[n]good and take the West Road.",
    "at": [
     "0FEB",
     "101D"
@@ -454,7 +454,7 @@
    "speaker": "ジェイン",
    "box": "dialogue",
    "jp": "もっとも早死にしたかったら止めないけどね。",
-   "en": "",
+   "en": "'Course, if ya wanna die young, I won't stop ya.",
    "at": [
     "10C4"
    ],
@@ -481,7 +481,7 @@
    "speaker": "ジェイン",
    "box": "dialogue",
    "jp": "王都ラファールは、古くから水の都として[n]栄えてきたんだ。",
-   "en": "",
+   "en": "Rafale, the royal capital, has thrived as the[n]city of water since the old days.",
    "at": [
     "118D",
     "11BF"
@@ -510,7 +510,7 @@
    "speaker": "ジェイン",
    "box": "dialogue",
    "jp": "そして国を統治する君主は、それはそれは美しい[n]女王様だと聞く。",
-   "en": "",
+   "en": "And they say the monarch who rules the country[n]is a queen, and a real beauty at that.",
    "at": [
     "1262",
     "129A"
@@ -539,7 +539,7 @@
    "speaker": "ジェイン",
    "box": "dialogue",
    "jp": "もうすぐ４年に１度の建国祭が行われるはずだし、[n]まだ行ったことがないんなら、一度見ておいて[n]損はないぜ。",
-   "en": "",
+   "en": "The Founding Festival's comin' up soon, and[n]that's only once every four years. If ya haven't[n]been there yet, it's well worth a look.",
    "at": [
     "133D",
     "1377",
@@ -570,7 +570,7 @@
    "speaker": "ジェイン",
    "box": "dialogue",
    "jp": "……そうかい、ならいいや。[n]王都に行かないのならボクチンのウンチクを[n]語ることもなかろう……。",
-   "en": "",
+   "en": "...Oh yeah? Fine, then. If ya ain't goin' to the[n]capital, I guess nobody needs to hear li'l ol' me[n]show off what he knows...",
    "at": [
     "1453",
     "1479",
@@ -627,7 +627,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "……セディさん、[n]この兵隊さん返事がないわ。",
-   "en": "",
+   "en": "...Sedon-san, this soldier[n]does not answer.",
    "at": [
     "15F5",
     "1611"
@@ -656,7 +656,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……だ、大丈夫、[n]兵隊さん！！",
-   "en": "",
+   "en": "A-are you all right, Mr.[n]Soldier!?",
    "at": [
     "169A",
     "16B6"
@@ -713,7 +713,7 @@
    "speaker": "駐在兵キッチュ",
    "box": "dialogue",
    "jp": "……ぐう、ぐう……。",
-   "en": "",
+   "en": "...Zzz... zzz...",
    "at": [
     "1808"
    ],
@@ -740,7 +740,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "なんだ、[n]寝ているだけか。",
-   "en": "",
+   "en": "Oh, he's just asleep.",
    "at": [
     "188B",
     "189F"
@@ -769,7 +769,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…で、でもこの兵隊さん、[n]なぜこんな所でお昼寝を…？",
-   "en": "",
+   "en": "B-but why is this soldier[n]taking a nap in a place like[n]this...?",
    "at": [
     "191E",
     "1942"
@@ -798,7 +798,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "兵隊さん、[n]気持ちよさそうに寝てるわ。",
-   "en": "",
+   "en": "He looks so comfortable,[n]sleeping like that.",
    "at": [
     "19DB",
     "19F1"
@@ -827,7 +827,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "起こすのも可哀想だし、[n]そっとしておいて[n]あげましょう。",
-   "en": "",
+   "en": "It would be a shame to wake[n]him. Let's leave him be.",
    "at": [
     "1A48",
     "1A6A",
@@ -858,7 +858,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "それにしても立ったまま寝る[n]なんてのんきな兵隊さんだな。",
-   "en": "",
+   "en": "Still, sleeping standing up?[n]That's one easygoing soldier.",
    "at": [
     "1B03",
     "1B29"
@@ -915,7 +915,7 @@
    "speaker": "駐在兵キッチュ",
    "box": "dialogue",
    "jp": "……ぐう、ぐう……",
-   "en": "",
+   "en": "...Zzz... zzz...",
    "at": [
     "1C9B"
    ],
@@ -942,7 +942,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…この兵隊さんも[n]潮風健康法の最中なんだな…。",
-   "en": "",
+   "en": "So this soldier's in the middle[n]of a Sea Breeze Cure, too...",
    "at": [
     "1D1C",
     "1D38"
@@ -970,7 +970,7 @@
    "speaker": "クウィン",
    "box": "dialogue",
    "jp": "船が帰港した日は、[n]町は決まってお祭り騒ぎになるんだ。",
-   "en": "",
+   "en": "When a ship comes back to port, the whole town[n]turns into a festival. It happens every time.",
    "at": [
     "1DF7",
     "1E15"
@@ -999,7 +999,7 @@
    "speaker": "クウィン",
    "box": "dialogue",
    "jp": "町の入り口あたりでは、出店も出てたし、[n]後で行ってみよっと。",
-   "en": "",
+   "en": "There were some stalls out by the town[n]entrance, too. I think I'll go have a look later.",
    "at": [
     "1ECA",
     "1EFC"
@@ -1028,7 +1028,7 @@
    "speaker": "リーナ",
    "box": "dialogue",
    "jp": "お兄たん、リーナとかくれんぼしない？",
-   "en": "",
+   "en": "Big Bwother, wanna play hide-and-seek with Lina?",
    "at": [
     "1FA7"
    ],
@@ -1041,7 +1041,7 @@
    "speaker": "リーナ",
    "box": "dialogue",
    "jp": "[!0][#70]　はい[@]　いいえ",
-   "en": "",
+   "en": "[!0][#70]　Yes[@]　No",
    "at": [
     "202C"
    ],
@@ -1068,7 +1068,7 @@
    "speaker": "リーナ",
    "box": "dialogue",
    "jp": "よ～し、それじゃあ、リーナ逃げるからね。[n]絶対この町のどこかにかくれてるから、[n]きっと見つけてネッ、お兄ちゃんッ！",
-   "en": "",
+   "en": "Okaaay, then Lina's gonna run and hide! I'll be[n]somewhere in this town, for sure, so you gotta[n]find me, Big Brother!",
    "at": [
     "2132",
     "2166",
@@ -1099,7 +1099,7 @@
    "speaker": "リーナ",
    "box": "dialogue",
    "jp": "もし見つけられたらリーナ、[n]お兄ちゃんにイイものア・ゲ・ル！",
-   "en": "",
+   "en": "If you find Lina, she'll give you something[n]niiice, Big Brother!",
    "at": [
     "2249",
     "226F"
@@ -1128,7 +1128,7 @@
    "speaker": "リーナ",
    "box": "dialogue",
    "jp": "じゃあね～っ！！",
-   "en": "",
+   "en": "Bye-byeee!!",
    "at": [
     "2320"
    ],
@@ -1183,7 +1183,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…約束しちゃったし、[n]かくれんぼ付き合おうか…。",
-   "en": "",
+   "en": "...Well, we did promise. I guess[n]we'd better play hide-and-seek[n]with her...",
    "at": [
     "2410",
     "2430"
@@ -1212,7 +1212,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "おうよ、セディ！[n]イイもの絶対もらおうな！",
-   "en": "",
+   "en": "You bet, Sedon! And we're[n]definitely getting that[n]something nice!",
    "at": [
     "24B9",
     "24D5"
@@ -1269,7 +1269,7 @@
    "speaker": "リーナ",
    "box": "dialogue",
    "jp": "え～っ、リーナつまんな～い！",
-   "en": "",
+   "en": "Awww, that's no fun for Lina!",
    "at": [
     "25D8"
    ],
@@ -1296,7 +1296,7 @@
    "speaker": "リーナ",
    "box": "dialogue",
    "jp": "あ～あ、見つかっちゃった……。[n]リーナ、かくれんぼには自信があったのに……。",
-   "en": "",
+   "en": "Awww, you found me... And Lina thought she was[n]good at hide-and-seek...",
    "at": [
     "2692",
     "26BC"
@@ -1325,7 +1325,7 @@
    "speaker": "リーナ",
    "box": "dialogue",
    "jp": "お兄ちゃん達、かくれんぼの天才だね。[n]それじゃあ約束どおり、いいものあげるよ。",
-   "en": "",
+   "en": "You're hide-and-seek geniuses, Big Brothers.[n]Okay, Lina will give you something nice, just like[n]she promised.",
    "at": [
     "2779",
     "27A9"
@@ -1354,7 +1354,7 @@
    "speaker": "リーナ",
    "box": "dialogue",
    "jp": "はい。",
-   "en": "",
+   "en": "Here!",
    "at": [
     "2862"
    ],
@@ -1367,7 +1367,7 @@
    "speaker": "リーナ",
    "box": "dialogue",
    "jp": "[!0]　[#50]セディ[#70]は[#40]潮風健康法の本[#70]を手に入れた！",
-   "en": "",
+   "en": "[!0]　　[#50]Sedon[#70] got the [#40]Sea Breeze Cure book[#70]!",
    "at": [
     "28A4"
    ],
@@ -1394,7 +1394,7 @@
    "speaker": "リーナ",
    "box": "dialogue",
    "jp": "これ、お姉ちゃんのお部屋から勝手に持って[n]きたんだけど、リーナ、他にあげられるものが[n]ないからこれでかんべんしてね。",
-   "en": "",
+   "en": "Lina took this from her big sister's room[n]without asking. She doesn't have anything else[n]to give you, so please make do with this, okay?",
    "at": [
     "2989",
     "29BD",
@@ -1425,7 +1425,7 @@
    "speaker": "リーナ",
    "box": "dialogue",
    "jp": "私のお姉ちゃん、いろんな健康法にこってるのよ。",
-   "en": "",
+   "en": "My big sister's crazy about all kinds of[n]health cures.",
    "at": [
     "2AAD"
    ],
@@ -1451,7 +1451,7 @@
    "speaker": "ミミン",
    "box": "dialogue",
    "jp": "ここノベールには、他の町にはあまり[n]見られない店がいくつかあるわ。",
-   "en": "",
+   "en": "Here in Nober, we have a few shops you won't[n]often see in other towns.",
    "at": [
     "2B79",
     "2BA7"
@@ -1480,7 +1480,7 @@
    "speaker": "ミミン",
    "box": "dialogue",
    "jp": "たとえば右に見える建物、[n]あれは『カフェレストラン』と言って、[n]コーヒーや軽食しか食べられない食事処なのよ。",
-   "en": "",
+   "en": "Take the building you see on the right. That's[n]what they call a 'cafe-restaurant', and all you[n]can get there is coffee and light meals.",
    "at": [
     "2C56",
     "2C7A",
@@ -1511,7 +1511,7 @@
    "speaker": "ミミン",
    "box": "dialogue",
    "jp": "他にも珍しいお店があるんだけど……[n]あまりおおやけにできるような場所じゃないから、[n]私の口からは言えないわ。",
-   "en": "",
+   "en": "There are other unusual places, too, but...[n]they're not the kind you can talk about in[n]public, so you won't hear it from me.",
    "at": [
     "2D67",
     "2D95",
@@ -1542,7 +1542,7 @@
    "speaker": "ミミン",
    "box": "dialogue",
    "jp": "どんな所か知りたければ自分の足で探すことね。",
-   "en": "",
+   "en": "If you want to know what they're like, go find[n]them on your own two feet.",
    "at": [
     "2E78"
    ],
@@ -1569,7 +1569,7 @@
    "speaker": "ミミン",
    "box": "dialogue",
    "jp": "えっ、ヒント……？[n]なに言ってるの、秘密のお店はヒミツだから[n]楽しいんじゃない。",
-   "en": "",
+   "en": "Huh, a hint...? What are you talking about? A[n]secret shop is only fun because it's a SECRET.",
    "at": [
     "2F40",
     "2F5E",
@@ -1600,7 +1600,7 @@
    "speaker": "ミミン",
    "box": "dialogue",
    "jp": "さあ、私がしっかり伏線張ってあげたんだから、[n]必ず探し当てなさいよ！",
-   "en": "",
+   "en": "Now, I've gone and laid down some proper[n]foreshadowing for you, so you'd better find it!",
    "at": [
     "3035",
     "306D"
@@ -1628,7 +1628,7 @@
    "speaker": "ラーウ",
    "box": "dialogue",
    "jp": "休みの日には海を見ながら昼寝する、[n]これが私の健康の秘訣。",
-   "en": "",
+   "en": "On my days off, I nap while looking out at the[n]sea. That's the secret of my good health.",
    "at": [
     "3121",
     "314F"
@@ -1657,7 +1657,7 @@
    "speaker": "ラーウ",
    "box": "dialogue",
    "jp": "少し肌寒い潮風に吹かれることにより、体の中に[n]溜まった悪い力がみんな風と共に流される！[n]これぞ、私の開発した『潮風健康法』なのだ！",
-   "en": "",
+   "en": "Let that slightly chilly breeze blow over you,[n]and all the bad energy in your body is carried[n]off on the wind! This is the 'Sea Breeze Cure',[n]my very own invention!",
    "at": [
     "31F6",
     "322E",
@@ -1688,7 +1688,7 @@
    "speaker": "ラーウ",
    "box": "dialogue",
    "jp": "君も『潮風健康法』に挑戦してみないか？[n]健康食品詰め合わせがおまけについて、[n]これでたったの９８０ジェルだ！",
-   "en": "",
+   "en": "Why don't you give the 'Sea Breeze Cure' a try,[n]too? With a free assortment of health foods[n]thrown in, it's yours for only 980 gel!",
    "at": [
     "331D",
     "334F",
@@ -1719,7 +1719,7 @@
    "speaker": "ラーウ",
    "box": "dialogue",
    "jp": "分割払いだったら、９８ジェルの１２回払いで[n]いいよ！[n]どうだい、買ってかないか？",
-   "en": "",
+   "en": "Or pay in installments: just 12 payments of 98[n]gel each! What do you say? Care to buy it?",
    "at": [
     "342E",
     "3464",
@@ -1736,7 +1736,7 @@
    "speaker": "ラーウ",
    "box": "dialogue",
    "jp": "[!0][#70]　はい[@]　いいえ",
-   "en": "",
+   "en": "[!0][#70]　Yes[@]　No",
    "at": [
     "34F3"
    ],
@@ -1763,7 +1763,7 @@
    "speaker": "ラーウ",
    "box": "dialogue",
    "jp": "……ちょっと待ってくれ。[n]今出すから……。",
-   "en": "",
+   "en": "...One moment, please. I'll get it out for you...",
    "at": [
     "35F9",
     "361D"
@@ -1792,7 +1792,7 @@
    "speaker": "ラーウ",
    "box": "dialogue",
    "jp": "……おっと、在庫を切らしていた！",
-   "en": "",
+   "en": "...Whoops, I'm out of stock!",
    "at": [
     "36C3"
    ],
@@ -1819,7 +1819,7 @@
    "speaker": "ラーウ",
    "box": "dialogue",
    "jp": "ゴメン、今ちょうど在庫をきらしてしまったよ。[n]悪いがまた今度来てチョーダイ。[n]次までには必ず在庫を入れておくから。",
-   "en": "",
+   "en": "Sorry, I'm all sold out just now. Come back[n]another time, pretty pleeease? I'll be sure to[n]have more in by then.",
    "at": [
     "3774",
     "37AC",
@@ -1850,7 +1850,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "え、遠慮しときます…。",
-   "en": "",
+   "en": "Uh, I think I'll pass...",
    "at": [
     "3870"
    ],
@@ -1877,7 +1877,7 @@
    "speaker": "ラーウ",
    "box": "dialogue",
    "jp": "潮風にあたって元気１００倍！[n]老若男女、みんな揃って潮風にあたって[n]健康まっしぐら！！[n]さあ、君も『潮風健康法』教本を買わないか？",
-   "en": "",
+   "en": "Get out in the sea breeze and feel 100 times[n]better! Young and old, men and women, off to the[n]breeze and straight on to good health!! Now,[n]won't you buy a 'Sea Breeze Cure' textbook, too?",
    "at": [
     "3927",
     "394F",
@@ -1923,7 +1923,7 @@
    "speaker": "シルク",
    "box": "dialogue",
    "jp": "すやすや……。",
-   "en": "",
+   "en": "Zzz... zzz...",
    "at": [
     "3B2E"
    ],
@@ -1950,7 +1950,7 @@
    "speaker": "テディ",
    "box": "dialogue",
    "jp": "何か食べるもの……。",
-   "en": "",
+   "en": "Something to eat...",
    "at": [
     "3BDA"
    ],
@@ -1977,7 +1977,7 @@
    "speaker": "テディ",
    "box": "dialogue",
    "jp": "リンゴ、おいしかったよ…。",
-   "en": "",
+   "en": "The apple was yummy...",
    "at": [
     "3C85"
    ],
@@ -2003,7 +2003,7 @@
    "speaker": "エルル",
    "box": "dialogue",
    "jp": "ねぇミーナ、建国祭には何着ていく？",
-   "en": "",
+   "en": "Hey, Mina, what are you gonna wear to the[n]Founding Festival?",
    "at": [
     "3D69"
    ],
@@ -2030,7 +2030,7 @@
    "speaker": "ミーナ",
    "box": "dialogue",
    "jp": "そうねぇ……、[n]フリルのひらひらついたスカートも可愛いし、",
-   "en": "",
+   "en": "Let's see... A skirt with lots of fluttery frills[n]would be cute...",
    "at": [
     "3E1C",
     "3E36"
@@ -2059,7 +2059,7 @@
    "speaker": "ミーナ",
    "box": "dialogue",
    "jp": "ビシッとスーツで決めるのも捨てがたいし……。",
-   "en": "",
+   "en": "...but going all sharp in a suit is hard to pass[n]up, too...",
    "at": [
     "3EF1"
    ],
@@ -2086,7 +2086,7 @@
    "speaker": "ミーナ",
    "box": "dialogue",
    "jp": "レビンさんとこのビィーナ君、[n]カッコイイと思わない？",
-   "en": "",
+   "en": "Veena-kun, from Levin-san's place... Don't you[n]think he's, like, totally cool?",
    "at": [
     "3FB4",
     "3FDC"
@@ -2115,7 +2115,7 @@
    "speaker": "エルル",
    "box": "dialogue",
    "jp": "うんうん、思う、思う！[n]体つきは細身でちょっとひ弱そうだけど、[n]二重まぶたの潤んだ瞳と、さらっとなびく長髪が[n]中性的で、そこがまたいいのよね。",
-   "en": "",
+   "en": "I do, I do! He's slim and looks kinda frail, but[n]with those big dewy eyes and that long silky[n]hair, he's sorta in between a boy and a girl. And[n]that's what's so great!",
    "at": [
     "4083",
     "40A5",
@@ -2148,7 +2148,7 @@
    "speaker": "エルル",
    "box": "dialogue",
    "jp": "ねえ、カフェレストラン『ショコラ』、[n]あそこのレアチーズケーキ、[n]ちょっと味が変わったと思わない？",
-   "en": "",
+   "en": "Hey, you know the rare cheesecake at that[n]cafe-restaurant, 'Chocolat'? Don't you think it[n]tastes a little different now?",
    "at": [
     "41C6",
     "41F6",
@@ -2179,7 +2179,7 @@
    "speaker": "ミーナ",
    "box": "dialogue",
    "jp": "そうそう、前より甘ったるくなったってゆ～か～、[n]ちょっとこってりした舌触りになっちゃったよね。",
-   "en": "",
+   "en": "Right, right! It's, like, way sweeter than before?[n]And it feels kinda heavy on your tongue now.",
    "at": [
     "42CD",
     "4307"
@@ -2208,7 +2208,7 @@
    "speaker": "エルル",
    "box": "dialogue",
    "jp": "そうね、あの味じゃもう[n]『ショコラ』のレアチーズはパスって感じッ。",
-   "en": "",
+   "en": "Yeah. If that's how it tastes, I'm, like, so over[n]the cheesecake at 'Chocolat'.",
    "at": [
     "43C6",
     "43E8"
@@ -2237,7 +2237,7 @@
    "speaker": "エルル",
    "box": "dialogue",
    "jp": "あ～ぁ、暇ですわ。[n]何か面白いことないのかしら。",
-   "en": "",
+   "en": "Ahh, how dreadfully dull. Is there nothing[n]amusing to do?",
    "at": [
     "44A9",
     "44C7"
@@ -2265,7 +2265,7 @@
    "speaker": "食べ物屋台ダッグの店",
    "box": "dialogue",
    "jp": "ここの特産品、[n]甘酸っぱくてさわやかな青リンゴ！[n]あなたもおひとつどうですかな？",
-   "en": "",
+   "en": "Our local specialty, green apples, tart and[n]sweet and refreshing! How about one for[n]you, too?",
    "at": [
     "4588",
     "45A2",
@@ -2296,7 +2296,7 @@
    "speaker": "食べ物屋台ダッグの店",
    "box": "dialogue",
    "jp": "いちど食べれば夜も眠れず、[n]エストリアのリンゴは世界一ですよ！",
-   "en": "",
+   "en": "One bite, and you'll lie awake at night[n]craving more! Estoria's apples are the best[n]in the world!",
    "at": [
     "46A0",
     "46C6"
@@ -2324,7 +2324,7 @@
    "speaker": "何でも屋ガバード",
    "box": "dialogue",
    "jp": "いらっしゃい、いらっしゃい！[n]名品、珍品バーゲン価格！[n]なんでも揃うガバードのお店はこちらだよ！",
-   "en": "",
+   "en": "Come one, come all! Fine goods and rare goods at[n]bargain prices! Gabard's shop has it all, right[n]this way!",
    "at": [
     "4789",
     "47B1",
@@ -2355,7 +2355,7 @@
    "speaker": "何でも屋ガバード",
    "box": "dialogue",
    "jp": "必ずやお求めのものが見つかる、ガバードの店を[n]お忘れなく！",
-   "en": "",
+   "en": "Whatever you want, you're sure to find it! Don't[n]forget, that's Gabard's shop!",
    "at": [
     "48AD",
     "48E5"
@@ -2383,7 +2383,7 @@
    "speaker": "アクセサリー屋エルス",
    "box": "dialogue",
    "jp": "緑色に輝くヒスイに、青くきらめくサファイア！[n]アクセサリーなら当店におまかせよ！",
-   "en": "",
+   "en": "Jade that shines green, sapphires that sparkle[n]blue! For accessories, leave it all to us!",
    "at": [
     "4996",
     "49CE"
@@ -2412,7 +2412,7 @@
    "speaker": "アクセサリー屋エルス",
    "box": "dialogue",
    "jp": "また来てくれれば、きっとあなたに似合う[n]アクセサリーが見つかると思うの。[n]だから、ね！",
-   "en": "",
+   "en": "Come again, and I'm sure you'll find an accessory[n]that's just right for you. So do, okay?",
    "at": [
     "4AA4",
     "4AD6",
@@ -2442,7 +2442,7 @@
    "speaker": "果物屋ハウゼン",
    "box": "dialogue",
    "jp": "……ったく、変な言いがかりをつけられるは、[n]商品の果物はかっさらわれるわで、[n]さっぱりついとらん！",
-   "en": "",
+   "en": "...Sheesh! First I get accused of nonsense, then[n]I get my fruit swiped. I've got no luck at all!",
    "at": [
     "4BAD",
     "4BE3",
@@ -2473,7 +2473,7 @@
    "speaker": "果物屋ハウゼン",
    "box": "dialogue",
    "jp": "こんな厄日に仕事をしてられるか！[n]もう今日は店じまいだ、帰った帰った！",
-   "en": "",
+   "en": "Who could work on a cursed day like this!? I'm[n]closing up shop! Go on, go home!",
    "at": [
     "4CBC",
     "4CE8"
@@ -2501,7 +2501,7 @@
    "speaker": "ダック",
    "box": "dialogue",
    "jp": "あの女、なんでもこの店の果物に[n]虫が入っていたとかいないとかで、[n]店主に言いがかりをつけているらしいぞ。",
-   "en": "",
+   "en": "That woman's giving the owner a hard time.[n]Something about whether there was or wasn't a[n]worm in this shop's fruit.",
    "at": [
     "4DA3",
     "4DCD",
@@ -2531,7 +2531,7 @@
    "speaker": "ジェニー",
    "box": "dialogue",
    "jp": "これが普通の女性だったら泣き寝入りしちゃう所[n]なのに…。[n]彼女の行動は私たちも見習わなくてはね。",
-   "en": "",
+   "en": "Most women would just cry themselves to sleep[n]over it... The rest of us ought to follow her[n]example.",
    "at": [
     "4EC6",
     "4EFE",
@@ -2562,7 +2562,7 @@
    "speaker": "ジェニー",
    "box": "dialogue",
    "jp": "あんな女性が泥棒だなんて……[n]同じ女性としてショックですわ。",
-   "en": "",
+   "en": "To think a woman like that was a thief... As a[n]woman myself, I am shocked.",
    "at": [
     "4FD3",
     "4FFB"
@@ -2591,7 +2591,7 @@
    "speaker": "ジェニー",
    "box": "dialogue",
    "jp": "最近この町に泥棒が増えた気がするの。[n]王都ラファールに続く山道に盗賊が出るという[n]噂もありますし、物騒な話ですわ。",
-   "en": "",
+   "en": "I feel there have been more thieves in town[n]lately. And they say bandits haunt the mountain[n]road to Rafale, the royal capital. It's most[n]alarming.",
    "at": [
     "50B7",
     "50E7",
@@ -2621,7 +2621,7 @@
    "speaker": "ガバード",
    "box": "dialogue",
    "jp": "う～ん、同業者だから肩を持つわけではないが、[n]それにしても、ハウゼンのオヤジも不運だよなぁ。",
-   "en": "",
+   "en": "Hmm... I'm not taking his side just because we're[n]in the same trade, but old Hausen's had some[n]rotten luck.",
    "at": [
     "51D6",
     "520E"
@@ -2649,7 +2649,7 @@
    "speaker": "ジック",
    "box": "dialogue",
    "jp": "もっとやれ、もっとやれ～っ！",
-   "en": "",
+   "en": "More, more! Let 'em have iiit!",
    "at": [
     "52E1"
    ],
@@ -2676,7 +2676,7 @@
    "speaker": "ジック",
    "box": "dialogue",
    "jp": "ああ、もう喧嘩が終わっちまったぜ。[n]……つまんねぇなぁ。",
-   "en": "",
+   "en": "Aw, the fight's over already. ...What a bore.",
    "at": [
     "5394",
     "53C2"
@@ -2705,7 +2705,7 @@
    "speaker": "ジック",
    "box": "dialogue",
    "jp": "この国の人間は、みんな今の平穏な生活に[n]飽き飽きしてる。",
-   "en": "",
+   "en": "Everybody in this country's sick and tired of[n]living in peace and quiet.",
    "at": [
     "5472",
     "54A4"
@@ -2734,7 +2734,7 @@
    "speaker": "ジック",
    "box": "dialogue",
    "jp": "だからさっきみたいな余興が大好きなのさ！",
-   "en": "",
+   "en": "That's why we love a good sideshow like[n]that one!",
    "at": [
     "5545"
    ],
@@ -2760,7 +2760,7 @@
    "speaker": "エミー",
    "box": "dialogue",
    "jp": "この店の果物には虫が入っているんですって。[n]屋台の食べ物って不潔よねぇ。",
-   "en": "",
+   "en": "They say there are worms in this shop's fruit.[n]Food from stalls is so filthy, isn't it?",
    "at": [
     "560B",
     "5641"
@@ -2789,7 +2789,7 @@
    "speaker": "エミー",
    "box": "dialogue",
    "jp": "ねぇねぇ、知ってる？[n]エストリアって世界の半分もある、[n]大きっな大陸なんだって。",
-   "en": "",
+   "en": "Hey, hey, did you know? Estoria's a[n]really, REALLY big continent. They say[n]it's half the world!",
    "at": [
     "56F4",
     "5714",
@@ -2820,7 +2820,7 @@
    "speaker": "エミー",
    "box": "dialogue",
    "jp": "といっても、実際私が歩いて調べた訳じゃない[n]から本当かどうかは分からないけどね。",
-   "en": "",
+   "en": "Then again, I haven't walked around and checked[n]it myself, so I can't say if it's true or not.",
    "at": [
     "57E9",
     "581F"
@@ -2848,7 +2848,7 @@
    "speaker": "駐在兵エルリッシュ",
    "box": "dialogue",
    "jp": "あの女も女だよな。[n]だいたい果物は自然の木々から採れるんだから、[n]虫ぐらいいたって当然だって～の！",
-   "en": "",
+   "en": "That woman's just as bad, y'know. Fruit grows on[n]trees, out in nature, so OF COURSE there's gonna[n]be a worm or two!",
    "at": [
     "58ED",
     "590B",
@@ -2879,7 +2879,7 @@
    "speaker": "駐在兵エルリッシュ",
    "box": "dialogue",
    "jp": "く～うっ、あの女め！[n]この町の衛兵であるこの私の見ている前で、[n]盗みを働くとは！！",
-   "en": "",
+   "en": "Grrr, that woman! She dared to steal right in[n]front of me, a guard of this very town!!",
    "at": [
     "5A06",
     "5A26",
@@ -2910,7 +2910,7 @@
    "speaker": "駐在兵エルリッシュ",
    "box": "dialogue",
    "jp": "このままでは私の面目はまるつぶれだ！[n]あの盗人、意地でも捕まえてやる……！",
-   "en": "",
+   "en": "At this rate, I'll never be able to show my face[n]again! I'll catch that thief if it's the last thing[n]I do...!",
    "at": [
     "5B09",
     "5B39"
@@ -2938,7 +2938,7 @@
    "speaker": "エルス",
    "box": "dialogue",
    "jp": "いいぞっ、負けるなっ！！",
-   "en": "",
+   "en": "You tell him! Don't let him win!!",
    "at": [
     "5BF4"
    ],
@@ -2964,7 +2964,7 @@
    "speaker": "リンダ",
    "box": "dialogue",
    "jp": "今いいところなのよ！[n]ほら、貴方達も見て行きなさいよ！",
-   "en": "",
+   "en": "It's just getting to the good part! Come on, you[n]guys should stay and watch, too!",
    "at": [
     "5CAA",
     "5CCA"
@@ -2993,7 +2993,7 @@
    "speaker": "リンダ",
    "box": "dialogue",
    "jp": "この町って本当にいろんなものがあるね。[n]屋台にレストラン、ショーパブに格闘賭場……[n]こんなに遊び場があると１日で見きれないよ。",
-   "en": "",
+   "en": "This town's really got everything. Food stalls,[n]restaurants, a show pub, a place to bet on[n]fights... With this many places to have fun, you[n]can't see it all in a day.",
    "at": [
     "5D88",
     "5DBA",
@@ -3024,7 +3024,7 @@
    "speaker": "リンダ",
    "box": "dialogue",
    "jp": "港町だって聞いてたからあんまり期待して[n]なかったけど、これって嬉しい誤算って奴ね。[n]ホント、卒業旅行をここにしてよかったわ。",
-   "en": "",
+   "en": "I heard it was a port town, so I didn't expect[n]much, but I guess this is what they call a happy[n]surprise. I'm so glad I picked this place for my[n]graduation trip.",
    "at": [
     "5EAB",
     "5EDD",
@@ -3055,7 +3055,7 @@
    "speaker": "リンダ",
    "box": "dialogue",
    "jp": "私はリンダ、ハイラッドで学生やってるの。[n]今年の春で卒業だから、休みを利用して[n]ノベールに卒業旅行に来ているのよ。",
-   "en": "",
+   "en": "I'm Linda, and I'm a student in Hailad. I graduate[n]this spring, so I'm using my break to take a[n]graduation trip here to Nober.",
    "at": [
     "5FD7",
     "600B",
@@ -3085,7 +3085,7 @@
    "speaker": "バーン",
    "box": "dialogue",
    "jp": "最近よく、バンダナをした姉ちゃんと[n]小汚ねぇガキが、町の裏通りをうろうろ[n]しているのを見かけるんだよ。",
-   "en": "",
+   "en": "I've been seein' this girl in a bandana and some[n]grubby little brat hangin' around the back[n]streets a lot lately.",
    "at": [
     "60F4",
     "6122",
@@ -3116,7 +3116,7 @@
    "speaker": "バーン",
    "box": "dialogue",
    "jp": "やはりこの事は駐屯兵に話しておくべき[n]だろうか？",
-   "en": "",
+   "en": "You think I oughta tell the garrison about it?",
    "at": [
     "61FF",
     "622F"
@@ -3144,7 +3144,7 @@
    "speaker": "バークレオ",
    "box": "dialogue",
    "jp": "そこで怪しい教材を売ってるおやじがいるだろ？[n]あいつの商売は端から見ていると詐欺同然[n]なんだが本人に自覚がないから始末が悪い。",
-   "en": "",
+   "en": "See that old guy over there, selling those shady[n]textbooks? From the outside, his business looks[n]like a plain swindle, but he has no idea, and[n]that's the worst part.",
    "at": [
     "62D4",
     "630C",
@@ -3175,7 +3175,7 @@
    "speaker": "バークレオ",
    "box": "dialogue",
    "jp": "なんせ自分自身、あんな健康法が本気で効くと[n]思っているんだからね。",
-   "en": "",
+   "en": "I mean, the guy honestly believes that health[n]cure of his works.",
    "at": [
     "63FB",
     "6431"
@@ -3204,7 +3204,7 @@
    "speaker": "カッツ",
    "box": "dialogue",
    "jp": "たべもの、たべもの……。",
-   "en": "",
+   "en": "Food... food...",
    "at": [
     "64E5"
    ],
@@ -3231,7 +3231,7 @@
    "speaker": "カッツ",
    "box": "dialogue",
    "jp": "リリスお姉ちゃんはね、いつも僕たちに[n]食べるものを持ってきてくれるんだ……。",
-   "en": "",
+   "en": "Big Sis Lilith always brings us stuff to eat...",
    "at": [
     "6594",
     "65C4"
@@ -3259,7 +3259,7 @@
    "speaker": "ウッディ",
    "box": "dialogue",
    "jp": "お腹すいたよ……。",
-   "en": "",
+   "en": "I'm hungry...",
    "at": [
     "668A"
    ],
@@ -3286,7 +3286,7 @@
    "speaker": "ウッディ",
    "box": "dialogue",
    "jp": "ふわ～ぁ、お腹いっぱい……。",
-   "en": "",
+   "en": "Yaaawn... I'm all full...",
    "at": [
     "6735"
    ],
@@ -3312,7 +3312,7 @@
    "speaker": "バーニン",
    "box": "dialogue",
    "jp": "かくれんぼ好きのリーナちゃんを[n]見なかったかい？[n]あの子、他の町から旅行者が来るたびに、[n]かくれんぼをしようってねだるんだ。",
-   "en": "",
+   "en": "Have you seen Lina-chan, the girl who loves[n]hide-and-seek? Whenever travelers come from[n]other towns, she begs them to play with her.",
    "at": [
     "67FF",
     "6829",
@@ -3345,7 +3345,7 @@
    "speaker": "バーニン",
    "box": "dialogue",
    "jp": "いままであの子を探そうとして、[n]町で迷った旅行者が何人いることか……。[n]君達も気をつけたほうがいいよ。",
-   "en": "",
+   "en": "I don't know how many travelers have gotten lost[n]in town trying to find that girl... You'd better[n]be careful, too.",
    "at": [
     "692C",
     "6956",
@@ -3376,7 +3376,7 @@
    "speaker": "バーニン",
    "box": "dialogue",
    "jp": "おさげ髪の女の子？[n]い、いや……僕は知らないよ……。",
-   "en": "",
+   "en": "A girl with braids? N-no... I don't know[n]anything...",
    "at": [
     "6A3F",
     "6A5D"
@@ -3391,7 +3391,7 @@
    "speaker": "バーニン",
    "box": "dialogue",
    "jp": "ぷぷぷ……。",
-   "en": "",
+   "en": "Pfff-hee-hee...",
    "at": [
     "6A8E"
    ],
@@ -3418,7 +3418,7 @@
    "speaker": "バーニン",
    "box": "dialogue",
    "jp": "なんで教えてくれなかったのかって？",
-   "en": "",
+   "en": "Why didn't I tell you?",
    "at": [
     "6B33"
    ],
@@ -3445,7 +3445,7 @@
    "speaker": "バーニン",
    "box": "dialogue",
    "jp": "君達がリーナちゃんが目の前にいるのに[n]まるで見えていないかのような聞き方をするから、[n]ちょっとからかったのさ。",
-   "en": "",
+   "en": "Lina-chan was right in front of you, and you[n]asked me as if you couldn't see her at all. So I[n]just teased you a little.",
    "at": [
     "6BE8",
     "6C18",
@@ -3476,7 +3476,7 @@
    "speaker": "バーニン",
    "box": "dialogue",
    "jp": "いや、悪かった、[n]ごめん、ごめん。",
-   "en": "",
+   "en": "No, that was mean of me. Sorry, sorry.",
    "at": [
     "6CFD",
     "6D19"
@@ -3505,7 +3505,7 @@
    "speaker": "バーニン",
    "box": "dialogue",
    "jp": "さあて、またどこかにリーナちゃんと[n]かくれんぼしている奴がいないかな。",
-   "en": "",
+   "en": "Now then, I wonder if there's anybody else[n]around here playing hide-and-seek with[n]Lina-chan.",
    "at": [
     "6DC7",
     "6DF5"
@@ -3533,7 +3533,7 @@
    "speaker": "ファニィ",
    "box": "dialogue",
    "jp": "ここはノベール。[n]エストリア北部と他の大陸とを結ぶ[n]唯一の港がある町よ。",
-   "en": "",
+   "en": "This is Nober. We have the only port that links[n]northern Estoria with the other continents.",
    "at": [
     "6EB0",
     "6ECC",
@@ -3563,7 +3563,7 @@
    "speaker": "ティーン",
    "box": "dialogue",
    "jp": "最近、町のあちこちで小汚い子供が、[n]捨てられてる樽や木箱をあさっているのを[n]よく見かけるのよ。",
-   "en": "",
+   "en": "Lately I keep seeing grubby children all over[n]town, digging through the barrels and crates[n]people have thrown out.",
    "at": [
     "6FAC",
     "6FDA",
@@ -3594,7 +3594,7 @@
    "speaker": "ティーン",
    "box": "dialogue",
    "jp": "……まったく、町の美観を損ねるから、[n]ああゆ～のは早く町からいなくなって[n]欲しいものね。",
-   "en": "",
+   "en": "...Honestly, they spoil the look of the town. I[n]wish that sort would hurry up and go away.",
    "at": [
     "70B1",
     "70E1",
@@ -3625,7 +3625,7 @@
    "speaker": "ティーン",
    "box": "dialogue",
    "jp": "いつのまにか、汚らしい子供達がいなくなったわ。[n]いつもこうだと町が綺麗でいいのにね。",
-   "en": "",
+   "en": "Those filthy children are gone all of a sudden.[n]The town would be so nice and clean if it were[n]always like this.",
    "at": [
     "71B6",
     "71F0"
@@ -3654,7 +3654,7 @@
    "speaker": "テディ",
    "box": "dialogue",
    "jp": "おいしい、おいしい…。",
-   "en": "",
+   "en": "Yum, yum...",
    "at": [
     "72C9"
    ],
@@ -3681,7 +3681,7 @@
    "speaker": "カッツ",
    "box": "dialogue",
    "jp": "お姉ちゃん、[n]いつも食べるものありがとう…。",
-   "en": "",
+   "en": "Thanks for always bringing us food, Big Sis...",
    "at": [
     "7376",
     "738E"
@@ -3710,7 +3710,7 @@
    "speaker": "ウッディ",
    "box": "dialogue",
    "jp": "むしゃ、むしゃ、むしゃ！",
-   "en": "",
+   "en": "Munch, munch, munch!",
    "at": [
     "7445"
    ],
@@ -3763,7 +3763,7 @@
    "speaker": "左の娘",
    "box": "dialogue",
    "jp": "じゃあ手はず通りにね。",
-   "en": "",
+   "en": "Okay, just like we planned.",
    "at": [
     "7623"
    ],
@@ -3789,7 +3789,7 @@
    "speaker": "右の男の子",
    "box": "dialogue",
    "jp": "オッケィ、[n]わかってるって！",
-   "en": "",
+   "en": "Okaaay, I got it, I got it!",
    "at": [
     "76AC",
     "76C2"
@@ -3818,7 +3818,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "あっ、あのお姉さんは…。",
-   "en": "",
+   "en": "Oh, that lady...",
    "at": [
     "7A6B"
    ],
@@ -3856,7 +3856,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "おい、セディ、[n]もう少しこの町でミュウの[n]記憶の手がかりを探そう。",
-   "en": "",
+   "en": "Hey, Sedon, let's look around[n]town a bit more for clues to[n]May's memories.",
    "at": [
     "8229",
     "8243",
@@ -3887,7 +3887,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "これだけの町だ、[n]誰か知っているかもしれない。",
-   "en": "",
+   "en": "In a town this big, somebody[n]might know something.",
    "at": [
     "82BC",
     "82D8"
@@ -3916,7 +3916,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "あっ、あのお姉さんは……。",
-   "en": "",
+   "en": "Oh, that lady...",
    "at": [
     "8E4C"
    ],
@@ -3943,7 +3943,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "ちょっと、オヤジ！[n]アンタの所で買った[n]この洋ナシの中に、[n]イモ虫が入ってたよ！",
-   "en": "",
+   "en": "Hey, old man! I bought this[n]pear from you, and there was[n]a worm in it!",
    "at": [
     "911B",
     "9139",
@@ -3976,7 +3976,7 @@
    "speaker": "果物屋ハウゼン",
    "box": "dialogue",
    "jp": "おいおい娘さん、変な言いがかりはよしてくれよ。[n]うちの果物は新鮮そのものだ。",
-   "en": "",
+   "en": "Now, now, young lady, enough of your nonsense.[n]My fruit's as fresh as fresh can be.",
    "at": [
     "921C",
     "9256"
@@ -4005,7 +4005,7 @@
    "speaker": "果物屋ハウゼン",
    "box": "dialogue",
    "jp": "柔らかな果肉が詰まっていてこそすれ、[n]イモ虫など入っているわけがなかろうが！",
-   "en": "",
+   "en": "It's packed with nice soft flesh, that's what![n]There's no way you'd find a worm in it!",
    "at": [
     "9305",
     "9335"
@@ -4034,7 +4034,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "ンなこと言ったって[n]入ってたモンは[n]入ってたのよ！",
-   "en": "",
+   "en": "Say what you like, if it was in[n]there, it was in there!",
    "at": [
     "93A5",
     "93C3",
@@ -4065,7 +4065,7 @@
    "speaker": "果物屋ハウゼン",
    "box": "dialogue",
    "jp": "うるさい娘さんだな！[n]このワシの店に限って、そんなことが[n]あるわけないだろう？",
-   "en": "",
+   "en": "You're a noisy one, young lady! A thing like that[n]could never happen, not at MY shop!",
    "at": [
     "947E",
     "949E",
@@ -4096,7 +4096,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "それじゃあ、ここにいる[n]みんなに確かめてもらう！？",
-   "en": "",
+   "en": "Then how about we get[n]everybody here to check!?",
    "at": [
     "952A",
     "954C"
@@ -4125,7 +4125,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "あんたのお店の果物を[n]みんなに食べてもらってね。",
-   "en": "",
+   "en": "We'll have 'em all eat some of[n]your fruit.",
    "at": [
     "95B0",
     "95D0"
@@ -4154,7 +4154,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "これだけの大衆の前で、[n]あんたンところの商品の質が[n]問われるんだからね。",
-   "en": "",
+   "en": "The quality of your goods is on[n]trial here, right in front of[n]this big crowd.",
    "at": [
     "9634",
     "9656",
@@ -4185,7 +4185,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "もし虫が１匹でも入ってたら[n]もうこの町では一生商売[n]できなくなるわよ。",
-   "en": "",
+   "en": "If there's even one worm in[n]there, you'll never do[n]business in this town again.",
    "at": [
     "96DA",
     "9700",
@@ -4216,7 +4216,7 @@
    "speaker": "果物屋ハウゼン",
    "box": "dialogue",
    "jp": "そ、それは……。",
-   "en": "",
+   "en": "W-well, that's...",
    "at": [
     "97C7"
    ],
@@ -4243,7 +4243,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "さあ、どうすンのよ、[n]オヤジ！",
-   "en": "",
+   "en": "So, what's it gonna be,[n]old man!?",
    "at": [
     "9821",
     "9841"
@@ -4272,7 +4272,7 @@
    "speaker": "小さな男の子",
    "box": "dialogue",
    "jp": "（……ＯＫ？）",
-   "en": "",
+   "en": "(...OK?)",
    "at": [
     "9C87"
    ],
@@ -4299,7 +4299,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "（ＯＫ、今のうちヨ！）",
-   "en": "",
+   "en": "(OK, do it now!)",
    "at": [
     "9D11"
    ],
@@ -4326,7 +4326,7 @@
    "speaker": "果物屋ハウゼン",
    "box": "dialogue",
    "jp": "おい娘、何を後ろをちらちら見ている？[n]ワシの店になにかいるのか？",
-   "en": "",
+   "en": "Hey, girl, what do you keep peeking behind me[n]for? Is there something in my shop?",
    "at": [
     "9DBF",
     "9DEF"
@@ -4355,7 +4355,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "い、いや、何でもないよ！",
-   "en": "",
+   "en": "N-no, it's nothing!",
    "at": [
     "9EED"
    ],
@@ -4382,7 +4382,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "そ、それよりどうすンの！[n]ここにいるお客みんなに、[n]あんたの店の果物がどんな物か[n]見てもらうの、もらわないの！",
-   "en": "",
+   "en": "A-anyway, what's it gonna be!?[n]Do all these customers get to[n]see what your fruit's like, or[n]don't they!?",
    "at": [
     "9F86",
     "9FAA",
@@ -4415,7 +4415,7 @@
    "speaker": "果物屋ハウゼン",
    "box": "dialogue",
    "jp": "お～し、望むところだ！",
-   "en": "",
+   "en": "Fiiine, bring it on!",
    "at": [
     "A0F5"
    ],
@@ -4442,7 +4442,7 @@
    "speaker": "果物屋ハウゼン",
    "box": "dialogue",
    "jp": "ただしここの皆さまに我が店の果物を味わって[n]もらって、何もなければ貴様、[n]ただではおかないからな！",
-   "en": "",
+   "en": "But if these good people taste my fruit and[n]there's nothing wrong with it, you're not[n]getting off lightly, girl!",
    "at": [
     "A19E",
     "A1D4",
@@ -4473,7 +4473,7 @@
    "speaker": "小さな男の子",
    "box": "dialogue",
    "jp": "（ＯＫだよ、リリス！）",
-   "en": "",
+   "en": "(All OK, Lilith!)",
    "at": [
     "A3C4"
    ],
@@ -4500,7 +4500,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "（よし、[n]あとは私にまかせとき～ぃ！）",
-   "en": "",
+   "en": "(Good. Leave the rest[n]to meee!)",
    "at": [
     "A456",
     "A46A"
@@ -4529,7 +4529,7 @@
    "speaker": "果物屋ハウゼン",
    "box": "dialogue",
    "jp": "おい、娘！[n]貴様なにさっきから１人でぶつぶつ言っとる！",
-   "en": "",
+   "en": "Hey, girl! What are you muttering to yourself[n]about over there!?",
    "at": [
     "A778",
     "A78E"
@@ -4558,7 +4558,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "い、いや…、[n]まあ今回だけは[n]見逃してやるよ。",
-   "en": "",
+   "en": "N-nothing... Well, I'll let you[n]off the hook, just this once.",
    "at": [
     "A91E",
     "A936",
@@ -4589,7 +4589,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "ただし、次からは[n]気をつけるんだぞ、[n]オヤジ！",
-   "en": "",
+   "en": "But you'd better watch it from[n]now on, old man!",
    "at": [
     "A9AA",
     "A9C6",
@@ -4620,7 +4620,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "……じゃあねっ！！",
-   "en": "",
+   "en": "...See ya!!",
    "at": [
     "AA36"
    ],
@@ -4647,7 +4647,7 @@
    "speaker": "果物屋ハウゼン",
    "box": "dialogue",
    "jp": "……なんなんだ、あの娘は？[n]自分からいちゃモンつけて来ておきながら、[n]あっさり帰っちまったよ……。",
-   "en": "",
+   "en": "...What was that girl's problem? She's the one who[n]picked a fight, and then she just up and left...",
    "at": [
     "AE6A",
     "AE90",
@@ -4678,7 +4678,7 @@
    "speaker": "果物屋ハウゼン",
    "box": "dialogue",
    "jp": "……ったく、人騒がせな娘っ子だったぜ……。",
-   "en": "",
+   "en": "...Sheesh, what a troublesome lass...",
    "at": [
     "AF78"
    ],
@@ -4705,7 +4705,7 @@
    "speaker": "果物屋ハウゼン",
    "box": "dialogue",
    "jp": "……んがっ！？",
-   "en": "",
+   "en": "...Gah!?",
    "at": [
     "B0A1"
    ],
@@ -4732,7 +4732,7 @@
    "speaker": "果物屋ハウゼン",
    "box": "dialogue",
    "jp": "う、売り物の果物が、[n]根こそぎなくなってるッ！！",
-   "en": "",
+   "en": "M-my fruit! It's gone, every last piece of it!!",
    "at": [
     "B1AE",
     "B1CE"
@@ -4761,7 +4761,7 @@
    "speaker": "果物屋ハウゼン",
    "box": "dialogue",
    "jp": "あ、あの女…！！[n]はかりやがったなっ！！",
-   "en": "",
+   "en": "Th-that woman...!! She tricked me!!",
    "at": [
     "B2B6",
     "B2D2"

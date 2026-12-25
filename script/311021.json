@@ -18,7 +18,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "やったでしゅ、やったでしゅ！[n]モンスターを倒したでしゅ！",
-   "en": "",
+   "en": "We did it, we did it! We beat[n]the monshtersh!",
    "at": [
     "064C",
     "0674"
@@ -47,7 +47,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "…マールイヤでしゅ…。",
-   "en": "",
+   "en": "Marl doeshn't like thish...",
    "at": [
     "0733"
    ],
@@ -74,7 +74,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "こんなところで[n]死にたくないでしゅ…。",
-   "en": "",
+   "en": "Marl doeshn't want to die in a[n]plashe like thish...",
    "at": [
     "0786",
     "07A0"
@@ -114,7 +114,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "うわ～っ！！[n]モンスターが[n]うじゃうじゃいるでしゅ！",
-   "en": "",
+   "en": "Waaah!! It'sh shwarming with[n]monshtersh!",
    "at": [
     "086A",
     "0882",
@@ -145,7 +145,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ウェルディーンへ行くには、[n]この洞窟を抜けるしかない！",
-   "en": "",
+   "en": "The only way to Weldeen is[n]through this cave!",
    "at": [
     "0921",
     "0947"
@@ -174,7 +174,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "いくよっ、みんなっ！！",
-   "en": "",
+   "en": "Let's go, everybody!!",
    "at": [
     "09D0"
    ],

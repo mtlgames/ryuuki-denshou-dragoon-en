@@ -33,7 +33,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…おい、セディ、[n]あれシルバじゃないか！？",
-   "en": "",
+   "en": "Hey, Sedon, isn't that Silva[n]over there!?",
    "at": [
     "04FE",
     "051A"
@@ -62,7 +62,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ホントだっ！！",
-   "en": "",
+   "en": "You're right, it is!!",
    "at": [
     "05A1"
    ],
@@ -89,7 +89,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…くそっ、こいつら[n]倒しても倒してもキリがない！",
-   "en": "",
+   "en": "Damn it, there's no end to[n]them! I cut them down and more[n]keep coming!",
    "at": [
     "0886",
     "08A4"
@@ -117,7 +117,7 @@
    "speaker": "オーク",
    "box": "dialogue",
    "jp": "[#60]ぐわあおおおおおおおぉっ！！！",
-   "en": "",
+   "en": "[#60]GRAAAAAAOOOOOOOOOH!!!",
    "at": [
     "0960"
    ],
@@ -144,7 +144,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…大変だっ！[n]オークに襲われてる！",
-   "en": "",
+   "en": "Oh no! The orcs are[n]attacking her!",
    "at": [
     "0F9D",
     "0FB5"
@@ -173,7 +173,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "さすがのシルバも、[n]あれだけの数に囲まれちゃ、[n]どうしようもないってわけか。",
-   "en": "",
+   "en": "With that many around her,[n]even the great Silva can't do[n]a thing, huh.",
    "at": [
     "1038",
     "1056",
@@ -204,7 +204,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "レイン、そんなこと言ってる[n]場合じゃないよ！！",
-   "en": "",
+   "en": "Layne, this is no time for[n]that kind of talk!!",
    "at": [
     "10D5",
     "10FB"
@@ -233,7 +233,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…そうだな、[n]早くシルバを助けないと！！",
-   "en": "",
+   "en": "You're right, we've got to help[n]Silva, and fast!!",
    "at": [
     "114A",
     "1162"
@@ -262,7 +262,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…助けないと！！",
-   "en": "",
+   "en": "Gotta help her, an' fast!!",
    "at": [
     "11EF"
    ],
@@ -289,7 +289,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うん、[n]急ごう！！",
-   "en": "",
+   "en": "Yeah, let's hurry!!",
    "at": [
     "123C",
     "124E"
@@ -318,7 +318,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "シルバ、[n]怪我はない！？",
-   "en": "",
+   "en": "Silva, are you hurt!?",
    "at": [
     "1AEE",
     "1B02"
@@ -347,7 +347,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…余計なお世話だ、[n]帰ってくれ、君たち！",
-   "en": "",
+   "en": "I didn't ask for your help. Go[n]home, all of you!",
    "at": [
     "1B89",
     "1BA7"
@@ -404,7 +404,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…どうせ父に私を[n]連れ戻すように言われて、[n]追いかけて来たんだろう？",
-   "en": "",
+   "en": "I suppose my father told you[n]to bring me back, and you came[n]chasing after me?",
    "at": [
     "1C79",
     "1C95",
@@ -435,7 +435,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "私は帰る気なんか全然ないよ。[n]さあ、さっさと帰りな！",
-   "en": "",
+   "en": "I have no intention of going[n]back. Now get out of here,[n]go home!",
    "at": [
     "1D13",
     "1D3B"
@@ -464,7 +464,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…おいシルバ、[n]そんな言い方はないだろ！？",
-   "en": "",
+   "en": "Hey, Silva, you don't have to[n]put it like that, do you!?",
    "at": [
     "1DC5",
     "1DDF"
@@ -493,7 +493,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "俺達は自分の仲間を助けに[n]この洞窟に入ったんだ！",
-   "en": "",
+   "en": "We came into this cave to save[n]our own friends!",
    "at": [
     "1E3B",
     "1E5F"
@@ -522,7 +522,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "で、途中、おまえがオーク共に[n]襲われている所に出くわした[n]から、こうして助太刀して[n]やったのに！",
-   "en": "",
+   "en": "And on the way we ran into you[n]getting mobbed by orcs, so we[n]lent a hand, and this is the[n]thanks we get!?",
    "at": [
     "1EB7",
     "1EDF",
@@ -583,7 +583,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…僕らはミュウ達を[n]助けたいんだ！",
-   "en": "",
+   "en": "We want to save May[n]and Lilith!",
    "at": [
     "1FFD",
     "201B"
@@ -612,7 +612,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…どこにいるのか…。[n]生きてるのかどうかさえ[n]わからないけど…",
-   "en": "",
+   "en": "We don't know where they[n]are... We don't even know if[n]they're alive...",
    "at": [
     "206B",
     "208B",
@@ -643,7 +643,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "でも可能性があるのに[n]じっとしてるのは嫌なんだ！",
-   "en": "",
+   "en": "But if there's a chance, I[n]can't stand just sitting still!",
    "at": [
     "20FF",
     "211F"
@@ -700,7 +700,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…そうか、[n]世の中にはお前たちのような[n]人間もいるんだな…。",
-   "en": "",
+   "en": "I see. So there are people[n]like you in this world...",
    "at": [
     "21FC",
     "2212",
@@ -731,7 +731,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "マナの村の男達は、娘が何人[n]さらわれようとも自分の身を[n]案ずるばかりで誰一人、助けに[n]行こうとはしなかった。",
-   "en": "",
+   "en": "However many girls were taken,[n]the men of Mana feared only[n]for themselves. Not one of[n]them went to help.",
    "at": [
     "228E",
     "22B4",
@@ -764,7 +764,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…そりゃまた根性のない[n]男たちだな。",
-   "en": "",
+   "en": "Well, that's one spineless[n]bunch of men.",
    "at": [
     "238C",
     "23AE"
@@ -793,7 +793,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…だから私は自分の力しか[n]信じられなくなった…。",
-   "en": "",
+   "en": "That's why I came to trust in[n]nothing but my own strength...",
    "at": [
     "23FC",
     "2420"
@@ -850,7 +850,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そうだ、シルバ、[n]この先は一緒に行こうよ！",
-   "en": "",
+   "en": "I know, Silva! Come with us from[n]here on!",
    "at": [
     "252D",
     "254B"
@@ -879,7 +879,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…私がお前たちとか？",
-   "en": "",
+   "en": "Me, go with you?",
    "at": [
     "25A5"
    ],
@@ -906,7 +906,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うん！[n]だって目的が同じなら、[n]一緒に行動したほうが[n]いいでしょ？",
-   "en": "",
+   "en": "Yeah! If we're after the same[n]thing, it's better to stick[n]together, right?",
    "at": [
     "25FB",
     "260D",
@@ -939,7 +939,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "それにさっきみたいに魔物に[n]襲われた時も大勢のほうが[n]心強いし！",
-   "en": "",
+   "en": "And if monsters attack like[n]they did just now, it's safer[n]with lots of us!",
    "at": [
     "269D",
     "26C3",
@@ -998,7 +998,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…そうだな、[n]確かに君の言うとおり[n]かもしれない。",
-   "en": "",
+   "en": "True... You may be right[n]about that.",
    "at": [
     "2787",
     "279F",
@@ -1029,7 +1029,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "わかった、[n]一緒に行こう、セディ。",
-   "en": "",
+   "en": "All right. Let's go[n]together, Sedon.",
    "at": [
     "2841",
     "2857"
@@ -1058,7 +1058,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "よし、[n]それじゃ決まりだね！",
-   "en": "",
+   "en": "Great, then it's settled!",
    "at": [
     "28AF",
     "28C1"
@@ -1087,7 +1087,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "よし、[n]それじゃあ行こう！",
-   "en": "",
+   "en": "Okay, let's go!",
    "at": [
     "2985",
     "2997"
@@ -1116,7 +1116,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミュウ達を…、[n]そしていなくなった[n]村の娘達を探しに！",
-   "en": "",
+   "en": "Let's go find May and[n]Lilith... and the missing[n]village girls too!",
    "at": [
     "29EB",
     "2A05",
@@ -1147,7 +1147,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…ああ、セディ！",
-   "en": "",
+   "en": "Yes, Sedon!",
    "at": [
     "2AA9"
    ],

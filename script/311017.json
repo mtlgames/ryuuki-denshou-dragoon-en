@@ -18,7 +18,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…この世のくずども、[n]思い知ったか！",
-   "en": "",
+   "en": "You scum of the earth! Have[n]you learned your lesson!?",
    "at": [
     "08AE",
     "08CE"
@@ -47,7 +47,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…遂に…！！[n]遂にバシュアを倒したぞ！",
-   "en": "",
+   "en": "At last...!! At last I've[n]beaten Bashua!",
    "at": [
     "0D44",
     "0D5C"
@@ -75,7 +75,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "……くっ、この私が[n]こんな者達に破れるとは…。",
-   "en": "",
+   "en": "Ngh... That I should be[n]defeated by the likes of[n]these...",
    "at": [
     "0DEA",
     "0E08"
@@ -104,7 +104,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…バ、バシュア！[n]貴様だけは…、[n]貴様だけはっ…！！",
-   "en": "",
+   "en": "B-Bashua! You bastard...[n]You're the one man I...!!",
    "at": [
     "0ED3",
     "0EEF",
@@ -135,7 +135,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "そんな腕で私に楯突くとは、[n]愚かな奴らよ…。",
-   "en": "",
+   "en": "To defy me with skill like[n]that... What fools you are...",
    "at": [
     "0FA8",
     "0FCE"
@@ -164,7 +164,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "……くっ…！！[n]やはりバシュアには[n]勝てないのか…！！",
-   "en": "",
+   "en": "Ngh...!! So I really can't beat[n]Bashua after all...!!",
    "at": [
     "104D",
     "1067",

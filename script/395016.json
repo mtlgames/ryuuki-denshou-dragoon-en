@@ -19,7 +19,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…あれは……？",
-   "en": "",
+   "en": "...Is that...?",
    "at": [
     "00B1"
    ],
@@ -46,7 +46,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "…遂にお前の力を[n]借りる時がきた…",
-   "en": "",
+   "en": "...At long last, the time has[n]come to borrow your power...",
    "at": [
     "0275",
     "0291"
@@ -74,7 +74,7 @@
    "speaker": "謎の少女",
    "box": "dialogue",
    "jp": "…はい、[n]マーシュ様…",
-   "en": "",
+   "en": "...Yes, Marsh-sama...",
    "at": [
     "0317",
     "032B"
@@ -103,7 +103,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "今まで傷ついたお前の回復を[n]待つ為、誰の目にもつかぬ様[n]この人の離れた城に隠して[n]きたが…。",
-   "en": "",
+   "en": "Until now, while your wounds[n]healed, I kept you hidden from[n]all eyes in this deserted[n]castle, but...",
    "at": [
     "0389",
     "03AF",
@@ -136,7 +136,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "これからは、[n]私の為に働いて貰うぞ！",
-   "en": "",
+   "en": "From now on, you shall[n]work for me!",
    "at": [
     "0455",
     "046D"
@@ -165,7 +165,7 @@
    "speaker": "謎の少女",
    "box": "dialogue",
    "jp": "はい、マーシュ様の[n]…仰せのままに。",
-   "en": "",
+   "en": "Yes, Marsh-sama. ...As you[n]command.",
    "at": [
     "04C7",
     "04E5"
@@ -194,7 +194,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "いよいよ私のこの手で…、[n]そしてお前の持つ無限なる力に[n]よってこの世界そのものを消し[n]去る時が来たっ！",
-   "en": "",
+   "en": "At last, by my own hand... and[n]by the limitless power you[n]hold, the time has come to[n]erase this world itself!",
    "at": [
     "0547",
     "056B",
@@ -227,7 +227,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "この世界の存在[n]そのものをなっ！",
-   "en": "",
+   "en": "Yes, this world's very[n]existence!",
    "at": [
     "061D",
     "0637"
@@ -256,7 +256,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…なんだとっ！",
-   "en": "",
+   "en": "...What did he say!?",
    "at": [
     "06CA"
    ],
@@ -283,7 +283,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "…誰だね、我々の話を[n]盗み聞きするネズミは…",
-   "en": "",
+   "en": "...Who might you be? A rat,[n]listening in on our[n]conversation...",
    "at": [
     "0831",
     "0851"
@@ -312,7 +312,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "俺たちは、[n]ソルフォルスの戦士だ！",
-   "en": "",
+   "en": "We're warriors of the Solfors!",
    "at": [
     "0A8A",
     "0AA0"
@@ -341,7 +341,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "…ソルフォルスだと。[n]あの解放組織の連中か…",
-   "en": "",
+   "en": "...The Solfors? Ah, that[n]liberation movement...",
    "at": [
     "0B3A",
     "0B5A"
@@ -370,7 +370,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…今の会話聞いたよ、[n]あんた、世界を消し去るって[n]どういうことよ！",
-   "en": "",
+   "en": "...We heard all that. What do[n]you mean, you're going to[n]erase the world!?",
    "at": [
     "0BE4",
     "0C04",
@@ -401,7 +401,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "…ふん、貴様らなどに話した[n]所で仕方のないことだ…。",
-   "en": "",
+   "en": "...Hmph. There is no use in[n]explaining it to the likes[n]of you...",
    "at": [
     "0C8C",
     "0CB2"
@@ -430,7 +430,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…仕方がない！？",
-   "en": "",
+   "en": "...No use!?",
    "at": [
     "0D3E"
    ],
@@ -457,7 +457,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "世の中には神に選ばれた者と[n]そうでないものがいる…。",
-   "en": "",
+   "en": "In this world there are those[n]chosen by God, and those who[n]are not...",
    "at": [
     "0DA0",
     "0DC6"
@@ -486,7 +486,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "そして選ばれなかったものは、[n]必然的に滅んでゆく…、[n]…そういうことだ。",
-   "en": "",
+   "en": "And those who were not[n]chosen will inevitably[n]perish... ...That is how it is.",
    "at": [
     "0E30",
     "0E58",
@@ -517,7 +517,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "答えになっちゃいねぇぜ！",
-   "en": "",
+   "en": "That ain't no kinda answer!",
    "at": [
     "0F00"
    ],
@@ -544,7 +544,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "…貴様らも不運な奴らよ、[n]私の前に姿を現さねば、[n]もう少し長生きできたものを…",
-   "en": "",
+   "en": "...You are an unlucky lot. Had[n]you not shown yourselves[n]before me, you might have[n]lived a little longer...",
    "at": [
     "0F6A",
     "0F8E",
@@ -575,7 +575,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "まあ、アルファの起動調整には[n]ちょうどいい実験台だがな…。",
-   "en": "",
+   "en": "Well, you will make fitting test[n]subjects for calibrating[n]Alpha...",
    "at": [
     "101E",
     "1046"
@@ -604,7 +604,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "アルファよ、[n]あのネズミどもを[n]殺してあげなさい。",
-   "en": "",
+   "en": "Alpha, kindly kill those[n]rats for me.",
    "at": [
     "10F5",
     "110D",
@@ -635,7 +635,7 @@
    "speaker": "アルファ",
    "box": "dialogue",
    "jp": "…はい、[n]マーシュ様…",
-   "en": "",
+   "en": "...Yes, Marsh-sama...",
    "at": [
     "11B1",
     "11C5"
@@ -664,7 +664,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…なんだ、あの女は！！",
-   "en": "",
+   "en": "...Who is that woman!!",
    "at": [
     "1481"
    ],
@@ -691,7 +691,7 @@
    "speaker": "アルファ",
    "box": "dialogue",
    "jp": "キサマらはこの世界に[n]いてはならない存在…",
-   "en": "",
+   "en": "You are beings that must not[n]exist in this world...",
    "at": [
     "150D",
     "152D"
@@ -720,7 +720,7 @@
    "speaker": "アルファ",
    "box": "dialogue",
    "jp": "キサマらはやがて[n]悪夢を産む悪しき存在…",
-   "en": "",
+   "en": "You are evil beings that will[n]one day give birth to[n]nightmares...",
    "at": [
     "1585",
     "15A1"
@@ -749,7 +749,7 @@
    "speaker": "アルファ",
    "box": "dialogue",
    "jp": "だからキサマらを…",
-   "en": "",
+   "en": "And so I will...",
    "at": [
     "15FB"
    ],
@@ -776,7 +776,7 @@
    "speaker": "アルファ",
    "box": "dialogue",
    "jp": "[>][#60]殺す！！[<]",
-   "en": "",
+   "en": "[>][#60]KILL YOU!![<]",
    "at": [
     "1651"
    ],
@@ -803,7 +803,7 @@
    "speaker": "アルファ",
    "box": "dialogue",
    "jp": "くっ…、この私が[n]人間ごときに…！",
-   "en": "",
+   "en": "Kh... That I could be... by mere[n]humans...!",
    "at": [
     "1C5A",
     "1C76"
@@ -832,7 +832,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "まだ完治していないとはいえ、[n]アルファに傷をつけられる人間[n]がこんな世界でもいるとはな…",
-   "en": "",
+   "en": "She is not yet fully healed,[n]true. Yet to think that even[n]in such a world there are[n]humans able to wound Alpha...",
    "at": [
     "1D0A",
     "1D32",
@@ -863,7 +863,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "…本来なら貴様らを地獄に[n]送ってやるところだが、[n]今はアルファを治す方が[n]先決だ…。",
-   "en": "",
+   "en": "...By rights I would send you[n]all to hell, but for now,[n]healing Alpha comes first...",
    "at": [
     "1DC8",
     "1DEC",
@@ -896,7 +896,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "貴様ら、命拾いしたな…",
-   "en": "",
+   "en": "You have escaped with your[n]lives, this time...",
    "at": [
     "1E8C"
    ],
@@ -923,7 +923,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…待てっ！",
-   "en": "",
+   "en": "...Hold it!",
    "at": [
     "219E"
    ],
@@ -950,7 +950,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "貴様たちのことは忘れんよ。",
-   "en": "",
+   "en": "I shall not forget you people.",
    "at": [
     "222C"
    ],
@@ -977,7 +977,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "縁があったらまた会おう…。",
-   "en": "",
+   "en": "If fate allows, let us meet[n]again...",
    "at": [
     "2298"
    ],
@@ -1004,7 +1004,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…うわっ！！",
-   "en": "",
+   "en": "...Whoa!!",
    "at": [
     "2997"
    ],
@@ -1031,7 +1031,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…き、消えた……！",
-   "en": "",
+   "en": "...Th-they vanished...!",
    "at": [
     "2A12"
    ],
@@ -1058,7 +1058,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…奴ら、[n]いったい何者なんだ…！？",
-   "en": "",
+   "en": "...Just who the heck are those[n]two...!?",
    "at": [
     "2A93",
     "2AA7"
@@ -1087,7 +1087,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…なんか[n]変な感じがする…",
-   "en": "",
+   "en": "...Something feels strange...",
    "at": [
     "2B3D",
     "2B51"
@@ -1116,7 +1116,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…変な感じ？[n]それってどういうこと？",
-   "en": "",
+   "en": "...Strange? What do you mean[n]by that?",
    "at": [
     "2BD0",
     "2BE8"
@@ -1145,7 +1145,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うまく説明できないけど、[n]すごく気分が悪い…",
-   "en": "",
+   "en": "I can't explain it very well,[n]but I feel really sick...",
    "at": [
     "2C3B",
     "2C5F"
@@ -1174,7 +1174,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…実は俺もさっきから[n]そうなんだ…",
-   "en": "",
+   "en": "...Truth is, I've been feeling[n]the same for a while now...",
    "at": [
     "2CE5",
     "2D05"
@@ -1203,7 +1203,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…私も気分が悪いわ…",
-   "en": "",
+   "en": "...I feel ill, too...",
    "at": [
     "2D80"
    ],
@@ -1230,7 +1230,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ここの空気のせいかも[n]しれないわね。",
-   "en": "",
+   "en": "It might be the air in here.",
    "at": [
     "2E03",
     "2E23"
@@ -1259,7 +1259,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…どうやらこの城はもう[n]もぬけの殻みたいだし、[n]調べることもないわ。",
-   "en": "",
+   "en": "...Looks like this castle's[n]already been cleared[n]out, so there's nothing[n]left to look into.",
    "at": [
     "2E6E",
     "2E90",
@@ -1290,7 +1290,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "みんな、[n]一度外に戻りましょう。",
-   "en": "",
+   "en": "Come on, everyone, let's go[n]back outside for now.",
    "at": [
     "2F03",
     "2F17"
@@ -1318,7 +1318,7 @@
    "speaker": "帝王ジェダイ＝ガルバード",
    "box": "dialogue",
    "jp": "ついにこの時が来た。[n]父の無念を晴らすこの時が…！",
-   "en": "",
+   "en": "At last, the hour has come.[n]The hour to avenge my[n]father's bitter regret...!",
    "at": [
     "301A",
     "303A"
@@ -1347,7 +1347,7 @@
    "speaker": "帝王ジェダイ＝ガルバード",
    "box": "dialogue",
    "jp": "これというのもすべて[n]マーシュ殿のおかげだ。",
-   "en": "",
+   "en": "And all of this we owe to[n]Marsh-dono.",
    "at": [
     "30A5",
     "30C5"
@@ -1376,7 +1376,7 @@
    "speaker": "帝王ジェダイ＝ガルバード",
    "box": "dialogue",
    "jp": "マーシュ殿が助力してくれたか[n]らこそ、この無敵の機甲師団が[n]組織することができた！",
-   "en": "",
+   "en": "It is thanks to the aid of[n]Marsh-dono that we could raise[n]this invincible armored[n]division!",
    "at": [
     "312A",
     "3152",
@@ -1407,7 +1407,7 @@
    "speaker": "帝王ジェダイ＝ガルバード",
    "box": "dialogue",
    "jp": "さあ皆の者、剣を取れ！[n]父の夢だったこの世界、[n]今こそ我が手中に収めようぞ！",
-   "en": "",
+   "en": "Come, one and all, take up[n]your swords! This world was my[n]father's dream, and now we[n]shall hold it in our hands!",
    "at": [
     "31DF",
     "3201",
@@ -1438,7 +1438,7 @@
    "speaker": "帝王ジェダイ＝ガルバード",
    "box": "dialogue",
    "jp": "偉大なる我が父の願い、[n]このジェダイが必ず[n]かなえてみせる！",
-   "en": "",
+   "en": "The wish of my great father,[n]this Jedai shall fulfill[n]without fail!",
    "at": [
     "32CB",
     "32ED",
@@ -1469,7 +1469,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "ジェダイ皇帝こそ世界の王に[n]ふさわしいお方…",
-   "en": "",
+   "en": "Emperor Jedai alone is worthy[n]to be king of the world...",
    "at": [
     "33A7",
     "33CD"
@@ -1498,7 +1498,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "その皇帝に相応しき玉座を手に[n]入れるべく我々は全力を持って[n]世界制圧に乗り出す！",
-   "en": "",
+   "en": "To win a throne befitting[n]the Emperor, we shall set[n]out with all our might to[n]conquer the world!",
    "at": [
     "342A",
     "3452",
@@ -1529,7 +1529,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "飛空機甲師団は無敵の軍隊！[n]戦略飛空攻撃艇に死角なし！",
-   "en": "",
+   "en": "Our armored air division is an[n]invincible army! Our strategic[n]gunships have no blind spot!",
    "at": [
     "34DB",
     "3501"
@@ -1558,7 +1558,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "さあその命、[n]ジェダイ皇帝に捧げよ！[n]今こそ帝国が世界の覇者と[n]なるときだ！！",
-   "en": "",
+   "en": "Now, offer up your lives to[n]Emperor Jedai! The time has[n]come for the Empire to rule[n]the world!!",
    "at": [
     "3568",
     "3580",
@@ -1591,7 +1591,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "…すべては[n]ジェダイ皇帝のためにっ！！",
-   "en": "",
+   "en": "...All for the sake of[n]Emperor Jedai!!",
    "at": [
     "3621",
     "3637"
@@ -1620,7 +1620,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "…くっくっく！",
-   "en": "",
+   "en": "...Heh heh heh!",
    "at": [
     "36A3"
    ],
@@ -1647,7 +1647,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "…おや、その女は…[n]……ＡＬＰＨＡタイプ…？",
-   "en": "",
+   "en": "...Oh? That woman... ......An[n]ALPHA type...?",
    "at": [
     "373B",
     "3759"
@@ -1704,7 +1704,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "…いや、いくらなんでも[n]自らここに戻ってくる[n]とは思えん…。",
-   "en": "",
+   "en": "...No, surely not. I cannot[n]imagine she would come back[n]here of her own accord...",
    "at": [
     "383F",
     "3861",
@@ -1735,7 +1735,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "私の思い違いか…",
-   "en": "",
+   "en": "I must be mistaken...",
    "at": [
     "38DC"
    ],
@@ -1762,7 +1762,7 @@
    "speaker": "大魔導ドゥフト",
    "box": "dialogue",
    "jp": "あたいら魔導師部隊は、[n]しばらくお城で待機みたい。",
-   "en": "",
+   "en": "Looks like my mage unit's[n]stuck waiting here at the[n]castle for now.",
    "at": [
     "397C",
     "399E"
@@ -1791,7 +1791,7 @@
    "speaker": "大魔導ドゥフト",
    "box": "dialogue",
    "jp": "残念、私もこの溢れる魔力で、[n]逃げまどう人間どもと遊びた[n]かったのに…。",
-   "en": "",
+   "en": "What a shame. With all this[n]magic overflowing in me, I so[n]wanted to play with the humans[n]as they ran for their lives...",
    "at": [
     "39FD",
     "3A25",
@@ -1822,7 +1822,7 @@
    "speaker": "大魔導ドゥフト",
    "box": "dialogue",
    "jp": "は～ぁ、それにしても退屈。[n]どこかに可愛い男の子でも[n]落ちてないかしら…？",
-   "en": "",
+   "en": "Haaah, this is so boring,[n]though. Isn't there a cute boy[n]lying around here[n]somewhere...?",
    "at": [
     "3A9E",
     "3AC4",
@@ -1853,7 +1853,7 @@
    "speaker": "大魔導ドゥフト",
    "box": "dialogue",
    "jp": "…あら、あなた[n]可愛いわねぇ。",
-   "en": "",
+   "en": "...Oh my, aren't you a cutie.",
    "at": [
     "3B7E",
     "3B98"
@@ -1882,7 +1882,7 @@
    "speaker": "大魔導ドゥフト",
    "box": "dialogue",
    "jp": "お姉さんが[n]遊んであげようか？",
-   "en": "",
+   "en": "Want your big sis to play with[n]you, sweetie?",
    "at": [
     "3BEB",
     "3C01"
@@ -1911,7 +1911,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…い、いえ、[n]遠慮しときます…。",
-   "en": "",
+   "en": "...N-no, I think I'll pass,[n]thank you...",
    "at": [
     "3C82",
     "3C9A"
@@ -1940,7 +1940,7 @@
    "speaker": "大魔導ドゥフト",
    "box": "dialogue",
    "jp": "あらそう、[n]残念だわ…。",
-   "en": "",
+   "en": "Oh? What a pity...",
    "at": [
     "3CF1",
     "3D07"
@@ -1969,7 +1969,7 @@
    "speaker": "大魔導ドゥフト",
    "box": "dialogue",
    "jp": "お姉さんと遊びたくなったら[n]いつでもおいで。",
-   "en": "",
+   "en": "If you ever feel like playing[n]with your big sis, come see me[n]any time.",
    "at": [
     "3D9A",
     "3DC0"
@@ -1998,7 +1998,7 @@
    "speaker": "大魔導ドゥフト",
    "box": "dialogue",
    "jp": "君みたいな可愛い子には特別に[n]このドゥフト様がスッゴイこと[n]教えてあげちゃうわよん！",
-   "en": "",
+   "en": "For a cute boy like you,[n]Duft-sama will make an[n]exception and teach you[n]something amaaazing, darling!",
    "at": [
     "3E15",
     "3E3D",
@@ -2029,7 +2029,7 @@
    "speaker": "豪剣のジークハルト",
    "box": "dialogue",
    "jp": "…我が剣は天下の豪剣、[n]ひと振りで大地をも砕く…。",
-   "en": "",
+   "en": "...My sword is the mightiest[n]under heaven. A single swing[n]shatters the very earth...",
    "at": [
     "3F05",
     "3F27"
@@ -2058,7 +2058,7 @@
    "speaker": "豪剣のジークハルト",
    "box": "dialogue",
    "jp": "が同時に悲しみを背負う剣…[n]幾千の人の屍を乗り越えてきた[n]悲しみを…",
-   "en": "",
+   "en": "Yet it is also a sword that[n]bears sorrow... the sorrow of[n]having trodden over[n]thousands of corpses...",
    "at": [
     "3F8A",
     "3FB0",
@@ -2089,7 +2089,7 @@
    "speaker": "豪剣のジークハルト",
    "box": "dialogue",
    "jp": "しかし剣とは所詮人を[n]殺める道具…、そしてそれを[n]極めるものは例外なく殺戮者…",
-   "en": "",
+   "en": "But a sword is, in the end, a[n]tool for killing... and all who[n]master it are, without[n]exception, slayers of men...",
    "at": [
     "402B",
     "404B",
@@ -2120,7 +2120,7 @@
    "speaker": "豪剣のジークハルト",
    "box": "dialogue",
    "jp": "ならば剣に生きる私はその力を[n]最も信頼できるお方に捧げる…[n]それが私の正義…。",
-   "en": "",
+   "en": "Thus I, who live by the sword,[n]offer its power to the one I[n]trust above all... That is my[n]justice...",
    "at": [
     "40D6",
     "40FE",
@@ -2179,7 +2179,7 @@
    "speaker": "豪剣のジークハルト",
    "box": "dialogue",
    "jp": "…剣がざわめいている。[n]早く我を手にとれと…。",
-   "en": "",
+   "en": "...My sword is restless. It bids[n]me take it in hand, and soon...",
    "at": [
     "4244",
     "4266"
@@ -2207,7 +2207,7 @@
    "speaker": "近衛兵ジジバル",
    "box": "dialogue",
    "jp": "ドゥフト様は、神をも越える、[n]巨大な魔法力をお持ちだ。",
-   "en": "",
+   "en": "Duft-sama possesses immense magical power,[n]surpassing even the gods.",
    "at": [
     "431B",
     "4343"
@@ -2236,7 +2236,7 @@
    "speaker": "近衛兵ジジバル",
    "box": "dialogue",
    "jp": "…しかし私はあの巨大な胸の方が[n]神を越えているように思えてならない…。",
-   "en": "",
+   "en": "...But I can't help feeling it's that immense[n]chest of hers that surpasses the gods...",
    "at": [
     "43F4",
     "441E"
@@ -2264,7 +2264,7 @@
    "speaker": "近衛兵ハーンバインド",
    "box": "dialogue",
    "jp": "皇帝陛下の御前である。[n]無礼なきように。",
-   "en": "",
+   "en": "You are in the presence of His Majesty the[n]Emperor. Show due respect.",
    "at": [
     "44E9",
     "450B"
@@ -2292,7 +2292,7 @@
    "speaker": "見張り兵カトラッシュ",
    "box": "dialogue",
    "jp": "見える、見える…、これから炎の海となる[n]ラファールの城がよ～く見えるぞ！",
-   "en": "",
+   "en": "I see it, I see it... Rafale Castle, soon to be a[n]sea of flames. Oh, I see it so clearly!",
    "at": [
     "45C0",
     "45F2"
@@ -2320,7 +2320,7 @@
    "speaker": "見張り兵デディス",
    "box": "dialogue",
    "jp": "海を越えた向こう岸に小さな家が見えるんだ。[n]何もない草原に小さな家が一件だけポツンと…。",
-   "en": "",
+   "en": "I can see a little house on the far shore across[n]the sea. Just one little house, all alone on an[n]empty grassland...",
    "at": [
     "46B3",
     "46E9"
@@ -2349,7 +2349,7 @@
    "speaker": "見張り兵デディス",
    "box": "dialogue",
    "jp": "いったいどんな奴が住んでるんだろうねぇ…？",
-   "en": "",
+   "en": "I wonder what sort of person lives there...?",
    "at": [
     "47B0"
    ],
@@ -2375,7 +2375,7 @@
    "speaker": "帝国衛兵フリード",
    "box": "dialogue",
    "jp": "下で番兵をしているウルディアスの、[n]可愛いもの好きには困ったもんだ。",
-   "en": "",
+   "en": "Urdias, the guard on duty down below, has such a[n]weakness for cute things, it's a real headache.",
    "at": [
     "487B",
     "48A9"
@@ -2404,7 +2404,7 @@
    "speaker": "帝国衛兵フリード",
    "box": "dialogue",
    "jp": "可愛いものが視界に入っただけで、[n]頭の中はそのことしか考えられなくなっちまう。",
-   "en": "",
+   "en": "The moment something cute comes into view, he[n]can't think about anything else.",
    "at": [
     "4964",
     "4990"
@@ -2433,7 +2433,7 @@
    "speaker": "帝国衛兵フリード",
    "box": "dialogue",
    "jp": "…あれさえなければ、ホント、[n]有能な兵士なんだけどな…。",
-   "en": "",
+   "en": "...If it weren't for that, he'd be a really[n]capable soldier...",
    "at": [
     "4A57",
     "4A7F"
@@ -2461,7 +2461,7 @@
    "speaker": "フリード",
    "box": "dialogue",
    "jp": "苦節１２年！[n]遂にこの日が来たっ！",
-   "en": "",
+   "en": "12 years of hardship! At last, this day[n]has come!",
    "at": [
     "4B32",
     "4B4A"
@@ -2490,7 +2490,7 @@
    "speaker": "フリード",
    "box": "dialogue",
    "jp": "こうして…、こうして、[n]憧れの王座でふんぞり返って座れる日がっ！",
-   "en": "",
+   "en": "The day when I can... when I can finally lean back[n]and lord it on the throne of my dreams!",
    "at": [
     "4BF1",
     "4C13"
@@ -2519,7 +2519,7 @@
    "speaker": "フリード",
    "box": "dialogue",
    "jp": "むふふふふ…。",
-   "en": "",
+   "en": "Mmm, heh heh heh heh...",
    "at": [
     "4CCE"
    ],
@@ -2545,7 +2545,7 @@
    "speaker": "なるみ",
    "box": "dialogue",
    "jp": "…いくら移植といっても３ヶ月じゃなぁ。[n]もう少し時間があれば…",
-   "en": "",
+   "en": "...Sure, it's only a port, but 3 months, really...[n]If we just had a little more time...",
    "at": [
     "4D73",
     "4DA5"

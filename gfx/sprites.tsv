@@ -1,0 +1,5 @@
+at	operand	old	new	why
+390094:054E	3	264	360	shop list: 180 px wide instead of 132, English item names are longer
+390094:07C3	3	264	360	the same list when it scrolls
+390094:1261	6	252	316	the "G" after the total is cut out of the price list's first row, which moved
+390094:1292	6	252	316	the "G" after the player's money, the same

@@ -47,7 +47,7 @@
    "speaker": "帝国兵",
    "box": "dialogue",
    "jp": "なんだ、お前たちは！？",
-   "en": "",
+   "en": "Who are you two!?",
    "at": [
     "036B"
    ],
@@ -74,7 +74,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "僕たちベスティーンの村から[n]来たんだけど…。",
-   "en": "",
+   "en": "We came here from the village[n]of Bestine...",
    "at": [
     "03F0",
     "0416"
@@ -103,7 +103,7 @@
    "speaker": "帝国兵",
    "box": "dialogue",
    "jp": "おお、軍の入隊志願者か。[n]話は聞いている。",
-   "en": "",
+   "en": "Oh, you're here to volunteer for the army. We've[n]been told about you.",
    "at": [
     "04B7",
     "04DB"
@@ -132,7 +132,7 @@
    "speaker": "帝国兵",
    "box": "dialogue",
    "jp": "よし、案内するから我々についてこい。",
-   "en": "",
+   "en": "All right, we'll show you the way. Follow us.",
    "at": [
     "057C"
    ],
@@ -185,7 +185,7 @@
    "speaker": "衛兵ジークス",
    "box": "dialogue",
    "jp": "議事堂は現在封鎖されている。[n]あのような惨事が二度と起こらぬように、[n]この建物はいずれ取り壊す予定だ。",
-   "en": "",
+   "en": "The Assembly Hall is currently sealed off. To[n]make sure such a tragedy never happens again,[n]this building is to be torn down.",
    "at": [
     "06B0",
     "06D8",
@@ -215,7 +215,7 @@
    "speaker": "ハービット",
    "box": "dialogue",
    "jp": "ここは元ランドールの屋敷だった場所だ。[n]…でも今は誰も住んではいない。",
-   "en": "",
+   "en": "This used to be Randall's mansion. But nobody[n]lives here now.",
    "at": [
     "07C5",
     "07F7"
@@ -243,7 +243,7 @@
    "speaker": "カゼット",
    "box": "dialogue",
    "jp": "ここはレムリアで最も古い歴史を持ち、[n]そして最も新しい文化を持つ町、フェアルード。",
-   "en": "",
+   "en": "This is Fairoud, the town with the oldest[n]history, and the newest culture, in all of[n]Lemuria.",
    "at": [
     "08B5",
     "08E5"
@@ -272,7 +272,7 @@
    "speaker": "カゼット",
    "box": "dialogue",
    "jp": "さあ、この近代的な町並みを[n]存分に楽しんでいってくれ。",
-   "en": "",
+   "en": "Come, enjoy our modern streets to your heart's[n]content.",
    "at": [
     "09A4",
     "09CA"
@@ -301,7 +301,7 @@
    "speaker": "カゼット",
    "box": "dialogue",
    "jp": "ようこそフェアルードへ！[n]僕たちの祖国、フェアルード王国へっ！！",
-   "en": "",
+   "en": "Welcome to Fairoud! Welcome to our homeland, the[n]Kingdom of Fairoud!!",
    "at": [
     "0A7D",
     "0AA1"
@@ -329,7 +329,7 @@
    "speaker": "レムネア",
    "box": "dialogue",
    "jp": "フェアルード城？[n]ああ、お城ならこの道をまっすぐ行ったところ[n]にある釣り橋を渡れば見えるわよ。",
-   "en": "",
+   "en": "Fairoud Castle? Oh, just go straight down[n]this road and cross the drawbridge, and[n]you'll see it.",
    "at": [
     "0B6E",
     "0B8A",
@@ -360,7 +360,7 @@
    "speaker": "レムネア",
    "box": "dialogue",
    "jp": "でもこの町にとって、あんなお城はただの飾りね。[n]だって王様不在のお城なんて何の役にも[n]立たないもの。",
-   "en": "",
+   "en": "But to this town, that castle's only decoration.[n]I mean, what good is a castle without a king?",
    "at": [
     "0C73",
     "0CAD",
@@ -391,7 +391,7 @@
    "speaker": "レムネア",
    "box": "dialogue",
    "jp": "言っとくけど、あんなお城に行ったって、[n]面白くもなんともないわよ。",
-   "en": "",
+   "en": "Just so you know, there's nothing the least bit[n]fun about going to that castle.",
    "at": [
     "0D89",
     "0DBB"
@@ -420,7 +420,7 @@
    "speaker": "レムネア",
    "box": "dialogue",
    "jp": "あんな古ぼけた城なんて、[n]今時デートスポットにもなりゃしないんだから。",
-   "en": "",
+   "en": "That shabby old castle, it's not even good[n]enough for a date spot these days.",
    "at": [
     "0E68",
     "0E8C"
@@ -449,7 +449,7 @@
    "speaker": "レムネア",
    "box": "dialogue",
    "jp": "それよりもこの城下町で遊んでなさいよ。[n]そのほうが、何倍も楽しいんだから！[n]お姉さんが保証するわッ。",
-   "en": "",
+   "en": "Have fun here in the castle town instead. You'll[n]enjoy it a hundred times more! Big Sis here[n]guarantees it.",
    "at": [
     "0F4B",
     "0F7D",
@@ -480,7 +480,7 @@
    "speaker": "レムネア",
    "box": "dialogue",
    "jp": "…私たちが王国を見捨て、ランドールなどという[n]愚かな男に国を任せたが為に、フェアルードが[n]帝国に与する暗黒の国家となってしまいました。",
-   "en": "",
+   "en": "We turned our backs on the kingdom and left it[n]to a fool like Randall, and so Fairoud became a[n]nation of darkness, in league with the Empire.",
    "at": [
     "105C",
     "1094",
@@ -511,7 +511,7 @@
    "speaker": "レムネア",
    "box": "dialogue",
    "jp": "しかしそれは私たち国民が自分の責任から逃れ、[n]すべてを他人に任せてしまったから。",
-   "en": "",
+   "en": "But that happened because we, the people, ran[n]from our own responsibility and left everything[n]to somebody else.",
    "at": [
     "1189",
     "11C1"
@@ -540,7 +540,7 @@
    "speaker": "レムネア",
    "box": "dialogue",
    "jp": "これからは私たち国民が王国を盛り立て、[n]共により良い国になるよう努力したいと思います。",
-   "en": "",
+   "en": "From now on, we the people want to support the[n]kingdom, and work together to make it a better[n]country.",
    "at": [
     "1276",
     "12A8"
@@ -568,7 +568,7 @@
    "speaker": "エディン",
    "box": "dialogue",
    "jp": "民主国家って言葉、知ってるかい？",
-   "en": "",
+   "en": "Do you know the word \"democracy\"?",
    "at": [
     "1376"
    ],
@@ -581,7 +581,7 @@
    "speaker": "エディン",
    "box": "dialogue",
    "jp": "[!0][#70]　はい[@]　いいえ",
-   "en": "",
+   "en": "[!0][#70]　Yes[@]　No",
    "at": [
     "13F7"
    ],
@@ -608,7 +608,7 @@
    "speaker": "エディン",
    "box": "dialogue",
    "jp": "ほぉ、その若さで知ってるなんてたいしたもんだ。",
-   "en": "",
+   "en": "Oho, you know that at your age? Now that's[n]impressive.",
    "at": [
     "14FF"
    ],
@@ -635,7 +635,7 @@
    "speaker": "エディン",
    "box": "dialogue",
    "jp": "このフェアルードは王政を残しつつも、[n]実質その実権はすべて我々国民がにぎる、[n]民主国家なのだ。",
-   "en": "",
+   "en": "Fairoud still keeps its monarchy, but in[n]practice all the real power is held by us, the[n]people. It is a democracy.",
    "at": [
     "15C0",
     "15F0",
@@ -666,7 +666,7 @@
    "speaker": "エディン",
    "box": "dialogue",
    "jp": "そして毎日、自分自身の生業が忙しい我々の代わ[n]りに政治を統括しているのが[n]「政治統括組織イエロー」、",
-   "en": "",
+   "en": "And since we're busy every day with our own[n]livelihoods, the governing council, \"Yellow,\"[n]manages politics in our place.",
    "at": [
     "16C5",
     "16FD",
@@ -697,7 +697,7 @@
    "speaker": "エディン",
    "box": "dialogue",
    "jp": "…そうだな、わかりやすく言えば、[n]国民が選んだリーダーの集団のことだ。",
-   "en": "",
+   "en": "Let's see... To put it simply, they're a group of[n]leaders chosen by the people.",
    "at": [
     "17D0",
     "17FC"
@@ -726,7 +726,7 @@
    "speaker": "エディン",
    "box": "dialogue",
    "jp": "で、その「イエロー」の面々が国の政治を[n]やってくれるおかげで、僕たち国民は安心して[n]生活する事ができるのさ。",
-   "en": "",
+   "en": "And because the members of \"Yellow\" handle the[n]country's politics for us, we citizens can live[n]our lives with peace of mind.",
    "at": [
     "18B3",
     "18E5",
@@ -757,7 +757,7 @@
    "speaker": "エディン",
    "box": "dialogue",
    "jp": "民主政治とはその名の通り、[n]「民」自身が「民」自身で、「民」自身の為に[n]「政治」を行う事さ。",
-   "en": "",
+   "en": "Democracy is just what its name says:[n]\"government\" of the \"people,\" by the \"people,\"[n]for the \"people.\"",
    "at": [
     "19CD",
     "19F3",
@@ -788,7 +788,7 @@
    "speaker": "エディン",
    "box": "dialogue",
    "jp": "１０年前の戦争で焼け野原となった町が、[n]ここまで復興できたのは誰のおかげでもなく、[n]僕たち民衆自身が努力した賜物なのだよ。",
-   "en": "",
+   "en": "The war ten years ago burned this town to[n]the ground. That it's recovered this far is[n]thanks to no one but us, the people, and our[n]own hard work.",
    "at": [
     "1AD0",
     "1B02",
@@ -819,7 +819,7 @@
    "speaker": "エディン",
    "box": "dialogue",
    "jp": "これからは自国を売ろうなどという愚かな[n]独裁者など産まぬように国民みんなの力を[n]合わせてこの国を盛り立てて行かなければ！",
-   "en": "",
+   "en": "From now on, all of us must join forces and build[n]up this country, so we never again produce a[n]foolish dictator who'd sell his own homeland!",
    "at": [
     "1BF7",
     "1C29",
@@ -850,7 +850,7 @@
    "speaker": "エディン",
    "box": "dialogue",
    "jp": "……その為にはまず私が議員となり、[n]国を左右できる男にならないとな。",
-   "en": "",
+   "en": "...And for that, first I must become a council[n]member, a man who can sway the nation.",
    "at": [
     "1D16",
     "1D44"
@@ -878,7 +878,7 @@
    "speaker": "ジェミニー",
    "box": "dialogue",
    "jp": "さちゅき、お城の壁から背の高いお兄ちゃんが、[n]ロープを使って降りてきたのを見たんだけど…",
-   "en": "",
+   "en": "Sachuki saw a tall big brother come down from[n]the castle wall on a rope...",
    "at": [
     "1E06",
     "1E3E"
@@ -907,7 +907,7 @@
    "speaker": "ジェミニー",
    "box": "dialogue",
    "jp": "…もしかしてドロボウさんかなぁ？",
-   "en": "",
+   "en": "Maybe he's Mister Burglar?",
    "at": [
     "1EFD"
    ],
@@ -934,7 +934,7 @@
    "speaker": "ジェミニー",
    "box": "dialogue",
    "jp": "ねえ知ってる？[n]もうお外に出てもいいんだよ！[n]わ～い、わ～い！！",
-   "en": "",
+   "en": "Hey, guess what? We're allowed to go outside[n]again! Yaaay, yaaay!!",
    "at": [
     "1FB8",
     "1FD2",
@@ -964,7 +964,7 @@
    "speaker": "ゴンス",
    "box": "dialogue",
    "jp": "ぶつぶつぶつ…[n]まったく最近の若い奴らは、[n]日曜の礼拝にすら顔を見せん。",
-   "en": "",
+   "en": "Grumble, grumble... Honestly, young folk these[n]days don't even show their faces at Sunday[n]worship.",
    "at": [
     "20AA",
     "20C4",
@@ -995,7 +995,7 @@
    "speaker": "ゴンス",
    "box": "dialogue",
    "jp": "こんなことでは我々を地上に降ろし、[n]命を授けてくださった星々の神、[n]フィルソレイナ様に申し訳がたたんわい。",
-   "en": "",
+   "en": "At this rate, how can we face Filsoreina-sama,[n]goddess of the stars, who set us down upon the[n]earth and gave us life?",
    "at": [
     "2197",
     "21C5",
@@ -1026,7 +1026,7 @@
    "speaker": "ゴンス",
    "box": "dialogue",
    "jp": "ワシは町をガルバードの奴らに[n]占拠されている間も、毎日兵士どもの[n]目を盗んで教会に祈りに来ていた。",
-   "en": "",
+   "en": "Even while those Galbard scoundrels were[n]occupying the town, I slipped past the soldiers[n]every day and came to the church to pray.",
    "at": [
     "22AC",
     "22D4",
@@ -1057,7 +1057,7 @@
    "speaker": "ゴンス",
    "box": "dialogue",
    "jp": "…今こうして町を我々の手に取り戻すことが[n]出来たのは、きっとフィルソレイナ様に[n]ワシの願いが通じたからに違いないわい、[n]わっはっは！",
-   "en": "",
+   "en": "That we've been able to take the town back[n]with our own hands must be because my[n]prayers reached Filsoreina-sama, mark my[n]words. Wa ha ha!",
    "at": [
     "23B3",
     "23E7",
@@ -1089,7 +1089,7 @@
    "speaker": "ジャン",
    "box": "dialogue",
    "jp": "しっ、静かに！",
-   "en": "",
+   "en": "Shh, quiet!",
    "at": [
     "24FA"
    ],
@@ -1116,7 +1116,7 @@
    "speaker": "ジャン",
    "box": "dialogue",
    "jp": "…い、いや、この堀の魚達は神経質なもんで、[n]うるさくしてると釣れないんだよ。",
-   "en": "",
+   "en": "I-I mean, the fish in this moat are the nervous[n]sort. They won't bite if you make a racket.",
    "at": [
     "2599",
     "25CF"
@@ -1145,7 +1145,7 @@
    "speaker": "ジャン",
    "box": "dialogue",
    "jp": "ふあぁ～ぁ、[n]このままじゃ、今日も晩メシ抜きかなぁ。",
-   "en": "",
+   "en": "Yaaawn... At this rate, it's no supper for me[n]again tonight.",
    "at": [
     "268B",
     "26A3"
@@ -1174,7 +1174,7 @@
    "speaker": "ジャン",
    "box": "dialogue",
    "jp": "ああ、またこうしてノンキに釣りを[n]していられる日が来るなんて…。",
-   "en": "",
+   "en": "Ah, to think the day would come when I could[n]laze around fishing like this again...",
    "at": [
     "2760",
     "278C"
@@ -1203,7 +1203,7 @@
    "speaker": "ジャン",
    "box": "dialogue",
    "jp": "ああ、なんて素晴らしいんだ、[n]自由って奴は！！",
-   "en": "",
+   "en": "Ah, what a wonderful thing it is, this freedom!!",
    "at": [
     "283B",
     "2863"
@@ -1231,7 +1231,7 @@
    "speaker": "ガーナ",
    "box": "dialogue",
    "jp": "フェアルードが再び、[n]昔のような平穏な日々を取り戻せたのは、[n]みんなランドール首相のおかげだよ。",
-   "en": "",
+   "en": "It's all thanks to Prime Minister Randall that[n]Fairoud has got its peaceful days back, just[n]like the old times.",
    "at": [
     "2918",
     "2938",
@@ -1262,7 +1262,7 @@
    "speaker": "ガーナ",
    "box": "dialogue",
    "jp": "…えっ、ランドール首相って誰かって？[n]あんた達、そんなことも知らないのかい？",
-   "en": "",
+   "en": "Huh? Who's Prime Minister Randall? You kids[n]don't even know that?",
    "at": [
     "2A1D",
     "2A4D"
@@ -1291,7 +1291,7 @@
    "speaker": "ガーナ",
    "box": "dialogue",
    "jp": "ランドール首相は、戦争で焼け野原となった[n]このフェアルードを他国との交易によって[n]再び活気ある町へと導いてくれたまさに我々に[n]とっては救世主のような方なんだよ。",
-   "en": "",
+   "en": "The war left Fairoud in ashes, and by trading[n]with other countries, Prime Minister Randall[n]made it a lively town again. To us, he's nothing[n]short of a savior.",
    "at": [
     "2B04",
     "2B38",
@@ -1324,7 +1324,7 @@
    "speaker": "ガーナ",
    "box": "dialogue",
    "jp": "ランドール様なら、町の北西にある[n]政治統括組織「イエロー」の本部にいるはずよ。",
-   "en": "",
+   "en": "Randall-sama should be at the headquarters of[n]the governing council, \"Yellow,\" in the[n]northwest of town.",
    "at": [
     "2C5E",
     "2C8A"
@@ -1353,7 +1353,7 @@
    "speaker": "ガーナ",
    "box": "dialogue",
    "jp": "あなた達も一度、ランドール様に会って[n]彼の素晴らしさをその目で確かめるといいわ。",
-   "en": "",
+   "en": "You should all go and meet Randall-sama[n]yourselves, and see with your own eyes how[n]wonderful he is.",
    "at": [
     "2D47",
     "2D77"
@@ -1382,7 +1382,7 @@
    "speaker": "ガーナ",
    "box": "dialogue",
    "jp": "私、首相を決める選挙の時に[n]ランドールさんに一票投じちゃったのよ。",
-   "en": "",
+   "en": "In the election for prime minister, I went and[n]cast my vote for Randall-san...",
    "at": [
     "2E38",
     "2E5E"
@@ -1411,7 +1411,7 @@
    "speaker": "ガーナ",
    "box": "dialogue",
    "jp": "フェアルードが帝国に占拠されちゃったのって、[n]もしかして私のせい？",
-   "en": "",
+   "en": "Could it be my fault that Fairoud got occupied[n]by the Empire?",
    "at": [
     "2F15",
     "2F4D"
@@ -1439,7 +1439,7 @@
    "speaker": "レイチェル",
    "box": "dialogue",
    "jp": "ここはフェアルード、[n]レムリア大陸の主要都市のひとつよ。",
-   "en": "",
+   "en": "This is Fairoud, one of the major cities on the[n]continent of Lemuria.",
    "at": [
     "300A",
     "302A"
@@ -1468,7 +1468,7 @@
    "speaker": "レイチェル",
    "box": "dialogue",
    "jp": "レムリア大陸には他にもここから東に行った[n]所にある、ブーイッドの港町や、北端の雪原に[n]位置する、ノーストンの村があるんだけど……",
-   "en": "",
+   "en": "Lemuria has other places too, like the port[n]town of Booid, east of here, and the village[n]of Norston, in the snowfields at the[n]northern tip...",
    "at": [
     "30E1",
     "3115",
@@ -1499,7 +1499,7 @@
    "speaker": "レイチェル",
    "box": "dialogue",
    "jp": "……都市と呼ぶに値するのは、[n]ここ、フェアルードくらいのものね。",
-   "en": "",
+   "en": "...but the only one that deserves to be called a[n]city is Fairoud, right here.",
    "at": [
     "320A",
     "3232"
@@ -1528,7 +1528,7 @@
    "speaker": "レイチェル",
    "box": "dialogue",
    "jp": "そういや大陸の南方に連なるガルキメア山脈を[n]越えた所に霧に包まれた村があるって聞いた[n]ことがあるんだけど……",
-   "en": "",
+   "en": "Come to think of it, I've heard there's a village[n]shrouded in mist, past the Galkimea Mountains[n]that run along the south of the continent...",
    "at": [
     "32F4",
     "332A",
@@ -1559,7 +1559,7 @@
    "speaker": "レイチェル",
    "box": "dialogue",
    "jp": "でも、そんな噂しか聞かない村じゃ、[n]このフェアルードにかなうとは思えないわね。",
-   "en": "",
+   "en": "But I can't imagine a village you only hear about[n]in rumors could be any match for Fairoud.",
    "at": [
     "3409",
     "3437"
@@ -1588,7 +1588,7 @@
    "speaker": "レイチェル",
    "box": "dialogue",
    "jp": "帝国軍のせいで町はメチャメチャ……。[n]今やかつての活気ある町並みはどこにもないわ。",
-   "en": "",
+   "en": "Thanks to the Imperial army, the town's a[n]wreck... There's nothing left now of the lively[n]streets we used to have.",
    "at": [
     "34FC",
     "352C"
@@ -1617,7 +1617,7 @@
    "speaker": "レイチェル",
    "box": "dialogue",
    "jp": "でも私頑張る！頑張って、この国を[n]昔のような立派な町にしてみせるわ！",
-   "en": "",
+   "en": "But I'll do my best! I'll work hard and make[n]this country as splendid as it used to be,[n]just you watch!",
    "at": [
     "35ED",
     "3619"
@@ -1645,7 +1645,7 @@
    "speaker": "エリン",
    "box": "dialogue",
    "jp": "レムリア大陸から海を狭んで、[n]遥か東に行ったところにある大陸エストリア。",
-   "en": "",
+   "en": "Far to the east, across the sea from Lemuria,[n]lies the continent of Estoria.",
    "at": [
     "36E0",
     "3708"
@@ -1674,7 +1674,7 @@
    "speaker": "エリン",
    "box": "dialogue",
    "jp": "私達は作物が育たない冬の間、[n]１年を通して穏やかな気候を保つエストリア大陸[n]から、海路を使って食料を運んでもらってる。",
-   "en": "",
+   "en": "In winter, when our crops won't grow, we have[n]food brought by sea from Estoria, where the[n]climate stays mild all year round.",
    "at": [
     "37C3",
     "37EB",
@@ -1705,7 +1705,7 @@
    "speaker": "エリン",
    "box": "dialogue",
    "jp": "おかげでこんな寒い季節でも、[n]おいしい野菜や果物が食べられるのよ。",
-   "en": "",
+   "en": "That's how we can eat delicious fruit and[n]vegetables even in a season as cold as this.",
    "at": [
     "38DE",
     "3906"
@@ -1734,7 +1734,7 @@
    "speaker": "エリン",
    "box": "dialogue",
    "jp": "私達が物に不自由しない豊かな生活が送れるのは[n]みんなランドール様のおかげ。",
-   "en": "",
+   "en": "It's all thanks to Randall-sama that we live in[n]plenty and never want for anything.",
    "at": [
     "39C6",
     "39FE"
@@ -1763,7 +1763,7 @@
    "speaker": "エリン",
    "box": "dialogue",
    "jp": "ランドール様さえいてくれれば飾りだけの[n]王族なんていなくてもこの国は安泰だわ。",
-   "en": "",
+   "en": "As long as we have Randall-sama, this country is[n]safe and sound, even without a royal family[n]that's just for show.",
    "at": [
     "3AAB",
     "3ADD"
@@ -1792,7 +1792,7 @@
    "speaker": "エリン",
    "box": "dialogue",
    "jp": "解放軍のみなさんのおかげで[n]町を帝国の手から取り戻すことができました。",
-   "en": "",
+   "en": "Thanks to all of you in the Liberation Army,[n]we were able to take our town back from[n]the Empire.",
    "at": [
     "3B9A",
     "3BC0"
@@ -1821,7 +1821,7 @@
    "speaker": "エリン",
    "box": "dialogue",
    "jp": "本当にありがとうございます。",
-   "en": "",
+   "en": "Thank you so very much.",
    "at": [
     "3C7B"
    ],
@@ -1847,7 +1847,7 @@
    "speaker": "エルザ",
    "box": "dialogue",
    "jp": "はぁ…、あのお方は誰なのかしら…",
-   "en": "",
+   "en": "Haah... I wonder who that gentleman can be...",
    "at": [
     "3D35"
    ],
@@ -1874,7 +1874,7 @@
    "speaker": "エルザ",
    "box": "dialogue",
    "jp": "スラッと細い身体、流れるよな金髪、[n]そして、何よりもあの翠玉のように[n]蒼く澄んだ瞳…。",
-   "en": "",
+   "en": "That slim, slender figure, that flowing blond[n]hair, and above all, those clear eyes, as blue[n]as a jewel...",
    "at": [
     "3DE6",
     "3E14",
@@ -1905,7 +1905,7 @@
    "speaker": "エルザ",
    "box": "dialogue",
    "jp": "ああ、私ったらはしたない女だわ。[n]どこの誰かも解らない男性に恋を[n]してしまうなんて…",
-   "en": "",
+   "en": "Oh, what a shameless woman I am! To fall in love[n]with a man when I don't even know who he is...",
    "at": [
     "3EE1",
     "3F0D",
@@ -1936,7 +1936,7 @@
    "speaker": "エルザ",
    "box": "dialogue",
    "jp": "私がお慕いしていたあの人、[n]レイン様だったの！？",
-   "en": "",
+   "en": "The man I've been longing for was Layne-sama!?",
    "at": [
     "3FE0",
     "4006"
@@ -1965,7 +1965,7 @@
    "speaker": "エルザ",
    "box": "dialogue",
    "jp": "ああ、私ったら片思いとはいえ、[n]なんてお方に想い焦がれていたのかしら…！",
-   "en": "",
+   "en": "Oh, it may only be a one-sided love, but to[n]think who it is I've been pining for...!",
    "at": [
     "40AB",
     "40D5"
@@ -1993,7 +1993,7 @@
    "speaker": "セリーネ",
    "box": "dialogue",
    "jp": "あ～らボク、私と遊びたいの？[n]でも君の年齢じゃまだ早いんじゃないかしら？",
-   "en": "",
+   "en": "Well, hello there, little boy. Want to play[n]with me? But aren't you still a bit too[n]young for that?",
    "at": [
     "419D",
     "41C5"
@@ -2022,7 +2022,7 @@
    "speaker": "セリーネ",
    "box": "dialogue",
    "jp": "ボクももう少し大きくなって[n]独り寝が寂しく感じる年頃になったら[n]また私に声かけてね。",
-   "en": "",
+   "en": "When you're a little bigger, and old enough to[n]feel lonely sleeping all by yourself, come and[n]talk to me again, okay?",
    "at": [
     "4282",
     "42A8",
@@ -2053,7 +2053,7 @@
    "speaker": "セリーネ",
    "box": "dialogue",
    "jp": "待ってるわ～ン。",
-   "en": "",
+   "en": "I'll be waaaiting.",
    "at": [
     "437D"
    ],
@@ -2093,7 +2093,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…あのお姉ちゃん、[n]なにが言いたいのかなぁ？[n]ねぇ、ミリィ？",
-   "en": "",
+   "en": "What was that lady trying to[n]say? Hey, Millie, do you know?",
    "at": [
     "442A",
     "4448",
@@ -2124,7 +2124,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "いいのっ、[n]お兄ちゃんはそんなこと[n]知らなくても！！",
-   "en": "",
+   "en": "Never mind! You don't need to[n]know about stuff like that,[n]Big Brother!!",
    "at": [
     "44E9",
     "44FF",
@@ -2155,7 +2155,7 @@
    "speaker": "セリーネ",
    "box": "dialogue",
    "jp": "ちょっとそこのお兄さん、[n]私と遊ばな～い？",
-   "en": "",
+   "en": "Hey, you there, handsome. Won't you come play[n]with meee?",
    "at": [
     "45CF",
     "45F3"
@@ -2183,7 +2183,7 @@
    "speaker": "エンデル",
    "box": "dialogue",
    "jp": "ううう……[n]セリーネちゃんと遊びたいけど、お金がないよぉ。",
-   "en": "",
+   "en": "Uuugh... I want to play with Celine-chan, but I've[n]got no money...",
    "at": [
     "469C",
     "46B2"
@@ -2212,7 +2212,7 @@
    "speaker": "エンデル",
    "box": "dialogue",
    "jp": "でもニコニコ冒険者クレジットでお金を借りたり[n]したらとても僕の安月給じゃ返せないしなぁ。",
-   "en": "",
+   "en": "But if I borrowed from Smiley Adventurer Credit,[n]I could never pay it back on my measly salary...",
    "at": [
     "4773",
     "47AB"
@@ -2240,7 +2240,7 @@
    "speaker": "ハイネス",
    "box": "dialogue",
    "jp": "ここの武器屋は夫婦で経営しているんだが、[n]やたら宣伝をするわりには品質がな…。",
-   "en": "",
+   "en": "The weapon shop here's run by a married couple.[n]But for all the advertising they do, the[n]quality's, well...",
    "at": [
     "487C",
     "48B0"
@@ -2269,7 +2269,7 @@
    "speaker": "ハイネス",
    "box": "dialogue",
    "jp": "まったく、フェアルードが民主国になってから、[n]どの店もやたらと商売っ気ばかりだして、[n]本当の商いって奴を忘れちまっているぜ。",
-   "en": "",
+   "en": "Honestly, ever since Fairoud became a[n]democracy, every shop's been out for nothing[n]but profit. They've forgotten what real[n]business is.",
    "at": [
     "4967",
     "499F",
@@ -2300,7 +2300,7 @@
    "speaker": "ハイネス",
    "box": "dialogue",
    "jp": "なっ、威勢のいい割には[n]ろくなものが売ってなかっただろう？",
-   "en": "",
+   "en": "See? For all their big talk, they weren't selling[n]anything decent, were they?",
    "at": [
     "4A90",
     "4AB2"
@@ -2329,7 +2329,7 @@
    "speaker": "ハイネス",
    "box": "dialogue",
    "jp": "帝国軍から解放されてからというもの町の者は皆、[n]以前のような他人まかせな生き方ではなく、[n]自分達自身で新たな第一歩を模索している。",
-   "en": "",
+   "en": "Ever since we were freed from the Imperial army,[n]the townsfolk have stopped leaving everything[n]to others. They're feeling out a new first step[n]for themselves.",
    "at": [
     "4B6D",
     "4BA7",
@@ -2360,7 +2360,7 @@
    "speaker": "ハイネス",
    "box": "dialogue",
    "jp": "そういう意味では、俺達に生きるということを[n]身を持って知らしめてくれた帝国軍の奴らに[n]感謝せねばならんのかもしれんな。",
-   "en": "",
+   "en": "In that sense, maybe we ought to thank those[n]Imperial army bastards. They taught us[n]firsthand what it means to live.",
    "at": [
     "4C96",
     "4CCC",
@@ -2390,7 +2390,7 @@
    "speaker": "エリリン",
    "box": "dialogue",
    "jp": "は～い、飲んで歌って１時間、[n]たったの１００ジェルぽっきり！",
-   "en": "",
+   "en": "Hiii there! Drink and sing for one whole hour, for[n]just 100 gel, and not one gel more!",
    "at": [
     "4DC9",
     "4DF1"
@@ -2419,7 +2419,7 @@
    "speaker": "エリリン",
    "box": "dialogue",
    "jp": "憩いのひととき、ときめく社交場、[n]ボルガンの酒場はこちらですよ～っ！",
-   "en": "",
+   "en": "A moment to unwind, a place to mingle and set[n]your heart aflutter! Borgan's tavern is right[n]this waaay!",
    "at": [
     "4EA2",
     "4ECE"
@@ -2448,7 +2448,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "なんかこの女の人、さっきから[n]同じことばかり言ってるよ。[n]…壊れちゃったのかな？",
-   "en": "",
+   "en": "This lady's been saying the[n]same thing over and over. You[n]think maybe she's broken?",
    "at": [
     "4F70",
     "4F98",
@@ -2479,7 +2479,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "なにボケてんのよ、[n]お兄ちゃんっ！[n]この人はお仕事してるのよ！",
-   "en": "",
+   "en": "Don't be such a dope, Big[n]Brother! This lady's doing[n]her job!",
    "at": [
     "5043",
     "5061",
@@ -2510,7 +2510,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…お仕事？",
-   "en": "",
+   "en": "Her job?",
    "at": [
     "5104"
    ],
@@ -2537,7 +2537,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "まったく、[n]そんな事も知らないのっ？",
-   "en": "",
+   "en": "Geez, you don't even know that?",
    "at": [
     "514B",
     "5161"
@@ -2566,7 +2566,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…ホント、お兄ちゃんって[n]根っからの田舎モン[n]なんだからっ！",
-   "en": "",
+   "en": "Honestly, Big Brother, you're a country bumpkin[n]through and through!",
    "at": [
     "51B6",
     "51DA",
@@ -2597,7 +2597,7 @@
    "speaker": "エリリン",
    "box": "dialogue",
    "jp": "町が帝国から解放されたからって[n]浮かれてばかりはいられないわ！[n]今日からは自分の力で生きていかなきゃ[n]ならないし！",
-   "en": "",
+   "en": "The town may be free of the Empire, but we can't[n]just go on celebrating! From today on, we've got[n]to make our own living!",
    "at": [
     "52A4",
     "52CE",
@@ -2630,7 +2630,7 @@
    "speaker": "エリリン",
    "box": "dialogue",
    "jp": "いらっしゃい、いらっしゃい！[n]町の復興の合間のやすらぎ、[n]ボルガンの酒場はこちらですよ～っ！",
-   "en": "",
+   "en": "Come on in, come on in! Take a little break from[n]rebuilding the town! Borgan's tavern is right[n]this waaay!",
    "at": [
     "53C7",
     "53EF",
@@ -2660,7 +2660,7 @@
    "speaker": "エドワード代議士",
    "box": "dialogue",
    "jp": "ふう～ぅ、やっと予算会議が終わったよ。[n]疲れた、疲れた…。",
-   "en": "",
+   "en": "Phewww, the budget session's finally over. I'm[n]worn out, just worn out...",
    "at": [
     "54D8",
     "550A"
@@ -2688,7 +2688,7 @@
    "speaker": "ベイン",
    "box": "dialogue",
    "jp": "遅いなぁ…、シーナちゃん。[n]もう約束の時間を１時間も[n]過ぎてるのに来ないなんて……。",
-   "en": "",
+   "en": "She's so late... Sheena-chan. It's already an hour[n]past the time we promised to meet, and she's[n]still not here...",
    "at": [
     "55C1",
     "55E7",
@@ -2719,7 +2719,7 @@
    "speaker": "ベイン",
    "box": "dialogue",
    "jp": "…いったいどうしたんだろう？",
-   "en": "",
+   "en": "What in the world could have happened?",
    "at": [
     "56BA"
    ],
@@ -2746,7 +2746,7 @@
    "speaker": "ベイン",
    "box": "dialogue",
    "jp": "デートの約束をすっぽかすなんて…[n]シーナちゃん、僕のこと[n]嫌いになっちゃったのかな…？",
-   "en": "",
+   "en": "Standing me up on a date... Has Sheena-chan[n]stopped liking me...?",
    "at": [
     "5772",
     "579E",
@@ -2777,7 +2777,7 @@
    "speaker": "ベイン",
    "box": "dialogue",
    "jp": "シーナちゃんとこうしてデートできる日が[n]再びやってくるなんて僕はまるで夢を見ている[n]ようだ…。",
-   "en": "",
+   "en": "To think the day would come when I could go on a[n]date with Sheena-chan again. I feel like I'm[n]dreaming...",
    "at": [
     "5873",
     "58A5",
@@ -2808,7 +2808,7 @@
    "speaker": "ベイン",
    "box": "dialogue",
    "jp": "これというのもみんな解放軍の方々のおかげ、[n]本当にありがとうございます。",
-   "en": "",
+   "en": "It's all thanks to you people of the Liberation[n]Army. Thank you, truly.",
    "at": [
     "5976",
     "59AC"
@@ -2836,7 +2836,7 @@
    "speaker": "衛兵ガーリッド",
    "box": "dialogue",
    "jp": "現在議事堂内は国家会議中につき、[n]我々城の衛兵も、周辺警備の手伝いをしている。",
-   "en": "",
+   "en": "A national session is under way in the Assembly[n]Hall, so we castle guards are helping out with[n]security around it.",
    "at": [
     "5A75",
     "5AA1"
@@ -2865,7 +2865,7 @@
    "speaker": "衛兵ガーリッド",
    "box": "dialogue",
    "jp": "どうだ、偉いだろう？",
-   "en": "",
+   "en": "Well? Pretty impressive, eh?",
    "at": [
     "5B66"
    ],
@@ -2892,7 +2892,7 @@
    "speaker": "衛兵ガーリッド",
    "box": "dialogue",
    "jp": "どうやら会議は終わったようだな。[n]そろそろ私も城に戻るとするか。",
-   "en": "",
+   "en": "It looks like the session is over. Time I was[n]getting back to the castle too.",
    "at": [
     "5C19",
     "5C45"
@@ -2921,7 +2921,7 @@
    "speaker": "衛兵ガーリッド",
    "box": "dialogue",
    "jp": "これからは王国と民衆がひとつとなって、[n]自分達の意見を出し合うことで国の政治を[n]進めることになりました。",
-   "en": "",
+   "en": "From now on, the kingdom and the people will be[n]as one, and run the country by sharing our[n]opinions with each other.",
    "at": [
     "5D02",
     "5D34",
@@ -2952,7 +2952,7 @@
    "speaker": "衛兵ガーリッド",
    "box": "dialogue",
    "jp": "特定の人間の考えに従っていたのでは、[n]また同じ過ちを繰り返してしまうからね。",
-   "en": "",
+   "en": "If we just follow the ideas of one particular[n]person, we'll only repeat the same mistake[n]again, after all.",
    "at": [
     "5E17",
     "5E47"
@@ -2980,7 +2980,7 @@
    "speaker": "衛兵エストラル",
    "box": "dialogue",
    "jp": "この先は由緒正しき、[n]フェアルード家の王城である。",
-   "en": "",
+   "en": "Ahead lies the royal castle of the House of[n]Fairoud, a line of long and noble history.",
    "at": [
     "5F13",
     "5F33"
@@ -3009,7 +3009,7 @@
    "speaker": "衛兵エストラル",
    "box": "dialogue",
    "jp": "そう、少なくとも１０年前はそうだったのだ…。",
-   "en": "",
+   "en": "Yes, at least, that is what it was ten[n]years ago...",
    "at": [
     "5FE8"
    ],
@@ -3036,7 +3036,7 @@
    "speaker": "衛兵エストラル",
    "box": "dialogue",
    "jp": "レイン様、お願いです！[n]私たちの王になられてください！",
-   "en": "",
+   "en": "Layne-sama, I beg of you! Please become[n]our king!",
    "at": [
     "60B3",
     "60D5"
@@ -3065,7 +3065,7 @@
    "speaker": "衛兵エストラル",
    "box": "dialogue",
    "jp": "今、この荒廃した国を復興できるのは[n]貴方様しかおりませんっ！！",
-   "en": "",
+   "en": "You are the only one who can rebuild this[n]ravaged country now!!",
    "at": [
     "618C",
     "61BA"
@@ -3094,7 +3094,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…ああ、そうだな…。",
-   "en": "",
+   "en": "Yeah, I guess so...",
    "at": [
     "6243"
    ],
@@ -3120,7 +3120,7 @@
    "speaker": "シーナ",
    "box": "dialogue",
    "jp": "お父さま、ベインさんとお付き合いすることを[n]許してくださったの。[n]…人を抑圧することはいけないことだからって。",
-   "en": "",
+   "en": "Father has given me permission to see[n]Bain-san. He said it's because oppressing people[n]is wrong.",
    "at": [
     "62F3",
     "6329",
@@ -3151,7 +3151,7 @@
    "speaker": "シーナ",
    "box": "dialogue",
    "jp": "町は自由になり私もカゴから出ることができた。[n]ああ！なんて素晴らしい日なのかしら、今日は！",
-   "en": "",
+   "en": "The town is free, and I've been let out of my[n]cage too. Oh, what a wonderful day today is!",
    "at": [
     "6406",
     "643E"
@@ -3180,7 +3180,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "おいおいセディ、[n]せっかく来たのに帰る気か！？",
-   "en": "",
+   "en": "Hey, hey, Sedon, we came[n]all this way and you're[n]gonna go home!?",
    "at": [
     "6C23",
     "6C3F"
@@ -3209,7 +3209,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "このまま帰ったら[n]ベスティーンの村が[n]襲われちまうよ！",
-   "en": "",
+   "en": "If we go back now, they're[n]gonna attack the village of[n]Bestine!",
    "at": [
     "6C9C",
     "6CB8",

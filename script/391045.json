@@ -19,7 +19,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "……ここはっ！？",
-   "en": "",
+   "en": "What is this place!?",
    "at": [
     "03E8"
    ],
@@ -46,7 +46,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "……すごいでしゅ、[n]部屋中みんな機械で[n]出来てましゅ！！",
-   "en": "",
+   "en": "Wow! Thish whole room ish made[n]of machinesh!!",
    "at": [
     "047D",
     "049B",
@@ -77,7 +77,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……マーシュはどこだっ！！",
-   "en": "",
+   "en": "Where's Marsh!?",
    "at": [
     "053D"
    ],
@@ -104,7 +104,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "……ふっふっふっ。[n]愚かな人間ども、[n]これが見えるか……！！",
-   "en": "",
+   "en": "Heh heh heh. Foolish humans,[n]can you see this...!!",
    "at": [
     "05E0",
     "05FE",
@@ -135,7 +135,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…マーシュ！！！",
-   "en": "",
+   "en": "Marsh!!!",
    "at": [
     "06A4"
    ],
@@ -162,7 +162,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "貴様らにこれが見えるか！！[n]この最終兵器ドラグーンが！！",
-   "en": "",
+   "en": "Can you see it!? This, the final[n]weapon, Dragoon!!",
    "at": [
     "0CAA",
     "0CD0"
@@ -191,7 +191,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "最終兵器ドラグーンだと！？",
-   "en": "",
+   "en": "The final weapon, Dragoon!?",
    "at": [
     "12CD"
    ],
@@ -218,7 +218,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "ふははははっ。[n]こいつは、この次元に存在する[n]すべての有機物を破壊する[n]兵器！",
-   "en": "",
+   "en": "Hahahahaha! It is a weapon[n]that destroys all organic[n]matter existing in this[n]dimension!",
    "at": [
     "136B",
     "1385",
@@ -251,7 +251,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "あのおじさん、よく分かんない[n]こと言ってるでしゅ。",
-   "en": "",
+   "en": "That mishter ish shaying[n]shtuff Marl doeshn't get.",
    "at": [
     "1452",
     "147A"
@@ -280,7 +280,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "どういうことだ！？",
-   "en": "",
+   "en": "What do you mean!?",
    "at": [
     "1502"
    ],
@@ -307,7 +307,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "こいつを作動させれば、[n]この場にいるお前たちはおろか[n]人間どもは皆この世から[n]消え去る。",
-   "en": "",
+   "en": "Once I set it in motion, not[n]only you who stand here, but[n]all of mankind will vanish from[n]this world.",
    "at": [
     "1566",
     "1588",
@@ -340,7 +340,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…なんですって！！？",
-   "en": "",
+   "en": "What did you say!!?",
    "at": [
     "1650"
    ],
@@ -367,7 +367,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "しかし貴様たちのような[n]力無き者がここまで来た事実は[n]認めてやろう……。",
-   "en": "",
+   "en": "Still, I shall grant you this.[n]Powerless as you are, you did[n]make it this far...",
    "at": [
     "16B6",
     "16D8",
@@ -398,7 +398,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "……そこで貴様らに、[n]最後のチャンスをやる。",
-   "en": "",
+   "en": "And so, I shall give you one[n]last chance.",
    "at": [
     "1764",
     "1784"
@@ -427,7 +427,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "…この私を、そしてここにいる[n]アルファを倒すことが出来たな[n]らば貴様らはこの世界に存在し[n]続けられるかもしれん……。",
-   "en": "",
+   "en": "Defeat me, and Alpha here, and[n]perhaps you may go on existing[n]in this world...",
    "at": [
     "17EC",
     "1814",
@@ -460,7 +460,7 @@
    "speaker": "アルファ",
    "box": "dialogue",
    "jp": "私が相手だ……！！[n]かかって来るがいい、[n]愚かな人間どもよ！！",
-   "en": "",
+   "en": "I am your opponent...!! Come at[n]me, you foolish humans!!",
    "at": [
     "18F4",
     "1912",
@@ -491,7 +491,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "機械によって得られた[n]この無限の力、とくと見るが[n]いい！",
-   "en": "",
+   "en": "Behold well this infinite[n]power, granted to me by the[n]machine!",
    "at": [
     "19E7",
     "1A07",
@@ -522,7 +522,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "そして己の愚かさを呪うのだ！[n]このマーシュに逆らった[n]愚かさをなっ！！！",
-   "en": "",
+   "en": "And curse your own folly! The[n]folly of defying me, Marsh!!!",
    "at": [
     "1A85",
     "1AAD",
@@ -553,7 +553,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "俺たちはたとえ相手が誰でも[n]受けて立つ！！",
-   "en": "",
+   "en": "We'll take on anybody, no[n]matter who they are!!",
    "at": [
     "1B55",
     "1B7B"
@@ -582,7 +582,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そして決して負けやしない！[n]すべての地の民が平和に暮らす[n]この大地を守る為に！！",
-   "en": "",
+   "en": "And we will never lose! We'll[n]protect this land, where all[n]the people of the earth live[n]in peace!!",
    "at": [
     "1BCB",
     "1BF1",
@@ -613,7 +613,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "……この私が、[n]この私がっ……！！",
-   "en": "",
+   "en": "That I... that I, of all[n]people...!!",
    "at": [
     "2A0D",
     "2A27"
@@ -642,7 +642,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "……体の半分を機械化され、[n]戦闘マシンのように改造された[n]この私が、生身の人間に敗れた[n]というのか…！！",
-   "en": "",
+   "en": "Half my body made machine,[n]rebuilt for battle... and I am[n]beaten by humans of mere flesh[n]and blood...!?",
    "at": [
     "2A8B",
     "2AB1",
@@ -675,7 +675,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "……この私がっ！！[n]後にこの世界の存在自体を[n]消し去ってしまう人間など[n]よりも劣るというのかっ！！",
-   "en": "",
+   "en": "I... Am I less than humans, who[n]will one day wipe this very[n]world from existence!?",
    "at": [
     "2B63",
     "2B81",
@@ -708,7 +708,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "どういう事だ、マーシュ！！",
-   "en": "",
+   "en": "What do you mean, Marsh!?",
    "at": [
     "2C57"
    ],
@@ -749,7 +749,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "・・・この世界にはこの世界に住むのに[n]ふさわしくない者がいる・・・。",
-   "en": "",
+   "en": "In this world, there are those who do not belong[n]in it...",
    "at": [
     "2D4D",
     "2D7D"
@@ -778,7 +778,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "・・・私やアルファ、そしてガブリエル、[n]そしてガブリエルの娘・・・。",
-   "en": "",
+   "en": "I, and Alpha, and Gabriel... and Gabriel's[n]daughter...",
    "at": [
     "2DE5",
     "2E17"
@@ -807,7 +807,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "・・・我々は自分達の時代そのものが崩壊した[n]ことで、次元の狭間に入り込んでしまった・・・。",
-   "en": "",
+   "en": "Our own age itself collapsed, and we slipped into[n]the rift between dimensions...",
    "at": [
     "2E7D",
     "2EB3"
@@ -836,7 +836,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "・・・自らが生んだ文明は戦争という名の[n]破壊行為によりことごとく消え去り、[n]ついには世界の存在そのものを消してしまった！",
-   "en": "",
+   "en": "The civilization we built was wiped away by the[n]destruction called war, and in the end, the very[n]world ceased to exist!",
    "at": [
     "2F2B",
     "2F5D",
@@ -867,7 +867,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "・・・我々はその時のショックでこの時代に[n]飛ばされた、いわば未来人・・・。",
-   "en": "",
+   "en": "The shock of it hurled us into this age. We are,[n]so to speak, people of the future...",
    "at": [
     "3001",
     "3035"
@@ -896,7 +896,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "・・・私はこの時代で人間の抹殺を考えた・・。[n]ここで人間の血を根絶やしにしておけば、この先[n]この愚かな存在が再び目を覚ますことはない・・",
-   "en": "",
+   "en": "So I resolved to exterminate mankind in this[n]age... End the bloodline here, and that foolish[n]creature will never wake again...",
    "at": [
     "309F",
     "30D7",
@@ -927,7 +927,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "・・・しかし・・・[n]しかしこのままでは終わらんぞ・・・！！",
-   "en": "",
+   "en": "But... But I will not let it end like this...!!",
    "at": [
     "3185",
     "31A3"
@@ -969,7 +969,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "これが私の、[n]最後の力だっ……！！",
-   "en": "",
+   "en": "This is... the last of my[n]power...!!",
    "at": [
     "354F",
     "3567"
@@ -998,7 +998,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……うわあああああっ！！！",
-   "en": "",
+   "en": "Uwaaaaaaah!!!",
    "at": [
     "35EF"
    ],
@@ -1025,7 +1025,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>][!0][#50]アルファ[n]・・・もう・・・やめて！！[<]",
-   "en": "",
+   "en": "[>][!0][#50]Alpha[n]Stop... Please, no more!![<]",
    "at": [
     "379F",
     "37B9"
@@ -1040,7 +1040,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>][!0][#50]マーシュ＝ギアハザード",
-   "en": "",
+   "en": "[>][!0][#50]Marsh Gearhazard",
    "at": [
     "380A"
    ],
@@ -1053,7 +1053,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・！！！[n]何をする、アルファ！！！[<]",
-   "en": "",
+   "en": "...!!![n]What are you doing, Alpha!!![<]",
    "at": [
     "3837",
     "384F"
@@ -1068,7 +1068,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0][>][#50]アルファ",
-   "en": "",
+   "en": "[!0][>][#50]Alpha",
    "at": [
     "3886"
    ],
@@ -1081,7 +1081,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・セディには・・・、[n]・・・セディには指一本触れさせない！！[<]",
-   "en": "",
+   "en": "Sedon...[n]You will not lay one finger on Sedon!![<]",
    "at": [
     "38A5",
     "38C9"
@@ -1096,7 +1096,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0][>][#50]セディ",
-   "en": "",
+   "en": "[!0][>][#50]Sedon",
    "at": [
     "390E"
    ],
@@ -1109,7 +1109,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・アルファ！？[<]",
-   "en": "",
+   "en": "...Alpha!?[<]",
    "at": [
     "392B"
    ],
@@ -1122,7 +1122,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0][>][#50]マーシュ＝ギアハザード",
-   "en": "",
+   "en": "[!0][>][#50]Marsh Gearhazard",
    "at": [
     "395C"
    ],
@@ -1135,7 +1135,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・この私は、[n]半分がアンドロイド化された生体兵器・・・、[n]そしてアルファはそれ自体無から生まれた存在。[<]",
-   "en": "",
+   "en": "I am a bioweapon, half of me made into an[n]android... And Alpha is a being born out of[n]nothing at all.[<]",
    "at": [
     "3989",
     "39A5",
@@ -1152,7 +1152,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0][#50][>]マーシュ＝ギアハザード",
-   "en": "",
+   "en": "[!0][#50][>]Marsh Gearhazard",
    "at": [
     "3A26"
    ],
@@ -1165,7 +1165,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・我々は、[n]人間を殺戮する為に生まれた兵器なのだぞ！！[<]",
-   "en": "",
+   "en": "We are weapons, born to slaughter mankind!![<]",
    "at": [
     "3A53",
     "3A6D"
@@ -1180,7 +1180,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0][>][#50]アルファ[n]違う！！　少なくとも私は、[n]未来で起こった、あの悲しい結末を二度と繰り[n]返さない為、造られたもの・・・。[<]",
-   "en": "",
+   "en": "[!0][>][#50]Alpha[n]No!! I, at least, was made so that the sad ending[n]that came in the future would never, ever be[n]repeated...[<]",
    "at": [
     "3AB6",
     "3AD0",
@@ -1213,7 +1213,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "心のない、科学の暴走を止めるため、[n]ガブリエル博士は機械に心を入れた・・・。[<]",
-   "en": "",
+   "en": "To stop a heartless science run wild, Dr. Gabriel[n]put a heart into a machine...[<]",
    "at": [
     "3B8A",
     "3BB8"
@@ -1242,7 +1242,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "優しかったガブリエル夫人の細胞を組み込む事で[n]「ミュウ」という一人の新しい生命体を[@]造ったのよ！[<]",
-   "en": "",
+   "en": "With cells from the gentle Mrs. Gabriel, he[n]created a new living being, a person[@]named \"May\"![<]",
    "at": [
     "3C1E",
     "3C56"
@@ -1271,7 +1271,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・なんだと！！",
-   "en": "",
+   "en": "What did you say!?",
    "at": [
     "3CD3"
    ],
@@ -1298,7 +1298,7 @@
    "speaker": "アルファ",
    "box": "dialogue",
    "jp": "あなたが、いくら私を操っても「ミュウ」の中には、[n]ガブリエル夫人が生きている。",
-   "en": "",
+   "en": "However much you control me, inside \"May\", Mrs.[n]Gabriel is still alive.",
    "at": [
     "3D21",
     "3D5D"
@@ -1327,7 +1327,7 @@
    "speaker": "アルファ",
    "box": "dialogue",
    "jp": "この世界の人たちをこれ以上、すきにはさせない！",
-   "en": "",
+   "en": "I won't let you toy with these people anymore!",
    "at": [
     "3DB5"
    ],
@@ -1354,7 +1354,7 @@
    "speaker": "アルファ",
    "box": "dialogue",
    "jp": "・・・セディ、早く逃げて！！",
-   "en": "",
+   "en": "Sedon, run away, quickly!!",
    "at": [
     "3E1F"
    ],
@@ -1381,7 +1381,7 @@
    "speaker": "アルファ",
    "box": "dialogue",
    "jp": "私が正気を取り戻している間にっ！！",
-   "en": "",
+   "en": "Now, while I am still myself!!",
    "at": [
     "3E77"
    ],
@@ -1408,7 +1408,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・ミ、ミュウ！！！[n]もしかしてミュウなのかっ！？",
-   "en": "",
+   "en": "M-May!!! Is that you, May!?",
    "at": [
     "3ED3",
     "3EF5"
@@ -1437,7 +1437,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "・・・ごめんね、セディ。[n]私は最後まで、あなたを苦しめてばかり・・・",
-   "en": "",
+   "en": "I am sorry, Sedon. To the very end, all I do is[n]make you suffer...",
    "at": [
     "3F4B",
     "3F6F"
@@ -1466,7 +1466,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "あの日・・・、ガブリエル博士がマーシュの野望に[n]気づいて私を遠くへ逃がしたあの日・・・",
-   "en": "",
+   "en": "That day... when Dr. Gabriel found out Marsh's[n]ambition and let me escape, far away...",
    "at": [
     "3FD3",
     "400D"
@@ -1495,7 +1495,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "出会った人がセディで、[n]ほんとに良かった・・・・。",
-   "en": "",
+   "en": "I am so very glad that the one I met was you,[n]Sedon...",
    "at": [
     "406D",
     "408F"
@@ -1524,7 +1524,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミュウッ！！[n]いま、今助けるからっ！！[n]ミュウゥッーー！！！",
-   "en": "",
+   "en": "May!![n]Hold on, I'll save you!![n]MAAAAAY!!!",
    "at": [
     "40E3",
     "40FB",
@@ -1555,7 +1555,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "・・・ふん、小賢しいマネを！！",
-   "en": "",
+   "en": "Hmph! You and your petty tricks!!",
    "at": [
     "417D"
    ],
@@ -1582,7 +1582,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "いくら自分の存在を否定しようが、[n]無限にエネルギーを生み出し続ける、[n]素晴らしき力を持つ兵器であることには、[n]かわりはない！",
-   "en": "",
+   "en": "Deny your own existence all you like. You are[n]still a weapon of magnificent power, bringing[n]forth energy without end!",
    "at": [
     "41E5",
     "4211",
@@ -1615,7 +1615,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "アルファよ、ドラグーンの一部となりて、[n]この時代を闇の彼方へと消し去るのだ！！",
-   "en": "",
+   "en": "Alpha! Become a part of Dragoon, and erase this[n]age into the darkness beyond!!",
    "at": [
     "42C9",
     "42FB"
@@ -1644,7 +1644,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "・・・きゃあああああああああっ！！！",
-   "en": "",
+   "en": "Kyaaaaaaaaaaah!!!",
    "at": [
     "435B"
    ],
@@ -1697,7 +1697,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・ミュウッ！！！",
-   "en": "",
+   "en": "May!!!",
    "at": [
     "53FD"
    ],
@@ -1724,7 +1724,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "・・・わ、私の肉体が滅んでも、[n]アルファが代わりにこの時代を滅ぼしてくれる！！",
-   "en": "",
+   "en": "E-even if my flesh should perish, Alpha will[n]destroy this age in my place!!",
    "at": [
     "545B",
     "5485"
@@ -1753,7 +1753,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "アルファの中に生まれた無限のエネルギーは[n]ドラグーンの中に逆流を続け……",
-   "en": "",
+   "en": "The infinite energy born within Alpha will go on[n]surging back into Dragoon...",
    "at": [
     "54FD",
     "5531"
@@ -1782,7 +1782,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "そしてその力こそが人類を、[n]そしてこの世界の生命体すべてを消し滅ぼす！！",
-   "en": "",
+   "en": "And that power shall wipe out mankind, and every[n]living thing in this world!!",
    "at": [
     "5599",
     "55BF"
@@ -1811,7 +1811,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "さあアルファよっ！！[n]私に代わりこの世界を滅ぼせええええっ！！！",
-   "en": "",
+   "en": "Now, Alpha!! Destroy this world in my steeeaaad!!!",
    "at": [
     "5635",
     "5655"
@@ -1840,7 +1840,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "世界の存在そのものを消し去るのだああっ！！",
-   "en": "",
+   "en": "Erase the world from existenceeeee!!",
    "at": [
     "56C9"
    ],
@@ -1867,7 +1867,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・・ミュウ！！！",
-   "en": "",
+   "en": "May!!!",
    "at": [
     "572D"
    ],
@@ -1921,7 +1921,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・もう一度思い出してよ、[n]僕だよ、セディだよ・・・・！！！",
-   "en": "",
+   "en": "Remember, May, one more time... It's me. It's[n]Sedon...!!!",
    "at": [
     "57D0",
     "57F8"
@@ -1950,7 +1950,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "ドラグーンノ・・・チ・・・カラ・・・デ・・・[n]セカイ・・・ヲハ・・・メ・・・ツ・・・サセル！",
-   "en": "",
+   "en": "WITH... DRAGOON'S... PO... WER... I... WILL... DES...[n]TROY... THE... WORLD!",
    "at": [
     "5852",
     "588A"
@@ -1979,7 +1979,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・お願いだよ、ミュウ！！[n]お願いだから思い出して！！",
-   "en": "",
+   "en": "Please, May!! I'm begging you, please remember!!",
    "at": [
     "58F2",
     "591A"
@@ -2008,7 +2008,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・ミュウ、あの日のこと忘れたの？[n]一緒にこの世界を旅して回ったあの日を・・・？",
-   "en": "",
+   "en": "May, did you forget those days? Those days when[n]we traveled this world together...?",
    "at": [
     "596E",
     "599E"
@@ -2037,7 +2037,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "フェアルード・・・ブーイッド・・・ラファール。[n]いろいろな人達と知り合い、色々な出来事と[n]出会ったあの旅を忘れたの・・・！？",
-   "en": "",
+   "en": "Fairoud... Booid... Rafale. All the people we met,[n]all the things that happened to us... Did you[n]forget that journey...!?",
    "at": [
     "5A04",
     "5A3E",
@@ -2068,7 +2068,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "・・・エネルギー・・・ホウシュツ・・・・",
-   "en": "",
+   "en": "ENERGY... DISCHARGE...",
    "at": [
     "5ACE"
    ],
@@ -2095,7 +2095,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・ミュウ、お願いだから正気に戻ってよ！",
-   "en": "",
+   "en": "May, please, come back to your senses!",
    "at": [
     "5B30"
    ],
@@ -2122,7 +2122,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・昔の優しかったミュウに戻ってよっ！！",
-   "en": "",
+   "en": "Be the kind, gentle May you used to be!!",
    "at": [
     "5B94"
    ],
@@ -2149,7 +2149,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・俺、３年前に飛空船で別れた時、[n]君に言わなければならないことがあった・・・・！",
-   "en": "",
+   "en": "Three years ago, when we parted on the airship,[n]there was something I had to tell you...!",
    "at": [
     "5BF8",
     "5C28"
@@ -2178,7 +2178,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そしてそれをやっと言える時が来たんだ・・・！",
-   "en": "",
+   "en": "And now, at last, the time has come to say it!",
    "at": [
     "5C90"
    ],
@@ -2205,7 +2205,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・俺、初めてミュウと会った時から・・・",
-   "en": "",
+   "en": "Ever since the day I first met you, May...",
    "at": [
     "5CF6"
    ],
@@ -2232,7 +2232,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・ミュウのことがっ・・・！！！",
-   "en": "",
+   "en": "May, I...!!!",
    "at": [
     "5D5A"
    ],

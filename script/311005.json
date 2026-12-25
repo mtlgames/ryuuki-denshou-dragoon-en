@@ -19,7 +19,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "よし！[n]山賊どもを倒したぞ！",
-   "en": "",
+   "en": "Good! The bandits are beaten!",
    "at": [
     "05A2",
     "05B4"
@@ -48,7 +48,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…こ、この私が山賊ごときに[n]やられるなんて…！！",
-   "en": "",
+   "en": "...M-me, beaten by mere[n]bandits...!!",
    "at": [
     "0677",
     "069D"

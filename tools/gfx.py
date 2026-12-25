@@ -3,7 +3,8 @@
     python -X utf8 tools/gfx.py [--out work/gfx/en]     write every redrawn image as PNG (build.py puts them on the disc)
 
 gfx/text.tsv: image, rect (x,y,w,h: cleared to colour 0 or `bg`), align (l c r), font, ink, outline, text. Colours are
-palette numbers of the image; an empty outline draws none. `|` starts a new line. A text wider or higher than its rect
+palette numbers of the image; an empty outline draws none. A font is fonts/<name>.bdf, or <name>:<size> of a .ttf. `|`
+starts a new line. A text wider or higher than its rect
 is an error. Rows of one image are drawn in order. gfx/sprites.tsv: operands of script ops that draw these images.
 """
 import argparse
@@ -12,7 +13,9 @@ import sys
 from functools import lru_cache
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+from PIL import Image, ImageDraw, ImageFont
+
+ROOT =Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT / "tools"), str(ROOT)]
 import batches  # noqa: E402
 import boxtext  # noqa: E402
@@ -26,7 +29,7 @@ COLUMNS = ["image", "rect", "align", "font", "ink", "outline", "bg", "text"]
 SPACE = 4
 SHOPS = range(407500, 407544)
 SHOP_IMAGE, SHOP_ITEMS = 0x10000 + 960, 0x10000 + 300  # VM variables: picture of the price list, first of its item ids
-PRICE, SHIFT = (96, 134), 34  # x of the price and the J in the original lists; how far right they go for longer names
+PRICE, SHIFT = (96, 121), 34  # x of the price in the original lists; how far right it goes for longer names
 
 
 @lru_cache
@@ -56,8 +59,8 @@ def font(name):
     return out
 
 
-def width(text, name, gap):
-    return sum(font(name)[c][2] + gap for c in text) - 1 - gap
+def width(text, name):
+    return sum(font(name)[c][2] for c in text) - 1
 
 
 def height(name):
@@ -68,19 +71,24 @@ def height(name):
 
 
 class Picture:
-    """The pixels of a file's first TIM, 4 bits each, changed in place."""
+    """The pixels of a file's first TIM (palette numbers), changed in place."""
 
     def __init__(self, raw):
         self.packed = raw.startswith(lzik.MAGIC)
         self.d = bytearray(lzik.decompress(raw) if self.packed else raw)
         self.t = next(tim.scan(bytes(self.d)))
-        assert self.t["bpp"] == 4
+        assert self.t["bpp"] in (4, 8)
         self.w, self.h, self.stride = self.t["width"], self.t["height"], self.t["words"] * 2
 
     def get(self, x, y):
+        if self.t["bpp"] == 8:
+            return self.d[self.t["data"] + y * self.stride + x]
         return self.d[self.t["data"] + y * self.stride + x // 2] >> 4 * (x & 1) & 15
 
     def put(self, x, y, c):
+        if self.t["bpp"] == 8:
+            self.d[self.t["data"] + y * self.stride + x] = c
+            return
         at = self.t["data"] + y * self.stride + x // 2
         self.d[at] = self.d[at] & (0x0F if x & 1 else 0xF0) | c << 4 * (x & 1)
 
@@ -89,30 +97,50 @@ class Picture:
             for i in range(x, x + w):
                 self.put(i, j, c)
 
-    def text(self, text, rect, align, name, ink, outline=None):
+    def text(self, text, rect, align, name, ink, outline=""):
+        """outline: palette number of a line around the letters, `s14` for a shadow to the lower right, or empty"""
         x, y, w, h = rect
-        edge = outline is not None
+        if ":" in name:
+            return self.smooth(text, rect, align, name, ink)
+        shadow, edge = outline[:1] == "s", bool(outline)
         top, foot = height(name)
         lines = text.split("|")
         step = h // len(lines)
-        assert step >= foot - top + 2 * edge, f"{text!r}: {foot - top + 2 * edge} rows, {step} there"
         dots = set()
         for k, line in enumerate(lines):
-            wide = width(line, name, edge) + 2 * edge
+            wide = width(line, name) + 2 * edge
             assert wide <= w, f"{text!r}: {wide} px wide, {w} there"
-            at = x + edge + {"l": 0, "c": (w - wide) // 2, "r": w - wide}[align]
+            at = x + (edge and not shadow) + {"l": 0, "c": (w - wide) // 2, "r": w - wide}[align]
             base = y + k * step + (step - (foot - top)) // 2 - top
             for c in line:
                 rows, above, advance = font(name)[c]
                 dots |= {(at + i, base + above + j) for j, r in enumerate(rows) for i, on in enumerate(r) if on}
-                at += advance + edge
+                at += advance
         if edge:
-            for i, j in {(i + a, j + b) for i, j in dots for a in (-1, 0, 1) for b in (-1, 0, 1)} - dots:
+            near = [(1, 1)] if shadow else [(a, b) for a in (-1, 0, 1) for b in (-1, 0, 1)]
+            outline = int(outline.lstrip("s"))
+            for i, j in {(i + a, j + b) for i, j in dots for a, b in near} - dots:
                 if x <= i < x + w and y <= j < y + h:
                     self.put(i, j, outline)
         for i, j in dots:
             assert x <= i < x + w and y <= j < y + h, f"{text!r} leaves its rect at {i},{j}"
             self.put(i, j, ink)
+
+    def smooth(self, text, rect, align, name, ink):
+        """Lettering in a TrueType font (`file:size`), its edges in the palette's steps from the background to ink."""
+        x, y, w, h = rect
+        face, size = name.split(":")
+        face, lines, bg = ImageFont.truetype(str(ROOT / "fonts" / f"{face}.ttf"), int(size)), text.split("|"), self.get(x, y)
+        mask = Image.new("L", (w, h))
+        for k, line in enumerate(lines):
+            wide = face.getlength(line)
+            assert wide <= w, f"{text!r}: {wide} px wide, {w} there"
+            left = {"l": 0, "c": (w - wide) // 2, "r": w - wide}[align]
+            ImageDraw.Draw(mask).text((left, (k + 0.5) * h // len(lines)), line, fill=255, font=face, anchor="lm")
+        for i in range(w):
+            for j in range(h):
+                over = (x + i) // self.w  # a rectangle wider than the image goes on in the next row of squares
+                self.put((x + i) % self.w, y + j + over * h, round(bg + (ink - bg) * mask.getpixel((i, j)) / 255))
 
     def image(self):
         return tim.render(bytes(self.d), self.t)
@@ -157,16 +185,15 @@ def item_names():
 
 
 def shop(picture, ids, names):
-    for row in range(picture.h // 12):
-        price = [[picture.get(x, y) for x in range(*PRICE)] for y in range(12 * row, 12 * row + 12)]
-        picture.clear(0, 12 * row, picture.w, 12)
-        if row >= len(ids):
-            continue  # some lists end with a test item nobody can reach
-        assert any(map(any, price)), f"row {row} has no price"
-        for y, line in enumerate(price):
-            for x, c in enumerate(line):
-                picture.put(PRICE[0] + SHIFT + x, 12 * row + y, c)
-        picture.text(names[ids[row]], (12, 12 * row, PRICE[0] + SHIFT - 14, 12), "l", "6x12", 15)
+    prices = [[picture.get(x, y) for x in range(*PRICE)] for y in range(12 * len(ids))]
+    picture.clear(0, 0, picture.w, picture.h)  # some lists end with a test item nobody can reach
+    for y, line in enumerate(prices):
+        for x, c in enumerate(line):
+            picture.put(PRICE[0] + SHIFT + x, y, c)
+    for row, i in enumerate(ids):
+        assert any(map(any, prices[12 * row:12 * row + 12])), f"row {row} has no price"
+        picture.text(names[i], (12, 12 * row + 3, PRICE[0] + SHIFT - 14, 12), "l", "6x12", 15)  # on the prices' base line
+        picture.text("G", (PRICE[1] + SHIFT + 5,12 * row + 3, 6, 12), "l", "6x12", 11)
 
 
 def pictures():
@@ -179,7 +206,7 @@ def pictures():
         rect = tuple(map(int, r["rect"].split(",")))
         p.clear(*rect, int(r["bg"] or 0))
         if r["text"]:
-            p.text(r["text"], rect, r["align"], r["font"], int(r["ink"]), int(r["outline"]) if r["outline"] else None)
+            p.text(r["text"], rect, r["align"], r["font"], int(r["ink"]), r["outline"])
     lists, names = shops(), item_names()
     assert set(lists) == set(SHOPS), sorted(set(SHOPS) - set(lists))
     for fid, ids in lists.items():

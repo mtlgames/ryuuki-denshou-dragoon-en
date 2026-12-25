@@ -19,7 +19,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……あれは…！？",
-   "en": "",
+   "en": "What's that...!?",
    "at": [
     "0114"
    ],
@@ -45,7 +45,7 @@
    "speaker": "ひょっとこ顔の盗賊",
    "box": "dialogue",
    "jp": "なぁ兄弟、向こうから変な奴らが[n]やってきなはったで。",
-   "en": "",
+   "en": "Say, brother, there be some odd-lookin' folk[n]a-comin' our way.",
    "at": [
     "0628",
     "0652"
@@ -73,7 +73,7 @@
    "speaker": "おかめ顔の盗賊",
    "box": "dialogue",
    "jp": "最近旅人どもがわてらのこと噂するさかい、[n]ちっとも獲物が通らんようなってヤキモキ[n]してた所やからねぇ。",
-   "en": "",
+   "en": "With all them travelers gossipin' about us two[n]of late, there's been nary a catch passin'[n]through. I was gettin' right fretful, I was.",
    "at": [
     "06FF",
     "0733",
@@ -104,7 +104,7 @@
    "speaker": "おかめ顔の盗賊",
    "box": "dialogue",
    "jp": "久々のチャンス、[n]しっかりものにさせてもらいまひょか。",
-   "en": "",
+   "en": "First chance in ages, this. Shall we be makin' it[n]good and proper ours, then?",
    "at": [
     "0812",
     "082E"
@@ -133,7 +133,7 @@
    "speaker": "ひょっとこ顔の盗賊",
    "box": "dialogue",
    "jp": "よっひゃ、[n]そうと決まりはったらとっとと行くで！",
-   "en": "",
+   "en": "Hoo-ee! If that be settled, then let's be off,[n]quick-like!",
    "at": [
     "08E9",
     "08FF"
@@ -162,7 +162,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…盗賊だっ！！",
-   "en": "",
+   "en": "Bandits!!",
    "at": [
     "0CEB"
    ],
@@ -189,7 +189,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "この先に行くには[n]ここを通るしかない…",
-   "en": "",
+   "en": "This is the only way[n]through...",
    "at": [
     "0FF9",
     "1015"
@@ -218,7 +218,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…どうする、[n]戦うかい！？",
-   "en": "",
+   "en": "What'll it be? Do we fight!?",
    "at": [
     "10FC",
     "1114"
@@ -233,7 +233,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "[!0][#70]　戦　　う[@]",
-   "en": "",
+   "en": "[!0][#70]　Fight[@]",
    "at": [
     "11A8"
    ],
@@ -246,7 +246,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "[!0][#50]　退　　却[!4]",
-   "en": "",
+   "en": "[!0][#50]　Retreat[!4]",
    "at": [
     "11BB"
    ],
@@ -273,7 +273,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "盗賊になんか[n]足止めされてたまるか！",
-   "en": "",
+   "en": "I'm not letting a bunch of[n]bandits hold us up!",
    "at": [
     "12A6",
     "12BE"
@@ -302,7 +302,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "この先にレイン達が[n]いるかもしれないんだ！",
-   "en": "",
+   "en": "Layne and the others might be[n]up ahead!",
    "at": [
     "1311",
     "132F"
@@ -331,7 +331,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…そうこなくちゃ！",
-   "en": "",
+   "en": "That's what I like to hear!",
    "at": [
     "13B4"
    ],
@@ -358,7 +358,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "それじゃ行くよみんなっ！[n]あんなの、さっさと倒して[n]早くレイン達を見つけなきゃ！",
-   "en": "",
+   "en": "Let's go, everybody! We'll make[n]short work of those two and[n]find Layne and the others!",
    "at": [
     "1444",
     "1468",
@@ -389,7 +389,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…ええ！",
-   "en": "",
+   "en": "Yes!",
    "at": [
     "1517"
    ],
@@ -416,7 +416,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "まかせとけっ！！",
-   "en": "",
+   "en": "Leave it to me!!",
    "at": [
     "158E"
    ],
@@ -443,7 +443,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "マールも戦うでしゅ！",
-   "en": "",
+   "en": "Marl will fight too!",
    "at": [
     "160D"
    ],
@@ -470,7 +470,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…１度出直そうか。",
-   "en": "",
+   "en": "Maybe we should pull back[n]for now.",
    "at": [
     "1FFE"
    ],
@@ -497,7 +497,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…わかった、[n]ブルックの町に戻って、[n]戦いの支度をし直そう…。",
-   "en": "",
+   "en": "All right. We'll go back to the[n]town of Brook and get ready[n]for the fight all over again...",
    "at": [
     "207F",
     "2097",
@@ -528,7 +528,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…よしっ[n]盗賊たちを蹴散らしたぞ！",
-   "en": "",
+   "en": "All right! We sent those[n]bandits packing!",
    "at": [
     "22B7",
     "22CB"
@@ -557,7 +557,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "さあみんな、先を急ごう！",
-   "en": "",
+   "en": "Come on, everybody, let's[n]keep moving!",
    "at": [
     "23B6"
    ],
@@ -584,7 +584,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "一刻も早くバブやレインを[n]探しださないとな！",
-   "en": "",
+   "en": "We've got to track down Bubb[n]and Layne as fast as we can!",
    "at": [
     "24A1",
     "24C5"

@@ -19,7 +19,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…すみません、僕たち、[n]アークランドさんという方に[n]会いたいんですけど…。",
-   "en": "",
+   "en": "...Excuse me, sir. We'd like to[n]see somebody called[n]Arkland-san...",
    "at": [
     "00BF",
     "00E1",
@@ -49,7 +49,7 @@
    "speaker": "執事ガモン",
    "box": "dialogue",
    "jp": "残念でしたね…、[n]アークランド様は今、[n]大切な用で出かけて[n]いるんデスよ。",
-   "en": "",
+   "en": "What a pity... Arkland-sama is[n]out on important business[n]just now, YES?",
    "at": [
     "0190",
     "01AC",
@@ -82,7 +82,7 @@
    "speaker": "執事ガモン",
    "box": "dialogue",
    "jp": "まあ、居合わせたところで、[n]お前達のようなガキなんかに[n]会わせてはやりませんがネ。[n]ヒッヒッヒ……。",
-   "en": "",
+   "en": "Though even if he were in, I[n]would never let him see brats[n]like you, NO? Hee hee hee...",
    "at": [
     "0239",
     "025F",
@@ -115,7 +115,7 @@
    "speaker": "執事ガモン",
    "box": "dialogue",
    "jp": "ひっひっひ……、[n]アークランド様も遂に[n]吹っ切れたようデスネ…。",
-   "en": "",
+   "en": "Hee hee hee... It seems[n]Arkland-sama has shaken off[n]his doubts at last, YES...?",
    "at": [
     "033E",
     "035A",
@@ -146,7 +146,7 @@
    "speaker": "執事ガモン",
    "box": "dialogue",
    "jp": "……そうデス、[n]もっと非情になるのデス、",
-   "en": "",
+   "en": "...That is it. Be more[n]heartless, YES?",
    "at": [
     "03D3",
     "03ED"
@@ -175,7 +175,7 @@
    "speaker": "執事ガモン",
    "box": "dialogue",
    "jp": "それでこそ、私が見込んだ[n]男というものデスね……。",
-   "en": "",
+   "en": "That is the man I took you[n]for, YES...?",
    "at": [
     "0446",
     "046A"
@@ -203,7 +203,7 @@
    "speaker": "警備兵エストラ",
    "box": "dialogue",
    "jp": "この先はアークランド様の自室だ。[n]アークランド様の許可なき者は通すことは[n]出来ない。",
-   "en": "",
+   "en": "Arkland-sama's private rooms are up ahead. No[n]one gets through without his permission.",
    "at": [
     "0521",
     "054D",
@@ -234,7 +234,7 @@
    "speaker": "警備兵エストラ",
    "box": "dialogue",
    "jp": "こらこら、この先はアークランド様のお部屋だ。[n]勝手に入ろうとするんじゃない！",
-   "en": "",
+   "en": "Hey, hey! Those are Arkland-sama's rooms up[n]ahead. Don't go trying to walk in as you please!",
    "at": [
     "0634",
     "066C"
@@ -262,7 +262,7 @@
    "speaker": "召使いラーミィ",
    "box": "dialogue",
    "jp": "ああ、忙しい、忙しい！[n]早く晩餐会の用意をしないと、[n]アークランド様が戻られてしまうわ！",
-   "en": "",
+   "en": "Oh, I'm so busy, so busy! I must get the banquet[n]ready quickly, or Arkland-sama will be back!",
    "at": [
     "0741",
     "0763",
@@ -293,7 +293,7 @@
    "speaker": "召使いラーミィ",
    "box": "dialogue",
    "jp": "大変、大変、アークランド様が戻られて[n]しまったわ！[n]早く晩餐会の用意をしないと、大目玉を[n]食らいますわ！",
-   "en": "",
+   "en": "Oh dear, oh dear, Arkland-sama's back already![n]If I don't get the banquet ready quickly, I'll get[n]such a scolding!",
    "at": [
     "084C",
     "087C",
@@ -325,7 +325,7 @@
    "speaker": "召使いタティ",
    "box": "dialogue",
    "jp": "今日、アークランド様が婚約者をお連れに[n]なるの。[n]私たちはその晩餐会の準備をしてるのよ。",
-   "en": "",
+   "en": "Arkland-sama is bringing his fiancee home today.[n]We're getting the banquet ready for them.",
    "at": [
     "0976",
     "09A8",
@@ -356,7 +356,7 @@
    "speaker": "召使いタティ",
    "box": "dialogue",
    "jp": "さっき、下から騒がしい音が聞こえて[n]きてましたけど、あれはいったい[n]何だったのかしら？",
-   "en": "",
+   "en": "I heard such a racket from downstairs a moment[n]ago. What in the world could that have been?",
    "at": [
     "0A7F",
     "0AAD",
@@ -387,7 +387,7 @@
    "speaker": "召使いメリーナ",
    "box": "dialogue",
    "jp": "さっきすごい形相でミレム様がアークランド様の[n]お部屋に上がって行きましたけど……",
-   "en": "",
+   "en": "Mirem-sama went up to Arkland-sama's rooms[n]just now, with a terrible look on her face...",
    "at": [
     "0B88",
     "0BC0"
@@ -416,7 +416,7 @@
    "speaker": "召使いメリーナ",
    "box": "dialogue",
    "jp": "でも、あれがこれから婚約をなさろうとしている[n]女性のお顔かしら……？",
-   "en": "",
+   "en": "But is that the face of a woman who's about to[n]get engaged...?",
    "at": [
     "0C7B",
     "0CB3"
@@ -445,7 +445,7 @@
    "speaker": "料理長カッポ",
    "box": "dialogue",
    "jp": "急いで料理を運びなさい！[n]早くしないと晩餐会が始まってしまいますよ！",
-   "en": "",
+   "en": "Hurry and carry those dishes up! If you're not[n]quick, the banquet will start without them!",
    "at": [
     "0D66",
     "0D8A"
@@ -473,7 +473,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "これからは己の欲望一切を捨て、[n]人の幸せの為に生きていこうと思います。",
-   "en": "",
+   "en": "From now on, I will cast off all[n]my own desires and live for[n]the happiness of others.",
    "at": [
     "0E2F",
     "0E59"
@@ -502,7 +502,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "……それで罪を償おうとは言いません。",
-   "en": "",
+   "en": "...I do not claim that it will[n]atone for my crimes.",
    "at": [
     "0EC2"
    ],
@@ -529,7 +529,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "……ただ、そうしたいのです。[n]少しでもこの身が人々のお役に立てるように。",
-   "en": "",
+   "en": "...It is simply what I wish to[n]do. I want to be of use to[n]people, if only a little.",
    "at": [
     "0F29",
     "0F51"
@@ -558,7 +558,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "本当にありがとうございます。[n]このご恩は一生忘れません。",
-   "en": "",
+   "en": "Thank you so very much. I'll[n]never forget what you've done[n]for us, as long as I live.",
    "at": [
     "0FF0",
     "1018"
@@ -586,7 +586,7 @@
    "speaker": "タップ",
    "box": "dialogue",
    "jp": "お兄ちゃん、お姉ちゃん、[n]ママを助けてくれてありがとう！",
-   "en": "",
+   "en": "Thank you for saving Mommy, mister! You[n]too, miss!",
    "at": [
     "10C9",
     "10ED"
@@ -614,7 +614,7 @@
    "speaker": "警備兵ビーン",
    "box": "dialogue",
    "jp": "本当にこの人達を逃がしてしまっていいのかなぁ。",
-   "en": "",
+   "en": "Is it really okay to just let these people[n]get away?",
    "at": [
     "11A8"
    ],
@@ -641,7 +641,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "屋敷の前には、[n]ランドールの手の者が[n]いるらしいな。",
-   "en": "",
+   "en": "Sounds like Randall's people[n]are out in front of the[n]mansion.",
    "at": [
     "124B",
     "1265",
@@ -672,7 +672,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…今は無駄な戦いは避けたい。[n]おとなしく隠し通路から[n]抜けようぜ、セディ。",
-   "en": "",
+   "en": "...I'd rather not fight if we[n]don't have to. Let's be good[n]and take the hidden[n]passage, Sedon.",
    "at": [
     "12D0",
     "12F8",
@@ -703,7 +703,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "さあミレム、[n]こっちにおいで…。",
-   "en": "",
+   "en": "Come, Mirem. Come here[n]to me...",
    "at": [
     "1643",
     "165B"
@@ -759,7 +759,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "さあ、この私を永遠に[n]愛することを誓うのだ…。",
-   "en": "",
+   "en": "Now, swear that you will love[n]me forever...",
    "at": [
     "1731",
     "1751"
@@ -788,7 +788,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "心からこのアークランドを[n]愛しますと…",
-   "en": "",
+   "en": "Say that you love me, Arkland,[n]with all your heart...",
    "at": [
     "17AC",
     "17D0"
@@ -844,7 +844,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "さあ言え！[n]そして誓え！！",
-   "en": "",
+   "en": "Come, say it! And swear it!!",
    "at": [
     "1870",
     "1886"
@@ -873,7 +873,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "さもないと、[n]この子の命はない！",
-   "en": "",
+   "en": "Or else this child loses[n]his life!",
    "at": [
     "1909",
     "1921"
@@ -930,7 +930,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "…わかりました。",
-   "en": "",
+   "en": "...Very well.",
    "at": [
     "19F3"
    ],
@@ -957,7 +957,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "おお、やっと[n]わかってくれたか、ミレム！",
-   "en": "",
+   "en": "Ohh, you understand me at[n]last, Mirem!",
    "at": [
     "1A78",
     "1A90"
@@ -986,7 +986,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "ただし条件があります…。",
-   "en": "",
+   "en": "But I have one condition...",
    "at": [
     "1AE7"
    ],
@@ -1013,7 +1013,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "私と婚約したら、私と一緒に[n]この屋敷を出ましょう。",
-   "en": "",
+   "en": "Once we're engaged, you will[n]leave this mansion together[n]with me.",
    "at": [
     "1B3C",
     "1B62"
@@ -1042,7 +1042,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "なんだとっ！？",
-   "en": "",
+   "en": "What!?",
    "at": [
     "1BED"
    ],
@@ -1069,7 +1069,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "ガ、ガモン殿…。",
-   "en": "",
+   "en": "G-Gamon-dono...",
    "at": [
     "1CE1"
    ],
@@ -1096,7 +1096,7 @@
    "speaker": "執事ガモン",
    "box": "dialogue",
    "jp": "好きにするが良いデ～ス。",
-   "en": "",
+   "en": "Do just as you please, YEEES?",
    "at": [
     "1D64"
    ],
@@ -1123,7 +1123,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "…お金はあなたを[n]駄目にします…。",
-   "en": "",
+   "en": "...Money is ruining you...",
    "at": [
     "1E5C",
     "1E78"
@@ -1152,7 +1152,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "富を捨て、もう１度、[n]私とともに人としての[n]生活を思い出しましょう…。",
-   "en": "",
+   "en": "Give up your riches. Let's[n]remember how to live like[n]human beings again, you and I[n]together...",
    "at": [
     "1EC5",
     "1EE5",
@@ -1210,7 +1210,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "…そんな条件は飲めん。",
-   "en": "",
+   "en": "...I cannot accept such a[n]condition.",
    "at": [
     "1FED"
    ],
@@ -1237,7 +1237,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "な、なぜ…！？",
-   "en": "",
+   "en": "Wh-why...!?",
    "at": [
     "2040"
    ],
@@ -1264,7 +1264,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "私は何も捨てん。[n]富も地位も名誉も…",
-   "en": "",
+   "en": "I will give up nothing. Not my[n]riches, nor my rank, nor my[n]honor...",
    "at": [
     "2091",
     "20AD"
@@ -1293,7 +1293,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "…そしてお前も……。",
-   "en": "",
+   "en": "...And not you, either...",
    "at": [
     "2102"
    ],
@@ -1320,7 +1320,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "この世界はすべて私のものだ！[n]欲しいものはなんでも[n]手に入れるっ！！",
-   "en": "",
+   "en": "Everything in this world[n]is mine! Whatever I want,[n]I will have!!",
    "at": [
     "218B",
     "21B3",
@@ -1351,7 +1351,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "さあ言え！[n]この私を愛していると！[n]そして私の后となると！！",
-   "en": "",
+   "en": "Now say it! Say that you[n]love me! Say that you will be[n]my wife!!",
    "at": [
     "2226",
     "223C",
@@ -1382,7 +1382,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "さもなくばお前と…、[n]そしてカッシュの息子を殺す！",
-   "en": "",
+   "en": "Or else I will kill you... and[n]Cash's son with you!",
    "at": [
     "22B9",
     "22D9"
@@ -1411,7 +1411,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "く、狂っている…。",
-   "en": "",
+   "en": "Y-you've gone mad...",
    "at": [
     "2364"
    ],
@@ -1438,7 +1438,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "さあ早く言うのだ！[n]息子達の命が惜しければ！！",
-   "en": "",
+   "en": "Come, say it, quickly! If you[n]value your son's life!!",
    "at": [
     "23B9",
     "23D7"
@@ -1467,7 +1467,7 @@
    "speaker": "タップ",
    "box": "dialogue",
    "jp": "…ママッ、助けてっ！！",
-   "en": "",
+   "en": "...Mommy, help me!!",
    "at": [
     "248B"
    ],
@@ -1494,7 +1494,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "…タップ！！",
-   "en": "",
+   "en": "...Tapp!!",
    "at": [
     "2669"
    ],
@@ -1521,7 +1521,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "さあ、早く！！",
-   "en": "",
+   "en": "Come, quickly!!",
    "at": [
     "26F4"
    ],
@@ -1576,7 +1576,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "……わ、私は……",
-   "en": "",
+   "en": "...I... I...",
    "at": [
     "27CC"
    ],
@@ -1603,7 +1603,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "あなたのことを……",
-   "en": "",
+   "en": "I...",
    "at": [
     "2819"
    ],
@@ -1630,7 +1630,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "……あ、愛して……",
-   "en": "",
+   "en": "...l-love...",
    "at": [
     "2868"
    ],
@@ -1657,7 +1657,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミレムさん、そんなことを[n]言っちゃダメだっ！！",
-   "en": "",
+   "en": "Mirem-san, don't! You mustn't[n]say that!!",
    "at": [
     "290B",
     "292F"
@@ -1713,7 +1713,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "お、お前たちは…！？",
-   "en": "",
+   "en": "Y-you people...!?",
    "at": [
     "2BAE"
    ],
@@ -1740,7 +1740,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミレムさん、好きでもない奴の[n]ことを愛してるなんて[n]言っちゃいけないっ！",
-   "en": "",
+   "en": "Mirem-san, you mustn't tell[n]someone you love him when you[n]don't even like him!",
    "at": [
     "2C31",
     "2C59",
@@ -1771,7 +1771,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "セディの言うとおりだ。[n]辛さから逃れる為に自分を[n]偽って生きる…",
-   "en": "",
+   "en": "Sedon's right. If you live a[n]lie just to get away from[n]the pain...",
    "at": [
     "2CFC",
     "2D1E",
@@ -1802,7 +1802,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "それじゃ、アークランドの[n]していることと同じだぜっ！",
-   "en": "",
+   "en": "Then you're doing the same[n]thing as Arkland!",
    "at": [
     "2D8D",
     "2DB1"
@@ -1831,7 +1831,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "セディさん、[n]レインさん…。",
-   "en": "",
+   "en": "Sedon-san, Layne-san...",
    "at": [
     "2E3A",
     "2E52"
@@ -1860,7 +1860,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "また貴様らかっ！",
-   "en": "",
+   "en": "You people again!?",
    "at": [
     "2EE4"
    ],
@@ -1873,7 +1873,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "あと一息でミレムの愛は[n]私のものだというのにっ！",
-   "en": "",
+   "en": "One more push, and Mirem's[n]love would have been mine!",
    "at": [
     "2F05",
     "2F27"
@@ -1902,7 +1902,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "アークランド！[n]お前はそんな偽りの愛を[n]手に入れて本当に満足なのか？",
-   "en": "",
+   "en": "Arkland! Would you really be[n]satisfied with a fake love[n]like that?",
    "at": [
     "2FAE",
     "2FC8",
@@ -1933,7 +1933,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "…なに…？",
-   "en": "",
+   "en": "...What...?",
    "at": [
     "3049"
    ],
@@ -1960,7 +1960,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "心で…、心で通じ合おうと[n]思わないのかっ！！",
-   "en": "",
+   "en": "With your hearts... Don't you[n]want to reach each other with[n]your hearts!?",
    "at": [
     "3090",
     "30B4"
@@ -1989,7 +1989,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "…心で…、だと？",
-   "en": "",
+   "en": "...With our hearts...?",
    "at": [
     "3109"
    ],
@@ -2016,7 +2016,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "人を愛するってことは、[n]互いの心を分かり合う…、[n]ってことだろ？",
-   "en": "",
+   "en": "Loving someone means[n]knowing each other's[n]hearts... doesn't it?",
    "at": [
     "3156",
     "3178",
@@ -2047,7 +2047,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "しかしお前がしていることは、[n]タダの略奪さ。",
-   "en": "",
+   "en": "But what you're doing is just[n]plain robbery.",
    "at": [
     "31E7",
     "320F"
@@ -2076,7 +2076,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "この私が？[n]愛するミレムを略奪？",
-   "en": "",
+   "en": "Me? Robbing my beloved Mirem?",
    "at": [
     "3292",
     "32A8"
@@ -2105,7 +2105,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "お前はずっとミレムさんを[n]愛していたんじゃないのか？",
-   "en": "",
+   "en": "Haven't you been in love with[n]Mirem-san all this time?",
    "at": [
     "32F9",
     "331D"
@@ -2134,7 +2134,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "それなのに、[n]なぜそんなことをっ！！",
-   "en": "",
+   "en": "Then why would you do this[n]to her!?",
    "at": [
     "3374",
     "338C"
@@ -2163,7 +2163,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "…わ、私はミレムを[n]不幸になどしていない…。",
-   "en": "",
+   "en": "...I-I have not made Mirem[n]unhappy...",
    "at": [
     "3439",
     "3457"
@@ -2192,7 +2192,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "あのときガモン殿は[n]私に教えてくれた…。",
-   "en": "",
+   "en": "Gamon-dono told me,[n]back then...",
    "at": [
     "34B2",
     "34D0"
@@ -2221,7 +2221,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "カッシュを海に突き落とし、[n]この世に亡きものにすれば…",
-   "en": "",
+   "en": "If I pushed Cash into the sea[n]and removed him from this[n]world...",
    "at": [
     "3527",
     "354D"
@@ -2250,7 +2250,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "地位と名誉…、[n]そして町一番の財を築けば、[n]ミレムは私のものになると…！",
-   "en": "",
+   "en": "If I gained rank, and honor...[n]and the greatest fortune in[n]town, Mirem would be mine...!",
    "at": [
     "35AA",
     "35C4",
@@ -2309,7 +2309,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "…あなたが……！！[n]あなたが私のカッシュを！？",
-   "en": "",
+   "en": "...It was you...!! You killed[n]my Cash!?",
    "at": [
     "37C6",
     "37E4"
@@ -2338,7 +2338,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "…小僧、お、お前はそれが[n]ミレムを不幸に陥れていると[n]いうのか…！？",
-   "en": "",
+   "en": "...Boy, a-are you telling me[n]that is what has plunged Mirem[n]into misery...!?",
    "at": [
     "3873",
     "3897",
@@ -2369,7 +2369,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "私が間違っていたと[n]いうのか！！",
-   "en": "",
+   "en": "Are you telling me I[n]was wrong!?",
    "at": [
     "390E",
     "392C"
@@ -2398,7 +2398,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ど、どういうこと！？",
-   "en": "",
+   "en": "...Wh-what's going on!?",
    "at": [
     "39A7"
    ],
@@ -2425,7 +2425,7 @@
    "speaker": "執事ガモン",
    "box": "dialogue",
    "jp": "…ちっ、奴の中に“疑い”[n]が生まれてしまいマシたか…。",
-   "en": "",
+   "en": "...Tch. So \"doubt\" has been born[n]inside him, YES...?",
    "at": [
     "3ADD",
     "3B01"
@@ -2481,7 +2481,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "おい、そこのジジイ！[n]あんたアークランドに[n]何をした！！",
-   "en": "",
+   "en": "Hey, you there, old man! What[n]did you do to Arkland!?",
    "at": [
     "3BD7",
     "3BF7",
@@ -2512,7 +2512,7 @@
    "speaker": "執事ガモン",
    "box": "dialogue",
    "jp": "ふっふっふ…、私は[n]この気弱な男の欲望を[n]叶える手助けをしたまでデス。",
-   "en": "",
+   "en": "Heh heh heh... I only helped[n]this timid man to fulfill his[n]desires, YES?",
    "at": [
     "3D21",
     "3D3F",
@@ -2543,7 +2543,7 @@
    "speaker": "執事ガモン",
    "box": "dialogue",
    "jp": "……しかし、[n]君たち……",
-   "en": "",
+   "en": "...However, you children...",
    "at": [
     "3DBC",
     "3DD4"
@@ -2572,7 +2572,7 @@
    "speaker": "執事ガモン",
    "box": "dialogue",
    "jp": "術にかかり、私の僕となった[n]アークランドの心をこうも[n]やすやすと揺さぶるとは…。",
-   "en": "",
+   "en": "Arkland fell to my arts[n]and became my servant.[n]And you shake his heart[n]with such ease...",
    "at": [
     "3E1F",
     "3E45",
@@ -2603,7 +2603,7 @@
    "speaker": "執事ガモン",
    "box": "dialogue",
    "jp": "どうやら私の最も嫌いな力を[n]持つ人間らしいデスネ。",
-   "en": "",
+   "en": "It seems you humans have[n]the very power I hate the[n]most, YES?",
    "at": [
     "3EC4",
     "3EEA"
@@ -2632,7 +2632,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……力？",
-   "en": "",
+   "en": "...Power?",
    "at": [
     "3F6F"
    ],
@@ -2659,7 +2659,7 @@
    "speaker": "執事ガモン",
    "box": "dialogue",
    "jp": "君たちのような人間が[n]この世界に増えられては[n]困りマスネ。",
-   "en": "",
+   "en": "We cannot have more humans[n]like you in this world, NO?",
    "at": [
     "3FB8",
     "3FD8",
@@ -2690,7 +2690,7 @@
    "speaker": "執事ガモン",
    "box": "dialogue",
    "jp": "まだ青いうちに芽を[n]摘ませて頂きまショウか…。",
-   "en": "",
+   "en": "I shall nip you in the bud while[n]you are still green, YES...?",
    "at": [
     "4047",
     "4065"
@@ -2719,7 +2719,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "やられるかよ！",
-   "en": "",
+   "en": "Like we'd let you!",
    "at": [
     "40EE"
    ],
@@ -2746,7 +2746,7 @@
    "speaker": "執事ガモン",
    "box": "dialogue",
    "jp": "おっと、戦うのは[n]私ではアリません。",
-   "en": "",
+   "en": "Oh, but I am not the one you[n]will be fighting, NO.",
    "at": [
     "413D",
     "4159"
@@ -2775,7 +2775,7 @@
    "speaker": "執事ガモン",
    "box": "dialogue",
    "jp": "君たちを地獄に送るのは、[n]そこで苦しんでいるデクの[n]役目デ～ス！！",
-   "en": "",
+   "en": "Sending you to hell is the job[n]of that blockhead suffering[n]over there, YEEES!!",
    "at": [
     "41DE",
     "4202",
@@ -2806,7 +2806,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "私が…、私が…！！",
-   "en": "",
+   "en": "I... I was...!!",
    "at": [
     "42B8"
    ],
@@ -2833,7 +2833,7 @@
    "speaker": "ガモン",
    "box": "dialogue",
    "jp": "アークランドよ！[n]邪悪なる意志を衣とし、[n]破滅と共に野獣となりて、[n]我の前に降臨せよッ！！",
-   "en": "",
+   "en": "Arkland! Clothe yourself in[n]evil will, become a beast that[n]walks with ruin, and descend[n]before me!!",
    "at": [
     "4339",
     "4355",
@@ -2866,7 +2866,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "ぐわあああああああああっ！！",
-   "en": "",
+   "en": "Gwaaaaaaaaaaah!!",
    "at": [
     "4439"
    ],
@@ -2892,7 +2892,7 @@
    "speaker": "魔獣アークランド",
    "box": "dialogue",
    "jp": "ぐぎゃわわわわわーーっ！",
-   "en": "",
+   "en": "Gugyawawawawaaah!",
    "at": [
     "48B1"
    ],
@@ -2919,7 +2919,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "な、なんだっ！！",
-   "en": "",
+   "en": "Wh-what the...!!",
    "at": [
     "493D"
    ],
@@ -2946,7 +2946,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "アークランドさんが[n]モンスターにっ！！",
-   "en": "",
+   "en": "Arkland-san turned into a[n]monster!!",
    "at": [
     "49BC",
     "49DA"
@@ -2975,7 +2975,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "アークランド…！！",
-   "en": "",
+   "en": "Arkland...!!",
    "at": [
     "4A5B"
    ],
@@ -3002,7 +3002,7 @@
    "speaker": "執事ガモン",
    "box": "dialogue",
    "jp": "ゆけ、アークランド！！[n]お前を惑わす人間どもを皆殺し[n]にしてさしあげなサ～イ！",
-   "en": "",
+   "en": "Go, Arkland!! Slaughter these[n]humans who lead you astray,[n]every last one, YEEES!",
    "at": [
     "4AEF",
     "4B11",
@@ -3033,7 +3033,7 @@
    "speaker": "魔獣アークランド",
    "box": "dialogue",
    "jp": "ぐぎゃおおおおおぉーっ！",
-   "en": "",
+   "en": "Gugyaooooooh!",
    "at": [
     "4BF5"
    ],
@@ -3059,7 +3059,7 @@
    "speaker": "警備兵１",
    "box": "dialogue",
    "jp": "アークランド様が怪物にっ…！",
-   "en": "",
+   "en": "Arkland-sama's turned into a monster...!",
    "at": [
     "4D8C"
    ],
@@ -3085,7 +3085,7 @@
    "speaker": "警備兵２",
    "box": "dialogue",
    "jp": "[!4][#70]うわわわわぁ……、[n]逃げろっ！！",
-   "en": "",
+   "en": "[!4][#70]Uwawawawaaah... Run for it!!",
    "at": [
     "4E33",
     "4E4E"
@@ -3114,7 +3114,7 @@
    "speaker": "執事ガモン",
    "box": "dialogue",
    "jp": "うるさい[n]ハエどもデスネ。",
-   "en": "",
+   "en": "What noisy flies, YES?",
    "at": [
     "50D7",
     "50EB"
@@ -3143,7 +3143,7 @@
    "speaker": "警備兵",
    "box": "dialogue",
    "jp": "うわあああああぁっ！！！",
-   "en": "",
+   "en": "Uwaaaaaaah!!!",
    "at": [
     "51C4"
    ],
@@ -3170,7 +3170,7 @@
    "speaker": "執事ガモン",
    "box": "dialogue",
    "jp": "…まったく、せっかくの余興を[n]ダイナシにするつもりデスカ？",
-   "en": "",
+   "en": "...Honestly. Do you mean to[n]SPOIL my little entertainment?",
    "at": [
     "5356",
     "537E"
@@ -3199,7 +3199,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "アーク……。",
-   "en": "",
+   "en": "Ark...",
    "at": [
     "5413"
    ],
@@ -3226,7 +3226,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ミレムさんタップを連れて、[n]そこをどけっ！[n]その化け物は我々で倒す！",
-   "en": "",
+   "en": "Mirem-san, take Tapp and get[n]out of there! We'll take down[n]that monster!",
    "at": [
     "548E",
     "54B4",
@@ -3257,7 +3257,7 @@
    "speaker": "執事ガモン",
    "box": "dialogue",
    "jp": "さあアークランド！[n]お前の願いを邪魔した[n]人間どもを殺して[n]さしあげナサイ！！",
-   "en": "",
+   "en": "Now, Arkland! Kill these[n]humans who stood in the way of[n]your wish, YES!!",
    "at": [
     "5559",
     "5577",
@@ -3290,7 +3290,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "ぐぎゃああああっ……！！！",
-   "en": "",
+   "en": "Gugyaaaaaah...!!!",
    "at": [
     "566A"
    ],

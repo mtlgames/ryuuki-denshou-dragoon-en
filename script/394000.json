@@ -19,7 +19,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…パウエル船長は[n]しばらくここに[n]いるそうよ。",
-   "en": "",
+   "en": "Captain Powell says he'll be[n]staying here for a while.",
    "at": [
     "038D",
     "03A9",
@@ -49,7 +49,7 @@
    "speaker": "パウエル船長",
    "box": "dialogue",
    "jp": "おお、君たちか。[n]今度はどこに行くのかね？",
-   "en": "",
+   "en": "Ah, it's you. And where are you off to this[n]time, eh?",
    "at": [
     "05B8",
     "05D4"
@@ -64,7 +64,7 @@
    "speaker": "パウエル船長",
    "box": "dialogue",
    "jp": "[!0][#70]　ブーイッドに行く",
-   "en": "",
+   "en": "[!0][#70]　Go to Booid",
    "at": [
     "065D"
    ],
@@ -77,7 +77,7 @@
    "speaker": "パウエル船長",
    "box": "dialogue",
    "jp": "[!0][#70]　アザンドラに行く",
-   "en": "",
+   "en": "[!0][#70]　Go to Azandra",
    "at": [
     "0677"
    ],
@@ -90,7 +90,7 @@
    "speaker": "パウエル船長",
    "box": "dialogue",
    "jp": "[!0][#70]　もう少しここにいる",
-   "en": "",
+   "en": "[!0][#70]　Stay longer",
    "at": [
     "0691"
    ],
@@ -117,7 +117,7 @@
    "speaker": "パウエル船長",
    "box": "dialogue",
    "jp": "ブーイッドに行くのか？[n]おやすいご用だ。[n]さあみんな、早く船に乗りたまえ。",
-   "en": "",
+   "en": "To Booid, is it? Aye, no trouble at all. Come,[n]everyone, hurry aboard.",
    "at": [
     "0753",
     "0775",
@@ -148,7 +148,7 @@
    "speaker": "パウエル船長",
    "box": "dialogue",
    "jp": "アザンドラに行くのか？[n]おやすいご用だ。[n]さあみんな、早く船に乗りたまえ。",
-   "en": "",
+   "en": "To Azandra, is it? Aye, no trouble at all. Come,[n]everyone, hurry aboard.",
    "at": [
     "085A",
     "087C",
@@ -179,7 +179,7 @@
    "speaker": "パウエル船長",
    "box": "dialogue",
    "jp": "そうか、もう少しここにいるか。",
-   "en": "",
+   "en": "I see, you'll be staying here a bit longer.",
    "at": [
     "0961"
    ],
@@ -206,7 +206,7 @@
    "speaker": "パウエル船長",
    "box": "dialogue",
    "jp": "ならワシらはここに待機しておるから、[n]ほかの大陸に行きたくなったらここに来なさい。",
-   "en": "",
+   "en": "Then we'll be standing by right here. When[n]you want to go to another continent, come[n]and see us.",
    "at": [
     "0A16",
     "0A46"
@@ -235,7 +235,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……船長、[n]ちょっとお願いが[n]あるんだけど……。",
-   "en": "",
+   "en": "Captain, there's a favor we'd[n]like to ask you...",
    "at": [
     "0C43",
     "0C59",
@@ -266,7 +266,7 @@
    "speaker": "パウエル船長",
    "box": "dialogue",
    "jp": "うむ、メリィーヌさん[n]から話は聞いておる。",
-   "en": "",
+   "en": "Aye, I've heard all about it from Merine-san.",
    "at": [
     "0D1E",
     "0D3E"

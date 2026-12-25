@@ -19,7 +19,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "蒼目の竜を[n]遂に…、遂に…！",
-   "en": "",
+   "en": "The Blue-Eyed Dragon... At[n]last... At last!",
    "at": [
     "053E",
     "0554"
@@ -48,7 +48,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…や、やはり蒼目の竜には[n]勝てないのか…！！",
-   "en": "",
+   "en": "S-so it's true... No one can[n]beat the Blue-Eyed Dragon...!!",
    "at": [
     "060E",
     "0632"

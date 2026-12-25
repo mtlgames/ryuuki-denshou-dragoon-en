@@ -19,7 +19,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "…貴様ら、[n]どこに行く気だ。",
-   "en": "",
+   "en": "You there. Where do you think[n]you are going?",
    "at": [
     "0121",
     "0137"
@@ -75,7 +75,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "…貴様たち、[n]生きておったのか。",
-   "en": "",
+   "en": "You... So you were still alive.",
    "at": [
     "04CA",
     "04E2"
@@ -104,7 +104,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "…しかしまた、[n]ここで会うとは偶然だな。",
-   "en": "",
+   "en": "And that we should meet here[n]again... What a coincidence.",
    "at": [
     "0538",
     "0552"
@@ -160,7 +160,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…なぜ貴様がここにっ！",
-   "en": "",
+   "en": "What are you doing here, you[n]bastard!",
    "at": [
     "0666"
    ],
@@ -187,7 +187,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "…私は金を積まれれば[n]なんでもする男だ…。",
-   "en": "",
+   "en": "I am a man who will do anything,[n]if the gold is piled high[n]enough...",
    "at": [
     "06C0",
     "06E0"
@@ -216,7 +216,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "…そして今はマーシュという[n]男に雇われている…。",
-   "en": "",
+   "en": "And at present I am in the[n]employ of a man named Marsh...",
    "at": [
     "0738",
     "075E"
@@ -245,7 +245,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "この地に足を踏み入れようと[n]する者を消すためにな…。",
-   "en": "",
+   "en": "To erase any who try to set[n]foot in this land...",
    "at": [
     "07B6",
     "07DC"
@@ -274,7 +274,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…貴様だけは許せない！[n]たとえどんなことがあっても！",
-   "en": "",
+   "en": "You're the one man I'll never[n]forgive! No matter what[n]happens!",
    "at": [
     "0836",
     "0858"
@@ -303,7 +303,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "ならかかってくるがいい！[n]今度こそ地獄の縁に[n]落としてくれようぞ！",
-   "en": "",
+   "en": "Then come! This time I[n]shall cast you over the[n]brink of hell!",
    "at": [
     "08B8",
     "08DC",
@@ -334,7 +334,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "…この私が貴様らのような[n]ガキどもに屈するとは…。",
-   "en": "",
+   "en": "That I should yield to brats[n]such as you...",
    "at": [
     "0F1B",
     "0F3F"
@@ -363,7 +363,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…遂に、遂に貴様を[n]倒す時が来た！！",
-   "en": "",
+   "en": "At last... At last the time has[n]come to bring you down!!",
    "at": [
     "0FCB",
     "0FE9"
@@ -392,7 +392,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…私はこの日の為に[n]今までどんな死ぬ思いを[n]しても生き抜いてきたっ！",
-   "en": "",
+   "en": "I've been through hell again[n]and again, and I stayed alive,[n]all for this day!",
    "at": [
     "103B",
     "1059",
@@ -423,7 +423,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…貴様を[n]倒す為だけになっ！！",
-   "en": "",
+   "en": "Just so I could bring[n]you down!!",
    "at": [
     "10D5",
     "10E9"
@@ -452,7 +452,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "…ふふふ……、[n]私をそこまで[n]恨んでいるとは……。",
-   "en": "",
+   "en": "Heh heh heh... To think that[n]you hate me so deeply...",
    "at": [
     "1173",
     "118D",
@@ -483,7 +483,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "…さあ私は[n]逃げも隠れもしない。[n]殺したければ殺すがいい。",
-   "en": "",
+   "en": "Come, I shall neither run nor[n]hide. If you wish to kill me,[n]then kill me.",
    "at": [
     "11FD",
     "1213",
@@ -514,7 +514,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "…お前に殺されるのなら[n]悔いはない……。",
-   "en": "",
+   "en": "If it is by your hand that I[n]die, I have no regrets...",
    "at": [
     "12C1",
     "12E3"
@@ -543,7 +543,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…故郷のかたき、[n]そして両親のかたきっ！！",
-   "en": "",
+   "en": "My hometown's killer... and my[n]parents' killer!!",
    "at": [
     "1335",
     "1351"
@@ -572,7 +572,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…覚悟っ！！",
-   "en": "",
+   "en": "Prepare yourself!!",
    "at": [
     "13AB"
    ],
@@ -599,7 +599,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…やめるんだ、[n]リリス！",
-   "en": "",
+   "en": "Stop it, Lilith!",
    "at": [
     "1505",
     "151F"
@@ -628,7 +628,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "……えっ！？",
-   "en": "",
+   "en": "......Huh!?",
    "at": [
     "159B"
    ],
@@ -655,7 +655,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…なぜ止めるんだ、[n]セディ！",
-   "en": "",
+   "en": "Why are you stopping[n]me, Sedon!",
    "at": [
     "16F5",
     "1713"
@@ -684,7 +684,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…その人はもう[n]抵抗する気はないんだ！",
-   "en": "",
+   "en": "He's got no will left to[n]fight back!",
    "at": [
     "178F",
     "17A9"
@@ -713,7 +713,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……無抵抗な者を一方的に[n]攻撃するなんて、帝国軍と[n]同じじゃないかっ！",
-   "en": "",
+   "en": "If you just attack someone who[n]won't resist, aren't you the[n]same as the Imperial army!?",
    "at": [
     "1801",
     "1825",
@@ -744,7 +744,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…そ、それは……！",
-   "en": "",
+   "en": "...Th-that's...!",
    "at": [
     "189D"
    ],
@@ -771,7 +771,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…バシュア、俺達の[n]力になってくれないか…？",
-   "en": "",
+   "en": "Bashua, won't you lend us your[n]strength...?",
    "at": [
     "19FD",
     "1A1B"
@@ -800,7 +800,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "…力に……？[n]この私がか…？",
-   "en": "",
+   "en": "My strength...? Mine...?",
    "at": [
     "1AA9",
     "1AC1"
@@ -829,7 +829,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "俺は思うんだ、[n]あなたが自分の心に[n]嘘をついて生きているって。",
-   "en": "",
+   "en": "I think you've been living a[n]lie, Bashua. Lying to your[n]own heart.",
    "at": [
     "1B11",
     "1B2B",
@@ -860,7 +860,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "…ふふふ、[n]面白いことを言う男だ…。",
-   "en": "",
+   "en": "Heh heh heh, you say amusing[n]things, boy...",
    "at": [
     "1BA7",
     "1BBD"
@@ -889,7 +889,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "…しかしお前がよくても、[n]リリスはそうは思って[n]くれまい。",
-   "en": "",
+   "en": "But even if you are[n]willing, Lilith will hardly[n]feel the same.",
    "at": [
     "1C19",
     "1C3D",
@@ -920,7 +920,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…私は永遠にあんたを[n]許したりはしない…！",
-   "en": "",
+   "en": "I won't forgive you. Not[n]ever...!",
    "at": [
     "1CDB",
     "1CFB"
@@ -949,7 +949,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…でもセディが[n]そう言うのなら、[n]私には異存はないわ…。",
-   "en": "",
+   "en": "...But if that's what you want,[n]Sedon, I've got no objection...",
    "at": [
     "1D51",
     "1D6B",
@@ -980,7 +980,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "なぜなら、私はセディが[n]いたからここまでこれた[n]のだから…。",
-   "en": "",
+   "en": "Because it's thanks to you,[n]Sedon, that I've made it[n]this far...",
    "at": [
     "1E20",
     "1E42",
@@ -1011,7 +1011,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "…リリス……。",
-   "en": "",
+   "en": "...Lilith...",
    "at": [
     "1EB4"
    ],
@@ -1038,7 +1038,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "わかった、[n]この命、お前に預けよう。",
-   "en": "",
+   "en": "Very well. I shall place this[n]life of mine in your hands.",
    "at": [
     "1F0B",
     "1F21"
@@ -1067,7 +1067,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "私もお前たちが[n]見ているものを共に[n]見てみたい。",
-   "en": "",
+   "en": "I, too, would like to see what[n]it is that you all see.",
    "at": [
     "1FF0",
     "200A",
@@ -1098,7 +1098,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…うん、じゃあ行こう！[n]帝国軍からこの大地を[n]取り戻す為に！",
-   "en": "",
+   "en": "...Right, then let's go! To take[n]this land back from the[n]Imperial army!",
    "at": [
     "20A8",
     "20CA",
@@ -1129,7 +1129,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "おいおいセディ、[n]ラファールは[n]そっちじゃないよ。",
-   "en": "",
+   "en": "Hey, hey, Sedon, Rafale's not[n]that way.",
    "at": [
     "21C6",
     "21E2",
@@ -1160,7 +1160,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ラファールは[n]エストリア大陸の北部を[n]統治する国だ。",
-   "en": "",
+   "en": "Rafale's the country that[n]rules the north of the[n]Estorian continent.",
    "at": [
     "2249",
     "2261",
@@ -1191,7 +1191,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "この橋を渡っちまったら、[n]大陸の南に出てしまうぜ？",
-   "en": "",
+   "en": "Cross this bridge and you'll[n]end up in the south of the[n]continent, kid.",
    "at": [
     "22CE",
     "22F2"
@@ -1219,7 +1219,7 @@
    "speaker": "冒険家ガロック",
    "box": "dialogue",
    "jp": "エストリア大陸はこのガーナ海峡を境に[n]北と南に別れている。",
-   "en": "",
+   "en": "The Estorian continent is split into north and[n]south by the Garna Strait here.",
    "at": [
     "23B0",
     "23E0"
@@ -1248,7 +1248,7 @@
    "speaker": "冒険家ガロック",
    "box": "dialogue",
    "jp": "そしてその大陸の裂け目を結ぶのが、[n]この巨大なガーナの大釣り橋さ。",
-   "en": "",
+   "en": "And what ties the two sides of that rift[n]together is this gigantic Great Bridge of Garna.",
    "at": [
     "248D",
     "24BB"
@@ -1277,7 +1277,7 @@
    "speaker": "冒険家ガロック",
    "box": "dialogue",
    "jp": "この釣り橋はすごいぞ、[n]なんてったってあんなに離れた向こう岸まで[n]橋が続いているんだからな。",
-   "en": "",
+   "en": "This suspension bridge is really something! Just[n]look how far off the other side is, and the[n]bridge goes all the way there.",
    "at": [
     "2572",
     "2594",
@@ -1308,7 +1308,7 @@
    "speaker": "冒険家ガロック",
    "box": "dialogue",
    "jp": "私も実際に渡ってみたが、[n]その巨大さに興奮しっぱなしだよ！",
-   "en": "",
+   "en": "I've walked across it myself, and it's so huge[n]that I was thrilled the whole way!",
    "at": [
     "267B",
     "269F"
@@ -1337,7 +1337,7 @@
    "speaker": "冒険家ガロック",
    "box": "dialogue",
    "jp": "地の民とは本当にすごい存在だ。[n]知恵と努力でこんなにすごいものを[n]創り出してしまう。",
-   "en": "",
+   "en": "The people of the earth are truly amazing. With[n]wisdom and hard work, they can create[n]something as incredible as this.",
    "at": [
     "2763",
     "278D",
@@ -1368,7 +1368,7 @@
    "speaker": "冒険家ガロック",
    "box": "dialogue",
    "jp": "このまま文明が進歩していけば、[n]いずれ天の国にも行けてしまうんじゃないか！？",
-   "en": "",
+   "en": "If civilization keeps on advancing like this,[n]someday we might even be able to reach the land[n]of heaven!",
    "at": [
     "2864",
     "288E"
@@ -1396,7 +1396,7 @@
    "speaker": "吟遊詩人ハムレット",
    "box": "dialogue",
    "jp": "ガーナの大釣り橋が真ん中から落ちちゃって、[n]ラファールに帰れなくなってしまった！",
-   "en": "",
+   "en": "The Great Bridge of Garna has fallen in, right[n]in the middle, and now I can't get back to Rafale!",
    "at": [
     "295D",
     "2993"
@@ -1425,7 +1425,7 @@
    "speaker": "吟遊詩人ハムレット",
    "box": "dialogue",
    "jp": "建国祭では私の歌を楽しみにしてる人もいるのに。[n]ああ、いったいどうすればいいんだ…。",
-   "en": "",
+   "en": "And there are people looking forward to my[n]songs at the Founding Festival! Ahh, whatever am[n]I to do...?",
    "at": [
     "2A54",
     "2A8E"
@@ -1454,7 +1454,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "うわ～っ！[n]橋が真ン中から落ちてる！",
-   "en": "",
+   "en": "Whoa! The bridge is busted,[n]right in the middle!",
    "at": [
     "2B36",
     "2B4C"
@@ -1483,7 +1483,7 @@
    "speaker": "キュイ",
    "box": "dialogue",
    "jp": "すご～いっ！！[n]たかい、たかいっ！！",
-   "en": "",
+   "en": "Wooow!! It's so high! It's[n]so high!!",
    "at": [
     "2BD3",
     "2BED"
@@ -1512,7 +1512,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "しかしラファールも[n]すごい所に橋を建てた[n]ものだなぁ。",
-   "en": "",
+   "en": "Rafale sure picked one heck of[n]a place to put up a bridge.",
    "at": [
     "2C70",
     "2C8E",
@@ -1543,7 +1543,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "こんな所から落ちたら、[n]まず生きて帰れないだろうぜ。",
-   "en": "",
+   "en": "Fall from here, and you're not[n]likely to make it home alive.",
    "at": [
     "2CF7",
     "2D19"
@@ -1572,7 +1572,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…それにしても兵隊さんの姿、[n]どこにも見えないね…。",
-   "en": "",
+   "en": "But I don't see the soldiers[n]anywhere...",
    "at": [
     "2DA9",
     "2DD1"
@@ -1601,7 +1601,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…そうね、ここまで来て[n]会えないはずはないんだけど。",
-   "en": "",
+   "en": "Yeah. We came all this[n]way. We should've run into[n]them by now.",
    "at": [
     "2E56",
     "2E78"
@@ -1630,7 +1630,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "もうみんな帰っちゃった[n]んじゃないの？",
-   "en": "",
+   "en": "Maybe everybody went home[n]already?",
    "at": [
     "2F07",
     "2F29"
@@ -1659,7 +1659,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "そうだな、[n]もしかしたら来る途中、[n]入れ違ったのかもしれない。",
-   "en": "",
+   "en": "Could be. We might have passed[n]each other on the way here.",
    "at": [
     "2FA6",
     "2FBC",
@@ -1690,7 +1690,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そうかもしれないね。",
-   "en": "",
+   "en": "Yeah, you might be right.",
    "at": [
     "3067"
    ],
@@ -1717,7 +1717,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミュウ、[n]一度城に戻ろうか？",
-   "en": "",
+   "en": "May, should we go back to the[n]castle for now?",
    "at": [
     "30B8",
     "30CC"
@@ -1746,7 +1746,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…そうね、セディ。",
-   "en": "",
+   "en": "...Yes, let us do that, Sedon.",
    "at": [
     "314D"
    ],
@@ -1773,7 +1773,7 @@
    "speaker": "男の声",
    "box": "dialogue",
    "jp": "…貴様ら、[n]ここになにしに来た！？",
-   "en": "",
+   "en": "You there. What have you come[n]here for!?",
    "at": [
     "3202",
     "3218"
@@ -1802,7 +1802,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…誰っ！？",
-   "en": "",
+   "en": "...Who's there!?",
    "at": [
     "32AC"
    ],
@@ -1856,7 +1856,7 @@
    "speaker": "黒ずくめの男",
    "box": "dialogue",
    "jp": "…貴様らも運のない奴だ。",
-   "en": "",
+   "en": "You are an unlucky lot.",
    "at": [
     "36FB"
    ],
@@ -1883,7 +1883,7 @@
    "speaker": "黒ずくめの男",
    "box": "dialogue",
    "jp": "こんな所に足を運ばねば、[n]そのか弱き命、失わずに[n]済んだものを…。",
-   "en": "",
+   "en": "Had you not set foot in this[n]place, you need not have lost[n]those frail little lives of[n]yours...",
    "at": [
     "3756",
     "377A",
@@ -1914,7 +1914,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…どういうこと！！",
-   "en": "",
+   "en": "...What do you mean!!",
    "at": [
     "381B"
    ],
@@ -1941,7 +1941,7 @@
    "speaker": "黒ずくめの男",
    "box": "dialogue",
    "jp": "安心しろ、せめてもの情けだ。[n]痛みを感じる前にあの世に[n]送ってやる…。",
-   "en": "",
+   "en": "Rest easy. I shall show you[n]this much mercy. You will be in[n]the next world before you[n]have time to feel the pain...",
    "at": [
     "3870",
     "3898",
@@ -2000,7 +2000,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…そうはいくかっ！！",
-   "en": "",
+   "en": "Not if I can help it!!",
    "at": [
     "398A"
    ],
@@ -2027,7 +2027,7 @@
    "speaker": "黒ずくめの男",
    "box": "dialogue",
    "jp": "…貴様は……",
-   "en": "",
+   "en": "...You are...",
    "at": [
     "39E1"
    ],
@@ -2054,7 +2054,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "私は貴様などに[n]負けたりしないっ！！",
-   "en": "",
+   "en": "I won't lose to the[n]likes of you!!",
    "at": [
     "3A2A",
     "3A44"
@@ -2083,7 +2083,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…リリス、この人[n]知ってるの！？",
-   "en": "",
+   "en": "Lilith, you know this man!?",
    "at": [
     "3AC7",
     "3AE3"
@@ -2112,7 +2112,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…こいつの名は、[n]バシュア。",
-   "en": "",
+   "en": "His name... is Bashua.",
    "at": [
     "3B60",
     "3B7C"
@@ -2141,7 +2141,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "闇から闇を渡り、金で[n]人の命を売り買いする[n]殺し屋だ！",
-   "en": "",
+   "en": "He goes from darkness to[n]darkness, buying and selling[n]people's lives for money. He's[n]an assassin!",
    "at": [
     "3BC3",
     "3BE3",
@@ -2172,7 +2172,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…殺し屋だって！！",
-   "en": "",
+   "en": "An assassin!!",
    "at": [
     "3C7C"
    ],
@@ -2199,7 +2199,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "…言ったはずだ、[n]今度私の前に現れた時は[n]確実に殺すと。",
-   "en": "",
+   "en": "I told you. The next time you[n]appeared before me, I would[n]kill you without fail.",
    "at": [
     "3CCD",
     "3CE9",
@@ -2230,7 +2230,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…私は負けない！[n]貴様にだけはっ！",
-   "en": "",
+   "en": "I won't lose! Not to you, you[n]bastard!",
    "at": [
     "3D88",
     "3DA4"
@@ -2259,7 +2259,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "…貴様ごとき、私が剣を[n]振るうまでもない…。",
-   "en": "",
+   "en": "For the likes of you, I need[n]not even swing my sword...",
    "at": [
     "3DF3",
     "3E15"
@@ -2288,7 +2288,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "…我が手下どもよ、[n]奴らを殺せ…。[n]確実にしとめて見せろ。",
-   "en": "",
+   "en": "Kill them, my minions... See[n]that you finish them off.",
    "at": [
     "3E9A",
     "3EB8",
@@ -2318,7 +2318,7 @@
    "speaker": "バシュアの手下達",
    "box": "dialogue",
    "jp": "うきいいいいいっ！！",
-   "en": "",
+   "en": "Eeeeeeeeek!!",
    "at": [
     "3F8C"
    ],
@@ -2345,7 +2345,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "来たっ！！",
-   "en": "",
+   "en": "Here they come!!",
    "at": [
     "4648"
    ],
@@ -2372,7 +2372,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "私たちには戦い勝つしか[n]生き延びる道はない！",
-   "en": "",
+   "en": "The only way we get out of[n]this alive is to fight and win!",
    "at": [
     "46C6",
     "46E8"
@@ -2401,7 +2401,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "いくよ、みんなっ！！",
-   "en": "",
+   "en": "Let's go, everybody!!",
    "at": [
     "473E"
    ],
@@ -2428,7 +2428,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "私の手下どもを、[n]こうも簡単に退けるとは…",
-   "en": "",
+   "en": "To think that you could drive[n]off my minions so easily...",
    "at": [
     "503C",
     "5058"
@@ -2457,7 +2457,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "…なるほど、ただのガキでは[n]ないということか。",
-   "en": "",
+   "en": "I see. So you are no[n]ordinary brats.",
    "at": [
     "50AF",
     "50D5"
@@ -2486,7 +2486,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…今度はあんたの番だよ、[n]バシュアッ！！",
-   "en": "",
+   "en": "Now it's your turn, Bashua!!",
    "at": [
     "5156",
     "517A"
@@ -2515,7 +2515,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "…ふん……、あの程度で[n]勝ったつもりとは…",
-   "en": "",
+   "en": "Hmph... You think that you[n]have won, with no more than[n]that...?",
    "at": [
     "51C7",
     "51E9"
@@ -2544,7 +2544,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "それとも仲間を心配させぬ為に[n]そうやってイキがって[n]見せているのか…？",
-   "en": "",
+   "en": "Or is it so your friends will[n]not worry that you put on this[n]show of bravado...?",
    "at": [
     "523A",
     "5262",
@@ -2575,7 +2575,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…な、なんだとっ！！",
-   "en": "",
+   "en": "...Wh-what did you say!!",
    "at": [
     "52D1"
    ],
@@ -2602,7 +2602,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "貴様は知っているはずだ。[n]その程度の力では私に[n]勝てないことを！！",
-   "en": "",
+   "en": "You must know it. With power[n]such as that, you cannot[n]defeat me!!",
    "at": [
     "5324",
     "5348",
@@ -2633,7 +2633,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "この私に両親を殺された[n]貴様ならなっ！！",
-   "en": "",
+   "en": "You of all people, whose[n]parents I killed!!",
    "at": [
     "53B9",
     "53DB"
@@ -2689,7 +2689,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "そうなんですか、[n]リリスさんっ！！",
-   "en": "",
+   "en": "Is that true, Lilith-san!!",
    "at": [
     "54A1",
     "54BD"
@@ -2718,7 +2718,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "コイツが[n]リリスの両親を！！？",
-   "en": "",
+   "en": "This guy killed Lilith's[n]parents!!?",
    "at": [
     "553C",
     "5550"
@@ -2747,7 +2747,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "貴様たちもこんな女と[n]知り合ったのが運の[n]尽きだったな。",
-   "en": "",
+   "en": "Your luck ran out, all of[n]you, the day you met a woman[n]like this.",
    "at": [
     "55A3",
     "55C3",
@@ -2778,7 +2778,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "みんなまとめて[n]地獄に送ってやる！",
-   "en": "",
+   "en": "I shall send every one of you[n]to hell!",
    "at": [
     "562E",
     "5648"
@@ -2807,7 +2807,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "そしてあの世で呪うがいい！[n]この私に逆らったことの[n]己の愚かさをな！！",
-   "en": "",
+   "en": "And there, in the next world,[n]you may curse your own folly[n]in defying me!!",
    "at": [
     "5699",
     "56BF",
@@ -2838,7 +2838,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "はあっ！！",
-   "en": "",
+   "en": "Hah!!",
    "at": [
     "58B1"
    ],
@@ -2865,7 +2865,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うわああああっ！",
-   "en": "",
+   "en": "Waaaaaah!",
    "at": [
     "5E48"
    ],
@@ -2892,7 +2892,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "はあああああっ！！",
-   "en": "",
+   "en": "Haaaaaah!!",
    "at": [
     "5ECE"
    ],
@@ -2919,7 +2919,7 @@
    "speaker": "キュイ",
    "box": "dialogue",
    "jp": "[#70][>]うわあぁっ！！[<]",
-   "en": "",
+   "en": "[#70][>]Waaaaah!![<]",
    "at": [
     "65B7"
    ],
@@ -2974,7 +2974,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "…これで最後だ、[n]安らかに眠るがよい！",
-   "en": "",
+   "en": "This is the end. Rest[n]in peace!",
    "at": [
     "6706",
     "6722"
@@ -3003,7 +3003,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "[>]はああっ！！[<]",
-   "en": "",
+   "en": "[>]Haaah!![<]",
    "at": [
     "677A"
    ],
@@ -3030,7 +3030,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うわああああああっ！",
-   "en": "",
+   "en": "Waaaaaaaah!",
    "at": [
     "70A5"
    ],
@@ -3057,7 +3057,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "…この激流にのまれれば、[n]奴らも生きてはいないだろう。",
-   "en": "",
+   "en": "Swallowed by that torrent, not[n]even they can still be alive.",
    "at": [
     "7813",
     "7837"
@@ -3113,7 +3113,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "…リリスよ、[n]安らかに眠れ…。",
-   "en": "",
+   "en": "...Lilith... Rest in peace...",
    "at": [
     "78EF",
     "7907"
@@ -3183,7 +3183,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…誰もいない[n]みたいですね…。",
-   "en": "",
+   "en": "There does not seem to be[n]anyone here...",
    "at": [
     "82E2",
     "82FA"
@@ -3212,7 +3212,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "おかしいな…[n]女王の話では大勢の兵隊が[n]ここに来ているはずなんだが。",
-   "en": "",
+   "en": "That's weird... The queen[n]said a lot of soldiers had[n]come here.",
    "at": [
     "8379",
     "8391",
@@ -3243,7 +3243,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "もう少し先まで行ってみよう。",
-   "en": "",
+   "en": "Let's go a little farther.",
    "at": [
     "8440"
    ],
@@ -3270,7 +3270,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ここがガーナの大釣り橋ね。",
-   "en": "",
+   "en": "The Great Bridge of Garna.",
    "at": [
     "8558"
    ],
@@ -3297,7 +3297,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…でも、誰もいない[n]みたいだぞ…。",
-   "en": "",
+   "en": "But it doesn't look like[n]anybody's here...",
    "at": [
     "85E1",
     "85FF"
@@ -3326,7 +3326,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "おかしいわね……。",
-   "en": "",
+   "en": "That's strange...",
    "at": [
     "864A"
    ],
@@ -3353,7 +3353,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "とにかくもう少し先に[n]行ってみよう…！",
-   "en": "",
+   "en": "Anyway, let's go on a little[n]farther...!",
    "at": [
     "86CB",
     "86EB"

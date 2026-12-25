@@ -19,7 +19,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…はあぁ、はあぁ…",
-   "en": "",
+   "en": "Haah... haah...",
    "at": [
     "01CA"
    ],
@@ -46,7 +46,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…も、もうだめだ…、[n]私はここで死んでしまうんだ。",
-   "en": "",
+   "en": "I-It's no use... I'm going to die here...",
    "at": [
     "0272",
     "0292"
@@ -74,7 +74,7 @@
    "speaker": "男の子の声",
    "box": "dialogue",
    "jp": "…あ～あ、ハラ減った。[n]そろそろ町に食い物でも[n]もらいに行くとするか。",
-   "en": "",
+   "en": "Aw, man, I'm starvin'. Guess it's about time I[n]went to town to get me some grub.",
    "at": [
     "034C",
     "036E",
@@ -105,7 +105,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "おんや…？",
-   "en": "",
+   "en": "Huh? What's this...?",
    "at": [
     "04BF"
    ],
@@ -132,7 +132,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "大変だっ、[n]人が倒れてる！",
-   "en": "",
+   "en": "Uh-oh! There's somebody[n]lyin' here!",
    "at": [
     "05A7",
     "05BD"
@@ -161,7 +161,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…すごい傷だ…。[n]早く手当をしないと…！",
-   "en": "",
+   "en": "She's hurt real bad... I gotta[n]get her patched up, quick...!",
    "at": [
     "0680",
     "069C"
@@ -190,7 +190,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "姉ちゃん、[n]大丈夫か！？",
-   "en": "",
+   "en": "Hey, Big Sis, you okay!?",
    "at": [
     "08EC",
     "0902"
@@ -219,7 +219,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…んんんっ…。",
-   "en": "",
+   "en": "...Nnnngh...",
    "at": [
     "0A82"
    ],
@@ -246,7 +246,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "今、医者に連れてって[n]やるから、くたばンじゃ[n]ねえぞ！",
-   "en": "",
+   "en": "I'm takin' you to a doctor[n]right now, so don't you go[n]croakin' on me!",
    "at": [
     "0B08",
     "0B28",
@@ -277,7 +277,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "もう少しの辛抱だからな、[n]がんばれよ、姉ちゃん！",
-   "en": "",
+   "en": "Just a little longer, so hang[n]in there, Big Sis!",
    "at": [
     "0B98",
     "0BBC"

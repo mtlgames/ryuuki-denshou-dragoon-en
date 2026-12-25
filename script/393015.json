@@ -47,7 +47,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…マールじゃないかっ！",
-   "en": "",
+   "en": "Marl, is that you!?",
    "at": [
     "0318"
    ],
@@ -74,7 +74,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "…あっシルバしゃん！[n]おひさしぶりでしゅねっ！",
-   "en": "",
+   "en": "Ah, Shilva-shan! It'sh been sho[n]long, hashn't it!",
    "at": [
     "039D",
     "03BD"
@@ -103,7 +103,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "久しぶりだなっ！！[n]…でもなんでマールが[n]ここに？",
-   "en": "",
+   "en": "Long time no see!! But what[n]are you doing here, Marl?",
    "at": [
     "0444",
     "0462",
@@ -134,7 +134,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "…マール、みなしゃんを[n]探して旅してたでしゅ…。",
-   "en": "",
+   "en": "Marl wash traveling to look[n]for all of you...",
    "at": [
     "04C7",
     "04E9"
@@ -163,7 +163,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "その途中、村があったんで[n]一休みしてたら、[n]偶然みなしゃんと会えたん[n]でしゅっ！！",
-   "en": "",
+   "en": "There wash a village on the[n]way, sho Marl took a resht,[n]and then Marl jusht happened[n]to meet you all!!",
    "at": [
     "053E",
     "0562",
@@ -196,7 +196,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…そうだったのか…。",
-   "en": "",
+   "en": "So that's how it was...",
    "at": [
     "061F"
    ],
@@ -223,7 +223,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…ところでマール、[n]村人たちを知らないか…？",
-   "en": "",
+   "en": "Tell me, Marl. Do you know[n]where the villagers are?",
    "at": [
     "06A7",
     "06C5"
@@ -252,7 +252,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "わかんないでしゅ…、[n]マールが来たときには、[n]もう誰もいなかったでしゅ。",
-   "en": "",
+   "en": "Marl doeshn't know... When[n]Marl got here, everybody wash[n]already gone.",
    "at": [
     "071A",
     "073A",
@@ -283,7 +283,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…そうか…。",
-   "en": "",
+   "en": "I see...",
    "at": [
     "07B3"
    ],
@@ -310,7 +310,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "…ねえねえ、マール、[n]また一緒に行って[n]いいでしゅ？",
-   "en": "",
+   "en": "Um, um, can Marl come along[n]with you again?",
    "at": [
     "0801",
     "0821",
@@ -341,7 +341,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ああ、もちろんだ！[n]こちらこそ頼むよ、[n]マールッ！！",
-   "en": "",
+   "en": "Yeah, of course you can![n]We're the ones who should be[n]asking, Marl!!",
    "at": [
     "08B8",
     "08D8",
@@ -372,7 +372,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "わ～い、[n]やったでしゅ！！",
-   "en": "",
+   "en": "Yaaay, Marl did it!!",
    "at": [
     "093F",
     "0953"
@@ -401,7 +401,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "さあ一緒に行くでしゅ！",
-   "en": "",
+   "en": "Okay, let'sh all go together!",
    "at": [
     "0A0E"
    ],
@@ -428,7 +428,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…妙に静かだな…。",
-   "en": "",
+   "en": "It's awfully quiet...",
    "at": [
     "0ACC"
    ],
@@ -481,7 +481,7 @@
    "speaker": "セシリア",
    "box": "dialogue",
    "jp": "あら、こんにちは…。[n]…もしかしてあなた達、[n]戦士様？",
-   "en": "",
+   "en": "Oh, hello there... Could it be that you are[n]warriors?",
    "at": [
     "0C1A",
     "0C3A",
@@ -498,7 +498,7 @@
    "speaker": "セシリア",
    "box": "dialogue",
    "jp": "[!0][#70]　はい[@]　いいえ",
-   "en": "",
+   "en": "[!0][#70]　Yes[@]　No",
    "at": [
     "0CC5"
    ],
@@ -525,7 +525,7 @@
    "speaker": "セシリア",
    "box": "dialogue",
    "jp": "あなた方は戦士様なのですね。[n]お願い、村長様のところに[n]行って。",
-   "en": "",
+   "en": "So you are warriors. Please, go and see the[n]Village Chief.",
    "at": [
     "0DCD",
     "0DF5",
@@ -556,7 +556,7 @@
    "speaker": "セシリア",
    "box": "dialogue",
    "jp": "私達村人を助けて…！",
-   "en": "",
+   "en": "Please save us, save our village...!",
    "at": [
     "0EB4"
    ],
@@ -583,7 +583,7 @@
    "speaker": "セシリア",
    "box": "dialogue",
    "jp": "…そう。",
-   "en": "",
+   "en": "I see.",
    "at": [
     "0F67"
    ],
@@ -610,7 +610,7 @@
    "speaker": "セシリア",
    "box": "dialogue",
    "jp": "こんな時に村に来るなんて、[n]あなた達もついてないわね…。",
-   "en": "",
+   "en": "Coming to our village at a time like this...[n]You're not very lucky either, are you?",
    "at": [
     "1002",
     "1028"
@@ -639,7 +639,7 @@
    "speaker": "セシリア",
    "box": "dialogue",
    "jp": "次のいけにえは村長様の娘、シルバさん…。[n]そしてその次はきっと私…。",
-   "en": "",
+   "en": "The next sacrifice will be Silva-san, the Village[n]Chief's daughter... And the one after that will[n]surely be me...",
    "at": [
     "10E2",
     "1116"
@@ -668,7 +668,7 @@
    "speaker": "セシリア",
    "box": "dialogue",
    "jp": "こんにちは、ここはマナ。[n]蒼きアインホルンの湖の畔の小さな村。",
-   "en": "",
+   "en": "Hello, and welcome to Mana, a small village on the[n]shore of the blue Lake Einhorn.",
    "at": [
     "11C9",
     "11ED"
@@ -697,7 +697,7 @@
    "speaker": "セシリア",
    "box": "dialogue",
    "jp": "湖以外にはなにもないところですけど、[n]せめて美しい自然を堪能して行ってくださいね。",
-   "en": "",
+   "en": "There's nothing here but the lake, but please,[n]do at least enjoy the beauty of nature while[n]you stay.",
    "at": [
     "12A4",
     "12D4"
@@ -726,7 +726,7 @@
    "speaker": "セシリア",
    "box": "dialogue",
    "jp": "いくら弓の名人のシルバさんでも、[n]蒼い目の竜様を倒すことなどできるはずは[n]ありません。",
-   "en": "",
+   "en": "Silva-san may be a master archer, but not[n]even she could ever slay the great[n]Blue-Eyed Dragon.",
    "at": [
     "1399",
     "13C5",
@@ -757,7 +757,7 @@
    "speaker": "セシリア",
    "box": "dialogue",
    "jp": "この村はもうだめ。[n]きっと蒼い目の竜様のお怒りをかって、[n]あの巨大な体で潰されてしまうんだわ…。",
-   "en": "",
+   "en": "This village is finished. We'll anger the great[n]Blue-Eyed Dragon, I know it, and that enormous[n]body will crush us all...",
    "at": [
     "1496",
     "14B4",
@@ -787,7 +787,7 @@
    "speaker": "デイビィ",
    "box": "dialogue",
    "jp": "…村長の家？[n]ああ、それなら橋を渡ってすぐ正面の家だぜ…。",
-   "en": "",
+   "en": "The Village Chief's house? Cross the bridge, and[n]it's the one right in front of you...",
    "at": [
     "15B8",
     "15D0"
@@ -816,7 +816,7 @@
    "speaker": "デイビィ",
    "box": "dialogue",
    "jp": "あんたら旅の者かい？[n]…こんな時に村に来るなんて物好きな…。",
-   "en": "",
+   "en": "You folks travelers? Coming to this village at a[n]time like this... There's no accounting for taste.",
    "at": [
     "169A",
     "16BA"
@@ -845,7 +845,7 @@
    "speaker": "デイビィ",
    "box": "dialogue",
    "jp": "…あんたらも連れと同じように死にたく[n]なかったらさっさとこの村から出ていきな…。",
-   "en": "",
+   "en": "If you don't want to die like those friends of[n]yours, you'd better clear out of this village,[n]and fast...",
    "at": [
     "1779",
     "17A9"
@@ -874,7 +874,7 @@
    "speaker": "デイビィ",
    "box": "dialogue",
    "jp": "…このまえはあんなことを言って悪かった。[n]許してもらおうとは思わないが、[n]せめて謝らせてくれ…。",
-   "en": "",
+   "en": "I'm sorry for what I said the other day. I don't[n]expect you to forgive me, but at least let me[n]apologize...",
    "at": [
     "186C",
     "18A0",
@@ -905,7 +905,7 @@
    "speaker": "ニワトリ",
    "box": "dialogue",
    "jp": "…コケッ、コケ、コケ…。",
-   "en": "",
+   "en": "Cluck... Cluck, cluck...",
    "at": [
     "19A9"
    ],
@@ -932,7 +932,7 @@
    "speaker": "ニワトリ",
    "box": "dialogue",
    "jp": "コケ、コケ、コケッコ…！",
-   "en": "",
+   "en": "Cluck, cluck, ba-gawk!",
    "at": [
     "1A5F"
    ],
@@ -959,7 +959,7 @@
    "speaker": "ニワトリ",
    "box": "dialogue",
    "jp": "コッ、コッ、コケッ、コッ。",
-   "en": "",
+   "en": "Buk, buk, ba-gawk, buk.",
    "at": [
     "1B15"
    ],
@@ -985,7 +985,7 @@
    "speaker": "アルバーニャ",
    "box": "dialogue",
    "jp": "えっ、湖？[n]アインホルンの湖のことかい？",
-   "en": "",
+   "en": "Huh, the lake? You mean Lake Einhorn?",
    "at": [
     "1BE1",
     "1BF7"
@@ -1014,7 +1014,7 @@
    "speaker": "アルバーニャ",
    "box": "dialogue",
    "jp": "それならここをまっすぐ右に進めば、[n]湖の畔に出られるけど…。",
-   "en": "",
+   "en": "Just keep going right from here, and you'll come[n]out on the lakeshore...",
    "at": [
     "1CAA",
     "1CD8"
@@ -1043,7 +1043,7 @@
    "speaker": "アルバーニャ",
    "box": "dialogue",
    "jp": "でも今は行かないほうがいい…。",
-   "en": "",
+   "en": "But you'd better not go there now...",
    "at": [
     "1D87"
    ],
@@ -1070,7 +1070,7 @@
    "speaker": "アルバーニャ",
    "box": "dialogue",
    "jp": "湖には行かないほうがいいよ…。",
-   "en": "",
+   "en": "You'd better stay away from the lake...",
    "at": [
     "1E47"
    ],
@@ -1097,7 +1097,7 @@
    "speaker": "アルバーニャ",
    "box": "dialogue",
    "jp": "あんな竜に襲われたら、[n]こんな村なんか一溜まりもない。",
-   "en": "",
+   "en": "If a dragon like that attacks us, a little village[n]like this won't last a minute.",
    "at": [
     "1F02",
     "1F24"
@@ -1126,7 +1126,7 @@
    "speaker": "アルバーニャ",
    "box": "dialogue",
    "jp": "…僕もそろそろ村から逃げようかな。",
-   "en": "",
+   "en": "Maybe it's about time I ran away from here too.",
    "at": [
     "1FD9"
    ],
@@ -1153,7 +1153,7 @@
    "speaker": "アルバーニャ",
    "box": "dialogue",
    "jp": "湖の竜は伝承にある、蒼い目の竜様じゃ[n]なかったのか…。",
-   "en": "",
+   "en": "So the dragon in the lake wasn't the great[n]Blue-Eyed Dragon of the legend...",
    "at": [
     "2098",
     "20C8"
@@ -1181,7 +1181,7 @@
    "speaker": "パーム",
    "box": "dialogue",
    "jp": "…ぐすん、[n]僕のお姉ちゃん、もう何日も帰って来ないの。",
-   "en": "",
+   "en": "Sniff... My big sis hasn't come home for days[n]and days.",
    "at": [
     "217D",
     "2193"
@@ -1210,7 +1210,7 @@
    "speaker": "パーム",
    "box": "dialogue",
    "jp": "お姉ちゃん、[n]僕を残してどこにいっちゃったんだろ…。",
-   "en": "",
+   "en": "Big Sis, where did you go? Why did you leave me[n]all alone...?",
    "at": [
     "224E",
     "2266"
@@ -1239,7 +1239,7 @@
    "speaker": "パーム",
    "box": "dialogue",
    "jp": "湖にあおい目の竜さまがあらわれたんだって…。[n]竜さまだったらいなくなったお姉ちゃんを[n]見つけてくれるかな…。",
-   "en": "",
+   "en": "They say the great Blue-Eyed Dragon came to[n]the lake... If it's a great big dragon, maybe it[n]can find my big sis for me...",
    "at": [
     "2323",
     "235B",
@@ -1270,7 +1270,7 @@
    "speaker": "パーム",
    "box": "dialogue",
    "jp": "あのね、お兄ちゃん、[n]僕のお姉ちゃんが帰ってきたんだよっ！！",
-   "en": "",
+   "en": "Guess what, mister! My big sis came home!!",
    "at": [
     "243A",
     "245A"
@@ -1299,7 +1299,7 @@
    "speaker": "パーム",
    "box": "dialogue",
    "jp": "また、お姉ちゃんと遊べるんだ！！[n]わ～い、わ～い！！",
-   "en": "",
+   "en": "Now I can play with my big sis again!![n]Yaaay! Yaaay!!",
    "at": [
     "2511",
     "253D"
@@ -1327,7 +1327,7 @@
    "speaker": "フェリーヌ",
    "box": "dialogue",
    "jp": "…毎日怯えて暮らすのなんてもうイヤ！[n]こんな生活もう耐えられない！！",
-   "en": "",
+   "en": "I'm sick of living in fear day after day! I can't[n]stand this life anymore!!",
    "at": [
     "25F8",
     "2628"
@@ -1356,7 +1356,7 @@
    "speaker": "フェリーヌ",
    "box": "dialogue",
    "jp": "こんなことならいっそうのこと、[n]村から逃げてしまおうかしら。",
-   "en": "",
+   "en": "If it's going to be like this, maybe I should just[n]run away from the village.",
    "at": [
     "26DB",
     "2705"
@@ -1385,7 +1385,7 @@
    "speaker": "フェリーヌ",
    "box": "dialogue",
    "jp": "また蒼い目の竜様が現れたんですって！？[n]…もう、もうダメ！[n]なにもかもおしまいだわっ！！",
-   "en": "",
+   "en": "The great Blue-Eyed Dragon has appeared[n]again!? Oh, it's no use! It's all over for us!!",
    "at": [
     "27BC",
     "27EE",
@@ -1416,7 +1416,7 @@
    "speaker": "フェリーヌ",
    "box": "dialogue",
    "jp": "…これで私たち村娘も、[n]竜に怯えることなく暮らしを営むことができるわ。",
-   "en": "",
+   "en": "Now we village girls can go about our lives[n]without being afraid of the dragon.",
    "at": [
     "28C3",
     "28E5"
@@ -1445,7 +1445,7 @@
    "speaker": "フェリーヌ",
    "box": "dialogue",
    "jp": "…ありがとう、旅の人。",
-   "en": "",
+   "en": "Thank you, travelers.",
    "at": [
     "29A8"
    ],
@@ -1471,7 +1471,7 @@
    "speaker": "トッドガルド",
    "box": "dialogue",
    "jp": "風が止まった…、[n]…これは来るかもしれん。",
-   "en": "",
+   "en": "The wind has died... This may mean it is coming.",
    "at": [
     "2A69",
     "2A85"
@@ -1500,7 +1500,7 @@
    "speaker": "トッドガルド",
    "box": "dialogue",
    "jp": "あれが本当に蒼い目の竜様だったら、[n]この事態、村だけの問題では済まぬな…。",
-   "en": "",
+   "en": "If that truly was the great Blue-Eyed Dragon,[n]then this is no longer a matter for our village[n]alone...",
    "at": [
     "2B3A",
     "2B68"
@@ -1529,7 +1529,7 @@
    "speaker": "トッドガルド",
    "box": "dialogue",
    "jp": "…こんなに安心して[n]湖を眺められる日が再び来るとはの…。",
-   "en": "",
+   "en": "To think the day would come when I could gaze at[n]the lake in peace again, eh...",
    "at": [
     "2C2B",
     "2C49"
@@ -1557,7 +1557,7 @@
    "speaker": "ヘミング",
    "box": "dialogue",
    "jp": "この先には、蒼竜の洞窟と名付けられた鍾乳洞が[n]ある。しかし村長の許可なしではたとえ村の者[n]だろうが、入れることは出来ない。",
-   "en": "",
+   "en": "Ahead lies a limestone cavern known as the Cave[n]of the Azure Dragon. But without the Village[n]Chief's leave, no one may enter, not even a[n]villager.",
    "at": [
     "2D0D",
     "2D45",
@@ -1588,7 +1588,7 @@
    "speaker": "ヘミング",
    "box": "dialogue",
    "jp": "…この先の洞窟は古くからの言い伝えで、[n]蒼竜様の住む神殿に続くといわれている。",
-   "en": "",
+   "en": "Old tales say that the cave ahead leads to the[n]temple where the great Azure Dragon lives.",
    "at": [
     "2E34",
     "2E66"
@@ -1617,7 +1617,7 @@
    "speaker": "ヘミング",
    "box": "dialogue",
    "jp": "しかし、風の噂で言い伝えを知った幾人もの[n]探検家が、この洞窟に挑み、[n]そして帰って来なかった…。",
-   "en": "",
+   "en": "Many an explorer has caught wind of those[n]tales and braved this cave... and not one of[n]them ever came back.",
    "at": [
     "2F1F",
     "2F53",
@@ -1648,7 +1648,7 @@
    "speaker": "ヘミング",
    "box": "dialogue",
    "jp": "お前たちも命を粗末にしたくなかったら、[n]死んでいった彼らのような愚かな考えは[n]持たないほうがいい…。",
-   "en": "",
+   "en": "If you value your lives, you'd best not get any[n]foolish ideas like those dead men did...",
    "at": [
     "3026",
     "3058",
@@ -1679,7 +1679,7 @@
    "speaker": "ヘミング",
    "box": "dialogue",
    "jp": "竜の正体は湖の底に巣喰う大蛇だったんだってな。[n]…あ～あ、怖がって損した。",
-   "en": "",
+   "en": "So the dragon was really just a giant snake[n]nesting at the bottom of the lake, huh?[n]Sheesh, I got scared for nothing.",
    "at": [
     "3137",
     "3171"
@@ -1708,7 +1708,7 @@
    "speaker": "ヘミング",
    "box": "dialogue",
    "jp": "…おお君たちか、[n]シルバを連れ戻しに行ってくれるという旅人は！",
-   "en": "",
+   "en": "Oh, it's you! You're the travelers who are going[n]to bring Silva back!",
    "at": [
     "322B",
     "3247"
@@ -1737,7 +1737,7 @@
    "speaker": "ヘミング",
    "box": "dialogue",
    "jp": "…シルバは今さっき洞窟の中に入って行った。[n]急げばまだ間に合う！",
-   "en": "",
+   "en": "Silva went into the cave just now. If you hurry,[n]you can still catch her!",
    "at": [
     "3306",
     "333C"
@@ -1766,7 +1766,7 @@
    "speaker": "ヘミング",
    "box": "dialogue",
    "jp": "頼んだぞ、必ずシルバを連れ戻してくれ！[n]…でないと、この村はもう終わりだ…。",
-   "en": "",
+   "en": "I'm counting on you. Bring Silva back, whatever[n]it takes! If you don't, this village is finished...",
    "at": [
     "33E3",
     "3415"
@@ -1795,7 +1795,7 @@
    "speaker": "ヘミング",
    "box": "dialogue",
    "jp": "村長の許可が無ければ[n]先へ通すわけにはいかん。",
-   "en": "",
+   "en": "Without the Village Chief's permission, I can't[n]let you through.",
    "at": [
     "3537",
     "3557"
@@ -1824,7 +1824,7 @@
    "speaker": "ヘミング",
    "box": "dialogue",
    "jp": "どうしても通りたいと言うのなら、[n]村長の許可を取ってくるんだな。",
-   "en": "",
+   "en": "If you're dead set on getting past, go and get[n]the Village Chief's permission.",
    "at": [
     "3602",
     "362E"
@@ -1853,7 +1853,7 @@
    "speaker": "ヘミング",
    "box": "dialogue",
    "jp": "まあ、蒼竜様が眠るというこの先の洞窟に[n]入ろうなどという酔狂なヤツは[n]いないだろうがな…。",
-   "en": "",
+   "en": "Not that anyone's crazy enough to want to go[n]into the cave where the great Azure Dragon is[n]said to sleep...",
    "at": [
     "36DF",
     "3711",
@@ -1883,7 +1883,7 @@
    "speaker": "リリィ",
    "box": "dialogue",
    "jp": "…神殿での生活も快適でしたけど、[n]でも、やっぱり太陽の下が一番ですわ。",
-   "en": "",
+   "en": "Life in the temple was quite comfortable, but[n]being out under the sun is still the best.",
    "at": [
     "37E4",
     "3810"
@@ -1912,7 +1912,7 @@
    "speaker": "セシリア",
    "box": "dialogue",
    "jp": "蒼い目の竜様はなぜ女性ばかりを[n]生け贄として要求するのかしら…。",
-   "en": "",
+   "en": "I wonder why the great Blue-Eyed Dragon only[n]ever demands women as sacrifices...",
    "at": [
     "38CD",
     "38F7"
@@ -1941,7 +1941,7 @@
    "speaker": "デイビィ",
    "box": "dialogue",
    "jp": "…ぶるぶる、ぶるぶる。[n]あんなのに村を襲われたらひとたまりもないぞ！",
-   "en": "",
+   "en": "Brrr... brrr... If a thing like that attacks the[n]village, we're done for!",
    "at": [
     "39B5",
     "39D7"
@@ -1970,7 +1970,7 @@
    "speaker": "アルバーニャ",
    "box": "dialogue",
    "jp": "…２人の旅人の女の子が、蒼い目の竜様の巻き[n]起こした渦と共に湖の中に吸い込まれていった。",
-   "en": "",
+   "en": "Two girls, both travelers, were sucked down into[n]the lake by the whirlpool the great Blue-Eyed[n]Dragon made.",
    "at": [
     "3AA5",
     "3ADB"
@@ -1999,7 +1999,7 @@
    "speaker": "アルバーニャ",
    "box": "dialogue",
    "jp": "…しかし、おかげで村の娘を生け贄として[n]差し出さずに済んだ。[n]彼女達には悪いけど、今回は助かったよ…。",
-   "en": "",
+   "en": "But thanks to that, we didn't have to give up a[n]village girl as a sacrifice. I feel bad for them,[n]but they saved us this time...",
    "at": [
     "3B9E",
     "3BD0",
@@ -2030,7 +2030,7 @@
    "speaker": "トッドガルド",
    "box": "dialogue",
    "jp": "…蒼い目の竜様が[n]地上にその姿をお現しになる。",
-   "en": "",
+   "en": "The great Blue-Eyed Dragon is showing itself[n]above the ground.",
    "at": [
     "3CBA",
     "3CD6"
@@ -2059,7 +2059,7 @@
    "speaker": "トッドガルド",
    "box": "dialogue",
    "jp": "伝承が真ならば、我々に降りかかる災いは[n]こんなものでは済まないだろう…。",
-   "en": "",
+   "en": "If the legend is true, the disaster that befalls[n]us will not end with this, mark my words...",
    "at": [
     "3D89",
     "3DBB"
@@ -2087,7 +2087,7 @@
    "speaker": "冒険者カーツ",
    "box": "dialogue",
    "jp": "…す、すごすぎる！！[n]あ、あれが本物の竜なのか…！！！",
-   "en": "",
+   "en": "I-it's incredible!! So... so that's a real[n]dragon...!!!",
    "at": [
     "3E7D",
     "3E9D"
@@ -2115,7 +2115,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "…シルバが無事でよかった…。",
-   "en": "",
+   "en": "Silva, thank goodness you're safe...",
    "at": [
     "3F5F"
    ],
@@ -2142,7 +2142,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "また罪も[n]ない人が竜の奴にっ！",
-   "en": "",
+   "en": "That dragon's taken innocent people again!",
    "at": [
     "3FFC",
     "4010"
@@ -2171,7 +2171,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "私が生け贄となって[n]いれば、こんなことには…！",
-   "en": "",
+   "en": "If I'd gone as the sacrifice,[n]this never would've[n]happened...!",
    "at": [
     "4061",
     "407F"
@@ -2200,7 +2200,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…シルバの向かった洞窟は、[n]村の裏手にあるらしい。",
-   "en": "",
+   "en": "The cave Silva headed for is behind the village,[n]they say.",
    "at": [
     "4169",
     "418F"
@@ -2229,7 +2229,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "急ぐぞ、セディ！！",
-   "en": "",
+   "en": "Let's hurry, Sedon!!",
    "at": [
     "41E2"
    ],
@@ -2256,7 +2256,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "この先が湖の畔だな…。",
-   "en": "",
+   "en": "So the lakeshore's just up[n]ahead...",
    "at": [
     "4448"
    ],
@@ -2283,7 +2283,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そうみたいだね。",
-   "en": "",
+   "en": "Yeah, looks like it.",
    "at": [
     "44D2"
    ],
@@ -2310,7 +2310,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "よし、行こう！！",
-   "en": "",
+   "en": "All right, let's go!!",
    "at": [
     "452B"
    ],
@@ -2337,7 +2337,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "だ、ダメだよ、レイン！[n]今ミュウ達が水浴び[n]してるんだよ…！",
-   "en": "",
+   "en": "N-no, Layne, we can't! May and[n]Lilith are bathing right now...!",
    "at": [
     "457D",
     "459F",
@@ -2368,7 +2368,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "バカだなセディは。[n]だから行くんじゃないか！！",
-   "en": "",
+   "en": "You're such a dope,[n]Sedon. That's exactly[n]why we're going!!",
    "at": [
     "460F",
     "462D"
@@ -2397,7 +2397,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…で、でも…！！[n]リリスが、僕らは[n]留守番してろって…。",
-   "en": "",
+   "en": "B-but...!! Lilith said us boys[n]should stay put and wait...",
    "at": [
     "4689",
     "46A5",
@@ -2428,7 +2428,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "そんなの関係ないって。[n]それともお前、[n]ミュウちゃんのハダカが[n]見たくないのか？",
-   "en": "",
+   "en": "Who cares what she said? Or[n]don't you want to sneak a peek[n]at May-chan?",
    "at": [
     "4717",
     "4739",
@@ -2461,7 +2461,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミ、ミュウの[n]ハダカァ～ッ！？",
-   "en": "",
+   "en": "S-sneak a peek at MAY!?",
    "at": [
     "47F9",
     "4811"
@@ -2490,7 +2490,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "バカ野郎！[n]声がデカイよ！！",
-   "en": "",
+   "en": "You idiot! Keep your[n]voice down!!",
    "at": [
     "4863",
     "4879"
@@ -2519,7 +2519,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ご、ごめん。",
-   "en": "",
+   "en": "S-sorry.",
    "at": [
     "48FD"
    ],
@@ -2546,7 +2546,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "そんなことよりどうなんだよ、[n]お前、ミュウちゃんのオッパイ[n]見たくないのか、えっ…？",
-   "en": "",
+   "en": "Never mind that. What'll it be?[n]Do you want a look at May-chan[n]or not, huh...?",
    "at": [
     "494D",
     "4975",
@@ -2577,7 +2577,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…お、おっぱい…！？",
-   "en": "",
+   "en": "A... a look...!?",
    "at": [
     "49F7"
    ],
@@ -2604,7 +2604,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "バブは見たいよな？",
-   "en": "",
+   "en": "You want a look, right, Bubb?",
    "at": [
     "4A4D"
    ],
@@ -2631,7 +2631,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…もちろんだ！！",
-   "en": "",
+   "en": "You bet I do!!",
    "at": [
     "4AD7"
    ],
@@ -2658,7 +2658,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "セディ、[n]お前はどうなんだ？",
-   "en": "",
+   "en": "How about you, Sedon?",
    "at": [
     "4B29",
     "4B3D"
@@ -2715,7 +2715,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…み、見たい…。",
-   "en": "",
+   "en": "...I-I do...",
    "at": [
     "4C46"
    ],
@@ -2742,7 +2742,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…満場一致だな。[n]よし、見に行こうぜ！",
-   "en": "",
+   "en": "Then it's unanimous. All right,[n]let's go have a peek!",
    "at": [
     "4C98",
     "4CB4"
@@ -2771,7 +2771,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…や、やっぱりまずいよ、[n]レイン。",
-   "en": "",
+   "en": "I-I still think this is a bad[n]idea, Layne.",
    "at": [
     "4D0A",
     "4D2E"
@@ -2800,7 +2800,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "大丈夫だって、[n]…木の陰からこっそり覗く[n]だけだから。",
-   "en": "",
+   "en": "Relax. We'll just take a[n]quiet little peek from[n]behind the trees.",
    "at": [
     "4D78",
     "4D92",
@@ -2831,7 +2831,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "絶対見つかりゃしないよ。",
-   "en": "",
+   "en": "No way are they going to[n]spot us.",
    "at": [
     "4E04"
    ],
@@ -2858,7 +2858,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…で、でも……。",
-   "en": "",
+   "en": "B-but...",
    "at": [
     "4E5E"
    ],
@@ -2885,7 +2885,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "煮えきらない奴だな。[n]別に来たくなかったら、[n]来なくてもいいんだぜ。",
-   "en": "",
+   "en": "Make up your mind, will you? If[n]you don't want to come,[n]nobody's making you.",
    "at": [
     "4EB0",
     "4ED0",
@@ -2916,7 +2916,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "俺とバブの２人で[n]楽しんで来るから。",
-   "en": "",
+   "en": "Bubb and I will go have our[n]fun, just the two of us.",
    "at": [
     "4F4A",
     "4F66"
@@ -2959,7 +2959,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0][#70]　僕もミュウのハダカが見たい[n][!0][#70]　そんなことしたら大声だすぞ",
-   "en": "",
+   "en": "[!0][#70]　I want a peek at May too[n][!0][#70]　Do that and I'll yell!",
    "at": [
     "5043",
     "5070"
@@ -2988,7 +2988,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "待って、レイン…。[n]やっぱり僕も見たい…。",
-   "en": "",
+   "en": "Wait, Layne... I want a peek[n]too, after all...",
    "at": [
     "512F",
     "514D"
@@ -3017,7 +3017,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "そうこなくっちゃ、[n]セディ！",
-   "en": "",
+   "en": "Now you're talking, Sedon!",
    "at": [
     "51D2",
     "51F0"
@@ -3046,7 +3046,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "お前だって男の子、[n]女のハダカが[n]見たくなって当然よ。",
-   "en": "",
+   "en": "You're a boy too, after all.[n]It's only natural to be[n]curious.",
    "at": [
     "5235",
     "5253",
@@ -3077,7 +3077,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そ、そうだね。",
-   "en": "",
+   "en": "Y-yeah, I guess so.",
    "at": [
     "52BC"
    ],
@@ -3104,7 +3104,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "よし、それじゃあ３人で、[n]秘密の花園を拝見しに[n]行きますか。",
-   "en": "",
+   "en": "All right, then the three of[n]us shall go pay a visit to the[n]secret garden.",
    "at": [
     "5309",
     "532D",
@@ -3135,7 +3135,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "うひひひ…。[n]わくわく、わくわく…。",
-   "en": "",
+   "en": "Hee hee hee... I can't wait, I[n]can't wait...",
    "at": [
     "53CC",
     "53E4"
@@ -3164,7 +3164,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ドキドキ、ドキドキ。",
-   "en": "",
+   "en": "Ba-dump, ba-dump.",
    "at": [
     "5469"
    ],
@@ -3191,7 +3191,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ほらね、言った通りでしょ。[n]やっぱりノコノコやって来た。",
-   "en": "",
+   "en": "See? Just like I told you.[n]Here they come, waltzing[n]right into it.",
    "at": [
     "55A1",
     "55C7"
@@ -3220,7 +3220,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…セディッ…！！",
-   "en": "",
+   "en": "...Sedon...!!",
    "at": [
     "5657"
    ],
@@ -3275,7 +3275,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "男って奴はたいていこうよ。[n]みんな頭の中はすけべえな[n]ことでいっぱいなんだから。",
-   "en": "",
+   "en": "That's men for you. Every last[n]one's got a head full of[n]nothing but dirty thoughts.",
    "at": [
     "5802",
     "5828",
@@ -3306,7 +3306,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ねぇ、レイン？",
-   "en": "",
+   "en": "Isn't that right, Layne?",
    "at": [
     "58A8"
    ],
@@ -3333,7 +3333,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…い、いや、[n]そんなことは…。",
-   "en": "",
+   "en": "N-no, that's not...",
    "at": [
     "592C",
     "5944"
@@ -3362,7 +3362,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…まったく、[n]バブまで一緒だなんてね。",
-   "en": "",
+   "en": "Honestly. And even Bubb's[n]in on it.",
    "at": [
     "59C8",
     "59E0"
@@ -3391,7 +3391,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "ご、ごめんよ、[n]リリス…。",
-   "en": "",
+   "en": "S-sorry, Lilith...",
    "at": [
     "5A70",
     "5A8A"
@@ -3420,7 +3420,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…セディ、私、[n]セディのこと信じてたのに…。",
-   "en": "",
+   "en": "Sedon, I... I believed in you,[n]Sedon...",
    "at": [
     "5B17",
     "5B31"
@@ -3449,7 +3449,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ミュウったらね、セディは[n]絶対来ないって言い張って[n]たんだよ。",
-   "en": "",
+   "en": "You know, May kept[n]insisting that you'd[n]never, ever come, Sedon.",
    "at": [
     "5BC1",
     "5BE5",
@@ -3480,7 +3480,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "私は絶対来ると[n]思ってたけどね。",
-   "en": "",
+   "en": "Me, I was dead sure you would.",
    "at": [
     "5C87",
     "5CA1"
@@ -3509,7 +3509,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "私、セディは、[n]そんなことする人じゃ[n]ないと思ってたのに！",
-   "en": "",
+   "en": "I thought that you were not[n]the sort of person who does[n]such things, Sedon!",
    "at": [
     "5CF3",
     "5D0D",
@@ -3540,7 +3540,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ち、違うんだよ、[n]ミュウ…。",
-   "en": "",
+   "en": "N-no, it's not like that, May...",
    "at": [
     "5DB5",
     "5DD3"
@@ -3569,7 +3569,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "私、セディさんのこと、[n]見損ないました…！",
-   "en": "",
+   "en": "I have misjudged you,[n]Sedon-san...!",
    "at": [
     "5E51",
     "5E73"
@@ -3598,7 +3598,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "こ、これには[n]深いわけが…！",
-   "en": "",
+   "en": "Th-there's a really good[n]reason for this...!",
    "at": [
     "5EC7",
     "5EDF"
@@ -3627,7 +3627,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "もう知らないっ！！",
-   "en": "",
+   "en": "I am not speaking to you[n]anymore!!",
    "at": [
     "5F2F"
    ],
@@ -3654,7 +3654,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そ、そんな～ぁ。",
-   "en": "",
+   "en": "Oh, nooo...",
    "at": [
     "6062"
    ],
@@ -3681,7 +3681,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "ふんっ！",
-   "en": "",
+   "en": "Hmph!",
    "at": [
     "60E8"
    ],
@@ -3708,7 +3708,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ガ～～～～ン！！！",
-   "en": "",
+   "en": "DOOOOOOM!!!",
    "at": [
     "6132"
    ],
@@ -3734,7 +3734,7 @@
    "speaker": "セディに対するミュウの好感度が下がった！",
    "box": "dialogue",
    "jp": "[!0]　　　　……ような気がする……　　　　",
-   "en": "",
+   "en": "[!0]　　　　　　...or so it feels...",
    "at": [
     "6205"
    ],
@@ -3761,7 +3761,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…さて、男どもは[n]あっちに行った、行った！",
-   "en": "",
+   "en": "Okay, boys, off with you! Go[n]on, shoo, shoo!",
    "at": [
     "62B8",
     "62D4"
@@ -3790,7 +3790,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "今度覗こうとしたら、[n]ただじゃおかないからね！！",
-   "en": "",
+   "en": "Try peeking again, and you[n]won't get off so easy!!",
    "at": [
     "632E",
     "634E"
@@ -3819,7 +3819,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ミュ、ミュウに、[n]嫌われちゃった…。",
-   "en": "",
+   "en": "M-May hates me now...",
    "at": [
     "6479",
     "6497"
@@ -3848,7 +3848,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…お、おいセディ、[n]そんなに落ち込むなって。",
-   "en": "",
+   "en": "H-hey, Sedon, don't take it[n]so hard.",
    "at": [
     "6518",
     "6536"
@@ -3877,7 +3877,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ミュウちゃんだって[ ][n]こんなことすぐに忘れるさ。",
-   "en": "",
+   "en": "Even May-chan will forget[ ] all[n]about this in no time.",
    "at": [
     "658B",
     "65AA"
@@ -3906,7 +3906,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…忘れなかったら、[n]レインのせいだからね…。",
-   "en": "",
+   "en": "If she doesn't, it's your fault,[n]Layne...",
    "at": [
     "6601",
     "661F"
@@ -3935,7 +3935,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "そんなの知らねぇよ。",
-   "en": "",
+   "en": "Hey, don't look at me.",
    "at": [
     "6674"
    ],
@@ -3962,7 +3962,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "レインのせいだからね！！",
-   "en": "",
+   "en": "It IS your fault, Layne!!",
    "at": [
     "66F7"
    ],
@@ -3989,7 +3989,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…わ、わかったよ。",
-   "en": "",
+   "en": "O-okay, okay.",
    "at": [
     "674C"
    ],
@@ -4016,7 +4016,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "（こいつ、マジだぜ…）",
-   "en": "",
+   "en": "(This kid means it...)",
    "at": [
     "679B"
    ],
@@ -4043,7 +4043,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "やっぱりダメだよ、[n]そんなことしちゃ！！",
-   "en": "",
+   "en": "No, we really can't! It's wrong[n]to do that!!",
    "at": [
     "6869",
     "6887"
@@ -4072,7 +4072,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "うるさいな、[n]それなら俺たちだけで[n]行くからお前はここで[n]待ってろよ！",
-   "en": "",
+   "en": "You're such a pain. Then we'll[n]go without you, and you can[n]just wait here!",
    "at": [
     "690A",
     "6922",
@@ -4105,7 +4105,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "レイン達も行っちゃダメ！[n]もし行ったら大声だすぞ！！",
-   "en": "",
+   "en": "You two can't go either,[n]Layne! If you do, I'll yell!!",
    "at": [
     "69AB",
     "69CF"
@@ -4134,7 +4134,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "お～い、ミュウゥ～ッ！",
-   "en": "",
+   "en": "Heeey! Mayyy!",
    "at": [
     "6A58"
    ],
@@ -4161,7 +4161,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "お、おい…！[n]やめろ、セディ…！",
-   "en": "",
+   "en": "H-hey...! Cut it out, Sedon...!",
    "at": [
     "6AAB",
     "6AC3"
@@ -4190,7 +4190,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "[>]レイン達が[n]ねぇ…！！[<]",
-   "en": "",
+   "en": "[>]Layne and[n]Bubb are...!![<]",
    "at": [
     "6B12",
     "6B29"
@@ -4219,7 +4219,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……わ、わかった！[n]行かないからもうやめろ！",
-   "en": "",
+   "en": "O-okay! We won't go, so just[n]stop it!",
    "at": [
     "6B71",
     "6B8F"
@@ -4248,7 +4248,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…本当に？",
-   "en": "",
+   "en": "Really?",
    "at": [
     "6C16"
    ],
@@ -4275,7 +4275,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ホント、ホント！[n]だからやめてくれ…！",
-   "en": "",
+   "en": "Really, truly! So knock it off,[n]please...!",
    "at": [
     "6C5D",
     "6C79"
@@ -4304,7 +4304,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ほっ…、[n]よかった…。",
-   "en": "",
+   "en": "Phew... Thank goodness...",
    "at": [
     "6CFC",
     "6D10"
@@ -4333,7 +4333,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…ったく、[n]セディはカタブツ[n]なんだから…。",
-   "en": "",
+   "en": "Sheesh. You're such a[n]stick-in-the-mud, Sedon...",
    "at": [
     "6D59",
     "6D6F",
@@ -4364,7 +4364,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "レイン、この先は[n]行っちゃダメだよ！",
-   "en": "",
+   "en": "Layne, you can't go past here!",
    "at": [
     "6E2B",
     "6E47"
@@ -4393,7 +4393,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "わかってるよ…。",
-   "en": "",
+   "en": "Yeah, yeah, I know...",
    "at": [
     "6EC8"
    ],
@@ -4420,7 +4420,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…チェッ。",
-   "en": "",
+   "en": "Aw, phooey.",
    "at": [
     "6F4B"
    ],
@@ -4447,7 +4447,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…もう、絶対、[n]絶対ダメだからねっ！！",
-   "en": "",
+   "en": "I mean it! You absolutely,[n]positively can't go, okay!?",
    "at": [
     "6FCF",
     "6FE9"
@@ -4476,7 +4476,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "わかってますって…。",
-   "en": "",
+   "en": "Yes, sir, I heard you, sir...",
    "at": [
     "706E"
    ],
@@ -4553,7 +4553,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "おいおいセディ、[n]ミュウちゃん達を[n]置いて行く気か！？",
-   "en": "",
+   "en": "Hey, hey, Sedon, are you gonna[n]leave May-chan and Lilith[n]behind!?",
    "at": [
     "7812",
     "782E",
@@ -4584,7 +4584,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "セディ、村の外に[n]出てる場合じゃないぞ！",
-   "en": "",
+   "en": "Sedon, this is no time to be[n]leaving the village!",
    "at": [
     "78D1",
     "78ED"
@@ -4613,7 +4613,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "はやく湖に行こうゼ！[n]リリスが危ねぇんだろ！？",
-   "en": "",
+   "en": "C'mon, let's get to the lake![n]Lilith's in danger, ain't she!?",
    "at": [
     "7976",
     "7996"
@@ -4642,7 +4642,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "セディ、今、村を[n]離れるわけにはいかない！",
-   "en": "",
+   "en": "Sedon, we can't leave the[n]village now!",
    "at": [
     "7A28",
     "7A44"
@@ -4671,7 +4671,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "村の裏手の[n]洞窟に急ごう！",
-   "en": "",
+   "en": "Let's hurry to the cave behind[n]the village!",
    "at": [
     "7A99",
     "7AAF"
@@ -4714,7 +4714,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ねえねえ、ミュウ、[n]水浴び行こう、水浴び！",
-   "en": "",
+   "en": "Hey, hey, May, let's go bathing![n]Come on, bathing!",
    "at": [
     "88CB",
     "88E9"
@@ -4743,7 +4743,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…えっ？",
-   "en": "",
+   "en": "...Huh?",
    "at": [
     "8973"
    ],
@@ -4770,7 +4770,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ここの村にはね、[n]とっても綺麗な湖が[n]あるのよ。",
-   "en": "",
+   "en": "There's this really beautiful[n]lake by the village here.",
    "at": [
     "89BD",
     "89D9",
@@ -4801,7 +4801,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "そうなんですか？",
-   "en": "",
+   "en": "Is there really?",
    "at": [
     "8A43"
    ],
@@ -4828,7 +4828,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ここんとこ、[n]長旅でおフロに入って[n]ないから、髪や身体が[n]汚れちゃってるじゃない。",
-   "en": "",
+   "en": "We've been on the road so long[n]without a bath, we're all grimy[n]from head to toe.",
    "at": [
     "8A95",
     "8AAD",
@@ -4861,7 +4861,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "だから水浴びして、[n]身体も心もリフレッシュ[n]しなくっちゃ！",
-   "en": "",
+   "en": "So we've just got to have a[n]dip and refresh ourselves,[n]body and soul!",
    "at": [
     "8B47",
     "8B65",
@@ -4892,7 +4892,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "だから行こうよ、[n]湖に水浴びに！",
-   "en": "",
+   "en": "So come on, let's go bathe in[n]the lake!",
    "at": [
     "8BD7",
     "8BF3"
@@ -4921,7 +4921,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "うん、私行きたい！",
-   "en": "",
+   "en": "Yes, I want to go!",
    "at": [
     "8C43"
    ],
@@ -4948,7 +4948,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "よし、[n]それじゃあ決まりだね！",
-   "en": "",
+   "en": "All right, then it's settled!",
    "at": [
     "8C97",
     "8CA9"
@@ -4977,7 +4977,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "うんっ！！",
-   "en": "",
+   "en": "Yes!!",
    "at": [
     "8D01"
    ],
@@ -5004,7 +5004,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…お、おいリリス、[n]俺たちは？",
-   "en": "",
+   "en": "H-hey, Lilith, what about us?",
    "at": [
     "8D7F",
     "8D9D"
@@ -5033,7 +5033,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…あんた、まさか乙女の[n]水浴びに一緒に行こうなんて[n]思ってるんじゃ…。",
-   "en": "",
+   "en": "You... You're not seriously[n]thinking of tagging along when[n]young maidens go bathing...",
    "at": [
     "8DE9",
     "8E0B",
@@ -5064,7 +5064,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…い、いや、そういう[n]わけじゃないけど…。",
-   "en": "",
+   "en": "N-no, that's not what I[n]meant...",
    "at": [
     "8E85",
     "8EA5"
@@ -5093,7 +5093,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "それじゃあ、[n]男どもはお留守番、[n]そこら辺で適当に待ってて！",
-   "en": "",
+   "en": "Then you boys are staying[n]behind. Just hang around here[n]somewhere till we're back!",
    "at": [
     "8EFB",
     "8F13",
@@ -5124,7 +5124,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…あ、ああ。",
-   "en": "",
+   "en": "Uh, s-sure.",
    "at": [
     "8F8D"
    ],
@@ -5151,7 +5151,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "それじゃあ行こう、[n]ミュウ。",
-   "en": "",
+   "en": "Let's go, then, May.",
    "at": [
     "8FDB",
     "8FF9"
@@ -5180,7 +5180,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "うん、プティル、[n]一緒に行こう。",
-   "en": "",
+   "en": "Yes. Come along with[n]us, Petil.",
    "at": [
     "9075",
     "9091"
@@ -5209,7 +5209,7 @@
    "speaker": "プティル",
    "box": "dialogue",
    "jp": "ミャアァ～ア。",
-   "en": "",
+   "en": "Myaaaaay.",
    "at": [
     "9110"
    ],
@@ -5236,7 +5236,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "（チャンスだ！）",
-   "en": "",
+   "en": "(Here's our chance!)",
    "at": [
     "94B0"
    ],
@@ -5318,7 +5318,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "どう、ここの村の湖は。[n]とっても綺麗でしょ？",
-   "en": "",
+   "en": "So, how do you like the[n]village's lake? Really[n]beautiful, isn't it?",
    "at": [
     "9806",
     "9828"
@@ -5375,7 +5375,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…溶けるような青が、[n]遥か水平線の向こうまで[n]広がっていく…。",
-   "en": "",
+   "en": "A blue that seems to melt,[n]spreading on and on, far[n]beyond the horizon...",
    "at": [
     "996D",
     "998D",
@@ -5406,7 +5406,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…私、こんなに澄んだ[n]水を見たの、初めて…。",
-   "en": "",
+   "en": "I... I have never seen water[n]this clear before...",
    "at": [
     "9A01",
     "9A21"
@@ -5435,7 +5435,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ふふっ、[n]ミュウったら大げさだな。",
-   "en": "",
+   "en": "Hee hee... Don't you think[n]that's a bit much, May?",
    "at": [
     "9AAB",
     "9AC1"
@@ -5464,7 +5464,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "でも、これほどの美しさを[n]持つ湖は世界中探しても[n]そうはないからね、",
-   "en": "",
+   "en": "Still, search the whole world[n]and you won't find many lakes[n]as beautiful as this,",
    "at": [
     "9B1B",
     "9B3F",
@@ -5495,7 +5495,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "この美しさに魅かれても、[n]不思議じゃないか…。",
-   "en": "",
+   "en": "so I guess it's no wonder if its[n]beauty draws you in...",
    "at": [
     "9BB5",
     "9BD9"
@@ -5552,7 +5552,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…えいっ！！",
-   "en": "",
+   "en": "...Take that!!",
    "at": [
     "9DCA"
    ],
@@ -5579,7 +5579,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…キャッ！！",
-   "en": "",
+   "en": "...Eek!!",
    "at": [
     "9E4A"
    ],
@@ -5606,7 +5606,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…な、なにするんです、[n]リリスさんっ！！",
-   "en": "",
+   "en": "Wh-what are you doing,[n]Lilith-san!!",
    "at": [
     "9F07",
     "9F29"
@@ -5635,7 +5635,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ふふふっ、どう？[n]気持ちいいでしょ？",
-   "en": "",
+   "en": "Hee hee hee, well? Feels good,[n]doesn't it?",
    "at": [
     "9FAD",
     "9FCB"
@@ -5664,7 +5664,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "ひどいですよっ！[n]突然水をかけるなんて！",
-   "en": "",
+   "en": "That was mean! You splashed me[n]without any warning!",
    "at": [
     "A08E",
     "A0AA"
@@ -5693,7 +5693,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "あっ、[n]おっぱい見えた。",
-   "en": "",
+   "en": "Oh, I just saw something.",
    "at": [
     "A134",
     "A146"
@@ -5722,7 +5722,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…へっ？",
-   "en": "",
+   "en": "...Pardon?",
    "at": [
     "A198"
    ],
@@ -5749,7 +5749,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…だから、ミュウの[n]おっぱいがマル見え。",
-   "en": "",
+   "en": "I said, I just saw everything[n]you've got, May.",
    "at": [
     "A1E2",
     "A200"
@@ -5820,7 +5820,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "きゃあああああああぁ～っ！！",
-   "en": "",
+   "en": "Eeeeeeeeeeeeeeek!!",
    "at": [
     "A339"
    ],
@@ -5847,7 +5847,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "な、なによ、おっぱい見られたくらいで・・・。[n]しかも女同士で・・・。",
-   "en": "",
+   "en": "Wh-what's the fuss? So I got a look at you...[n]We're both girls here...",
    "at": [
     "A38F",
     "A3C7"
@@ -5876,7 +5876,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "・・・だって、だって・・・！",
-   "en": "",
+   "en": "But... but...!",
    "at": [
     "A417"
    ],
@@ -5903,7 +5903,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "・・・だって？",
-   "en": "",
+   "en": "But what?",
    "at": [
     "A46D"
    ],
@@ -5930,7 +5930,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "・・・だ、だって、私の胸・・・。",
-   "en": "",
+   "en": "B-but my figure is...",
    "at": [
     "A4B5"
    ],
@@ -5957,7 +5957,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "・・・えっ？[n]何て言ったの、聞こえないよ？",
-   "en": "",
+   "en": "Huh? What did you say? I can't hear you.",
    "at": [
     "A50F",
     "A527"
@@ -5986,7 +5986,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "・・・だって、わ、私、[n]・・・ち、小さいんですもの・・・。",
-   "en": "",
+   "en": "It's just that... I-I am... s-so flat...",
    "at": [
     "A57D",
     "A59F"
@@ -6015,7 +6015,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "・・・何が？",
-   "en": "",
+   "en": "What is?",
    "at": [
     "A5FB"
    ],
@@ -6042,7 +6042,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "・・・胸・・・。",
-   "en": "",
+   "en": "...My figure...",
    "at": [
     "A641"
    ],
@@ -6069,7 +6069,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "・・・・・・・・・・・・・・・。[n]・・・ぷぷぷっ・・・。",
-   "en": "",
+   "en": "...............[n]...Pfffft...",
    "at": [
     "A68B",
     "A6B7"
@@ -6098,7 +6098,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "・・・かあああああああああっ！！",
-   "en": "",
+   "en": "Ohhhhhhhhh!!",
    "at": [
     "A702"
    ],
@@ -6125,7 +6125,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "・・・だ、だから私、[n]人に胸見せたくなかったのに・・・！",
-   "en": "",
+   "en": "Th-that is why I did not want anyone to see me...!",
    "at": [
     "A75C",
     "A77C"
@@ -6154,7 +6154,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "・・・ご、ごめん、ミュウ。[n]でもあんたがあんまり変なこと言うからさ・・・。",
-   "en": "",
+   "en": "S-sorry, May. But you do come out with the[n]strangest things...",
    "at": [
     "A7D8",
     "A7FE"
@@ -6183,7 +6183,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "・・・変なことじゃありませんっ！",
-   "en": "",
+   "en": "It is not strange!",
    "at": [
     "A866"
    ],
@@ -6210,7 +6210,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "・・・何言ってんの、たかが胸の大きさくらいで、[n]そんなに騒ぐなんて変じゃない・・・？",
-   "en": "",
+   "en": "Oh, come on. It IS strange to make such a fuss[n]over a little thing like your figure...",
    "at": [
     "A8C0",
     "A8FA"
@@ -6266,7 +6266,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "・・・あっ、そうか。[n]愛しいセディ君に知られたくないから？",
-   "en": "",
+   "en": "Oh, I get it. You don't want your beloved[n]Sedon-kun to find out?",
    "at": [
     "A9AE",
     "A9CE"
@@ -6295,7 +6295,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "かあああああああああああああぁっ！！！",
-   "en": "",
+   "en": "Ohhhhhhhhhhhhhhhhh!!!",
    "at": [
     "AA2C"
    ],
@@ -6322,7 +6322,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "・・・そ、そんなんじゃ[n]ありませんからっ！！",
-   "en": "",
+   "en": "I-it is nothing like that!!",
    "at": [
     "AA8C",
     "AAAE"
@@ -6351,7 +6351,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "・・・じょ、冗談だよ、ミュウ。",
-   "en": "",
+   "en": "J-just kidding, May.",
    "at": [
     "AAFC"
    ],
@@ -6378,7 +6378,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "・・・もうっ。",
-   "en": "",
+   "en": "Honestly...",
    "at": [
     "AB54"
    ],
@@ -6419,7 +6419,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ねぇ、ミュウ？",
-   "en": "",
+   "en": "Hey, May?",
    "at": [
     "AC69"
    ],
@@ -6446,7 +6446,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…ぷん。",
-   "en": "",
+   "en": "Hmph.",
    "at": [
     "ACED"
    ],
@@ -6473,7 +6473,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ねぇ、ミュウったら。",
-   "en": "",
+   "en": "Oh, come on, May.",
    "at": [
     "AD37"
    ],
@@ -6500,7 +6500,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "……ぷん、ぷん！",
-   "en": "",
+   "en": "Hmph, hmph!",
    "at": [
     "AD8D"
    ],
@@ -6555,7 +6555,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "もうっ、[n]リリスさんたらっ！！",
-   "en": "",
+   "en": "Oh, you... Lilith-san!!",
    "at": [
     "AFCF",
     "AFE3"
@@ -6584,7 +6584,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…や、やったな、[n]ミュウっ！",
-   "en": "",
+   "en": "N-now you've done it, May!",
    "at": [
     "B172",
     "B18E"
@@ -6613,7 +6613,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "おかえしですっ、[n]リリスさん！！",
-   "en": "",
+   "en": "That is my revenge,[n]Lilith-san!!",
    "at": [
     "B20C",
     "B228"
@@ -6642,7 +6642,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…ふふふふっ。",
-   "en": "",
+   "en": "Hee hee hee hee.",
    "at": [
     "B2CA"
    ],
@@ -6669,7 +6669,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ははははっ。",
-   "en": "",
+   "en": "Ha ha ha ha.",
    "at": [
     "B34C"
    ],
@@ -6709,7 +6709,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "きゃあっ、気持ちいいっ！！",
-   "en": "",
+   "en": "Eek, it feels wonderful!!",
    "at": [
     "B418"
    ],
@@ -6736,7 +6736,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "・・・はははっ、そうれっ！",
-   "en": "",
+   "en": "Ha ha ha, here comes another!",
    "at": [
     "B46C"
    ],
@@ -6763,7 +6763,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "・・・きゃっ！！[n]冷たいっ、リリスさんっ！！",
-   "en": "",
+   "en": "Eek!! That is cold, Lilith-san!!",
    "at": [
     "B4C0",
     "B4DC"
@@ -6792,7 +6792,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "それっ、おかえしですわっ！！",
-   "en": "",
+   "en": "There! Take that in return!!",
    "at": [
     "B530"
    ],
@@ -6833,7 +6833,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "はははっ！！",
-   "en": "",
+   "en": "Ha ha ha!!",
    "at": [
     "B643"
    ],
@@ -6860,7 +6860,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…ふふふっ。",
-   "en": "",
+   "en": "Hee hee hee.",
    "at": [
     "B6C3"
    ],
@@ -6887,7 +6887,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…どう、ミュウ？[n]来てよかったでしょ？",
-   "en": "",
+   "en": "Well, May? Aren't you glad[n]you came?",
    "at": [
     "B711",
     "B72D"
@@ -6916,7 +6916,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "うんっ！！[n]……だって……",
-   "en": "",
+   "en": "Yes!! Because...",
    "at": [
     "B783",
     "B799"
@@ -6945,7 +6945,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "だってこんなに気持ちが[n]いいんですものっ！！",
-   "en": "",
+   "en": "Because it feels so very,[n]very good!!",
    "at": [
     "B7E9",
     "B80B"
@@ -6974,7 +6974,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ふふふっ、よかった、[n]ミュウに喜んでもらえて。",
-   "en": "",
+   "en": "Hee hee, I'm glad you're[n]enjoying yourself, May.",
    "at": [
     "B861",
     "B883"
@@ -7003,7 +7003,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ねえミュウ、心も体も[n]リフレッシュできたし、[n]そろそろ帰ろうか？",
-   "en": "",
+   "en": "Hey, May, we're all refreshed[n]now, body and soul, so how[n]about we head back?",
    "at": [
     "B94C",
     "B96C",
@@ -7034,7 +7034,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "男どもも、[n]そろそろ待ちくたびれて[n]愚痴ってる頃だし。",
-   "en": "",
+   "en": "The boys must be sick of[n]waiting and grumbling[n]away by now.",
    "at": [
     "B9E2",
     "B9F8",
@@ -7065,7 +7065,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…そうですね、[n]それじゃあ戻りましょうか。",
-   "en": "",
+   "en": "Yes, you are right. Let us go[n]back, then.",
    "at": [
     "BAA0",
     "BABA"
@@ -7094,7 +7094,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "きゃああっ！！",
-   "en": "",
+   "en": "Eeeeek!!",
    "at": [
     "BC97"
    ],
@@ -7121,7 +7121,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…なに！？[n]……地震！！？",
-   "en": "",
+   "en": "What the...!? An earthquake!!?",
    "at": [
     "BD19",
     "BD2F"
@@ -7136,7 +7136,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "[!0][#60]　　キュオオオオオオオオオオオッ！！",
-   "en": "",
+   "en": "[!0][#60]　　KYUOOOOOOOOOOOOOOO!!",
    "at": [
     "BD7E"
    ],
@@ -7163,7 +7163,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "[>][!0][#50]ミュウ",
-   "en": "",
+   "en": "[>][!0][#50]May",
    "at": [
     "C061"
    ],
@@ -7176,7 +7176,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "きゃああッ！！",
-   "en": "",
+   "en": "Eeeeeek!!",
    "at": [
     "C07E"
    ],
@@ -7203,7 +7203,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "・・・竜だとっ！！！？",
-   "en": "",
+   "en": "A dragon!!!?",
    "at": [
     "C0C6"
    ],
@@ -7229,7 +7229,7 @@
    "speaker": "蒼い目の竜",
    "box": "dialogue",
    "jp": "[#60]ギャアアアアアアアアアオオッ！！！！",
-   "en": "",
+   "en": "[#60]GRAAAAAAAAOOOOH!!!!",
    "at": [
     "C11A"
    ],
@@ -7269,7 +7269,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "・・・リリスさんっ！！",
-   "en": "",
+   "en": "Lilith-san!!",
    "at": [
     "C1FB"
    ],
@@ -7296,7 +7296,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ミュウは私の後ろに隠れてッ・・・！",
-   "en": "",
+   "en": "May, get behind me...!",
    "at": [
     "C24B"
    ],
@@ -7323,7 +7323,7 @@
    "speaker": "蒼い目の竜",
    "box": "dialogue",
    "jp": "[#60]ギャアアアアアアアアオオオオオオッ！！！！",
-   "en": "",
+   "en": "[#60]GRAAAAAOOOOOOOH!!!!",
    "at": [
     "C2AB"
    ],
@@ -7350,7 +7350,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "・・・竜・・・蒼い目！！[n]蒼い目の竜は本当にいたのか・・・！？[<]",
-   "en": "",
+   "en": "A dragon... with blue eyes!! So the Blue-Eyed[n]Dragon was real...!?[<]",
    "at": [
     "C312",
     "C336"

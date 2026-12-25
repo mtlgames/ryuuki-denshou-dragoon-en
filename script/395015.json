@@ -19,7 +19,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "すごいっ！[n]こんな技術を[n]持っているなんてっ！",
-   "en": "",
+   "en": "Incredible! To think they have[n]technology like this!",
    "at": [
     "01FF",
     "0215",
@@ -50,7 +50,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "ベンディ博士っ！[n]はやくっ、こっちですよ！！",
-   "en": "",
+   "en": "Dr. Bendy! Hurry, it's[n]this way!!",
    "at": [
     "0398",
     "03B4"
@@ -79,7 +79,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "ふうふう…、[n]この道は年寄りにはきついわい…。",
-   "en": "",
+   "en": "Huff, puff... This path is hard going for an[n]old man...",
    "at": [
     "05E0",
     "05F8"
@@ -94,7 +94,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "[!4]　　　　　　　ひとりひとりの明日に向かって・・・",
-   "en": "",
+   "en": "[!4]　　　Toward a tomorrow for each and every one of us...",
    "at": [
     "06EF"
    ],
@@ -121,7 +121,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "以前ここにいた、[n]眼鏡をかけた初老の[n]男性を知らないか…？",
-   "en": "",
+   "en": "Do you know an older man with[n]glasses who used to be[n]here...?",
    "at": [
     "07CB",
     "07E7",
@@ -151,7 +151,7 @@
    "speaker": "機械技師ハムエル",
    "box": "dialogue",
    "jp": "名前はなんていうんだ？",
-   "en": "",
+   "en": "What's his name?",
    "at": [
     "08B4"
    ],
@@ -178,7 +178,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…いや、名前までは…",
-   "en": "",
+   "en": "...Well, I don't know his name...",
    "at": [
     "0907"
    ],
@@ -205,7 +205,7 @@
    "speaker": "機械技師ハムエル",
    "box": "dialogue",
    "jp": "それじゃオレだってわかりっこないぜ。[n]この工場がまだ稼働してたころは、[n]そんなヤツはいくらでもいたからな。",
-   "en": "",
+   "en": "Then how should I know who he is? Back when this[n]factory was still running, there were plenty of[n]guys like that.",
    "at": [
     "09B6",
     "09E6",
@@ -236,7 +236,7 @@
    "speaker": "機械技師ハムエル",
    "box": "dialogue",
    "jp": "他の機械技師は新城塞建築のためにみんな[n]エストリアに行っちまったってのにオレだけ[n]ここで、工場の後かたづけか…。",
-   "en": "",
+   "en": "All the other mechanics have gone off to[n]Estoria to build the new fortress, and here I[n]am, all by myself, cleaning up the factory...",
    "at": [
     "0ADF",
     "0B11",
@@ -267,7 +267,7 @@
    "speaker": "機械技師ハムエル",
    "box": "dialogue",
    "jp": "あ～あ、かったりぃなぁ。",
-   "en": "",
+   "en": "Aaah, what a drag.",
    "at": [
     "0BFE"
    ],
@@ -280,7 +280,7 @@
    "speaker": "機械技師ハムエル",
    "box": "dialogue",
    "jp": "[!0][#50]　　扉は内側から鍵がかけられている…　　",
-   "en": "",
+   "en": "[!0][#50]　　The door is locked from the inside...",
    "at": [
     "0CA2"
    ],
@@ -306,7 +306,7 @@
    "speaker": "初老の研究者",
    "box": "dialogue",
    "jp": "…そこ、右翼の回転軸の[n]取り付けが甘い！",
-   "en": "",
+   "en": "...You there, the pivot on the[n]right wing is loose!",
    "at": [
     "0D5E",
     "0D80"
@@ -335,7 +335,7 @@
    "speaker": "初老の研究者",
    "box": "dialogue",
    "jp": "…そんなことでは、[n]飛んでもすぐ墜ちるぞ！",
-   "en": "",
+   "en": "...Do it like that, and it will[n]crash as soon as it flies!",
    "at": [
     "0DD3",
     "0DF1"
@@ -364,7 +364,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…あ、あのおじさん…",
-   "en": "",
+   "en": "...U-um, mister...",
    "at": [
     "0E80"
    ],
@@ -391,7 +391,7 @@
    "speaker": "初老の研究者",
    "box": "dialogue",
    "jp": "…なんだ、うるさいな、[n]私は今、忙し…",
-   "en": "",
+   "en": "...What is it? Don't bother me,[n]I am bus...",
    "at": [
     "0F09",
     "0F2B"
@@ -420,7 +420,7 @@
    "speaker": "初老の研究者",
    "box": "dialogue",
    "jp": "…お、お前は…！？",
-   "en": "",
+   "en": "...Y-you are...!?",
    "at": [
     "10D6"
    ],
@@ -447,7 +447,7 @@
    "speaker": "初老の研究者",
    "box": "dialogue",
    "jp": "…ミュウ！！？",
-   "en": "",
+   "en": "...May!!?",
    "at": [
     "1135"
    ],
@@ -502,7 +502,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…お、おじさん、[n]ミュウのこと知ってるの！？",
-   "en": "",
+   "en": "...M-mister, do you know May!?",
    "at": [
     "12D9",
     "12F5"
@@ -531,7 +531,7 @@
    "speaker": "初老の研究者",
    "box": "dialogue",
    "jp": "…な、なぜお前が[n]こんな所に…！？",
-   "en": "",
+   "en": "...W-why are you in a place like[n]this...!?",
    "at": [
     "1384",
     "13A0"
@@ -560,7 +560,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…えっ、[n]なぜって……",
-   "en": "",
+   "en": "...Huh? What do you[n]mean, why...?",
    "at": [
     "146E",
     "1482"
@@ -589,7 +589,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…僕たち、世界中[n]旅して来たんだ。",
-   "en": "",
+   "en": "...We've been traveling all over[n]the world.",
    "at": [
     "14FD",
     "1519"
@@ -618,7 +618,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "記憶のないミュウの[n]生まれ故郷を探して…",
-   "en": "",
+   "en": "May has no memories, so we're[n]searching for the place she[n]was born...",
    "at": [
     "1566",
     "1584"
@@ -647,7 +647,7 @@
    "speaker": "初老の研究者",
    "box": "dialogue",
    "jp": "…そうか、[n]記憶を失っておるのか…、",
-   "en": "",
+   "en": "...I see. So you have lost your[n]memory...",
    "at": [
     "160D",
     "1623"
@@ -662,7 +662,7 @@
    "speaker": "初老の研究者",
    "box": "dialogue",
    "jp": "…それでこんな所に…。",
-   "en": "",
+   "en": "...and that is what brings[n]you here...",
    "at": [
     "164C"
    ],
@@ -689,7 +689,7 @@
    "speaker": "初老の研究者",
    "box": "dialogue",
    "jp": "…しかし、お前たち、[n]よくもミュウをこんな危険な場[n]所に連れて来てくれたものだ。",
-   "en": "",
+   "en": "...But you people, how could you[n]have brought May to a place as[n]dangerous as this?",
    "at": [
     "16A5",
     "16C5",
@@ -720,7 +720,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "そ、そんなんじゃありません！[n]セディ達は私の為を思って…",
-   "en": "",
+   "en": "I-it is not like that! Sedon and[n]the others are doing this for[n]my sake...",
    "at": [
     "1778",
     "17A0"
@@ -749,7 +749,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "[#66]いやああああっ！！",
-   "en": "",
+   "en": "[#66]Noooooooooo!!",
    "at": [
     "1AF0"
    ],
@@ -776,7 +776,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ミュウ！？",
-   "en": "",
+   "en": "...May!?",
    "at": [
     "1BED"
    ],
@@ -803,7 +803,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "…ミュウしゃんッ！！",
-   "en": "",
+   "en": "...May-shan!!",
    "at": [
     "1C68"
    ],
@@ -830,7 +830,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ど、どうしたの、[n]ミュウ！？",
-   "en": "",
+   "en": "...W-what's wrong, May!?",
    "at": [
     "1D3A",
     "1D58"
@@ -859,7 +859,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "[>][#60]…あ、あぁっ！[<]",
-   "en": "",
+   "en": "[>][#60]...A-aaahh![<]",
    "at": [
     "1DD1"
    ],
@@ -886,7 +886,7 @@
    "speaker": "初老の研究者",
    "box": "dialogue",
    "jp": "いかん、[n]失われた記憶の一部と一致する[n]情報を突発的に見たせいで、[n]精神が不安定になっておる！",
-   "en": "",
+   "en": "This is bad. The sudden sight[n]of something from her lost[n]memories has made her mind[n]unstable!",
    "at": [
     "1E68",
     "1E7C",
@@ -919,7 +919,7 @@
    "speaker": "初老の研究者",
    "box": "dialogue",
    "jp": "…少年、頼む。[n]ミュウを連れて[n]ここから出てくれ！！",
-   "en": "",
+   "en": "...Boy, I beg you. Take May and[n]get out of here!!",
    "at": [
     "1F27",
     "1F41",
@@ -950,7 +950,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…で、でも！！",
-   "en": "",
+   "en": "...B-but!!",
    "at": [
     "2028"
    ],
@@ -977,7 +977,7 @@
    "speaker": "初老の研究者",
    "box": "dialogue",
    "jp": "ミュウがこのままでも[n]いいのか！！",
-   "en": "",
+   "en": "Do you want May to stay[n]like this!?",
    "at": [
     "20AB",
     "20CB"
@@ -1006,7 +1006,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "[>][#60]…わ、私っ！[<]",
-   "en": "",
+   "en": "[>][#60]...I-I...![<]",
    "at": [
     "2155"
    ],
@@ -1033,7 +1033,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そ、それは…！！",
-   "en": "",
+   "en": "...N-no, but...!!",
    "at": [
     "21DF"
    ],
@@ -1060,7 +1060,7 @@
    "speaker": "初老の研究者",
    "box": "dialogue",
    "jp": "それでは早くっ！",
-   "en": "",
+   "en": "Then hurry!",
    "at": [
     "2266"
    ],
@@ -1087,7 +1087,7 @@
    "speaker": "初老の研究者",
    "box": "dialogue",
    "jp": "…そして、できるだけ[n]人のいない場所にミュウを[n]連れて行ってやってくれ…",
-   "en": "",
+   "en": "...And please, take May[n]somewhere with as few people[n]as possible...",
    "at": [
     "22B9",
     "22D9",
@@ -1118,7 +1118,7 @@
    "speaker": "初老の研究者",
    "box": "dialogue",
    "jp": "…頼む、少年。",
-   "en": "",
+   "en": "...I beg you, boy.",
    "at": [
     "2358"
    ],
@@ -1173,7 +1173,7 @@
    "speaker": "初老の研究者",
    "box": "dialogue",
    "jp": "…ミュウを連れて早く[n]ここから逃げろ、少年！！",
-   "en": "",
+   "en": "...Take May and run from here,[n]quickly, boy!!",
    "at": [
     "2710",
     "2730"
@@ -1202,7 +1202,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "なんなんだ、あれは！",
-   "en": "",
+   "en": "What in the world is that!",
    "at": [
     "27CD"
    ],
@@ -1229,7 +1229,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…飛行機械！？[n]でも、ボクがつくったの[n]よりずっと大きいっ！！",
-   "en": "",
+   "en": "...A flying machine!? But[n]it's far bigger than the[n]one I built!!",
    "at": [
     "2852",
     "286C",
@@ -1260,7 +1260,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…城にはもう誰もいないし、[n]地下工場も使われてない[n]みたい…。",
-   "en": "",
+   "en": "...Nobody's left in the castle,[n]and the underground factory[n]looks unused too...",
    "at": [
     "2C56",
     "2C7C",
@@ -1291,7 +1291,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "これじゃ破壊しても[n]仕方がないわね…。",
-   "en": "",
+   "en": "Not much point in wrecking[n]it, then...",
    "at": [
     "2CE5",
     "2D03"
@@ -1320,7 +1320,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…うん。[n]この国にもたくさんの[n]人たちが住んでいる。",
-   "en": "",
+   "en": "...Yeah. There are lots of[n]people living in this[n]country, too.",
    "at": [
     "2D84",
     "2D98",
@@ -1351,7 +1351,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…その人たちまでこんな[n]戦いに巻き込みたくない…。",
-   "en": "",
+   "en": "...I don't want to drag them[n]into this fighting as well...",
    "at": [
     "2E09",
     "2E2B"
@@ -1380,7 +1380,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…そうだな、[n]ここはこのままほうって[n]おいても大丈夫だろう。",
-   "en": "",
+   "en": "...True. We can leave this[n]place just the way it is.[n]It'll be fine.",
    "at": [
     "2E82",
     "2E9A",
@@ -1411,7 +1411,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…そうと決まれば[n]こんなところに長居する[n]意味はないな。",
-   "en": "",
+   "en": "...Well, if that's settled,[n]there's no sense hanging[n]around a place like this.",
    "at": [
     "2F41",
     "2F5D",
@@ -1442,7 +1442,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "一度ハイラッドに戻ろう。",
-   "en": "",
+   "en": "Let's head back to Hailad[n]for now.",
    "at": [
     "2FCA"
    ],
@@ -1469,7 +1469,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…そうね、メリィーヌさんの[n]ところに戻り、作戦結果を[n]報告しましょう。",
-   "en": "",
+   "en": "...Yes. Let's go back to[n]Merine-san and report how[n]the operation turned out.",
    "at": [
     "3051",
     "3077",

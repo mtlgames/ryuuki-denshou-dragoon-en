@@ -18,7 +18,7 @@
    "speaker": "エリカ",
    "box": "dialogue",
    "jp": "あなた達にとっての真実ってなあに？",
-   "en": "",
+   "en": "Tell me, what is truth to all of you?",
    "at": [
     "013C"
    ],
@@ -31,7 +31,7 @@
    "speaker": "エリカ",
    "box": "dialogue",
    "jp": "[!0]目の前に見えるものが現実[n][!0]心で感じられることが現実",
-   "en": "",
+   "en": "[!0]What I see is reality[n][!0]What I feel is reality",
    "at": [
     "01C7",
     "01ED"
@@ -60,7 +60,7 @@
    "speaker": "エリカ",
    "box": "dialogue",
    "jp": "瞳に写る世界。それが現実だと思っているのね。[n]ふふふっ、地上の人って面白いことをいうわね。",
-   "en": "",
+   "en": "The world reflected in your eyes. So you take[n]that for reality. Hee hee! People from the earth[n]do say the funniest things.",
    "at": [
     "02A8",
     "02E0"
@@ -89,7 +89,7 @@
    "speaker": "エリカ",
    "box": "dialogue",
    "jp": "じゃあ聞くけど、見えるってなに？[n]瞳に写ったものっていったいどこにあるの？",
-   "en": "",
+   "en": "Then let me ask you, what does it mean to see?[n]The things reflected in your eyes, where are[n]they, really?",
    "at": [
     "039D",
     "03C9"
@@ -118,7 +118,7 @@
    "speaker": "エリカ",
    "box": "dialogue",
    "jp": "あなたたちが“現実”と呼ぶのは、[n]強い信念を持たぬ人間が、その存在を正しいと[n]するため、もしくは都合の悪い真実から目を[n]逸らす為の欺瞞に満ちた世界に過ぎない。",
-   "en": "",
+   "en": "What you call \"reality\" is just a world of[n]deceit, made by people without strong beliefs[n]to justify their existence, or to look away[n]from awkward truths.",
    "at": [
     "0482",
     "04AE",
@@ -151,7 +151,7 @@
    "speaker": "エリカ",
    "box": "dialogue",
    "jp": "なぜならそれを疑問に感じれば、自らの[n]存在意義が揺らいでしまうから。",
-   "en": "",
+   "en": "Because if they ever questioned it, their very[n]reason for being would start to crumble.",
    "at": [
     "05CF",
     "05FF"
@@ -180,7 +180,7 @@
    "speaker": "エリカ",
    "box": "dialogue",
    "jp": "つまりあなたのいう“現実”とは、最も身近に[n]ある“情報”のことを言っているにすぎないわ。",
-   "en": "",
+   "en": "In other words, your \"reality\" is nothing[n]more than the \"information\" that lies[n]closest to hand.",
    "at": [
     "06AE",
     "06E4"
@@ -209,7 +209,7 @@
    "speaker": "エリカ",
    "box": "dialogue",
    "jp": "まあもっとも地上に降り立った者達のほとんどが、[n]それを真実と勘違いして一生を過ごすんだけどね。",
-   "en": "",
+   "en": "Then again, most of those who go down to the[n]earth mistake it for the truth and spend their[n]whole lives that way.",
    "at": [
     "07A1",
     "07DB"
@@ -238,7 +238,7 @@
    "speaker": "エリカ",
    "box": "dialogue",
    "jp": "大空に瞬く星達の魂が集う世界。[n]それが地上。",
-   "en": "",
+   "en": "The world where the souls of the stars that[n]twinkle in the great sky come together. That is[n]the earth.",
    "at": [
     "08A1",
     "08CB"
@@ -267,7 +267,7 @@
    "speaker": "エリカ",
    "box": "dialogue",
    "jp": "それは孤立する魂が、お互い触れ合うことの[n]できる唯一の場所でもあるわ。",
-   "en": "",
+   "en": "It is also the only place where solitary souls[n]are able to touch one another.",
    "at": [
     "0968",
     "099C"
@@ -296,7 +296,7 @@
    "speaker": "エリカ",
    "box": "dialogue",
    "jp": "つまり魂と魂、心と心が通じ合う世界。",
-   "en": "",
+   "en": "In other words, a world where soul meets soul,[n]and heart meets heart.",
    "at": [
     "0A49"
    ],
@@ -323,7 +323,7 @@
    "speaker": "エリカ",
    "box": "dialogue",
    "jp": "地上の民であるあなたたちにこれ以上は[n]言えないけど、心で感じられる世界が現実で[n]あるという考えは正しいわ。",
-   "en": "",
+   "en": "You are people of the earth, so I can't tell you[n]any more than this. But you are right to believe[n]that the world you feel in your heart is[n]reality.",
    "at": [
     "0AFE",
     "0B2E",
@@ -354,7 +354,7 @@
    "speaker": "エリカ",
    "box": "dialogue",
    "jp": "なぜなら現実とは“触れあえる”世界のことを[n]いうのだから。",
-   "en": "",
+   "en": "Because reality means a world where we can[n]touch one another.",
    "at": [
     "0C0D",
     "0C43"
@@ -382,7 +382,7 @@
    "speaker": "ジェーン",
    "box": "dialogue",
    "jp": "ジェーンね、[n]フィルソレイナ様から聞いたの。",
-   "en": "",
+   "en": "Jayne heard all about it from Filsoreina-sama.",
    "at": [
     "0CEA",
     "0D02"
@@ -411,7 +411,7 @@
    "speaker": "ジェーン",
    "box": "dialogue",
    "jp": "地上の人たちって、もうわたしたちに[n]頼らなくても、じぶんたちだけで[n]生きられる存在になってるんだって。",
-   "en": "",
+   "en": "She said the people down on the earth don't need[n]to lean on us anymore. They can live all by[n]themselves now.",
    "at": [
     "0DB3",
     "0DE1",
@@ -441,7 +441,7 @@
    "speaker": "サジェスチャン",
    "box": "dialogue",
    "jp": "えっ、おいらが犬に見えるだって？[n]おいおい、このナイスガイをつかまえておいて[n]そりゃ随分な言いぐさだな。",
-   "en": "",
+   "en": "Huh, I look like a dog to ya? Hey now, that's a[n]fine thing to say to a nice guy like me.",
    "at": [
     "0ECC",
     "0EF8",
@@ -472,7 +472,7 @@
    "speaker": "ラリィ",
    "box": "dialogue",
    "jp": "ここは星の神、フィルソレイナ様の神殿。[n]天と地を繋ぐ場所よ。",
-   "en": "",
+   "en": "This is the temple of Filsoreina-sama, goddess[n]of the stars. It is the place that joins heaven[n]and earth.",
    "at": [
     "0FDF",
     "1011"
@@ -500,7 +500,7 @@
    "speaker": "パティ",
    "box": "dialogue",
    "jp": "あなた達にはあれが柵の中に閉じこめられた[n]ニワトリさんに見えるでしょう？[n]でも見方によっては自宅の食卓で夕食をとる[n]夫婦というふうにも考えられるわよね？",
-   "en": "",
+   "en": "To you, that looks like Chicken-san and[n]Chicken-san shut up in a pen, right? But seen[n]another way, couldn't they be a married couple[n]having supper at home?",
    "at": [
     "10C3",
     "10F7",
@@ -533,7 +533,7 @@
    "speaker": "パティ",
    "box": "dialogue",
    "jp": "それが“感じる”ってこと。",
-   "en": "",
+   "en": "That's what it means to \"feel.\"",
    "at": [
     "120A"
    ],
@@ -560,7 +560,7 @@
    "speaker": "パティ",
    "box": "dialogue",
    "jp": "ニワトリが自分達人間より程度の低い動物で、[n]柵に閉じこめられているから家畜であるなんて[n]考え方自体が、所詮は自分の存在を示すための[n]欺瞞にすぎないわ。",
-   "en": "",
+   "en": "Chickens are lower than us humans, and they're[n]livestock because they're in a pen... That whole[n]way of thinking is just a deceit to prove that[n]you exist.",
    "at": [
     "12B5",
     "12EB",
@@ -593,7 +593,7 @@
    "speaker": "パティ",
    "box": "dialogue",
    "jp": "あなた、私が子供なのに[n]難しいことを言うから変に思ってるでしょ？",
-   "en": "",
+   "en": "You think I'm strange, don't you? Because I'm a[n]child and I say such difficult things.",
    "at": [
     "1405",
     "1427"
@@ -622,7 +622,7 @@
    "speaker": "パティ",
    "box": "dialogue",
    "jp": "それはまだ私の言ったことがわかっていない証拠。[n]……人の言うことを聞き流さずに、[n]たまには真剣に考えてみたら？",
-   "en": "",
+   "en": "That just proves you still don't understand what[n]I said. ...Instead of letting people's words go in[n]one ear and out the other, why not think about[n]them seriously for once?",
    "at": [
     "14E0",
     "151A",
@@ -652,7 +652,7 @@
    "speaker": "サティ",
    "box": "dialogue",
    "jp": "ねえねえサジェスチャン！[n]そろそろ神殿にもどらないと！",
-   "en": "",
+   "en": "Hey, hey, Suggestion! It's time we got back to[n]the temple!",
    "at": [
     "15F9",
     "161D"
@@ -680,7 +680,7 @@
    "speaker": "ミイ",
    "box": "dialogue",
    "jp": "下に見えるお星様たちは、[n]みんな地上に降りれる日を待ってるの。",
-   "en": "",
+   "en": "All the little stars you see down there are[n]waiting for the day they can go down to[n]the earth.",
    "at": [
     "16CE",
     "16F2"
@@ -709,7 +709,7 @@
    "speaker": "ミイ",
    "box": "dialogue",
    "jp": "だってみんなこんなに広い世界で、[n]ひとりぼっちなんですもの。[n]はやく地上でお友達がつくりたいのよ。",
-   "en": "",
+   "en": "'Cause it's such a great big world, and every[n]one of them is all alone. They want to hurry[n]down to the earth and make friends.",
    "at": [
     "17A5",
     "17D1",
@@ -739,7 +739,7 @@
    "speaker": "カリーナ",
    "box": "dialogue",
    "jp": "…あら、あなた達地上のお方？",
-   "en": "",
+   "en": "Oh my, are you people from the earth?",
    "at": [
     "18BB"
    ],
@@ -752,7 +752,7 @@
    "speaker": "カリーナ",
    "box": "dialogue",
    "jp": "[!0][#70]　はい[@]　いいえ",
-   "en": "",
+   "en": "[!0][#70]　Yes[@]　No",
    "at": [
     "1938"
    ],
@@ -779,7 +779,7 @@
    "speaker": "カリーナ",
    "box": "dialogue",
    "jp": "…なぜ地上の民であるあなたがたが、[n]ここに来られたのでしょう？[n]本来ならば決して立ち入ることの[n]できないこの場所に…。",
-   "en": "",
+   "en": "But how could people of the earth have come[n]here? To this place, where you should never be[n]able to set foot...",
    "at": [
     "1A40",
     "1A6E",
@@ -812,7 +812,7 @@
    "speaker": "カリーナ",
    "box": "dialogue",
    "jp": "…そうよね、[n]この町に地の民が来れるわけがありませんもの。",
-   "en": "",
+   "en": "Yes, of course... People of the earth could[n]never come to this town, after all.",
    "at": [
     "1B73",
     "1B8B"
@@ -841,7 +841,7 @@
    "speaker": "カリーナ",
    "box": "dialogue",
    "jp": "ここは、天と大地を結ぶ町。[n]人はここから生まれ、そしてここから帰って[n]いきます…。",
-   "en": "",
+   "en": "This is the town that ties heaven to earth.[n]People are born from here, and it is from here[n]that they return home...",
    "at": [
     "1C50",
     "1C76",
@@ -871,7 +871,7 @@
    "speaker": "ジョエル",
    "box": "dialogue",
    "jp": "私もフィルソレイナ様のように、[n]地上に降りてみたいですわ。",
-   "en": "",
+   "en": "Oh, how I would love to go down to the earth,[n]just like Filsoreina-sama.",
    "at": [
     "1D4F",
     "1D79"
@@ -899,7 +899,7 @@
    "speaker": "パッティ",
    "box": "dialogue",
    "jp": "…最近、ここに戻ってくる星達が多くて……。[n]いったい地上はどうなっているのかしら。",
-   "en": "",
+   "en": "So many stars have been coming back here[n]lately... What in the world is happening down on[n]the earth?",
    "at": [
     "1E2C",
     "1E62"
@@ -928,7 +928,7 @@
    "speaker": "ニワトリ",
    "box": "dialogue",
    "jp": "コケッ、コッコッ…。",
-   "en": "",
+   "en": "Bawk! Buk-buk...",
    "at": [
     "1F26"
    ],
@@ -955,7 +955,7 @@
    "speaker": "ニワトリ",
    "box": "dialogue",
    "jp": "コケコケ、コッコッ……。",
-   "en": "",
+   "en": "Bawk-bawk, buk-buk...",
    "at": [
     "1FD8"
    ],
@@ -982,7 +982,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…さあキュイよ、[n]目を閉じて祈りなさい。",
-   "en": "",
+   "en": "Now, Kyui, close your eyes[n]and pray.",
    "at": [
     "248D",
     "24A9"
@@ -1011,7 +1011,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…あなたの大切なもの。[n]本当に愛する人。",
-   "en": "",
+   "en": "Think of what is precious to[n]you. Of those you truly love.",
    "at": [
     "24FA",
     "251C"
@@ -1068,7 +1068,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…そしてあなたが、[n]それをどうしたいかを[n]心の中で願うのです。",
-   "en": "",
+   "en": "And then, in your heart,[n]wish for what you want to do[n]for them.",
    "at": [
     "25EA",
     "2608",
@@ -1099,7 +1099,7 @@
    "speaker": "キュイ",
    "box": "dialogue",
    "jp": "…ボク、助けたい！[n]みんなを助けたい！！",
-   "en": "",
+   "en": "I... I wanna help! I wanna help[n]everybody!!",
    "at": [
     "2679",
     "2697"
@@ -1128,7 +1128,7 @@
    "speaker": "キュイ",
    "box": "dialogue",
    "jp": "みんなにこの世界で[n]生きていて欲しい！！",
-   "en": "",
+   "en": "I want everybody to stay alive[n]in this world!!",
    "at": [
     "26E8",
     "2706"
@@ -1157,7 +1157,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "キュイが飛竜にっ！！",
-   "en": "",
+   "en": "Kyui turned into a dragon!!",
    "at": [
     "29A8"
    ],
@@ -1184,7 +1184,7 @@
    "speaker": "ゲイト",
    "box": "dialogue",
    "jp": "…これが伝説の蒼竜なのか！？",
-   "en": "",
+   "en": "Is this the Azure Dragon of[n]legend!?",
    "at": [
     "2A2B"
    ],
@@ -1211,7 +1211,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "さあ、みなさん、[n]キュイにお乗りなさい。",
-   "en": "",
+   "en": "Come, everyone. Climb onto[n]Kyui's back.",
    "at": [
     "2BCC",
     "2BE8"
@@ -1240,7 +1240,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "この子ならあなた方を、[n]あの空飛ぶ城に運んで[n]くれるでしょう。",
-   "en": "",
+   "en": "This child will be able to carry[n]you to that flying castle.",
    "at": [
     "2C39",
     "2C5B",
@@ -1271,7 +1271,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ああ、わかったっ！",
-   "en": "",
+   "en": "Yeah, got it!",
    "at": [
     "2CFA"
    ],
@@ -1298,7 +1298,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "私も同行[n]いたしましょう。",
-   "en": "",
+   "en": "I shall go with you as well.",
    "at": [
     "2D47",
     "2D5B"
@@ -1327,7 +1327,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "その新たなる時代を[n]この目で見届けるために。",
-   "en": "",
+   "en": "So that I may see this new age[n]begin with my own eyes.",
    "at": [
     "2DA6",
     "2DC4"
@@ -1356,7 +1356,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "よし、行こう、みんなっ！",
-   "en": "",
+   "en": "All right, let's go, everyone!",
    "at": [
     "2E68"
    ],
@@ -1383,7 +1383,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "この大地を…！！[n]オレ達の大地をこの手に[n]取り戻すためにっ！！",
-   "en": "",
+   "en": "For this land...!! To take our[n]land back with our own hands!!",
    "at": [
     "2EBD",
     "2ED9",
@@ -1400,7 +1400,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0]　[#50]キュイ[#70]は[#40]マスタードラゴン[#70]になった！！　[!4]",
-   "en": "",
+   "en": "[!0]　[#50]Kyui[#70] became the [#40]Master Dragon[#70]!!　[!4]",
    "at": [
     "34F8"
    ],
@@ -1426,7 +1426,7 @@
    "speaker": "蒼き飛竜",
    "box": "dialogue",
    "jp": "[#60]キュワオオオオオオオオッ！！！",
-   "en": "",
+   "en": "[#60]Kyuwaaaaaaaaaaah!!!",
    "at": [
     "35D9"
    ],
@@ -1453,7 +1453,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…さあ行こう！[n]あの空飛ぶ城塞に！！！",
-   "en": "",
+   "en": "Let's go! To that flying[n]fortress!!!",
    "at": [
     "3673",
     "368D"
@@ -1482,7 +1482,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…私は神殿に戻ります。[n]私の話を聞きたければ、[n]あとでいらしてください。",
-   "en": "",
+   "en": "I shall return to the temple.[n]If you wish to hear my story,[n]please come to me later.",
    "at": [
     "3F61",
     "3F83",

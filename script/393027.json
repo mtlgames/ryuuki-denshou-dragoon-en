@@ -61,7 +61,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…あれは？",
-   "en": "",
+   "en": "What's that?",
    "at": [
     "0810"
    ],
@@ -88,7 +88,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "吸血コウモリだ！！",
-   "en": "",
+   "en": "Vampire bats!!",
    "at": [
     "088D"
    ],
@@ -115,7 +115,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "あれに噛まれると、[n]死ぬほどいてぇぞ！",
-   "en": "",
+   "en": "Get bit by one of them, an' it[n]hurts like you're gonna die!",
    "at": [
     "08E0",
     "08FE"
@@ -144,7 +144,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…どうする？[n]あれを倒さないと、[n]先にすすめないぞっ！",
-   "en": "",
+   "en": "What do we do? We can't go on[n]if we don't beat 'em!",
    "at": [
     "0992",
     "09AA",
@@ -161,7 +161,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "[!0][#70]　戦　　う[@]",
-   "en": "",
+   "en": "[!0][#70]　Fight[@]",
    "at": [
     "0A05"
    ],
@@ -174,7 +174,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "[!0][#50]　退　　却[!4]",
-   "en": "",
+   "en": "[!0][#50]　Retreat[!4]",
    "at": [
     "0A18"
    ],
@@ -201,7 +201,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…僕たちは[n]なにがあってもミュウ達を[n]助けなきゃいけないんだ！",
-   "en": "",
+   "en": "No matter what happens, we've[n]got to save May and Lilith!",
    "at": [
     "0B03",
     "0B19",
@@ -232,7 +232,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "こんな所で[n]くじけてたまるかっ！",
-   "en": "",
+   "en": "I'm not gonna let a place like[n]this stop me!",
    "at": [
     "0B92",
     "0BA8"
@@ -261,7 +261,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "行くぞ、レイン、バブ！",
-   "en": "",
+   "en": "Let's go, Layne, Bubb!",
    "at": [
     "0BF9"
    ],
@@ -288,7 +288,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "おう！！",
-   "en": "",
+   "en": "Yeah!!",
    "at": [
     "0C7E"
    ],
@@ -315,7 +315,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "オイラなら[n]いつでもいいぜ！",
-   "en": "",
+   "en": "I'm ready any time you are!",
    "at": [
     "0CF9",
     "0D0F"
@@ -344,7 +344,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…もし負けたりしたら、[n]大変だ…。",
-   "en": "",
+   "en": "If we lost, we'd be in real[n]trouble...",
    "at": [
     "11C6",
     "11E8"
@@ -373,7 +373,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…戦うのはきちんと[n]作戦を練ってからにしよう…。",
-   "en": "",
+   "en": "Let's plan this out properly[n]before we fight...",
    "at": [
     "122F",
     "124D"
@@ -402,7 +402,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "よしレイン、バブ、[n]先を急ごう！",
-   "en": "",
+   "en": "Okay, Layne, Bubb, let's[n]hurry on!",
    "at": [
     "13A3",
     "13C1"

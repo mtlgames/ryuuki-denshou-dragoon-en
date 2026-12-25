@@ -152,7 +152,7 @@
    "speaker": "帝国衛兵ガビット",
    "box": "dialogue",
    "jp": "ここから先は一般市民の立ち入りは禁止だ。[n]さっさとあっちに行きたまえ。",
-   "en": "",
+   "en": "Ordinary citizens are forbidden to go beyond[n]this point. Move along, and be quick about it.",
    "at": [
     "049F",
     "04D3"
@@ -181,7 +181,7 @@
    "speaker": "帝国衛兵ガビット",
    "box": "dialogue",
    "jp": "マーシュ参謀は中におられる。[n]詳しい場所は城内の衛兵にでも聞いてくれ。",
-   "en": "",
+   "en": "Strategist Marsh is inside. Ask the guards in[n]the castle for the exact place.",
    "at": [
     "0590",
     "05B8"
@@ -196,7 +196,7 @@
    "speaker": "帝国衛兵ガビット",
    "box": "dialogue",
    "jp": "[!0]方向キーの左、右で会話するキャラクタを[n][!0]選択してください",
-   "en": "",
+   "en": "[!0]Press left or right to choose the[n][!0]character who will do the talking",
    "at": [
     "06D2",
     "0706"
@@ -225,7 +225,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0]（…僕が話しかけるの？）",
-   "en": "",
+   "en": "[!0](Me? I'm talking to him?)",
    "at": [
     "078A"
    ],
@@ -238,7 +238,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0]方向キーの右、左で会話するキャラクタを選択してください",
-   "en": "",
+   "en": "[!0]Press left or right to[n]choose the character who[n]will do the talking",
    "at": [
     "08F8"
    ],
@@ -265,7 +265,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "[!0]（…私が…[n][!0]…話すのですか…？）",
-   "en": "",
+   "en": "[!0](Am I...[n][!0]the one who is to speak...?)",
    "at": [
     "09BA",
     "09D2"
@@ -294,7 +294,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "[!0]（…私が話すの？）",
-   "en": "",
+   "en": "[!0](So I do the talking?)",
    "at": [
     "0A87"
    ],
@@ -321,7 +321,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "[!0]（…えっ、[n][!0]私が話すのかい？）",
-   "en": "",
+   "en": "[!0](What?[n][!0]I'm to do the talking?)",
    "at": [
     "0B3A",
     "0B52"
@@ -350,7 +350,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "[!0]（…マールが[n][!0]話しかけるでしゅか？）",
-   "en": "",
+   "en": "[!0](Ish Marl[n][!0]going to talk to him?)",
    "at": [
     "0C05",
     "0C1F"
@@ -379,7 +379,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "[!0]（…ボクが[n][!0]話しかけるんですか！？）",
-   "en": "",
+   "en": "[!0](M-me?[n][!0]I have to talk to him!?)",
    "at": [
     "0CD8",
     "0CF0"
@@ -408,7 +408,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "[!0]（…オレが相手をするのか？）",
-   "en": "",
+   "en": "[!0](I gotta deal with him?)",
    "at": [
     "0DA9"
    ],
@@ -435,7 +435,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "あのぉ……",
-   "en": "",
+   "en": "Um, excuse me...",
    "at": [
     "0E88"
    ],
@@ -462,7 +462,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "すみません、[n]兵隊さん…",
-   "en": "",
+   "en": "Pardon me, sir...",
    "at": [
     "0F42",
     "0F5A"
@@ -491,7 +491,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "よお兄ちゃん、[n]私らを城の中に[n]入れてくれないか？",
-   "en": "",
+   "en": "Hey there, pal. Mind letting[n]us into the castle?",
    "at": [
     "1014",
     "102E",
@@ -522,7 +522,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "悪いが、[n]頼みがあるんだ…",
-   "en": "",
+   "en": "Sorry, but I have a favor[n]to ask...",
    "at": [
     "110A",
     "111E"
@@ -551,7 +551,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "兵隊ちゃん、おねがいでしゅ！[n]マールちゃん達をお城の中に[n]入れてもらえましぇんか？",
-   "en": "",
+   "en": "Mishter sholdier, pleashe![n]Won't you let Marl-chan and[n]her friendsh into the cashtle?",
    "at": [
     "11DE",
     "1206",
@@ -582,7 +582,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "あ、あのぉ……",
-   "en": "",
+   "en": "U-um, excuse me...",
    "at": [
     "12F6"
    ],
@@ -609,7 +609,7 @@
    "speaker": "帝国衛兵ガビット",
    "box": "dialogue",
    "jp": "この先は帝国の軍事城塞だ。[n]女子供が立ち入るような場所ではないっ！",
-   "en": "",
+   "en": "Ahead lies a military fortress of the Empire.[n]It's no place for women and children!",
    "at": [
     "13DD",
     "1403"
@@ -638,7 +638,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…よお、兵隊の兄ちゃん、[n]この城で傭兵探してるって[n]聞いたんだが…",
-   "en": "",
+   "en": "Hey there, soldier boy. I hear[n]this castle's lookin' for[n]mercenaries...",
    "at": [
     "14C4",
     "14E8",
@@ -669,7 +669,7 @@
    "speaker": "帝国衛兵ガビット",
    "box": "dialogue",
    "jp": "傭兵志願の者か？[n]傭兵の雇用試験は城内で行われている。",
-   "en": "",
+   "en": "You want to sign on as a mercenary? The hiring[n]tests are being held inside the castle.",
    "at": [
     "15AF",
     "15CB"
@@ -698,7 +698,7 @@
    "speaker": "帝国衛兵ガビット",
    "box": "dialogue",
    "jp": "ここより中に入り、[n]マーシュ参謀の所に行くがよい。",
-   "en": "",
+   "en": "Go in through here and report to[n]Strategist Marsh.",
    "at": [
     "1684",
     "16A2"

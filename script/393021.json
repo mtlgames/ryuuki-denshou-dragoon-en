@@ -18,7 +18,7 @@
    "speaker": "エイリス",
    "box": "dialogue",
    "jp": "うちの息子ったら、[n]礼拝堂に行くのを嫌がってしょうがないのよ。",
-   "en": "",
+   "en": "That son of mine hates going to chapel, and[n]nothing I say makes any difference.",
    "at": [
     "0111",
     "012F"
@@ -47,7 +47,7 @@
    "speaker": "エイリス",
    "box": "dialogue",
    "jp": "…確かに星々の神が私たちに命を授けてくれた[n]なんて迷信に決まってるし、偶像を崇拝する[n]意味なんてないかもしれない。",
-   "en": "",
+   "en": "I'm sure it is just superstition that the[n]goddess of the stars gave us life, and there may[n]be no point in worshipping idols.",
    "at": [
     "01EC",
     "0222",
@@ -78,7 +78,7 @@
    "speaker": "エイリス",
    "box": "dialogue",
    "jp": "…でも私は神を信じることで、[n]息子に命の大切さ…しいては生きることの[n]意味を感じて欲しいの…。",
-   "en": "",
+   "en": "But by believing in a god, I want my son to feel[n]how precious life is... and what it means to be[n]alive...",
    "at": [
     "0305",
     "032D",
@@ -109,7 +109,7 @@
    "speaker": "エイリス",
    "box": "dialogue",
    "jp": "…まったく、あの子の信仰心が薄いのは、[n]お父さん似かしら…。",
-   "en": "",
+   "en": "Honestly, I wonder if he gets that lack of faith[n]from his father...",
    "at": [
     "0415",
     "0447"
@@ -137,7 +137,7 @@
    "speaker": "ファジオ",
    "box": "dialogue",
    "jp": "…フィルソレイナと呼ばれる、創造主…。[n]本当にそんなものが存在するのかね？",
-   "en": "",
+   "en": "The creator spirit they call Filsoreina... Does[n]such a thing really exist, I wonder?",
    "at": [
     "04F4",
     "0526"
@@ -166,7 +166,7 @@
    "speaker": "ファジオ",
    "box": "dialogue",
    "jp": "わしは創造主よりも葡萄酒のほうが好きだがな。[n]はっはっは。",
-   "en": "",
+   "en": "As spirits go, I much prefer the kind that comes[n]in a wine bottle. Ha ha ha!",
    "at": [
     "05DB",
     "0613"
@@ -194,7 +194,7 @@
    "speaker": "カーデル",
    "box": "dialogue",
    "jp": "我がラファールの歴代の女王は国家維持のため、[n]どの他国をも勝る兵力をつねに維持してきた。",
-   "en": "",
+   "en": "To preserve the nation, every queen of Rafale[n]has always kept a military force greater than[n]any other country's.",
    "at": [
     "06B8",
     "06F0"
@@ -223,7 +223,7 @@
    "speaker": "カーデル",
    "box": "dialogue",
    "jp": "そしてこの平和時代でも兵力を減らすことなく、[n]もしもの時に備えているのだ。",
-   "en": "",
+   "en": "And even in this age of peace, we stand[n]ready for the worst, without cutting back[n]our forces.",
    "at": [
     "07AD",
     "07E5"
@@ -252,7 +252,7 @@
    "speaker": "カーデル",
    "box": "dialogue",
    "jp": "特にラファール騎士団は無敵の強さを誇る。[n]たとえ地獄の悪魔が攻めてこようとも、[n]騎士団ある限り、この国が落ちることは[n]まずないだろう。",
-   "en": "",
+   "en": "The Knights of Rafale, above all, are[n]invincible. Should the very demons of hell[n]attack, as long as we have the Knights, this[n]country will surely never fall.",
    "at": [
     "0894",
     "08C8",
@@ -284,7 +284,7 @@
    "speaker": "サジョン",
    "box": "dialogue",
    "jp": "…現女王ビネア様は今年の建国祭のおり、[n]メリィーヌ姫が新しい女王になると共に[n]退位なさります。",
-   "en": "",
+   "en": "Our present queen, Vinea-sama, will step down[n]at this year's Founding Festival, when Princess[n]Merine becomes the new queen.",
    "at": [
     "09D1",
     "0A03",
@@ -315,7 +315,7 @@
    "speaker": "サジョン",
    "box": "dialogue",
    "jp": "…思えばビネア様が即位なされたのが、[n]私がまだ９つの時。[n]時が過ぎるのは早いものですね…。",
-   "en": "",
+   "en": "Now that I think of it, I was only nine when[n]Vinea-sama took the throne. How quickly time[n]passes...",
    "at": [
     "0AD6",
     "0B06",
@@ -345,7 +345,7 @@
    "speaker": "ウァル",
    "box": "dialogue",
    "jp": "くっちょ～おっ！[n]今度こそ絶対ミミィお姉ちゃん、[n]見つけてやるじょ！",
-   "en": "",
+   "en": "Aw, dangit! Dis time I'm gonna find Big Sis Mimi[n]for sure!",
    "at": [
     "0BDB",
     "0BF7",
@@ -375,7 +375,7 @@
    "speaker": "ミミィ",
    "box": "dialogue",
    "jp": "…しっ、[n]今かくれんぼしてる最中なの。",
-   "en": "",
+   "en": "Shh, I'm in the middle of playing hide-and-seek.",
    "at": [
     "0CCA",
     "0CDE"
@@ -404,7 +404,7 @@
    "speaker": "ミミィ",
    "box": "dialogue",
    "jp": "…ウァルに見つかるから静かにしてて…。",
-   "en": "",
+   "en": "Be quiet, or Wal will find me...",
    "at": [
     "0D8B"
    ],
@@ -430,7 +430,7 @@
    "speaker": "クールル",
    "box": "dialogue",
    "jp": "メリィーヌ姫が女王様になられたら、うちの[n]リリアーノは侍従として宮廷に入ることに[n]なっているの。",
-   "en": "",
+   "en": "When Princess Merine becomes queen, our Liliano[n]is going to enter the royal court as a[n]lady-in-waiting.",
    "at": [
     "0E51",
     "0E85",
@@ -461,7 +461,7 @@
    "speaker": "クールル",
    "box": "dialogue",
    "jp": "メリィーヌ様のお側にお仕えできる者が[n]我が家から出るなんて、何て名誉な[n]ことなのでしょう！",
-   "en": "",
+   "en": "To think that someone from our family will serve[n]at Merine-sama's side! What an honor it is!",
    "at": [
     "0F58",
     "0F88",
@@ -492,7 +492,7 @@
    "speaker": "クールル",
    "box": "dialogue",
    "jp": "…私はリリアーノの母であることを[n]誇りに思います…。",
-   "en": "",
+   "en": "I am proud to be Liliano's mother...",
    "at": [
     "1064",
     "1090"
@@ -520,7 +520,7 @@
    "speaker": "リリアーノ",
    "box": "dialogue",
    "jp": "宮廷に入れるのはとても嬉しいのですけど…。[n]母さんをたった１人家に置いていかなければ[n]ならないと思うと心が痛むの…。",
-   "en": "",
+   "en": "I'm very happy to be entering the court, but...[n]when I think of leaving Mother at home all[n]alone, my heart aches...",
    "at": [
     "113D",
     "1173",
@@ -550,7 +550,7 @@
    "speaker": "アクセサリー店員ジュエル",
    "box": "dialogue",
    "jp": "いらっしゃいませ～っ。[n]建国祭に備えて可愛いアクセサリーや、[n]美しい宝石はいかがですか～っ。",
-   "en": "",
+   "en": "Welcooome! How about some cute accessories for[n]the Founding Festival, or some beautiful[n]jeeewels?",
    "at": [
     "126E",
     "1290",
@@ -581,7 +581,7 @@
    "speaker": "アクセサリー店員ジュエル",
    "box": "dialogue",
    "jp": "建国祭に当店のアクセサリーを身につければ、[n]みんなの注目はあなたに集まること請け合い！[n]またのご来店をお待ちしていま～す。",
-   "en": "",
+   "en": "Wear our accessories to the Founding Festival,[n]and all eyes will be on you, guaranteed! Please[n]come agaaain!",
    "at": [
     "1396",
     "13CC",
@@ -611,7 +611,7 @@
    "speaker": "ミンメ",
    "box": "dialogue",
    "jp": "…建国祭には、愛しのダーリンと行くんだ！[n]だから今からおめかしの準備をして[n]おかなくっちゃね。",
-   "en": "",
+   "en": "I'm going to the Founding Festival with my[n]darling! So I've got to start getting all dressed[n]up right now.",
    "at": [
     "14BB",
     "14EF",
@@ -641,7 +641,7 @@
    "speaker": "ビリー",
    "box": "dialogue",
    "jp": "今、妻のジーンのお腹の中にいる子供は、[n]ちょうど建国祭の日に生まれる予定なんだ。",
-   "en": "",
+   "en": "My wife Jean is expecting a baby right now, and[n]it's due on the very day of the Founding[n]Festival.",
    "at": [
     "15C4",
     "15F6"
@@ -670,7 +670,7 @@
    "speaker": "ビリー",
    "box": "dialogue",
    "jp": "…ひとり目の子供が僕に似て元気な男の子[n]だったから、こんどはジーンに似た可愛い[n]女の子が生まれるといいな。",
-   "en": "",
+   "en": "Our first was a healthy boy who takes after[n]me, so I hope this time it's a cute little girl[n]who takes after Jean.",
    "at": [
     "16AF",
     "16E1",
@@ -701,7 +701,7 @@
    "speaker": "ジーン",
    "box": "dialogue",
    "jp": "…私たち、１年にひとり子供をつくって、[n]１６年後に家族だけでベースボールを[n]するのが夢なの。",
-   "en": "",
+   "en": "Our dream is to have one child a year, and[n]sixteen years from now, play baseball with[n]nobody but family.",
    "at": [
     "17C4",
     "17F6",
@@ -731,7 +731,7 @@
    "speaker": "ポール",
    "box": "dialogue",
    "jp": "ぐう、ぐう…。",
-   "en": "",
+   "en": "Zzz... Zzz...",
    "at": [
     "18CB"
    ],
@@ -757,7 +757,7 @@
    "speaker": "アブファルド",
    "box": "dialogue",
    "jp": "…ハイラッドで、[n]できもしないのに研究してるのは…",
-   "en": "",
+   "en": "The thing they can't make, but keep on[n]researching in Hailad, is...",
    "at": [
     "1976",
     "1992"
@@ -772,7 +772,7 @@
    "speaker": "アブファルド",
    "box": "dialogue",
    "jp": "[!0]　…人間大砲",
-   "en": "",
+   "en": "[!0]　...a human cannon",
    "at": [
     "1A13"
    ],
@@ -785,7 +785,7 @@
    "speaker": "アブファルド",
    "box": "dialogue",
    "jp": "[!0]　…夢再現マクラ",
-   "en": "",
+   "en": "[!0]　...a dream pillow",
    "at": [
     "1A24"
    ],
@@ -798,7 +798,7 @@
    "speaker": "アブファルド",
    "box": "dialogue",
    "jp": "[!0]　…透明人間の服",
-   "en": "",
+   "en": "[!0]　...invisible clothes",
    "at": [
     "1A39"
    ],
@@ -811,7 +811,7 @@
    "speaker": "アブファルド",
    "box": "dialogue",
    "jp": "[!0]　…自律型機械人形",
-   "en": "",
+   "en": "[!0]　...a robot doll",
    "at": [
     "1A4E"
    ],
@@ -824,7 +824,7 @@
    "speaker": "アブファルド",
    "box": "dialogue",
    "jp": "[!0]　…飛べない翼",
-   "en": "",
+   "en": "[!0]　...wings that can't fly",
    "at": [
     "1A65"
    ],
@@ -851,7 +851,7 @@
    "speaker": "アブファルド",
    "box": "dialogue",
    "jp": "天気がいい日は……",
-   "en": "",
+   "en": "On days when the weather's nice...",
    "at": [
     "1B2B"
    ],
@@ -864,7 +864,7 @@
    "speaker": "アブファルド",
    "box": "dialogue",
    "jp": "[!0]　…洗濯だ",
-   "en": "",
+   "en": "[!0]　...do the laundry",
    "at": [
     "1B9E"
    ],
@@ -877,7 +877,7 @@
    "speaker": "アブファルド",
    "box": "dialogue",
    "jp": "[!0]　…ピクニック",
-   "en": "",
+   "en": "[!0]　...have a picnic",
    "at": [
     "1BAD"
    ],
@@ -890,7 +890,7 @@
    "speaker": "アブファルド",
    "box": "dialogue",
    "jp": "[!0]　…昼寝しろ",
-   "en": "",
+   "en": "[!0]　...take a nap",
    "at": [
     "1BC0"
    ],
@@ -903,7 +903,7 @@
    "speaker": "アブファルド",
    "box": "dialogue",
    "jp": "[!0]　…隠れてる",
-   "en": "",
+   "en": "[!0]　...stay hidden",
    "at": [
     "1BD1"
    ],
@@ -916,7 +916,7 @@
    "speaker": "アブファルド",
    "box": "dialogue",
    "jp": "[!0]　…ワンワンワン！",
-   "en": "",
+   "en": "[!0]　...Woof woof woof!",
    "at": [
     "1BE2"
    ],
@@ -943,7 +943,7 @@
    "speaker": "アブファルド",
    "box": "dialogue",
    "jp": "みんな揃って……",
-   "en": "",
+   "en": "When everybody's together...",
    "at": [
     "1CAC"
    ],
@@ -956,7 +956,7 @@
    "speaker": "アブファルド",
    "box": "dialogue",
    "jp": "[!0]　…大暴れ",
-   "en": "",
+   "en": "[!0]　...go on a rampage",
    "at": [
     "1D1D"
    ],
@@ -969,7 +969,7 @@
    "speaker": "アブファルド",
    "box": "dialogue",
    "jp": "[!0]　…夕食だ",
-   "en": "",
+   "en": "[!0]　...have supper",
    "at": [
     "1D2C"
    ],
@@ -982,7 +982,7 @@
    "speaker": "アブファルド",
    "box": "dialogue",
    "jp": "[!0]　…ニャーニャーニャー！",
-   "en": "",
+   "en": "[!0]　...Meow meow meow!",
    "at": [
     "1D3B"
    ],
@@ -995,7 +995,7 @@
    "speaker": "アブファルド",
    "box": "dialogue",
    "jp": "[!0]　…大騒ぎ",
-   "en": "",
+   "en": "[!0]　...raise a ruckus",
    "at": [
     "1D58"
    ],
@@ -1008,7 +1008,7 @@
    "speaker": "アブファルド",
    "box": "dialogue",
    "jp": "[!0]　…決戦だ",
-   "en": "",
+   "en": "[!0]　...fight to the end",
    "at": [
     "1D67"
    ],
@@ -1035,7 +1035,7 @@
    "speaker": "アブファルド",
    "box": "dialogue",
    "jp": "…悪いが帰ってもらえるか…。",
-   "en": "",
+   "en": "...Sorry, but I'll have to ask you to leave.",
    "at": [
     "1E2C"
    ],
@@ -1061,7 +1061,7 @@
    "speaker": "銃器屋店主アブファルド",
    "box": "dialogue",
    "jp": "…よし、合格だ。[n]さあお兄さん、どれが欲しいんだい？",
-   "en": "",
+   "en": "...All right, you pass. Now then, my good man,[n]which one do you want?",
    "at": [
     "1EF0",
     "1F0C"
@@ -1090,7 +1090,7 @@
    "speaker": "銃器屋店主アブファルド",
    "box": "dialogue",
    "jp": "買いづらくてすまんな。[n]でもそれだけのことはあるだろう？[n]また来いや。",
-   "en": "",
+   "en": "Sorry to make it such a chore to buy from me.[n]But it was worth it, wasn't it? Come again.",
    "at": [
     "1FE4",
     "2006",
@@ -1120,7 +1120,7 @@
    "speaker": "カルロス",
    "box": "dialogue",
    "jp": "この４４口径の美しさといったら…、[n]かーーーっ！たまらねぇ！！",
-   "en": "",
+   "en": "The sheer beauty of this .44 caliber... Hoo, boy![n]It drives me wild!!",
    "at": [
     "20D7",
     "2105"
@@ -1149,7 +1149,7 @@
    "speaker": "カルロス",
    "box": "dialogue",
    "jp": "こいつをブッぱなしたら[n]さぞかし快感だろうねぇ！！",
-   "en": "",
+   "en": "Just think how good it'd feel to let one of these[n]babies rip!!",
    "at": [
     "21B2",
     "21D4"
@@ -1177,7 +1177,7 @@
    "speaker": "ファディル",
    "box": "dialogue",
    "jp": "…今年の建国祭は栄えあるラファール王国[n]建国１００周年の記念すべきお祭りじゃ。",
-   "en": "",
+   "en": "This year's Founding Festival is a special one, my[n]boy. It marks 100 years since the founding of[n]our glorious kingdom of Rafale.",
    "at": [
     "2289",
     "22BB"
@@ -1206,7 +1206,7 @@
    "speaker": "ファディル",
    "box": "dialogue",
    "jp": "しかも同時にメリィーヌ姫様の[n]即位式典を兼ねるという。[n]…これはすごい祭りになりそうじゃ。",
-   "en": "",
+   "en": "And they say it'll be Princess Merine's[n]coronation, too. Mark my words, this will be one[n]grand festival.",
    "at": [
     "2376",
     "239E",
@@ -1236,7 +1236,7 @@
    "speaker": "カリン",
    "box": "dialogue",
    "jp": "はやく建国祭の日にならないかしらっ！[n]もう待ちどおしくて待ちどおしくて、[n]しかたがないわっ！！",
-   "en": "",
+   "en": "Oh, I wish the Founding Festival would hurry up[n]and get here! I just can't wait, I can't, I can't!!",
    "at": [
     "247B",
     "24AB",

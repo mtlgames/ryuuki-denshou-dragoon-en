@@ -19,7 +19,7 @@
    "speaker": "大臣クエール",
    "box": "dialogue",
    "jp": "おお、レイン王子、[n]よくぞ戻って来てくれました…。",
-   "en": "",
+   "en": "Oh, Prince Layne, how good that you have come[n]back to us...",
    "at": [
     "0091",
     "00AF"
@@ -48,7 +48,7 @@
    "speaker": "大臣クエール",
    "box": "dialogue",
    "jp": "…王子が突然いなくなった時には城の者皆、[n]それはそれは心配いたしましたが、[n]今思えば、それは余計な気苦労でしたな。",
-   "en": "",
+   "en": "...When you suddenly vanished, my prince,[n]everyone in the castle was worried sick. Looking[n]back, we need not have fretted, eh?",
    "at": [
     "0164",
     "0198",
@@ -79,7 +79,7 @@
    "speaker": "大臣クエール",
    "box": "dialogue",
    "jp": "今の王子の顔は男の顔ですじゃ。[n]それはひとり国を出て己を鍛えたからこそ[n]できる顔つきなのでしょうな。",
-   "en": "",
+   "en": "You have the face of a man now, my prince. A[n]face one only gets by leaving home alone and[n]training hard.",
    "at": [
     "0281",
     "02AB",
@@ -110,7 +110,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…そ、そうかい……？",
-   "en": "",
+   "en": "...Y-you think so...?",
    "at": [
     "0368"
    ],
@@ -137,7 +137,7 @@
    "speaker": "大臣クエール",
    "box": "dialogue",
    "jp": "そうですとも！[n]ジイは嬉しいですぞ、[n]幼い頃からわが子のように可愛がったレイン様が[n]こんなに立派な騎士となって帰ってきてくれて…。",
-   "en": "",
+   "en": "Indeed I do! Your old Quayle is so happy![n]Layne-sama, whom I have doted on like my own son[n]since he was small, has come back such a[n]splendid knight...",
    "at": [
     "0413",
     "042D",
@@ -170,7 +170,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…そ、そんな大げさな。",
-   "en": "",
+   "en": "...N-now you're exaggerating.",
    "at": [
     "04F0"
    ],
@@ -197,7 +197,7 @@
    "speaker": "大臣クエール",
    "box": "dialogue",
    "jp": "…レイン様、この国は元々貴方様のもの。[n]そしてその国を貴方様は自分自身の手で[n]お救いになられたのです。",
-   "en": "",
+   "en": "...Layne-sama, this country was always[n]yours. And now you have saved it with your[n]own two hands.",
    "at": [
     "059D",
     "05CF",
@@ -228,7 +228,7 @@
    "speaker": "大臣クエール",
    "box": "dialogue",
    "jp": "レイン王子、王位を継いでくだされ。",
-   "en": "",
+   "en": "Prince Layne, please take the throne.",
    "at": [
     "06AE"
    ],
@@ -255,7 +255,7 @@
    "speaker": "大臣クエール",
    "box": "dialogue",
    "jp": "もはやこの国の王は貴方様以外には考えられない、[n]城の者も国民も、そして王妃様もみなそれを[n]望んでいらっしゃるのですぞ！！",
-   "en": "",
+   "en": "No one but you could be king of this country[n]now. The people of the castle, the citizens, and[n]Her Majesty too, all of them wish for it!!",
    "at": [
     "0767",
     "07A1",
@@ -286,7 +286,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "で、でも俺には帝国を倒すという使命が[n]あるからな、今すぐは無理だぜ…？",
-   "en": "",
+   "en": "B-but my mission is to beat[n]the Empire, so I can't do it[n]right now, okay...?",
    "at": [
     "0830",
     "0860"
@@ -315,7 +315,7 @@
    "speaker": "大臣クエール",
    "box": "dialogue",
    "jp": "それならば、ガルバード軍を蹴散らしてからで[n]結構！[n]その後、必ずや王となってくれますな？",
-   "en": "",
+   "en": "Then after you have routed Galbard's army will[n]do nicely! Once that is done, you will become king[n]without fail, yes?",
    "at": [
     "0917",
     "094D",
@@ -346,7 +346,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…そ、そうだな……、[n]考えて……",
-   "en": "",
+   "en": "...W-well, yeah... I'll think[n]about...",
    "at": [
     "09C0",
     "09E0"
@@ -375,7 +375,7 @@
    "speaker": "大臣クエール",
    "box": "dialogue",
    "jp": "では決まりですなっ！！[n]いいですか王子、これは約束ですぞっ！！",
-   "en": "",
+   "en": "Then it is settled!! Listen well, my prince, you[n]promised, mind!!",
    "at": [
     "0A81",
     "0AA3"
@@ -404,7 +404,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ま、待てよクエール！[n]俺は今考えておくって……",
-   "en": "",
+   "en": "H-hey, wait, Quayle! I only said[n]I'd think about...",
    "at": [
     "0B06",
     "0B26"
@@ -433,7 +433,7 @@
    "speaker": "大臣クエール",
    "box": "dialogue",
    "jp": "[>]約束ですぞっ！！[<]",
-   "en": "",
+   "en": "[>]You promised, mind!![<]",
    "at": [
     "0BD5"
    ],

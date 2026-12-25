@@ -19,7 +19,7 @@
    "speaker": "豪剣のジークハルト",
    "box": "dialogue",
    "jp": "奴ら、ついにここまで来たか。",
-   "en": "",
+   "en": "So they have come this far[n]at last.",
    "at": [
     "016C"
    ],
@@ -46,7 +46,7 @@
    "speaker": "豪剣のジークハルト",
    "box": "dialogue",
    "jp": "しかしそれでこそ私も[n]剣の振り甲斐が[n]あるというもの。",
-   "en": "",
+   "en": "Good. Only then is my sword[n]worth the swinging.",
    "at": [
     "01D6",
     "01F6",
@@ -77,7 +77,7 @@
    "speaker": "豪剣のジークハルト",
    "box": "dialogue",
    "jp": "この私を楽しませてくれ！[n]解放軍の戦士達よ！！",
-   "en": "",
+   "en": "Come, give me a battle to[n]savor! Warriors of the[n]Liberation Army!!",
    "at": [
     "026E",
     "0292"
@@ -106,7 +106,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…奴はジークハルト！！",
-   "en": "",
+   "en": "It's him... Sieghart!!",
    "at": [
     "04F1"
    ],
@@ -133,7 +133,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "奴と戦わずして先に[n]進むことは出来ぬようだな。",
-   "en": "",
+   "en": "It seems we cannot go on[n]without fighting him.",
    "at": [
     "057D",
     "059B"
@@ -162,7 +162,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "俺たちにはもう、躊躇している[n]余裕はないんだ！",
-   "en": "",
+   "en": "We don't have time to hesitate[n]anymore!",
    "at": [
     "0629",
     "0651"
@@ -191,7 +191,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "たとえ相手が誰であろうとも！",
-   "en": "",
+   "en": "No matter who we're up[n]against!",
    "at": [
     "06A3"
    ],
@@ -218,7 +218,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…そうだな、[n]よし、行こうセディ！",
-   "en": "",
+   "en": "...Yeah, you're right. Okay,[n]Sedon, let's do this!",
    "at": [
     "081A",
     "0832"
@@ -247,7 +247,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ああ、レイン！！[n]俺達の大地を守るために！",
-   "en": "",
+   "en": "Yeah, Layne!! To protect[n]our land!",
    "at": [
     "0997",
     "09B3"
@@ -276,7 +276,7 @@
    "speaker": "豪剣のジークハルト",
    "box": "dialogue",
    "jp": "…これほど完膚無きまでに[n]この私が負けるとは……",
-   "en": "",
+   "en": "To think that I could be[n]beaten so utterly...",
    "at": [
     "0FA8",
     "0FCC"
@@ -305,7 +305,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "ジークよ、[n]剣とは心で使うものだ。",
-   "en": "",
+   "en": "Sieg, a sword is wielded with[n]the heart.",
    "at": [
     "12D7",
     "12ED"
@@ -334,7 +334,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "…セディの戦いを見ていれば[n]それがよくわかる。",
-   "en": "",
+   "en": "Watch Sedon fight, and you see[n]it plainly.",
    "at": [
     "1347",
     "136D"
@@ -363,7 +363,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "技術や力だけではない、[n]魂の剣術がな。",
-   "en": "",
+   "en": "Not skill and strength[n]alone. The swordsmanship of[n]the soul.",
    "at": [
     "13C3",
     "13E5"
@@ -392,7 +392,7 @@
    "speaker": "豪剣のジークハルト",
    "box": "dialogue",
    "jp": "…なるほど、私はその少年の[n]心に負けたというわけか…。",
-   "en": "",
+   "en": "I see... So it was the boy's[n]heart that defeated me...",
    "at": [
     "1473",
     "1499"
@@ -421,7 +421,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "…私もかつては闇に生きた男。[n]だからこそわかるのだ。",
-   "en": "",
+   "en": "I, too, once lived in the dark.[n]That is how I know.",
    "at": [
     "14F7",
     "151F"
@@ -450,7 +450,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "こいつらは勝ちたいから戦って[n]いるのではない。",
-   "en": "",
+   "en": "They do not fight because they[n]want to win.",
    "at": [
     "1579",
     "15A1"
@@ -479,7 +479,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "…自分の守るべき者がいるから[n]戦っているのだ。",
-   "en": "",
+   "en": "They fight because they have[n]someone to protect.",
    "at": [
     "15F5",
     "161D"
@@ -508,7 +508,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "…お前はこいつらの[n]心に負けたのだよ…。",
-   "en": "",
+   "en": "You lost to their hearts...",
    "at": [
     "1671",
     "168F"
@@ -537,7 +537,7 @@
    "speaker": "豪剣のジークハルト",
    "box": "dialogue",
    "jp": "…心にか。[n]久しく聞かなかった言葉だ。",
-   "en": "",
+   "en": "Their hearts, you say...[n]It is long since I last[n]heard that word.",
    "at": [
     "16F1",
     "1707"
@@ -566,7 +566,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ジークハルト、[n]よかったら俺達に力を[n]貸してくれないか…？",
-   "en": "",
+   "en": "Sieghart... if you're willing,[n]won't you lend us your[n]strength...?",
    "at": [
     "1795",
     "17AF",
@@ -597,7 +597,7 @@
    "speaker": "豪剣のジークハルト",
    "box": "dialogue",
    "jp": "…すまん、少年よ。[n]やはり私は武人。[n]一度忠誠を誓った者を[n]裏切ることはできぬ…。",
-   "en": "",
+   "en": "Forgive me, boy. I am still a[n]warrior. I cannot betray one[n]to whom I have sworn my[n]loyalty...",
    "at": [
     "1836",
     "1854",
@@ -630,7 +630,7 @@
    "speaker": "豪剣のジークハルト",
    "box": "dialogue",
    "jp": "たとえそれが世界を滅ぼそうと[n]する者だとしてもな…！",
-   "en": "",
+   "en": "Not even if he be one who[n]means to destroy the world...!",
    "at": [
     "18F4",
     "191C"
@@ -659,7 +659,7 @@
    "speaker": "豪剣のジークハルト",
    "box": "dialogue",
    "jp": "だから今の私には[n]こうするしかない…！！",
-   "en": "",
+   "en": "And so, there is only one[n]thing left for me to do...!!",
    "at": [
     "1980",
     "199C"
@@ -688,7 +688,7 @@
    "speaker": "豪剣のジークハルト",
    "box": "dialogue",
    "jp": "…すまん、私にはこんなやり方[n]でしか罪を償う方法が……[n]思いつかん……！",
-   "en": "",
+   "en": "Forgive me... I can think of no[n]other way... to atone for my[n]sins...!",
    "at": [
     "1B75",
     "1B9D",
@@ -719,7 +719,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ジークハルト！！",
-   "en": "",
+   "en": "Sieghart!!",
    "at": [
     "1C45"
    ],
@@ -746,7 +746,7 @@
    "speaker": "豪剣のジークハルト",
    "box": "dialogue",
    "jp": "…最後に一言、[n]忠告させてもらおう。",
-   "en": "",
+   "en": "Let me leave you... with one[n]last warning.",
    "at": [
     "1DAC",
     "1DC6"
@@ -775,7 +775,7 @@
    "speaker": "豪剣のジークハルト",
    "box": "dialogue",
    "jp": "…マーシュという男には[n]気をつけろ……！",
-   "en": "",
+   "en": "Beware... of the man called[n]Marsh...!",
    "at": [
     "1E28",
     "1E4A"
@@ -804,7 +804,7 @@
    "speaker": "豪剣のジークハルト",
    "box": "dialogue",
    "jp": "奴は強い……。[n]…この私ですら勝負に[n]ならんくらいにな……！",
-   "en": "",
+   "en": "He is strong... So strong[n]that even I... would be no[n]match for him...!",
    "at": [
     "1EA8",
     "1EC2",
@@ -835,7 +835,7 @@
    "speaker": "豪剣のジークハルト",
    "box": "dialogue",
    "jp": "…ぐはああっ！！",
-   "en": "",
+   "en": "Gu... haaagh!!",
    "at": [
     "1F46"
    ],
@@ -862,7 +862,7 @@
    "speaker": "豪剣のジークハルト",
    "box": "dialogue",
    "jp": "じゃあな、解放軍の戦士達よ。",
-   "en": "",
+   "en": "So long, warriors of the[n]Liberation Army.",
    "at": [
     "1FA4"
    ],
@@ -889,7 +889,7 @@
    "speaker": "豪剣のジークハルト",
    "box": "dialogue",
    "jp": "貴様らと戦えて本当に[n]楽しかったぜ……！",
-   "en": "",
+   "en": "Fighting you lot... was a hell[n]of a good time...!",
    "at": [
     "200E",
     "202E"
@@ -918,7 +918,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ジークハルトッ！！",
-   "en": "",
+   "en": "SIEGHART!!",
    "at": [
     "2657"
    ],
@@ -945,7 +945,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "…ジークハルト、[n]貴様こそ漢と呼ぶに[n]ふさわしい。",
-   "en": "",
+   "en": "Sieghart, if any deserve to be[n]called a true man, it is you.",
    "at": [
     "26E6",
     "2702",
@@ -976,7 +976,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "…さあゆくぞ、セディ、[n]奴の死を無駄にせぬ為にも！",
-   "en": "",
+   "en": "Now come, Sedon. We must not[n]let his death be in vain!",
    "at": [
     "2859",
     "287B"

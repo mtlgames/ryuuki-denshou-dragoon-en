@@ -19,7 +19,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…空飛ぶ城が[n]こんなところまで！！",
-   "en": "",
+   "en": "The flying castle's already[n]come this far!!",
    "at": [
     "17B0",
     "17C8"
@@ -48,7 +48,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…あの方角はハイラッドの[n]町のある方…。",
-   "en": "",
+   "en": "That is the direction of[n]Hailad...",
    "at": [
     "1849",
     "186D"
@@ -77,7 +77,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "あの城で直接攻撃する[n]つもりなのでしょうか…？",
-   "en": "",
+   "en": "Do they mean to attack the[n]town with the castle itself...?",
    "at": [
     "18B6",
     "18D6"
@@ -106,7 +106,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そんなことはさせやしない！",
-   "en": "",
+   "en": "I won't let them!",
    "at": [
     "195D"
    ],
@@ -133,7 +133,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "キュイ、[n]急いでくれっ！！",
-   "en": "",
+   "en": "Kyui, please hurry!!",
    "at": [
     "19B4",
     "19C8"
@@ -162,7 +162,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…あ、あれはっ！？",
-   "en": "",
+   "en": "W-wait, is that...!?",
    "at": [
     "1C75"
    ],
@@ -189,7 +189,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "ちくしょう、[n]帝国の飛空攻撃艇に[n]囲まれちまった！！",
-   "en": "",
+   "en": "Darn it! We're surrounded by[n]Imperial gunships!!",
    "at": [
     "1F1C",
     "1F34",
@@ -220,7 +220,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…どうする、セディ！？",
-   "en": "",
+   "en": "What now, Sedon!?",
    "at": [
     "1FD3"
    ],
@@ -247,7 +247,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "これじゃいくらキュイでも[n]突破できないよ！",
-   "en": "",
+   "en": "Even Kyui can't bust through[n]all that!",
    "at": [
     "205C",
     "2080"
@@ -276,7 +276,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…くそっ、[n]せっかくここまで[n]来ておきながら…！！",
-   "en": "",
+   "en": "Damn it! After we've come all[n]this way...!!",
    "at": [
     "20FF",
     "2115",
@@ -307,7 +307,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…ちょっと待て、セディ[n]あれはなんだっ！？",
-   "en": "",
+   "en": "Hold on a second, Sedon.[n]What's that over there!?",
    "at": [
     "21C3",
     "21E5"
@@ -336,7 +336,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…あれはソルフォルスの[n]飛空艇！！",
-   "en": "",
+   "en": "Those are Solfors airships!!",
    "at": [
     "24BA",
     "24DC"
@@ -365,7 +365,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…城の接近を食い止める[n]為に出撃してきたんだ！",
-   "en": "",
+   "en": "They've come out to stop[n]the castle from getting[n]any closer!",
    "at": [
     "2525",
     "2547"
@@ -394,7 +394,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…敵の飛空艇と[n]接触するぞ！！",
-   "en": "",
+   "en": "They're going to ram the enemy[n]airships!!",
    "at": [
     "25CC",
     "25E6"
@@ -423,7 +423,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…これであの城に[n]乗り込めるわ！！",
-   "en": "",
+   "en": "Now we can board that castle!!",
    "at": [
     "2C6E",
     "2C8A"
@@ -452,7 +452,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ソルフォルスのみんなの[n]頑張りを無駄にはできない！",
-   "en": "",
+   "en": "We can't let everything the[n]Solfors did be for nothing!",
    "at": [
     "2D0E",
     "2D32"
@@ -481,7 +481,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "いくぞ、みんなっ！！",
-   "en": "",
+   "en": "Let's go, everyone!!",
    "at": [
     "2D8E"
    ],
@@ -508,7 +508,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "駄目だ、完全に壊れてる。[n]これじゃもう飛べないや…。",
-   "en": "",
+   "en": "It's no use, it's completely[n]wrecked. It'll never fly[n]again...",
    "at": [
     "301C",
     "3040"
@@ -537,7 +537,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…んんんっ……",
-   "en": "",
+   "en": "...Nnngh...",
    "at": [
     "32B5"
    ],
@@ -564,7 +564,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…どうやら助かった[n]みたいだ…。",
-   "en": "",
+   "en": "Looks like... we made it...",
    "at": [
     "3777",
     "3795"
@@ -593,7 +593,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…でも、[n]ここはどこなんだ…？",
-   "en": "",
+   "en": "But... where are we...?",
    "at": [
     "37E3",
     "37F7"
@@ -622,7 +622,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…どうやらどこかの孤島に[n]不時着したみたいね…。",
-   "en": "",
+   "en": "It looks like we crash-landed[n]on some remote island...",
    "at": [
     "387F",
     "38A3"
@@ -651,7 +651,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミリィ、それにみんなっ、[n]無事だったのかっ…！！",
-   "en": "",
+   "en": "Millie! And everyone! You're all[n]safe...!!",
    "at": [
     "38FB",
     "391F"
@@ -680,7 +680,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…ああ、みんな命だけは[n]助かったけど…。",
-   "en": "",
+   "en": "Yeah, we all got out with our[n]lives, at least...",
    "at": [
     "39A9",
     "39CB"
@@ -709,7 +709,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "ここがいったいどこなのか、[n]全然見当がつかない…。",
-   "en": "",
+   "en": "But where we are, I have no[n]idea at all...",
    "at": [
     "3A4F",
     "3A75"
@@ -738,7 +738,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そうか…。",
-   "en": "",
+   "en": "I see...",
    "at": [
     "3ACD"
    ],
@@ -765,7 +765,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…セディ、少し島の中を[n]歩いてみないか…？",
-   "en": "",
+   "en": "Sedon, how about we take a[n]little walk around the[n]island...?",
    "at": [
     "3B62",
     "3B84"
@@ -794,7 +794,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "脱出の糸口が見つかるかも[n]しれない…。",
-   "en": "",
+   "en": "We might turn up some way to[n]get out of here...",
    "at": [
     "3BD8",
     "3BFC"
@@ -823,7 +823,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…もっと急いでよ、[n]ジェノア！",
-   "en": "",
+   "en": "Can't you go any[n]faster, Genoa!",
    "at": [
     "4354",
     "4372"
@@ -852,7 +852,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "そんなこと言ったって[n]この分厚い雲の中じゃ、[n]飛ぶので精一杯だよ！",
-   "en": "",
+   "en": "That's easy to say, but in[n]clouds this thick, it's all I[n]can do to keep us in the air!",
    "at": [
     "43ED",
     "440D",
@@ -883,7 +883,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…でも急がないと、[n]ラファールが！",
-   "en": "",
+   "en": "But if we don't hurry, Rafale[n]will be...!",
    "at": [
     "4480",
     "449E"
@@ -912,7 +912,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "…ねえねえセディしゃん！[n]今、大きな塔が見えなかった[n]でしゅか？",
-   "en": "",
+   "en": "Shedon-shan, Shedon-shan! Did[n]you shee a great big tower[n]jusht now?",
    "at": [
     "45A0",
     "45C4",
@@ -943,7 +943,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "今はそれどころじゃない！[n]早くラファールに[n]向かわなきゃ！",
-   "en": "",
+   "en": "This is no time for that! We[n]have to get to Rafale, fast!",
    "at": [
     "4663",
     "4687",

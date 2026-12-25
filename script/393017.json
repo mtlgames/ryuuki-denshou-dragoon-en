@@ -32,7 +32,7 @@
    "speaker": "サティア",
    "box": "dialogue",
    "jp": "ここはエストリア大陸の首都、ラファール。[n]…旅行く人々はこの町を水の都と呼ぶわ。",
-   "en": "",
+   "en": "This is Rafale, capital of the continent of[n]Estoria. Travelers call it the City of Water.",
    "at": [
     "0282",
     "02B6"
@@ -61,7 +61,7 @@
    "speaker": "サティア",
    "box": "dialogue",
    "jp": "町の中央を流れる水路の流れの麗しさ、[n]そして温暖な気候がもたらしてくれる[n]自然の美しさを存分に楽しんでいってね。",
-   "en": "",
+   "en": "Do enjoy it all to your heart's content: our[n]lovely canals running through the middle of[n]town, and all the natural beauty our mild[n]climate brings.",
    "at": [
     "036F",
     "039F",
@@ -91,7 +91,7 @@
    "speaker": "ジドル",
    "box": "dialogue",
    "jp": "老医、バダック先生の所に新しく入った、[n]助手の女性を知ってるかい？",
-   "en": "",
+   "en": "Do you know the woman who's just started as old[n]Dr. Badack's assistant?",
    "at": [
     "048A",
     "04BC"
@@ -106,7 +106,7 @@
    "speaker": "ジドル",
    "box": "dialogue",
    "jp": "[!0][#70]　はい[@]　いいえ",
-   "en": "",
+   "en": "[!0][#70]　Yes[@]　No",
    "at": [
     "0537"
    ],
@@ -133,7 +133,7 @@
    "speaker": "ジドル",
    "box": "dialogue",
    "jp": "…長く透き通った紫色の髪、[n]そして深く澄んだ瞳…",
-   "en": "",
+   "en": "That long, translucent violet hair... those[n]deep, clear eyes...",
    "at": [
     "063D",
     "0663"
@@ -162,7 +162,7 @@
    "speaker": "ジドル",
    "box": "dialogue",
    "jp": "…彼女の美しさはこの世のものとは思えない。[n]まさに絶世の…って感じだよな。",
-   "en": "",
+   "en": "Beauty like hers just isn't of this world. She's[n]what you'd call... peerless, you know?",
    "at": [
     "0708",
     "073E"
@@ -191,7 +191,7 @@
    "speaker": "ジドル",
    "box": "dialogue",
    "jp": "…バダック先生とこの新しい助手は、[n]どんな難病もたちどころに治してしまう、[n]すごい腕の持ち主らしい。",
-   "en": "",
+   "en": "They say Dr. Badack's new assistant is[n]amazingly skilled. She can cure any disease,[n]however serious, in no time at all.",
    "at": [
     "07F4",
     "0822",
@@ -222,7 +222,7 @@
    "speaker": "ジドル",
    "box": "dialogue",
    "jp": "名前はメルさんといって、[n]長く透き通った紫色の髪が、[n]とっても印象的な女性なんだ…。",
-   "en": "",
+   "en": "Her name's Mel-san, and she has this long,[n]translucent violet hair. Once you've seen her,[n]you don't forget her...",
    "at": [
     "08FD",
     "0921",
@@ -252,7 +252,7 @@
    "speaker": "ビアンカ",
    "box": "dialogue",
    "jp": "パルルを散歩させてたら、[n]急に森に向かって吠えだしちゃって。",
-   "en": "",
+   "en": "I was taking Parul for a walk, and all of a sudden[n]he started barking at the forest.",
    "at": [
     "09FE",
     "0A22"
@@ -281,7 +281,7 @@
    "speaker": "ビアンカ",
    "box": "dialogue",
    "jp": "…いつもはおとなしい犬なのに、[n]いったいどうしたのかしら…。",
-   "en": "",
+   "en": "He's always such a quiet dog. What in the world[n]has gotten into him...?",
    "at": [
     "0AD7",
     "0B01"
@@ -309,7 +309,7 @@
    "speaker": "パルル",
    "box": "dialogue",
    "jp": "ウ～～ッ、[n]ワン、ワン、ワンッ！！！",
-   "en": "",
+   "en": "Grrrrr... Woof! Woof! Woof!!!",
    "at": [
     "0BB4",
     "0BCA"
@@ -337,7 +337,7 @@
    "speaker": "バルーガ",
    "box": "dialogue",
    "jp": "おかしいのぉ…、[n]もうすぐラファール建国１００周年の[n]建国祭が行われるというのに、いつまで経っても[n]他国からの客人がいらっしゃらん。",
-   "en": "",
+   "en": "Strange, very strange... It's nearly time for[n]the Founding Festival, Rafale's 100th[n]anniversary, and still no guests have come from[n]other lands.",
    "at": [
     "0C7B",
     "0C97",
@@ -370,7 +370,7 @@
    "speaker": "バルーガ",
    "box": "dialogue",
    "jp": "今回は由緒正しきラファール王朝の王女、[n]メリィーヌ姫様の王位継承式典を兼ねる[n]重要な祭なのじゃがの…。",
-   "en": "",
+   "en": "And such an important festival, too.[n]Princess Merine-sama, heir to Rafale's[n]ancient royal line, will take the throne on[n]the very same day...",
    "at": [
     "0DB0",
     "0DE2",
@@ -400,7 +400,7 @@
    "speaker": "ファール",
    "box": "dialogue",
    "jp": "ガーナの大釣り橋って知ってるかい？",
-   "en": "",
+   "en": "Have you heard of the Great Bridge of Garna?",
    "at": [
     "0ED1"
    ],
@@ -427,7 +427,7 @@
    "speaker": "ファール",
    "box": "dialogue",
    "jp": "ガーナの大釣り橋とは、[n]エストリア大陸を北と南に分断する海峡に[n]架けられる巨大な釣り橋のことさ。",
-   "en": "",
+   "en": "The Great Bridge of Garna is a gigantic[n]suspension bridge. It spans the strait that[n]divides the Estorian continent into north[n]and south.",
    "at": [
     "0F86",
     "0FA8",
@@ -458,7 +458,7 @@
    "speaker": "ファール",
    "box": "dialogue",
    "jp": "僕、建国祭を見るためにブルックの町から[n]やってきたんだけど、あの大きな釣り橋を[n]渡るときはさすがにビビったよ！",
-   "en": "",
+   "en": "I came here from the town of Brook to see the[n]Founding Festival, and let me tell you, I was[n]scared stiff crossing that huge bridge!",
    "at": [
     "108D",
     "10BF",
@@ -489,7 +489,7 @@
    "speaker": "ファール",
    "box": "dialogue",
    "jp": "しかし、我々人の力であれほどの巨大な橋を[n]架けることができるとはね。[n]我々地の民には不可能なんてないのかな？",
-   "en": "",
+   "en": "Still, to think that human hands could build a[n]bridge as huge as that. Maybe there's nothing we[n]people of the earth can't do, eh?",
    "at": [
     "11AD",
     "11E1",
@@ -520,7 +520,7 @@
    "speaker": "ファール",
    "box": "dialogue",
    "jp": "おいおい、聞いたか！[n]南の海峡に架けられたガーナの大釣り橋が[n]昨晩何者かに壊されていたんだってよ！",
-   "en": "",
+   "en": "Hey, hey, did you hear!? Somebody wrecked the[n]Great Bridge of Garna last night! You know, the[n]one over the strait to the south!",
    "at": [
     "12C6",
     "12E6",
@@ -551,7 +551,7 @@
    "speaker": "ファール",
    "box": "dialogue",
    "jp": "今朝、大勢のラファールの兵士達が、[n]険しい顔して橋の方に向かって行ったよ。",
-   "en": "",
+   "en": "This morning a whole crowd of Rafale's[n]soldiers headed off toward the bridge, looking[n]awfully grim.",
    "at": [
     "13CF",
     "13FD"
@@ -579,7 +579,7 @@
    "speaker": "カーナ",
    "box": "dialogue",
    "jp": "ラファール宮廷の王女メリィーヌ姫のお美しさ[n]といったら、まるで星空を照らす満月のよう。",
-   "en": "",
+   "en": "Princess Merine, of the royal court of Rafale,[n]is as beautiful as a full moon lighting up the[n]starry sky.",
    "at": [
     "14C1",
     "14F7"
@@ -608,7 +608,7 @@
    "speaker": "カーナ",
    "box": "dialogue",
    "jp": "そしてまだ１８というお若さでありながら、[n]国を想う気持ち、そしてその志は南にそびえる[n]アインホルン山脈よりも高くいらっしゃる。",
-   "en": "",
+   "en": "And though she's still only 18, her love for her[n]country and her ideals stand taller than the[n]Einhorn Mountains that tower to the south.",
    "at": [
     "15B2",
     "15E6",
@@ -639,7 +639,7 @@
    "speaker": "カーナ",
    "box": "dialogue",
    "jp": "私たち城下に住む者は皆、[n]メリィーヌ姫になら安心して国を任せられる…",
-   "en": "",
+   "en": "All of us who live below the castle feel we can[n]safely leave the country in Princess Merine's[n]hands...",
    "at": [
     "16D5",
     "16F9"
@@ -668,7 +668,7 @@
    "speaker": "カーナ",
    "box": "dialogue",
    "jp": "…そんな気持ちで[n]王位継承式典の日を心待ちにしているの。",
-   "en": "",
+   "en": "And that's why we can hardly wait for the day of[n]her coronation.",
    "at": [
     "17B4",
     "17D0"
@@ -697,7 +697,7 @@
    "speaker": "カーナ",
    "box": "dialogue",
    "jp": "メリィーヌ姫様がこの国の女王になって[n]くださるのなら、王都の町並みは永久に[n]その美しさを失うことはないでしょう。",
-   "en": "",
+   "en": "With Princess Merine-sama as our queen, I'm sure[n]the streets of the royal capital will never,[n]ever lose their beauty.",
    "at": [
     "1892",
     "18C2",
@@ -727,7 +727,7 @@
    "speaker": "ガッディ",
    "box": "dialogue",
    "jp": "…ラファールの王城かい？",
-   "en": "",
+   "en": "Rafale's royal castle, you say?",
    "at": [
     "19AF"
    ],
@@ -754,7 +754,7 @@
    "speaker": "ガッディ",
    "box": "dialogue",
    "jp": "城なら橋を渡ってまっすぐ北に歩けば[n]すぐに見えるぜ。",
-   "en": "",
+   "en": "Cross the bridge and walk straight north, and[n]you'll see the castle in no time.",
    "at": [
     "1A5A",
     "1A88"
@@ -782,7 +782,7 @@
    "speaker": "アスタル",
    "box": "dialogue",
    "jp": "町の中央を流れる水路は我々の命の源。[n]この水路のおかげで僕たちは毎日[n]美味しい水が飲めるんだ。",
-   "en": "",
+   "en": "The canal running through the middle of town is[n]the source of our lives. Thanks to it, we have[n]delicious water to drink every day.",
    "at": [
     "1B31",
     "1B61",
@@ -812,7 +812,7 @@
    "speaker": "ラーナ",
    "box": "dialogue",
    "jp": "最近この町にメルって娘がやってきたんだけど、[n]あのコ、なんだか怪しいのよね。",
-   "en": "",
+   "en": "A girl called Mel came to town not long ago,[n]and there's something fishy about her, if[n]you ask me.",
    "at": [
     "1C3A",
     "1C72"
@@ -841,7 +841,7 @@
    "speaker": "ラーナ",
    "box": "dialogue",
    "jp": "だって、なんの薬もつかわないで[n]ケガや病気を治しちゃうんだよ、[n]……どう考えても変だと思わない？",
-   "en": "",
+   "en": "I mean, she heals wounds and sickness without[n]using any medicine at all! Don't you think that's[n]weird, any way you look at it?",
    "at": [
     "1D21",
     "1D4B",
@@ -871,7 +871,7 @@
    "speaker": "チュリス",
    "box": "dialogue",
    "jp": "チュリスね、ちゃっき道でころんで、[n]あんよイタイイタイしちゃったの。",
-   "en": "",
+   "en": "Y'know what? Chulis fell down in da road jus' now,[n]an' my leg got a big owie-owie.",
    "at": [
     "1E2E",
     "1E5C"
@@ -900,7 +900,7 @@
    "speaker": "チュリス",
    "box": "dialogue",
    "jp": "でもね、むらちゃきのかみのお姉ちゃんが[n]イタイイタイ飛んでけ、ってしてくれたら、[n]ほんとうにイタイイタイ飛んでいっちゃった！",
-   "en": "",
+   "en": "But den da big sis wif da puhple hair said[n]\"Owie-owie, fly away!\" An' da owie-owie weally did[n]fly away!",
    "at": [
     "1F0F",
     "1F41",
@@ -930,7 +930,7 @@
    "speaker": "カトリーヌ",
    "box": "dialogue",
    "jp": "ここ、ラファール城の建国された場所は、[n]かつて星々の神フィルソレイナ様の手により、[n]我々が初めてこの地上に生を受けた場所だと[n]云われております。",
-   "en": "",
+   "en": "They say that this place, where Castle Rafale[n]was founded, is where the star goddess[n]Filsoreina-sama's own hands first gave us life[n]upon this earth.",
    "at": [
     "2041",
     "2073",
@@ -963,7 +963,7 @@
    "speaker": "カトリーヌ",
    "box": "dialogue",
    "jp": "町の北西にある建物は創造の聖地として、[n]星々の神を祭るためにつくられた大聖堂。",
-   "en": "",
+   "en": "The building in the northwest of town is the[n]cathedral. It was built as the Holy Land of[n]Creation, to worship the goddess of the stars.",
    "at": [
     "2184",
     "21B6"
@@ -992,7 +992,7 @@
    "speaker": "カトリーヌ",
    "box": "dialogue",
    "jp": "…私たちに命と魂を授けてくださった[n]フィルソレイナ様への感謝の気持ちを[n]忘れぬための…。",
-   "en": "",
+   "en": "It's there so that we never forget to be[n]grateful to Filsoreina-sama, who blessed us with[n]our lives and souls...",
    "at": [
     "2271",
     "229F",
@@ -1023,7 +1023,7 @@
    "speaker": "カトリーヌ",
    "box": "dialogue",
    "jp": "…あなた方も大聖堂でフィルソレイナ様に[n]祈りを捧げていってはいかが？",
-   "en": "",
+   "en": "Why don't you visit the cathedral too, and offer[n]up a prayer to Filsoreina-sama?",
    "at": [
     "237D",
     "23AF"
@@ -1051,7 +1051,7 @@
    "speaker": "カルタス",
    "box": "dialogue",
    "jp": "…例のブツはどこで手に入るんだ…。",
-   "en": "",
+   "en": "Where do I get hold of the goods...?",
    "at": [
     "2464"
    ],
@@ -1077,7 +1077,7 @@
    "speaker": "エル",
    "box": "dialogue",
    "jp": "最近、ここから遥か南にあるハイラッドって[n]都市から怪しい道具を持ち込み、それを[n]どこかで売買してる奴がいるらしいの。",
-   "en": "",
+   "en": "I hear somebody's been bringing in shady gadgets[n]from a city called Hailad, way south of here,[n]and dealing in them somewhere in town.",
    "at": [
     "251B",
     "254F",
@@ -1108,7 +1108,7 @@
    "speaker": "エル",
    "box": "dialogue",
    "jp": "…まったく、あんまり変なものを[n]この町に持ち込まないで欲しいわ。",
-   "en": "",
+   "en": "Honestly, I wish they wouldn't bring such weird[n]things into our town.",
    "at": [
     "2632",
     "265C"
@@ -1136,7 +1136,7 @@
    "speaker": "ルル",
    "box": "dialogue",
    "jp": "お兄ちゃんたち、知ってる？[n]あとね、じゅうさんかい寝るとね、[n]お祭りがあるんだよ。",
-   "en": "",
+   "en": "Hey, big brothers, know what? If you go to sleep[n]thirteen more times, there's gonna be a[n]festival!",
    "at": [
     "2711",
     "2737",
@@ -1167,7 +1167,7 @@
    "speaker": "ルル",
    "box": "dialogue",
    "jp": "そしたらね、ルル、[n]ママに新しいぼうしを買ってもらうんだ！",
-   "en": "",
+   "en": "And then, and then, Mama's gonna buy Lulu a[n]new hat!",
    "at": [
     "2806",
     "2824"
@@ -1221,7 +1221,7 @@
    "speaker": "ガーウィン",
    "box": "dialogue",
    "jp": "あれ、家の中から笑い声がするぞ…？",
-   "en": "",
+   "en": "Huh? I hear laughing inside that house...",
    "at": [
     "299C"
    ],
@@ -1248,7 +1248,7 @@
    "speaker": "ガーウィン",
    "box": "dialogue",
    "jp": "ここの家はずっと空き屋になってたんだけど、[n]だれか引っ越してきたのかな？",
-   "en": "",
+   "en": "This house has been empty for ages. Has[n]somebody moved in, I wonder?",
    "at": [
     "2A53",
     "2A89"
@@ -1276,7 +1276,7 @@
    "speaker": "謎の男１",
    "box": "dialogue",
    "jp": "合言葉は“飛べない翼”だ。[n]わかったな？",
-   "en": "",
+   "en": "The password is \"wings that can't fly.\" Got it?",
    "at": [
     "2B45",
     "2B6B"
@@ -1305,7 +1305,7 @@
    "speaker": "謎の男１",
    "box": "dialogue",
    "jp": "…余談だが、この合言葉はハイラッドの[n]ベン博士にちなんでつけさしてもらった。",
-   "en": "",
+   "en": "By the way, we took that password from Dr.[n]Ben, over in Hailad.",
    "at": [
     "2C0A",
     "2C3A"
@@ -1334,7 +1334,7 @@
    "speaker": "謎の男１",
    "box": "dialogue",
    "jp": "…あのオヤジ、できるわけないのに機械の翼で[n]飛ぼうなんてこと、もう１０年も研究して[n]やがるからな。",
-   "en": "",
+   "en": "That old geezer's been at it for ten years now,[n]trying to fly with mechanical wings, of all[n]things. As if he ever could.",
    "at": [
     "2CF3",
     "2D29",
@@ -1365,7 +1365,7 @@
    "speaker": "謎の男１",
    "box": "dialogue",
    "jp": "ホントにバカげた奴さ…。",
-   "en": "",
+   "en": "What an idiot, honestly...",
    "at": [
     "2DFC"
    ],
@@ -1418,7 +1418,7 @@
    "speaker": "謎の男２",
    "box": "dialogue",
    "jp": "…おや、お前もアレが欲しいのか？",
-   "en": "",
+   "en": "Well, well, you want one of those, too?",
    "at": [
     "2F70"
    ],
@@ -1431,7 +1431,7 @@
    "speaker": "謎の男２",
    "box": "dialogue",
    "jp": "[!0][#70]　はい[@]　いいえ",
-   "en": "",
+   "en": "[!0][#70]　Yes[@]　No",
    "at": [
     "2FF1"
    ],
@@ -1458,7 +1458,7 @@
    "speaker": "謎の男２",
    "box": "dialogue",
    "jp": "例のブツはアブファルドに預けてある。[n]…奴のところに行けば手に入るぞ…。",
-   "en": "",
+   "en": "The goods are with Abfald. Go see him, and[n]they're yours...",
    "at": [
     "30F9",
     "3129"
@@ -1487,7 +1487,7 @@
    "speaker": "謎の男２",
    "box": "dialogue",
    "jp": "…合言葉は憶えているよな？[n]まぁ、俺達のような裏稼業の人間なら[n]忘れるわけないか…。",
-   "en": "",
+   "en": "You remember the password, right? Well, no[n]one in our shady line of work would ever[n]forget it...",
    "at": [
     "31DE",
     "3204",
@@ -1518,7 +1518,7 @@
    "speaker": "謎の男２",
    "box": "dialogue",
    "jp": "…今の話は聞かなかったことにしてくれ…。",
-   "en": "",
+   "en": "Forget you ever heard me say that...",
    "at": [
     "32E5"
    ],
@@ -1583,7 +1583,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "おいおいセディ、せっかく[n]苦労してラファールに来たんだ[n]宿屋くらい泊まって行こうョ！",
-   "en": "",
+   "en": "Come on, Sedon! After all we[n]went through to get to[n]Rafale, we can at least stay[n]at an inn!",
    "at": [
     "3BAF",
     "3BD3",
@@ -1614,7 +1614,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "そうだ、そうだ！[n]宿屋に泊まろうぜ！！",
-   "en": "",
+   "en": "Yeah, yeah! Let's stay at[n]the inn!!",
    "at": [
     "3C8A",
     "3CA6"
@@ -1643,7 +1643,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "おい、セディ、[n]城に行かなくていいのか？",
-   "en": "",
+   "en": "Hey, Sedon, shouldn't we be[n]going to the castle?",
    "at": [
     "3D34",
     "3D4E"

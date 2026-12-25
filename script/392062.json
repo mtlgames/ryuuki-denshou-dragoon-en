@@ -19,7 +19,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ねえ、[n]守衛のおじさん！",
-   "en": "",
+   "en": "Hey, mister jailer!",
    "at": [
     "0077",
     "0089"
@@ -48,7 +48,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "うるさい、[n]囚人は黙ってろ！！",
-   "en": "",
+   "en": "Shut up! Prisoners keep quiet!!",
    "at": [
     "0166",
     "017C"
@@ -77,7 +77,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ねえ、[n]守衛のおじさんたら！",
-   "en": "",
+   "en": "Come on, mister jailer!",
    "at": [
     "0237",
     "0249"
@@ -106,7 +106,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "なんだ、やかましい！[n]お前の話などに貸す耳は持っておらん！！",
-   "en": "",
+   "en": "What now? Pipe down! I've got no ears for[n]anything you have to say!!",
    "at": [
     "0306",
     "0326"
@@ -135,7 +135,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "いやね、守衛のおじさんの[n]顔ってなにかに似てると[n]思ってずっと考えてたんだ。",
-   "en": "",
+   "en": "See, I kept thinking your face[n]looks like something, mister,[n]and I've been trying to work[n]out what.",
    "at": [
     "03BB",
     "03DF",
@@ -166,7 +166,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "それが今わかったよ。[n]おじさんの顔ってゴリラにそっくりなんだっ！！",
-   "en": "",
+   "en": "And I just figured it out. Your[n]face looks exactly like a[n]gorilla's!!",
    "at": [
     "0458",
     "0478"
@@ -195,7 +195,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "な、なんだとっ！？[n]わ、私がいちばん気にしている事を……！！",
-   "en": "",
+   "en": "Wh-What did you say!? Th-That's the one thing[n]I'm most sensitive about...!!",
    "at": [
     "0537",
     "0555"
@@ -224,7 +224,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "貴様、囚人の分際で守衛を侮辱するとは[n]いい度胸じゃねぇか！！",
-   "en": "",
+   "en": "You've got some nerve, a lousy prisoner[n]insulting his jailer!!",
    "at": [
     "0896",
     "08C6"
@@ -253,7 +253,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "あっ、近くで見ると[n]一層ゴリラにそっくりだ！",
-   "en": "",
+   "en": "Oh, up close you look even[n]more like a gorilla!",
    "at": [
     "094B",
     "0969"
@@ -282,7 +282,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "……貴、貴様ッ！！[n]こ、このバーネット様を１度ならず２度までも[n]ゴリラ呼ばわりするとは……！！",
-   "en": "",
+   "en": "...Y-You little...!! Calling the great Barnett-sama[n]a gorilla, a-and not once, but twice...!!",
    "at": [
     "0A14",
     "0A32",
@@ -313,7 +313,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "ゆ、ゆるせん……！！",
-   "en": "",
+   "en": "U-Unforgivable...!!",
    "at": [
     "0B19"
    ],
@@ -340,7 +340,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "ランドール様からは、[n]まだ殺してはならぬと言われているが、[n]もう我慢ならん！",
-   "en": "",
+   "en": "Randall-sama told me not to kill you yet, but I[n]can't take any more of this!",
    "at": [
     "0C17",
     "0C37",
@@ -371,7 +371,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "覚悟しやがれ、小僧！[n]この俺をゴリラ呼ばわりした罪は、謝った[n]くらいではすまない事を教えてやる！！",
-   "en": "",
+   "en": "Say your prayers, brat! I'll teach you[n]that calling me a gorilla is a crime no[n]apology can fix!!",
    "at": [
     "0D0A",
     "0D2A",
@@ -402,7 +402,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "今だっ！！",
-   "en": "",
+   "en": "Now!!",
    "at": [
     "0DEF"
    ],
@@ -429,7 +429,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "な、なに！！！？",
-   "en": "",
+   "en": "Wh-What!!?",
    "at": [
     "0E8C"
    ],
@@ -456,7 +456,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "捕まえたぞ、おじさん！！",
-   "en": "",
+   "en": "Got you, mister!!",
    "at": [
     "0F62"
    ],
@@ -483,7 +483,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ここから出してくれるまで[n]絶対に離さないからね！",
-   "en": "",
+   "en": "I'm not letting go until you let[n]us out of here!",
    "at": [
     "0FB7",
     "0FDB"
@@ -512,7 +512,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "くくく……そういうことか。[n]しかし小僧の浅知恵、サルにも劣るってのは[n]まさにこのこと。",
-   "en": "",
+   "en": "Heh heh heh... So that's your game. A brat's[n]bright idea, dumber than a monkey's! That's this[n]to a tee.",
    "at": [
     "1084",
     "10AA",
@@ -543,7 +543,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "私はかつて、城下町力持ち自慢大会で２位に[n]なったこともある男！",
-   "en": "",
+   "en": "I'm the man who once took second place in the[n]castle town's strongman contest!",
    "at": [
     "1181",
     "11B5"
@@ -572,7 +572,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "貴様程度の力で抑えられると思ったら[n]大間違いだぜ。",
-   "en": "",
+   "en": "If you think you can hold me with that puny[n]strength, you're dead wrong.",
    "at": [
     "125C",
     "128A"
@@ -601,7 +601,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "……は、はれ？[n]お、おかしいな……。",
-   "en": "",
+   "en": "...H-Huh? Th-That's funny...",
    "at": [
     "14C4",
     "14DE"
@@ -630,7 +630,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "……ハァ、ハァハァ。[n]な、なぜだ、なぜ私がこんな小僧ごときを[n]振りほどけない！！",
-   "en": "",
+   "en": "...Hah, hah, hah... Wh-Why? Why can't I shake off[n]one little brat!!",
    "at": [
     "166F",
     "168F",
@@ -661,7 +661,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "どうやら小僧のほうが、[n]サルよりは賢かったみたいだね。",
-   "en": "",
+   "en": "Looks like this brat was[n]smarter than a monkey[n]after all.",
    "at": [
     "1742",
     "1764"
@@ -690,7 +690,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "くっ、貴、貴様……。[n]ちくしょう！[n]離せ、離しやがれっ！！",
-   "en": "",
+   "en": "Ngh, y-you little... Damn it! Let go! I said let[n]go of me!!",
    "at": [
     "18B4",
     "18D4",
@@ -721,7 +721,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "だ、誰が離すもんか！[n]ここから出すまで[n]絶対離さないぞっ！！",
-   "en": "",
+   "en": "N-No way I'm letting go! Not[n]until you let us out of here!!",
    "at": [
     "1971",
     "1991",
@@ -752,7 +752,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミュウの為にも……",
-   "en": "",
+   "en": "For May's sake, too...",
    "at": [
     "19FE"
    ],
@@ -779,7 +779,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……死んだって[n]離すもんかっ！",
-   "en": "",
+   "en": "...I won't let go even if it[n]kills me!",
    "at": [
     "1A4D",
     "1A67"
@@ -808,7 +808,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "くそっ、あいつら[n]どこに捕まってんだ！？",
-   "en": "",
+   "en": "Damn, where are they[n]being held!?",
    "at": [
     "1D3A",
     "1D56"
@@ -837,7 +837,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "お兄ちゃんっ！！[n]やめてっ、[n]殺されちゃうよっ！",
-   "en": "",
+   "en": "Big Brother!! Stop it, he's[n]gonna kill you!",
    "at": [
     "1DE5",
     "1E01",
@@ -868,7 +868,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "あっちか！！",
-   "en": "",
+   "en": "That way!!",
    "at": [
     "1EF7"
    ],
@@ -895,7 +895,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "いたっ！",
-   "en": "",
+   "en": "There they are!",
    "at": [
     "2146"
    ],
@@ -922,7 +922,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "やめろ、貴様！",
-   "en": "",
+   "en": "Stop that, you!",
    "at": [
     "2388"
    ],
@@ -949,7 +949,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "今取り込んでんだよ！[n]用事なら後にしてくれ！！",
-   "en": "",
+   "en": "I've got my hands full here! If you want[n]something, save it for later!!",
    "at": [
     "24DD",
     "24FD"
@@ -978,7 +978,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "もう１度言う。[n]その子を離せ！",
-   "en": "",
+   "en": "I'll say it one more time. Let[n]go of that kid!",
    "at": [
     "2638",
     "2652"
@@ -1007,7 +1007,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "うるせぇな！[n]掴まれているのは俺のほうなんだぜ……。",
-   "en": "",
+   "en": "Shut up! I'm the one who's being grabbed here...",
    "at": [
     "26F3",
     "270B"
@@ -1036,7 +1036,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "…………！！！！[n]……あんたは！？",
-   "en": "",
+   "en": "......!!! ...You're...!?",
    "at": [
     "27D3",
     "27EF"
@@ -1065,7 +1065,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "残念だったな、男よ。[n]オレは２度お前に忠告した。",
-   "en": "",
+   "en": "Too bad for you, my man. I[n]warned you twice.",
    "at": [
     "291D",
     "293D"
@@ -1094,7 +1094,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "……しかしそれを聞き入れようとしなかった。",
-   "en": "",
+   "en": "...But you wouldn't listen.",
    "at": [
     "2994"
    ],
@@ -1121,7 +1121,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "２度の忠告を聞き入れなかった者を粛正するのは[n]フェアルード王家代々のしきたり！",
-   "en": "",
+   "en": "To punish any man who ignores[n]two warnings is the age-old[n]custom of the royal house of[n]Fairoud!",
    "at": [
     "29FB",
     "2A33"
@@ -1150,7 +1150,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "覚悟しろよ、男！！",
-   "en": "",
+   "en": "Prepare yourself, man!!",
    "at": [
     "2A90"
    ],
@@ -1177,7 +1177,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "ま、ま、待ってくだせぇ！！[n]こいつらは、ランドール様の命でここに監禁して[n]おるのです。",
-   "en": "",
+   "en": "W-W-Wait, sir, please!! This lot are locked up in[n]here on Randall-sama's orders.",
    "at": [
     "2B35",
     "2B5B",
@@ -1208,7 +1208,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "こいつらを逃がしたりしたら、ランドール様が[n]黙っていやせんぜ！",
-   "en": "",
+   "en": "If I let 'em get away, Randall-sama won't take it[n]lying down, sir!",
    "at": [
     "2C32",
     "2C68"
@@ -1237,7 +1237,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "そんなことは、[n]オレの知ったことじゃない！",
-   "en": "",
+   "en": "That's no concern of mine!",
    "at": [
     "2CB7",
     "2CD1"
@@ -1266,7 +1266,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "くっ、くそう！！",
-   "en": "",
+   "en": "D-Damn it!!",
    "at": [
     "2EFB"
    ],
@@ -1293,7 +1293,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "離せよ、頼む！[n]お願いだから離してくれ！！",
-   "en": "",
+   "en": "Let go, please! I'm begging you, let go of me!!",
    "at": [
     "3052",
     "306C"
@@ -1322,7 +1322,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "いやだっ！[n]ここから出してくれるまで、[n]死んだって離すもんかっ！！",
-   "en": "",
+   "en": "No! Not until you let us out of[n]here! I won't let go even if it[n]kills me!!",
    "at": [
     "30F5",
     "310B",
@@ -1353,7 +1353,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "覚悟しろっ！！",
-   "en": "",
+   "en": "Prepare yourself!!",
    "at": [
     "31BA"
    ],
@@ -1380,7 +1380,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "[>]ぐはあっ！！！[<]",
-   "en": "",
+   "en": "[>]Gwaaah!!![<]",
    "at": [
     "336E"
    ],
@@ -1407,7 +1407,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "大丈夫か、君たち！",
-   "en": "",
+   "en": "Are you all right, you guys!?",
    "at": [
     "3550"
    ],
@@ -1434,7 +1434,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "あっ、あなたは、[n]酒場にいた人！！",
-   "en": "",
+   "en": "Oh, you're the man from the[n]tavern!!",
    "at": [
     "35D1",
     "35ED"
@@ -1463,7 +1463,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "君たちを助けにきたよ。[n]今、牢から出してやる、[n]話はその後だ。",
-   "en": "",
+   "en": "I'm here to rescue you. I'll get[n]you out of that cell now. Talk[n]comes after.",
    "at": [
     "363A",
     "365C",
@@ -1494,7 +1494,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "大変だったな、[n]君たち。",
-   "en": "",
+   "en": "You guys sure had a[n]rough time.",
    "at": [
     "37AF",
     "37C9"
@@ -1523,7 +1523,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "助けてくれてありがとう。[n]本当に助かったよ。",
-   "en": "",
+   "en": "Thank you for helping us. You[n]really saved us.",
    "at": [
     "3840",
     "3864"
@@ -1552,7 +1552,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "……本当に[n]ありがとうございました…。",
-   "en": "",
+   "en": "...Thank you so very much...",
    "at": [
     "38E5",
     "38FB"
@@ -1581,7 +1581,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "い、いやいや、[n]当然のことをしたまでだ。[n]お礼なんて別にいいよ。",
-   "en": "",
+   "en": "N-No, no, I only did what[n]anyone would. You don't have[n]to thank me.",
    "at": [
     "3952",
     "396C",
@@ -1612,7 +1612,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "……でも、なんであの時の[n]よっぱらいがミリィ達を[n]助けに？",
-   "en": "",
+   "en": "...But why'd that drunk from[n]back then come to help Millie[n]and everybody?",
    "at": [
     "3A15",
     "3A39",
@@ -1643,7 +1643,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "よっぱらいはひどいなぁ。[n]せっかく助けてあげたのに。",
-   "en": "",
+   "en": "\"Drunk\" is a bit harsh.[n]And after I went and saved[n]you, too.",
    "at": [
     "3AA0",
     "3AC4"
@@ -1672,7 +1672,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "実はオレがいつものように[n]城の中をぶらぶらしてたら、[n]偶然ランドールの部下達の[n]ヒソヒソ話が聞こえてきてね…",
-   "en": "",
+   "en": "See, I was wandering around[n]the castle like always, and I[n]happened to hear Randall's men[n]whispering together...",
    "at": [
     "3B1B",
     "3B3F",
@@ -1705,7 +1705,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "それを聞いて[n]まさかとは思ったんだけど[n]妙に胸がざわめいてさ。",
-   "en": "",
+   "en": "When I heard them, I thought,[n]\"It can't be,\" but I had this[n]strange stirring in my chest.",
    "at": [
     "3BE2",
     "3BFA",
@@ -1736,7 +1736,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "いてもたっても[n]いられなくって来てみたら[n]いやな予感が的中。",
-   "en": "",
+   "en": "I couldn't sit still, so I came[n]to look, and my bad feeling[n]was right on the mark.",
    "at": [
     "3C71",
     "3C8B",
@@ -1767,7 +1767,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "君たちが牢屋に[n]閉じこめられてたってわけさ。",
-   "en": "",
+   "en": "There you were, locked up[n]in jail.",
    "at": [
     "3CFE",
     "3D18"
@@ -1796,7 +1796,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "じゃあ、[n]ここはお城の中なのね！？",
-   "en": "",
+   "en": "Then this is inside the[n]castle!?",
    "at": [
     "3D71",
     "3D85"
@@ -1825,7 +1825,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "……でもなんで、[n]あんたがお城に…？",
-   "en": "",
+   "en": "...But what are you doing in the[n]castle...?",
    "at": [
     "3DDA",
     "3DF6"
@@ -1854,7 +1854,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "ん？[@]……だってオレ、[n]この城の王子だもん。",
-   "en": "",
+   "en": "Hm?[@]...Well, I'm the prince of[n]this castle.",
    "at": [
     "3E45",
     "3E66"
@@ -1883,7 +1883,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "あっ、そっか。[n]王子様なら、お城にいたって[n]不思議じゃないよね……",
-   "en": "",
+   "en": "Oh, right. If you're the prince,[n]it's not weird for you to be in[n]the castle...",
    "at": [
     "3EB7",
     "3ED1",
@@ -1914,7 +1914,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "……って、[n]えええええぇーーーっ！！？",
-   "en": "",
+   "en": "...Wait, WHAAAAAAT!!?",
    "at": [
     "3FE5",
     "3FFB"
@@ -1943,7 +1943,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "あ、あなたが、[n]フェアルードの！？",
-   "en": "",
+   "en": "Y-You're Fairoud's...!?",
    "at": [
     "4089",
     "40A3"
@@ -1972,7 +1972,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "王子様……！！",
-   "en": "",
+   "en": "Prince...!!",
    "at": [
     "4129"
    ],
@@ -1999,7 +1999,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "……だったのぉ！？",
-   "en": "",
+   "en": "...You waaaas!?",
    "at": [
     "41AB"
    ],
@@ -2026,7 +2026,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "……あれっ、[n]言ってなかったっけ？",
-   "en": "",
+   "en": "...Huh? Didn't I mention that?",
    "at": [
     "4290",
     "42A8"
@@ -2055,7 +2055,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "オレの名前は[n]レイン＝Ｄ＝フェアルード[n]一応、この国の王子だ。",
-   "en": "",
+   "en": "My name's Layne D. Fairoud. I'm[n]the prince of this country,[n]for what it's worth.",
    "at": [
     "42FE",
     "4316",
@@ -2086,7 +2086,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "レインって呼んでくれよな。",
-   "en": "",
+   "en": "Just call me Layne.",
    "at": [
     "4392"
    ],
@@ -2113,7 +2113,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "あああああああ、あの……[n]レ、レ、レイン様……、",
-   "en": "",
+   "en": "U-U-U-U-Um...[n]L-L-Layne-sama...",
    "at": [
     "441B",
     "443F"
@@ -2142,7 +2142,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "おいおい、[n]様なんてつけないでくれよ。",
-   "en": "",
+   "en": "Whoa now, drop the \"-sama.\"",
    "at": [
     "4492",
     "44A8"
@@ -2171,7 +2171,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "そんな呼び方されると[n]寒気がするんだ。",
-   "en": "",
+   "en": "It gives me the chills when[n]people call me that.",
    "at": [
     "44FF",
     "451F"
@@ -2200,7 +2200,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "じゃじゃじゃ、じゃあ、[n]レインさん……",
-   "en": "",
+   "en": "Th-Th-Then... Layne-san...",
    "at": [
     "456C",
     "458E"
@@ -2229,7 +2229,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "レインさんは、[n]ど、どうして僕たちのこと[n]助けてくれたの？",
-   "en": "",
+   "en": "Layne-san, wh-why did you[n]help us?",
    "at": [
     "45D9",
     "45F3",
@@ -2260,7 +2260,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "えっ……！？[n]そっ、それは……。",
-   "en": "",
+   "en": "Huh...!? W-Well, that's...",
    "at": [
     "4664",
     "467C"
@@ -2344,7 +2344,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "い、いや、[n]そんなことどうでも[n]いいじゃないか！[n]みんな助かったんだし。",
-   "en": "",
+   "en": "N-Never mind, who cares about[n]that! Everybody's safe, right?",
    "at": [
     "48BF",
     "48D5",
@@ -2377,7 +2377,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "ランドール様、[n]奴らがいません！！",
-   "en": "",
+   "en": "Randall-sama, they're gone!!",
    "at": [
     "49C1",
     "49DB"
@@ -2434,7 +2434,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "こっ、これは！",
-   "en": "",
+   "en": "Wh-What is this!?",
    "at": [
     "4DC1"
    ],
@@ -2461,7 +2461,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "ランドール様、[n]守衛のバーネットが倒れています！",
-   "en": "",
+   "en": "Randall-sama, Barnett the jailer is out cold!",
    "at": [
     "4ED9",
     "4EF3"
@@ -2490,7 +2490,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "バカ者！[n]そんな奴などどうでもよい！",
-   "en": "",
+   "en": "You fool! Who cares about the[n]likes of him!?",
    "at": [
     "4F86",
     "4F9A"
@@ -2519,7 +2519,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "それより、早くあのガキどもを探さんか！",
-   "en": "",
+   "en": "Hurry up and find those brats!",
    "at": [
     "4FF5"
    ],
@@ -2546,7 +2546,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "はっ！！",
-   "en": "",
+   "en": "Yes, sir!!",
    "at": [
     "50AC"
    ],
@@ -2573,7 +2573,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "大変だ！[n]ランドール達が来たよ！",
-   "en": "",
+   "en": "Uh-oh! Randall and his men[n]are here!",
    "at": [
     "5210",
     "5224"
@@ -2602,7 +2602,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "くそーっ、よくも僕たちを[n]だましてくれたな！",
-   "en": "",
+   "en": "Darn it, how dare he trick us[n]like that!",
    "at": [
     "52A9",
     "52CD"
@@ -2631,7 +2631,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "よし、ちょっと僕、[n]文句言ってくるよ！",
-   "en": "",
+   "en": "All right, I'm going to go give[n]him a piece of my mind!",
    "at": [
     "531C",
     "533A"
@@ -2660,7 +2660,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "待て！",
-   "en": "",
+   "en": "Wait!",
    "at": [
     "54A8"
    ],
@@ -2687,7 +2687,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "なんでさ、レインさん！",
-   "en": "",
+   "en": "Why, Layne-san!?",
    "at": [
     "5605"
    ],
@@ -2714,7 +2714,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…ランドールは、[n]この国では絶対的な[n]力を持つ男だ。",
-   "en": "",
+   "en": "...Randall holds absolute[n]power in this country.",
    "at": [
     "568A",
     "56A6",
@@ -2745,7 +2745,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "今、[ ]このフェアルードで[n]奴とやり合っても[n]勝ち目はないぜ。",
-   "en": "",
+   "en": "Right now,[ ] here in Fairoud, we[n]can't win a fight with him.",
    "at": [
     "570F",
     "5732",
@@ -2776,7 +2776,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "それよりも、[n]今はここから[n]逃げるのが先決だ。",
-   "en": "",
+   "en": "Getting out of here[n]comes first.",
    "at": [
     "579B",
     "57B3",
@@ -2807,7 +2807,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "そうね、また捕まって[n]牢屋に逆戻りなんて御免だし、[n]今は逃げた方がいいかもね。",
-   "en": "",
+   "en": "Good point. Millie doesn't[n]wanna get caught and go[n]back to jail. Maybe we'd[n]better run for now.",
    "at": [
     "584C",
     "586C",
@@ -2838,7 +2838,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "……ん？",
-   "en": "",
+   "en": "...Hm?",
    "at": [
     "5A2C"
    ],
@@ -2865,7 +2865,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "ランドール様、[n]壁の向こうから何やら声が聞こえます。",
-   "en": "",
+   "en": "Randall-sama, I hear some sort of voices from[n]behind this wall.",
    "at": [
     "5BF3",
     "5C0D"
@@ -2894,7 +2894,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "うむ、もしかしたら[n]あのガキどもかもしれん。[n]急いで調べろ！",
-   "en": "",
+   "en": "Hm, it may be those brats.[n]Look into it, quickly!",
    "at": [
     "5CA4",
     "5CC2",
@@ -2925,7 +2925,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "やばい、気づかれた！",
-   "en": "",
+   "en": "Uh-oh, they're onto us!",
    "at": [
     "5D72"
    ],
@@ -2952,7 +2952,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "話は後だ！[n]とりあえずこの場から[n]離れるぞ！",
-   "en": "",
+   "en": "We'll talk later! For now, let's[n]get away from here!",
    "at": [
     "5DC3",
     "5DD9",

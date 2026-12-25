@@ -19,7 +19,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…お、おかしいぞ！[n]確かに手応えはあったのに！？",
-   "en": "",
+   "en": "Th-that's weird! I'm sure I hit[n]him, but...!?",
    "at": [
     "050F",
     "052D"
@@ -47,7 +47,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…ちっ！！[n]奴は不死身なのか…！？",
-   "en": "",
+   "en": "Tch!! Can't this guy be[n]killed...!?",
    "at": [
     "05B8",
     "05CE"

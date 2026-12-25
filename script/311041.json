@@ -18,7 +18,7 @@
    "speaker": "ドゥフト",
    "box": "dialogue",
    "jp": "あ～ら、なかなかやるわねぇ、[n]アンタ達。",
-   "en": "",
+   "en": "Oh my, you lot aren't half[n]bad, darlings.",
    "at": [
     "0651",
     "0679"
@@ -46,7 +46,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "私はセディ達を信じたのです。[n]彼ならこの世界を救えると…。",
-   "en": "",
+   "en": "I believed in Sedon and his[n]friends. I believed that he[n]could save this world...",
    "at": [
     "06F5",
     "071D"
@@ -75,7 +75,7 @@
    "speaker": "ドゥフト",
    "box": "dialogue",
    "jp": "…なかなか楽しかったわよ、[n]坊やたち。",
-   "en": "",
+   "en": "...That was rather fun, boys.",
    "at": [
     "07E5",
     "080B"
@@ -104,7 +104,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…私は死んでも[n]再び新星として生まれ変わる…",
-   "en": "",
+   "en": "...Even if I die, I shall be born[n]again as a new star...",
    "at": [
     "088C",
     "08A6"
@@ -133,7 +133,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "でも他のみんなの命は[n]もう戻らない…。",
-   "en": "",
+   "en": "But the lives of all the[n]others will never return...",
    "at": [
     "08FD",
     "091D"

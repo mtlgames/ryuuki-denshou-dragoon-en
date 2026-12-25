@@ -19,7 +19,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "どうしたんだ、[n]キュイ？",
-   "en": "",
+   "en": "What's wrong, Kyui?",
    "at": [
     "0643",
     "065D"
@@ -75,7 +75,7 @@
    "speaker": "キュイ",
    "box": "dialogue",
    "jp": "ミュウお姉ちゃん…、[n]もう会えないのかなぁ…。",
-   "en": "",
+   "en": "Will I never get to see my Big[n]Sis May again...?",
    "at": [
     "0801",
     "0821"
@@ -131,7 +131,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "なあ、キュイ…、[n]マナの村に私と[n]一緒に戻るか…？",
-   "en": "",
+   "en": "Hey, Kyui... Do you want to go[n]back to Mana village with me...?",
    "at": [
     "0901",
     "091D",
@@ -189,7 +189,7 @@
    "speaker": "キュイ",
    "box": "dialogue",
    "jp": "…うん……。",
-   "en": "",
+   "en": "...Uh-huh...",
    "at": [
     "0A0A"
    ],
@@ -202,7 +202,7 @@
    "speaker": "キュイ",
    "box": "dialogue",
    "jp": "[!4]　　　　　　　　　皆の心に宿った強さは、[n][!0]　[n][!4]　　　　そのひとつひとつが、未来を切り開く力となり",
-   "en": "",
+   "en": "[!4]　　　　　　The strength that dwells in every heart[n][!0]　[n][!4]　　　becomes, one by one, the power to carve out a future,",
    "at": [
     "0AED",
     "0B23",
@@ -232,7 +232,7 @@
    "speaker": "宿屋店員ルーミィ",
    "box": "dialogue",
    "jp": "ようこそルーミィの宿屋へ！[n]一晩５０ジェルですが、お泊まりになりますか？",
-   "en": "",
+   "en": "Welcome to Lumy's Inn! It's 50 gel a night. Would[n]you like to stay?",
    "at": [
     "0C48",
     "0C6E"
@@ -247,7 +247,7 @@
    "speaker": "宿屋店員ルーミィ",
    "box": "dialogue",
    "jp": "[!0][#70]所持金　　[%-5H024]　[#40]ジェル",
-   "en": "",
+   "en": "[!0][#70]Money　　[%-5H024]　[#40]gel",
    "at": [
     "0CFC"
    ],
@@ -260,7 +260,7 @@
    "speaker": "宿屋店員ルーミィ",
    "box": "dialogue",
    "jp": "[!0][#70]　はい[@]　いいえ",
-   "en": "",
+   "en": "[!0][#70]　Yes[@]　No",
    "at": [
     "0D7E"
    ],
@@ -287,7 +287,7 @@
    "speaker": "宿屋店員ルーミィ",
    "box": "dialogue",
    "jp": "ありがとうございます、[n]では、どうぞごゆっくりしていってください。",
-   "en": "",
+   "en": "Thank you very much. Please make yourselves[n]at home.",
    "at": [
     "0EA6",
     "0EC8"
@@ -316,7 +316,7 @@
    "speaker": "宿屋店員ルーミィ",
    "box": "dialogue",
    "jp": "おはようございます。[n]それでは行ってらっしゃいませ。",
-   "en": "",
+   "en": "Good morning. Have a safe trip.",
    "at": [
     "0FDD",
     "0FFD"
@@ -345,7 +345,7 @@
    "speaker": "宿屋店員ルーミィ",
    "box": "dialogue",
    "jp": "そうですか、[n]ではまたのご来店をお待ちしております。",
-   "en": "",
+   "en": "I see. We hope you'll come again.",
    "at": [
     "10C3",
     "10DB"
@@ -374,7 +374,7 @@
    "speaker": "宿屋店員ルーミィ",
    "box": "dialogue",
    "jp": "お客様、まことに申し訳ありませんが、[n]お金が足りないようですので[n]お泊めするわけにはまいりません。",
-   "en": "",
+   "en": "I'm terribly sorry, but you don't seem to[n]have enough money, so I'm afraid we can't[n]let you stay.",
    "at": [
     "11A2",
     "11D2",
@@ -405,7 +405,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…リリス、[n]お金が足りないよ。",
-   "en": "",
+   "en": "Lilith, we don't have[n]enough money.",
    "at": [
     "128E",
     "12A4"
@@ -434,7 +434,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…しょうがないわねぇ。",
-   "en": "",
+   "en": "Oh, what am I going to do[n]with you?",
    "at": [
     "1325"
    ],
@@ -461,7 +461,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "それじゃここは私の[n]ポケットマネーで[n]宿賃出しといてあげるわ。",
-   "en": "",
+   "en": "All right, I'll pay for the[n]inn out of my own pocket[n]this time.",
    "at": [
     "1378",
     "1396",
@@ -492,7 +492,7 @@
    "speaker": "宿屋店員ルーミィ",
    "box": "dialogue",
    "jp": "ありがとうございます、[n]では、どうぞごゆっくり。",
-   "en": "",
+   "en": "Thank you very much. Please make yourselves[n]at home.",
    "at": [
     "1474",
     "1496"
@@ -578,7 +578,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…バブ……、[n]…バブ起きてる？",
-   "en": "",
+   "en": "Bubb... Bubb, you awake?",
    "at": [
     "19FB",
     "1A13"
@@ -607,7 +607,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…もちろんだよ、[n]リリスッ！",
-   "en": "",
+   "en": "'Course I am, Lilith!",
    "at": [
     "1A96",
     "1AB2"
@@ -636,7 +636,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…しっ、声が大きいよ！[n]セディ達が起きてしまうだろ？",
-   "en": "",
+   "en": "Shh, not so loud! You want to[n]wake Sedon and the others?",
    "at": [
     "1AF9",
     "1B1B"
@@ -665,7 +665,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…ご、ごめん、リリス…。",
-   "en": "",
+   "en": "S-sorry, Lilith...",
    "at": [
     "1B78"
    ],
@@ -692,7 +692,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…それじゃ行くかい？[n]夜の楽園…、[n]大人の社交場へ…！！",
-   "en": "",
+   "en": "So, shall we? To the paradise[n]of the night... to the[n]grown-ups' playground...!!",
    "at": [
     "1E57",
     "1E77",
@@ -723,7 +723,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…オッケ～ッ！[n]待ってましたっ…！！",
-   "en": "",
+   "en": "Okaaay! I've been waitin' for[n]this...!!",
    "at": [
     "1F16",
     "1F30"
@@ -752,7 +752,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…バブ、静かにな。[n]セディ達に気づかれないよう、[n]そ～～～っとね……。",
-   "en": "",
+   "en": "Quiet now, Bubb. We don't want[n]Sedon and the others to[n]notice, so niiice and easy...",
    "at": [
     "1F81",
     "1F9F",
@@ -783,7 +783,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…オッケィ。[n]わかってるって…！",
-   "en": "",
+   "en": "Okay. I know, I know...!",
    "at": [
     "201C",
     "2034"
@@ -812,7 +812,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…んじゃ行こっ…！！",
-   "en": "",
+   "en": "Right, let's go...!!",
    "at": [
     "2083"
    ],
@@ -869,7 +869,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "セディ、それじゃ、[n]ラファールの宮殿に[n]行ってみようか？",
-   "en": "",
+   "en": "So, Sedon, shall we go and see[n]about Rafale's palace?",
    "at": [
     "2DBB",
     "2DD9",
@@ -928,7 +928,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "（…リリス……）",
-   "en": "",
+   "en": "(Lilith...)",
    "at": [
     "2F00"
    ],
@@ -955,7 +955,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "（…昨日のことなら[n]大丈夫だよ）",
-   "en": "",
+   "en": "(If it's about last night,[n]I'm fine.)",
    "at": [
     "2F7F",
     "2F9D"
@@ -984,7 +984,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "（あんなことで[n]いつまでもくよくよして[n]らんないしね）",
-   "en": "",
+   "en": "(I can't go moping around[n]forever over a thing[n]like that.)",
    "at": [
     "2FE6",
     "3000",
@@ -1015,7 +1015,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "（…リリスッ！！！）",
-   "en": "",
+   "en": "(Lilith!!!)",
    "at": [
     "3071"
    ],
@@ -1041,7 +1041,7 @@
    "speaker": "アリス",
    "box": "dialogue",
    "jp": "すご～い、お家の中に川が流れてるなんて！[n]まるでおとぎの国のようだわ。",
-   "en": "",
+   "en": "Wooow, there's a river running right through the[n]house! It's just like a fairyland.",
    "at": [
     "3121",
     "3155"
@@ -1069,7 +1069,7 @@
    "speaker": "ハルク",
    "box": "dialogue",
    "jp": "ここの宿屋は旅人たちが安く宿を利用できるよう、[n]ラファール宮廷から援助金が出ているんだ。",
-   "en": "",
+   "en": "The royal court of Rafale gives this inn money,[n]so that travelers can stay here cheaply.",
    "at": [
     "3208",
     "3242"
@@ -1098,7 +1098,7 @@
    "speaker": "ハルク",
    "box": "dialogue",
    "jp": "オレっちみたいに旅が趣味の人間にとって[n]これほどありがたいことはないねぇ。",
-   "en": "",
+   "en": "For a guy like me, whose hobby is travel,[n]there's nothing I could be more thankful for.",
    "at": [
     "32FB",
     "332D"
@@ -1126,7 +1126,7 @@
    "speaker": "冒険者ロッドバニング",
    "box": "dialogue",
    "jp": "…私は幻の魔導都市ウエルディーンを[n]探して旅を続けている。",
-   "en": "",
+   "en": "I am traveling in search of Weldeen, the phantom[n]city of magic.",
    "at": [
     "33F4",
     "3422"
@@ -1155,7 +1155,7 @@
    "speaker": "冒険者ロッドバニング",
    "box": "dialogue",
    "jp": "…風の噂ではこの大陸のどこかに[n]ウエルディーンに通じる洞窟があると[n]聞いたのだが……。",
-   "en": "",
+   "en": "Rumor on the wind has it that somewhere on this[n]continent is a cave that leads to Weldeen...",
    "at": [
     "34D7",
     "3501",
@@ -1185,7 +1185,7 @@
    "speaker": "ビディン",
    "box": "dialogue",
    "jp": "…はぁ、疲れた…。",
-   "en": "",
+   "en": "Haah... I'm beat...",
    "at": [
     "35DA"
    ],
@@ -1212,7 +1212,7 @@
    "speaker": "リーン",
    "box": "dialogue",
    "jp": "…すう、すう……。",
-   "en": "",
+   "en": "Zzz... Zzz...",
    "at": [
     "3683"
    ],

@@ -19,7 +19,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "セディさん、レインさんっ！！",
-   "en": "",
+   "en": "Sedon-san, Layne-san!!",
    "at": [
     "01A4"
    ],
@@ -46,7 +46,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "ぐるるるるっ……！",
-   "en": "",
+   "en": "Grrrrrr...!",
    "at": [
     "0251"
    ],
@@ -73,7 +73,7 @@
    "speaker": "執事ガモン",
    "box": "dialogue",
    "jp": "くっくっく……所詮は人間、[n]もろいものデスネ……。",
-   "en": "",
+   "en": "Heh heh heh... Only humans[n]after all. So very[n]fragile, YES...?",
    "at": [
     "02D6",
     "02FC"
@@ -102,7 +102,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……つ、強い……！[n]……こ、こんなに強い魔獣が[n]いるなんて……。",
-   "en": "",
+   "en": "...He's s-strong...! ...I never[n]knew there were d-demon[n]beasts this strong...",
    "at": [
     "0381",
     "039F",
@@ -133,7 +133,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "こんなものを作り出すなんて、[n]いったい何者なんだ……！？",
-   "en": "",
+   "en": "Who are you, to create a thing[n]like this...!?",
    "at": [
     "0412",
     "043A"
@@ -162,7 +162,7 @@
    "speaker": "執事ガモン",
    "box": "dialogue",
    "jp": "私の職業は獣操師、[n]心を惑わし、人を操るのが[n]私の能力デス。",
-   "en": "",
+   "en": "I am a beast tamer by[n]trade. I bewitch hearts[n]and control people. That[n]is my talent, YES?",
    "at": [
     "0495",
     "04B3",
@@ -192,7 +192,7 @@
    "speaker": "獣操師ガモン",
    "box": "dialogue",
    "jp": "せっかくアークランドを[n]操って、この町を私のものに[n]しようと思っていたノニ。",
-   "en": "",
+   "en": "And here I was[n]controlling Arkland to[n]make this town MINE.",
    "at": [
     "0528",
     "054A",
@@ -223,7 +223,7 @@
    "speaker": "獣操師ガモン",
    "box": "dialogue",
    "jp": "……君たちはうっとうしくも[n]邪魔してくれマシタネ。",
-   "en": "",
+   "en": "...But you tiresome children[n]had to get in my way, YES?",
    "at": [
     "05CB",
     "05F1"
@@ -252,7 +252,7 @@
    "speaker": "獣操師ガモン",
    "box": "dialogue",
    "jp": "まったく邪魔な人達デスネ。[n]人のささやかな楽しみを[n]邪魔するナンテ。",
-   "en": "",
+   "en": "Such meddlesome people, YES?[n]Getting in the way of a man's[n]little PLEASURES.",
    "at": [
     "064A",
     "0670",
@@ -283,7 +283,7 @@
    "speaker": "獣操師ガモン",
    "box": "dialogue",
    "jp": "君達のようなお節介焼きには、[n]死んで詫びて貰いマスヨ！",
-   "en": "",
+   "en": "Busybodies like you shall[n]apologize with your DEATHS!",
    "at": [
     "06E5",
     "070D"
@@ -312,7 +312,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……くっ……、[n]か、体が動かない……！",
-   "en": "",
+   "en": "...Ngh... I-I can't move...!",
    "at": [
     "0762",
     "077C"
@@ -341,7 +341,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……レ、レイン、起きてっ！",
-   "en": "",
+   "en": "...L-Layne, wake up!",
    "at": [
     "07CF"
    ],
@@ -396,7 +396,7 @@
    "speaker": "獣操師ガモン",
    "box": "dialogue",
    "jp": "さあとどめをさしナサイ！[n]アークランド！！",
-   "en": "",
+   "en": "Now finish them, YES! Arkland!!",
    "at": [
     "08D3",
     "08F7"
@@ -425,7 +425,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "ぐぎゃおおおおおおーっ！！",
-   "en": "",
+   "en": "Gugyaoooooooh!!",
    "at": [
     "09A3"
    ],
@@ -452,7 +452,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "……やめてっ！！！",
-   "en": "",
+   "en": "...Stop it!!!",
    "at": [
     "0A49"
    ],
@@ -479,7 +479,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……ミュウ！！",
-   "en": "",
+   "en": "...May!!",
    "at": [
     "0CB5"
    ],
@@ -506,7 +506,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…もうやめて…。[n]これ以上セディさん達を[n]苦しめないで……！",
-   "en": "",
+   "en": "...Please, no more... Do not[n]make Sedon-san and Layne-san[n]suffer any longer...!",
    "at": [
     "0D32",
     "0D4E",
@@ -537,7 +537,7 @@
    "speaker": "獣操師ガモン",
    "box": "dialogue",
    "jp": "なんだ、お前は…？",
-   "en": "",
+   "en": "What are you...?",
    "at": [
     "0DF7"
    ],
@@ -564,7 +564,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "これ以上セディさん達を[n]苦しめたら私はあなたを[n]許さなくなる…！",
-   "en": "",
+   "en": "If you make Sedon-san[n]and Layne-san suffer any[n]more, I will not be able to[n]forgive you...!",
    "at": [
     "0E46",
     "0E68",
@@ -595,7 +595,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…だからもうやめて！！",
-   "en": "",
+   "en": "...So please, stop this!!",
    "at": [
     "0ED7"
    ],
@@ -622,7 +622,7 @@
    "speaker": "獣操師ガモン",
    "box": "dialogue",
    "jp": "なにわけのわからない[n]こと言っているのですか、[n]お嬢さん？",
-   "en": "",
+   "en": "What is this nonsense you are[n]talking, young lady?",
    "at": [
     "0F30",
     "0F50",
@@ -653,7 +653,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "私は誰も傷つけたくない…[n]だからもう私を……[n]私を怒らせないで……！",
-   "en": "",
+   "en": "I do not want to hurt[n]anyone... So please, do not...[n]do not make me angry any[n]more...!",
    "at": [
     "114D",
     "1171",
@@ -684,7 +684,7 @@
    "speaker": "獣操師ガモン",
    "box": "dialogue",
    "jp": "ふん、こいつもこのガキ達の[n]仲間デスカ？",
-   "en": "",
+   "en": "Hmph. Is this one a friend of[n]these brats, TOO?",
    "at": [
     "121A",
     "1240"
@@ -713,7 +713,7 @@
    "speaker": "獣操師ガモン",
    "box": "dialogue",
    "jp": "目障りデスネ……。[n]……アークランド、[n]このお嬢さんから先に始末して[n]さしあげナサイ！",
-   "en": "",
+   "en": "What an eyesore, YES...?[n]...Arkland, dispose of this[n]young lady FIRST!",
    "at": [
     "128F",
     "12AD",
@@ -746,7 +746,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "ぐぎゃあああああぁっ！！",
-   "en": "",
+   "en": "Gugyaaaaaaah!!",
    "at": [
     "13A3"
    ],
@@ -773,7 +773,7 @@
    "speaker": "獣操師ガモン",
    "box": "dialogue",
    "jp": "……なんと！？",
-   "en": "",
+   "en": "...What!?",
    "at": [
     "1949"
    ],
@@ -800,7 +800,7 @@
    "speaker": "獣操師ガモン",
    "box": "dialogue",
    "jp": "アークランドの炎のブレスを[n]浴びておきながら、[n]無傷だというのデスカ！！",
-   "en": "",
+   "en": "She was bathed in Arkland's[n]Fire Breath, and she is[n]UNHARMED!?",
    "at": [
     "199A",
     "19C0",
@@ -831,7 +831,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "罪のない人を傷つける者は[n]許さない……",
-   "en": "",
+   "en": "I will not forgive those who[n]hurt the innocent...",
    "at": [
     "1A65",
     "1A89"
@@ -860,7 +860,7 @@
    "speaker": "獣操師ガモン",
    "box": "dialogue",
    "jp": "な、何をしている！[n]アークランド、攻撃しろ！",
-   "en": "",
+   "en": "Wh-what are you doing!?[n]Attack, Arkland!",
    "at": [
     "1E61",
     "1E7F"
@@ -889,7 +889,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "うぎゃあああああぁっ！",
-   "en": "",
+   "en": "Ugyaaaaaaah!",
    "at": [
     "1F32"
    ],
@@ -944,7 +944,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "争いを招く者は、[n]この世から退け！！",
-   "en": "",
+   "en": "You who invite strife, begone[n]from this world!!",
    "at": [
     "203E",
     "205A"
@@ -973,7 +973,7 @@
    "speaker": "獣操師ガモン",
    "box": "dialogue",
    "jp": "な、なに……！？",
-   "en": "",
+   "en": "Wh-what...!?",
    "at": [
     "20E1"
    ],
@@ -1000,7 +1000,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "破壊を…望む邪悪な意志は…[n]この世から……",
-   "en": "",
+   "en": "Evil will... that longs for[n]destruction... from this[n]world...",
    "at": [
     "2388",
     "23AE"
@@ -1057,7 +1057,7 @@
    "speaker": "ガモン",
    "box": "dialogue",
    "jp": "……くっ！！[n]この光はなんデスカ！？",
-   "en": "",
+   "en": "...Ngh!! What is this LIGHT!?",
    "at": [
     "259A",
     "25B2"
@@ -1086,7 +1086,7 @@
    "speaker": "ガモン",
    "box": "dialogue",
    "jp": "このムシズの走る[n]気色の悪い光は！",
-   "en": "",
+   "en": "This disgusting light that[n]makes my skin crawl!",
    "at": [
     "2605",
     "2621"
@@ -1115,7 +1115,7 @@
    "speaker": "ガモン",
    "box": "dialogue",
    "jp": "うううっ…気持ち悪いデス！[n]…も、もうたまりまセーン！",
-   "en": "",
+   "en": "Urrrgh... I feel sick, YES! ...I-I[n]cannot take any MOOORE!",
    "at": [
     "266E",
     "2694"
@@ -1144,7 +1144,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "………………！！？[n]き、消えた…？",
-   "en": "",
+   "en": "......!!? H-he's gone...?",
    "at": [
     "28B3",
     "28D1"
@@ -1173,7 +1173,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "んがっ！！",
-   "en": "",
+   "en": "Ngah!!",
    "at": [
     "29BA"
    ],
@@ -1200,7 +1200,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……レイン！！",
-   "en": "",
+   "en": "...Layne!!",
    "at": [
     "2A9F"
    ],
@@ -1227,7 +1227,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "か、怪物はどこだ！[n]アークランドの奴は！？",
-   "en": "",
+   "en": "Wh-where's the monster!?[n]Where's Arkland!?",
    "at": [
     "2E36",
     "2E54"
@@ -1256,7 +1256,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "アークランドは[n]元の姿に戻ったよ…。",
-   "en": "",
+   "en": "Arkland's back to his[n]old self...",
    "at": [
     "2ED9",
     "2EF3"
@@ -1285,7 +1285,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…そ、そうなのか！？",
-   "en": "",
+   "en": "...H-he is!?",
    "at": [
     "2F44"
    ],
@@ -1312,7 +1312,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "そういえばガモンの奴も[n]見あたらないな…。",
-   "en": "",
+   "en": "Come to think of it, I don't see[n]that Gamon anywhere, either...",
    "at": [
     "2F95",
     "2FB7"
@@ -1341,7 +1341,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…お前が倒したのか、[n]セディ…？",
-   "en": "",
+   "en": "...Did you beat them, Sedon...?",
    "at": [
     "3006",
     "3026"
@@ -1370,7 +1370,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ううん、僕じゃない。[n]ミュウが…",
-   "en": "",
+   "en": "No, it wasn't me. It was May...",
    "at": [
     "306D",
     "308F"
@@ -1399,7 +1399,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……えっ？",
-   "en": "",
+   "en": "...What?",
    "at": [
     "3179"
    ],
@@ -1426,7 +1426,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……ミュウ！！",
-   "en": "",
+   "en": "...May!!",
    "at": [
     "325E"
    ],
@@ -1453,7 +1453,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "大丈夫か！[n]しっかりしろ、ミュウ！！",
-   "en": "",
+   "en": "Are you all right!? Hang in[n]there, May!!",
    "at": [
     "3360",
     "3376"
@@ -1510,7 +1510,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……息はある。[n]どうやら気を失っている[n]だけのようだな……。",
-   "en": "",
+   "en": "...She's breathing. Looks like[n]she's just passed out...",
    "at": [
     "34A1",
     "34BB",
@@ -1541,7 +1541,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "しかしなぜここに[n]ミュウが？",
-   "en": "",
+   "en": "But what's May doing here?",
    "at": [
     "352E",
     "354A"
@@ -1570,7 +1570,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "分からないんだ…。",
-   "en": "",
+   "en": "I don't know...",
    "at": [
     "35C3"
    ],
@@ -1597,7 +1597,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ただ僕たちが魔獣化した[n]アークランドの炎を受け、[n]倒れていた時、アークランドを[n]倒し僕達を助けてくれたのは、",
-   "en": "",
+   "en": "But when Arkland turned into[n]that beast and his fire[n]knocked us down, the one who[n]beat him and saved us...",
    "at": [
     "3612",
     "3634",
@@ -1630,7 +1630,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……紛れもなく、[n]ミュウだった……。",
-   "en": "",
+   "en": "...was May. There's no[n]mistaking it...",
    "at": [
     "36D9",
     "36F5"
@@ -1659,7 +1659,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…そうか。",
-   "en": "",
+   "en": "...I see.",
    "at": [
     "3744"
    ],
@@ -1686,7 +1686,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "……ご、ごめんなさい。[n]私たちの醜い争いに貴方達まで[n]巻き込んでしまって…。",
-   "en": "",
+   "en": "I-I'm so sorry. To think we[n]dragged you into this ugly[n]quarrel of ours...",
    "at": [
     "37CC",
     "37EE",
@@ -1717,7 +1717,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "いや……[n]ミレムさんのせいじゃない。",
-   "en": "",
+   "en": "No... It's not your fault,[n]Mirem-san.",
    "at": [
     "3907",
     "391B"
@@ -1746,7 +1746,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "俺に力がなかっただけだ…。[n]だからこんな少女にまで心配を[n]かけてしまう……。",
-   "en": "",
+   "en": "I just wasn't strong enough...[n]That's why even a girl like her[n]ends up worrying about me...",
    "at": [
     "3972",
     "3998",
@@ -1777,7 +1777,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "俺が不甲斐ないばかりにっ！！",
-   "en": "",
+   "en": "All because I'm so damn[n]useless!!",
    "at": [
     "3A41"
    ],
@@ -1804,7 +1804,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "レイン……。",
-   "en": "",
+   "en": "Layne...",
    "at": [
     "3ACC"
    ],
@@ -1831,7 +1831,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "んんん……",
-   "en": "",
+   "en": "Mmm...",
    "at": [
     "3B5D"
    ],
@@ -1858,7 +1858,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……ミュウ！？",
-   "en": "",
+   "en": "...May!?",
    "at": [
     "3C42"
    ],
@@ -1885,7 +1885,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……ミュウ、大丈夫か！？",
-   "en": "",
+   "en": "...May, are you all right!?",
    "at": [
     "3D8D"
    ],
@@ -1912,7 +1912,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "あっ、……セディさん、[n]レインさん。[n]それにミレムさん達も…！",
-   "en": "",
+   "en": "Oh... Sedon-san, Layne-san.[n]And Mirem-san and the[n]others, too...!",
    "at": [
     "3E14",
     "3E36",
@@ -1943,7 +1943,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "……みなさんご一緒だという[n]ことはミレムさん達を無事[n]助けられたのですね？",
-   "en": "",
+   "en": "If you are all here together,[n]then you were able to save[n]Mirem-san and her family?",
    "at": [
     "3EA3",
     "3EC9",
@@ -1974,7 +1974,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "なにいってるんだ、ミュウ？",
-   "en": "",
+   "en": "What are you talking[n]about, May?",
    "at": [
     "3F3E"
    ],
@@ -2001,7 +2001,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "アークランド達を倒したのは、[n]ミュウじゃないか…。",
-   "en": "",
+   "en": "You're the one who beat[n]Arkland and that[n]butler, May...",
    "at": [
     "3F95",
     "3FBD"
@@ -2058,7 +2058,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……「えっ」って……[n]……覚えてないの、[n]ミュウ？",
-   "en": "",
+   "en": "What do you mean, \"huh\"...? You[n]don't remember, May?",
    "at": [
     "4055",
     "4075",
@@ -2117,7 +2117,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "……また、[n]私だけ覚えていないの？",
-   "en": "",
+   "en": "Again...? Am I the only one who[n]does not remember?",
    "at": [
     "4125",
     "413B"
@@ -2146,7 +2146,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "……私だけ……",
-   "en": "",
+   "en": "Only me...",
    "at": [
     "418E"
    ],
@@ -2173,7 +2173,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……ミュウ……",
-   "en": "",
+   "en": "...May...",
    "at": [
     "41D9"
    ],
@@ -2200,7 +2200,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "……んんんっ……！",
-   "en": "",
+   "en": "...Nnngh...!",
    "at": [
     "4287"
    ],
@@ -2227,7 +2227,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "……アークランドッ！",
-   "en": "",
+   "en": "...Arkland!",
    "at": [
     "43D6"
    ],
@@ -2254,7 +2254,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "……アークランド、[n]無事だったのね……。",
-   "en": "",
+   "en": "Arkland, you're all right...",
    "at": [
     "46FF",
     "471D"
@@ -2310,7 +2310,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "……どうしたの？[n]もうあなたはガモンの呪縛から[n]解放されたのでしょ……？",
-   "en": "",
+   "en": "What's the matter? You're[n]free of Gamon's spell now,[n]aren't you...?",
    "at": [
     "47F5",
     "4811",
@@ -2369,7 +2369,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "……すまない、ミレム……",
-   "en": "",
+   "en": "...I'm sorry, Mirem...",
    "at": [
     "48FB"
    ],
@@ -2396,7 +2396,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "……私は君の最愛の夫を……[n]カッシュを……",
-   "en": "",
+   "en": "I... Your beloved husband... I[n]took Cash and...",
    "at": [
     "4988",
     "49AE"
@@ -2425,7 +2425,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "……謝って済むことじゃない[n]ことは分かっている……。[n]許してもらおうとも思わない、",
-   "en": "",
+   "en": "I know this is nothing an[n]apology can mend... Nor do I[n]expect you to forgive me.",
    "at": [
     "49FF",
     "4A25",
@@ -2456,7 +2456,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "しかし、今の私には、[n]謝ることしか思いつかない…。",
-   "en": "",
+   "en": "But as I am now, all I can think[n]to do is apologize...",
    "at": [
     "4ADA",
     "4AFA"
@@ -2485,7 +2485,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "……で、でもあれはガモンに[n]操られていたから……？",
-   "en": "",
+   "en": "B-but that was because Gamon[n]was controlling you...?",
    "at": [
     "4B53",
     "4B79"
@@ -2542,7 +2542,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "……世の中そんなに[n]都合良くいくもんじゃない…。",
-   "en": "",
+   "en": "...The world is not so[n]convenient as that...",
    "at": [
     "4C2B",
     "4C49"
@@ -2571,7 +2571,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "……ガモンは私の意志を[n]増長させたにすぎないんだ……",
-   "en": "",
+   "en": "All Gamon did was feed a will[n]that was already mine...",
    "at": [
     "4CA8",
     "4CCA"
@@ -2600,7 +2600,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "私が犯した過ちは、[n]すべて私のせいなんだ……！",
-   "en": "",
+   "en": "The wrongs I have done are my[n]fault, every last one of[n]them...!",
    "at": [
     "4D5B",
     "4D79"
@@ -2657,7 +2657,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "アークランド、私は貴方を一生[n]許すことはないでしょう……。",
-   "en": "",
+   "en": "Arkland, I don't think I will[n]ever forgive you, as long as[n]I live...",
    "at": [
     "4E6E",
     "4E96"
@@ -2686,7 +2686,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "……でももう１度、貴方を[n]見つめ直すことは出来ます。",
-   "en": "",
+   "en": "...But I can try to see you with[n]new eyes, one more time.",
    "at": [
     "4EEF",
     "4F13"
@@ -2715,7 +2715,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "……ミレム……。",
-   "en": "",
+   "en": "...Mirem...",
    "at": [
     "5009"
    ],
@@ -2742,7 +2742,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "もう一度前を向いて、[n]アーク……。",
-   "en": "",
+   "en": "Look ahead of you once[n]more, Ark...",
    "at": [
     "5088",
     "50A8"
@@ -2771,7 +2771,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "ありがとう、ミレム……。",
-   "en": "",
+   "en": "Thank you, Mirem...",
    "at": [
     "5129"
    ],
@@ -2798,7 +2798,7 @@
    "speaker": "警備兵ビーン",
    "box": "dialogue",
    "jp": "アークランド様っ！",
-   "en": "",
+   "en": "Arkland-sama!",
    "at": [
     "51DD"
    ],
@@ -2825,7 +2825,7 @@
    "speaker": "警備兵ビーン",
    "box": "dialogue",
    "jp": "アークランド様、ランドールの使いの者が[n]面会に来られたのですが……",
-   "en": "",
+   "en": "Arkland-sama, some men sent by Randall are[n]here to see you...",
    "at": [
     "5597",
     "55C9"
@@ -2854,7 +2854,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ランドールだって！？",
-   "en": "",
+   "en": "...Did you say Randall!?",
    "at": [
     "56CB"
    ],
@@ -2881,7 +2881,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "貴方達のお知り合いですか？",
-   "en": "",
+   "en": "Are they friends of yours?",
    "at": [
     "5756"
    ],
@@ -2908,7 +2908,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "違うんだ、[n]僕たちはランドールに追われて[n]この町に逃げて来たんだ！",
-   "en": "",
+   "en": "No! Randall's after us. We[n]came to this town to get[n]away from him!",
    "at": [
     "585D",
     "5873",
@@ -2939,7 +2939,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……ここから船でエストリアに[n]逃れようと思って……。",
-   "en": "",
+   "en": "We were going to take a ship[n]from here and escape to[n]Estoria...",
    "at": [
     "58F0",
     "5918"
@@ -2968,7 +2968,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "セディ、ミュウを連れて[n]逃げるんだ！",
-   "en": "",
+   "en": "Sedon, take May and run!",
    "at": [
     "5A16",
     "5A38"
@@ -2997,7 +2997,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ここは俺がくい止める！",
-   "en": "",
+   "en": "I'll hold them off here!",
    "at": [
     "5A81"
    ],
@@ -3024,7 +3024,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…レイン、僕も戦うよ！",
-   "en": "",
+   "en": "Layne, I'll fight too!",
    "at": [
     "5BEE"
    ],
@@ -3051,7 +3051,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "駄目だ、俺達はさっきの戦いで[n]かなり体力を消耗している。[n]とても戦える体じゃない……。",
-   "en": "",
+   "en": "No way. That last fight took a[n]lot out of us. We're in no shape[n]for another one...",
    "at": [
     "5C73",
     "5C9B",
@@ -3082,7 +3082,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "だからここは俺が体を張って[n]奴等をくい止める。",
-   "en": "",
+   "en": "That's why I'm going to put my[n]body on the line and hold[n]them here.",
    "at": [
     "5D1A",
     "5D40"
@@ -3111,7 +3111,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "その隙をついて、[n]お前たちは逃げろ！",
-   "en": "",
+   "en": "You two slip away while[n]they're busy with me!",
    "at": [
     "5D8F",
     "5DAB"
@@ -3168,7 +3168,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "……君達、こっちだ！！",
-   "en": "",
+   "en": "...This way, all of you!!",
    "at": [
     "5E8C"
    ],
@@ -3181,7 +3181,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "[!0]　　　　　　　　　ポチッ！",
-   "en": "",
+   "en": "[!0]　　　　　　　　　Click!",
    "at": [
     "6210"
    ],
@@ -3208,7 +3208,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "これを持って行きなさい。",
-   "en": "",
+   "en": "Take this with you.",
    "at": [
     "669C"
    ],
@@ -3235,7 +3235,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "これは！？",
-   "en": "",
+   "en": "What's this!?",
    "at": [
     "6723"
    ],
@@ -3262,7 +3262,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "これは出国許可証です。[n]これがないとエストリア行きの[n]船に乗れませんよ。",
-   "en": "",
+   "en": "It is an exit permit. Without[n]it, you can't board a ship to[n]Estoria.",
    "at": [
     "6770",
     "6792",
@@ -3293,7 +3293,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ありがとう、[n]アークランドさん！",
-   "en": "",
+   "en": "Thank you, Arkland-san!",
    "at": [
     "6809",
     "6821"
@@ -3322,7 +3322,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "あの階段は港の近くにある[n]荷物倉庫へと通じる[n]秘密通路です。",
-   "en": "",
+   "en": "Those stairs lead to a[n]secret passage. It comes out[n]in a cargo warehouse near[n]the harbor.",
    "at": [
     "6876",
     "689A",
@@ -3353,7 +3353,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "そこを通れば、[n]ランドールの手の者に[n]見つからず船に乗ることが[n]できるでしょう。",
-   "en": "",
+   "en": "Go that way, and you[n]should be able to board[n]your ship without[n]Randall's men seeing you.",
    "at": [
     "6909",
     "6923",
@@ -3372,7 +3372,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "[!0]　　[#50]セディ[#70]は[#40]出国許可証[#70]を手に入れた！　　",
-   "en": "",
+   "en": "[!0]　　　　[#50]Sedon[#70] got the [#40]exit permit[#70]!",
    "at": [
     "69B8"
    ],
@@ -3399,7 +3399,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "セディさん、レインさん[n]ミュウさん……",
-   "en": "",
+   "en": "Sedon-san, Layne-san,[n]May-san...",
    "at": [
     "6A79",
     "6A9B"
@@ -3428,7 +3428,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "本当にありがとうございます。[n]貴方がたのおかげで万事良き方[n]向に解決することが[n]出来ました。",
-   "en": "",
+   "en": "Thank you, truly. Because of[n]you, everything has turned out[n]for the best.",
    "at": [
     "6B91",
     "6BB9",
@@ -3461,7 +3461,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "本当になんと[n]お礼を申せばよいか…。",
-   "en": "",
+   "en": "I really don't know how to[n]thank you enough...",
    "at": [
     "6C48",
     "6C60"
@@ -3490,7 +3490,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "べ、別にお礼なんて…。",
-   "en": "",
+   "en": "Y-you don't have to[n]thank us...",
    "at": [
     "6CE5"
    ],
@@ -3517,7 +3517,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "そうそう、それより自分たちが[n]幸せになることを考えなよ。",
-   "en": "",
+   "en": "Yeah, never mind us. You just[n]think about being happy[n]yourselves.",
    "at": [
     "6D6A",
     "6D92"
@@ -3546,7 +3546,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "今までのぶんも[n]取り戻すつもりでさ。",
-   "en": "",
+   "en": "Make up for all the time[n]you've lost while you're at it.",
    "at": [
     "6DE9",
     "6E03"
@@ -3575,7 +3575,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "レインさん…。",
-   "en": "",
+   "en": "Layne-san...",
    "at": [
     "6E54"
    ],
@@ -3602,7 +3602,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "さあてセディ、[n]そろそろ行くか。",
-   "en": "",
+   "en": "Well, Sedon, time we[n]got going?",
    "at": [
     "6FBE",
     "6FD8"
@@ -3631,7 +3631,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "奴さんも[n]迫っているようだしな。",
-   "en": "",
+   "en": "Sounds like our friends out[n]there are closing in, too.",
    "at": [
     "7025",
     "7039"

@@ -19,7 +19,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……よいしょっと。",
-   "en": "",
+   "en": "...Hup, there we go.",
    "at": [
     "0582"
    ],
@@ -46,7 +46,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……ここまでくれば[n]大丈夫だろう。",
-   "en": "",
+   "en": "...We should be safe now that[n]we've come this far.",
    "at": [
     "065A",
     "0678"
@@ -75,7 +75,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……ミュウ、大丈夫かなぁ…。",
-   "en": "",
+   "en": "...I hope May's all right...",
    "at": [
     "06FA"
    ],
@@ -102,7 +102,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……気絶してるだけだ、[n]少し休めば元気になるだろう。",
-   "en": "",
+   "en": "...She's only fainted. A[n]little rest and she'll be back[n]on her feet.",
    "at": [
     "0758",
     "077A"
@@ -131,7 +131,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…でも王子様、何度も聞くけど[n]なんでミリィたちを助けて[n]くれたの？",
-   "en": "",
+   "en": "...Hey, Mr. Prince, Millie knows[n]she keeps asking, but why'd[n]you help us?",
    "at": [
     "080A",
     "0832",
@@ -162,7 +162,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……そ、それはだから……",
-   "en": "",
+   "en": "...W-well, like I said...",
    "at": [
     "08D4"
    ],
@@ -189,7 +189,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……酒場で初めて会った時に[n]言ったろ？[n]また会いたいって。",
-   "en": "",
+   "en": "...I told you when we first met[n]at the tavern, right? That I'd[n]like to see you again.",
    "at": [
     "0960",
     "0986",
@@ -220,7 +220,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "……ふ～ん。",
-   "en": "",
+   "en": "...Hmmm.",
    "at": [
     "09F0"
    ],
@@ -247,7 +247,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……ま、まあそんなことは[n]どうでもいいじゃないか！",
-   "en": "",
+   "en": "...W-well, never mind[n]about that!",
    "at": [
     "0A3E",
     "0A62"
@@ -276,7 +276,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "それよりお前たちこそ、[n]なんでランドールなんかに[n]追われてるんだ？",
-   "en": "",
+   "en": "More to the point, why is a[n]guy like Randall after you?",
    "at": [
     "0ABC",
     "0ADE",
@@ -307,7 +307,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……それが僕たちにも何が[n]なんだかさっぱりなんだ。",
-   "en": "",
+   "en": "...We don't have a clue what's[n]going on either.",
    "at": [
     "0B86",
     "0BAA"
@@ -336,7 +336,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ただ……",
-   "en": "",
+   "en": "It's just...",
    "at": [
     "0C04"
    ],
@@ -349,7 +349,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0]　　[#70]今までのいきさつを[#50]レイン[#70]に話した　　",
-   "en": "",
+   "en": "[!0]　　[#70]Told [#50]Layne[#70] the whole story",
    "at": [
     "0C48"
    ],
@@ -376,7 +376,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……なるほど、[n]そのミュウって娘が[n]原因なのか。",
-   "en": "",
+   "en": "...I see. So that girl May is[n]the reason.",
    "at": [
     "0D06",
     "0D20",
@@ -407,7 +407,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……まだ原因と決まったわけ[n]じゃないんだけど……。",
-   "en": "",
+   "en": "...Well, we don't know for sure[n]that she is yet...",
    "at": [
     "0DBE",
     "0DE4"
@@ -436,7 +436,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "いや、おそらくそうだろう…。",
-   "en": "",
+   "en": "No, I'm pretty sure she is...",
    "at": [
     "0E3C"
    ],
@@ -463,7 +463,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "いくらなんでもお前たちの様な[n]田舎者のガキに、",
-   "en": "",
+   "en": "You're just a couple of[n]country brats, after all.",
    "at": [
     "0E9A",
     "0EC2"
@@ -492,7 +492,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "大の大人が躍起になって[n]追いかけるほどの[n]価値があるとも思えないしな。",
-   "en": "",
+   "en": "I can't see grown men going[n]all out to chase you down. You[n]don't seem worth it.",
    "at": [
     "0F14",
     "0F36",
@@ -523,7 +523,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ガキとはなによ、ガキとはっ！",
-   "en": "",
+   "en": "Brats? Who're you[n]calling brats!?",
    "at": [
     "0FF7"
    ],
@@ -550,7 +550,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……まあまあ、ミリィ。",
-   "en": "",
+   "en": "...Now, now, Millie.",
    "at": [
     "1087"
    ],
@@ -577,7 +577,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "……もうっ！[n]失礼しちゃうわっ！！",
-   "en": "",
+   "en": "...Hmph! How rude!!",
    "at": [
     "1111",
     "1129"
@@ -606,7 +606,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "それに、彼女が発したあの光、[n]あれがミュウさんが追われる[n]原因なんじゃないのか…？",
-   "en": "",
+   "en": "And then there's that light[n]she gave off. Couldn't that be[n]why they're after May-san?",
    "at": [
     "117F",
     "11A7",
@@ -637,7 +637,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……光か……。",
-   "en": "",
+   "en": "...The light, huh...",
    "at": [
     "1259"
    ],
@@ -664,7 +664,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……でも、それが本当だったと[n]して、僕たちこれからどう[n]すればいいんだろ……？",
-   "en": "",
+   "en": "...But if that's true, what are[n]we supposed to do now...?",
    "at": [
     "12A9",
     "12D1",
@@ -695,7 +695,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…エストリアに逃げよう。",
-   "en": "",
+   "en": "...Let's run to Estoria.",
    "at": [
     "134D"
    ],
@@ -722,7 +722,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…エストリア？",
-   "en": "",
+   "en": "...Estoria?",
    "at": [
     "13D9"
    ],
@@ -749,7 +749,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ここレムリアの東にある、[n]このプリアティーズの大地の[n]半分を占める大きな大陸だ。",
-   "en": "",
+   "en": "It's a big continent east of[n]Lemuria here. It takes up half[n]of all the land in Priaties.",
    "at": [
     "1429",
     "144D",
@@ -780,7 +780,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "そこに行けば、さすがの[n]ランドールといえど追っては[n]こないだろう。",
-   "en": "",
+   "en": "If we go there, even Randall[n]probably won't come after us.",
    "at": [
     "14CF",
     "14F1",
@@ -811,7 +811,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "それにエストリアには[n]たくさんの町がある。",
-   "en": "",
+   "en": "Plus, Estoria has lots[n]of towns.",
    "at": [
     "1567",
     "1587"
@@ -840,7 +840,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ミュウさんに関する情報だって[n]この国よりは探し易いだろう。",
-   "en": "",
+   "en": "It should be easier to find[n]out about May-san there than[n]in this country.",
    "at": [
     "15DD",
     "1605"
@@ -869,7 +869,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "……で、そのエストリアって[n]とこにはどうやって行くの？",
-   "en": "",
+   "en": "...So how do we get to this[n]Estoria place?",
    "at": [
     "1695",
     "16BB"
@@ -898,7 +898,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……ここを東に行ったところに[n]ブーイッドという港町がある。",
-   "en": "",
+   "en": "...East of here there's a port[n]town called Booid.",
    "at": [
     "1717",
     "173F"
@@ -927,7 +927,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "そこから船に乗れば半日[n]くらいでエストリアの港町、[n]ノベールってところに[n]着くはずだ。",
-   "en": "",
+   "en": "Take a ship from there, and[n]it's about half a day to[n]Nober, a port town in Estoria.",
    "at": [
     "179D",
     "17BF",
@@ -960,7 +960,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ふ～ん、[n]レインって王子様にしては[n]色々知ってるのね？",
-   "en": "",
+   "en": "Hmmm, you sure know a lot for[n]a prince, Layne!",
    "at": [
     "1853",
     "1867",
@@ -991,7 +991,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ははは、[n]だてに毎日城下町で遊んで[n]ないよ。",
-   "en": "",
+   "en": "Hahaha, I don't hang around[n]the castle town every day for[n]nothing.",
    "at": [
     "18DF",
     "18F3",
@@ -1022,7 +1022,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……よしミリィ、その[n]エストリアって所に行こう。",
-   "en": "",
+   "en": "...All right, Millie, let's go to[n]this Estoria place.",
    "at": [
     "1993",
     "19B3"
@@ -1051,7 +1051,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "う、うん……、お兄ちゃんが[n]そう言うんだったら……。",
-   "en": "",
+   "en": "O-okay... If you say so, Big[n]Brother...",
    "at": [
     "1A41",
     "1A67"
@@ -1080,7 +1080,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……なあセディ、俺も一緒に[n]行っていいか？",
-   "en": "",
+   "en": "...Hey, Sedon, mind if I[n]come along?",
    "at": [
     "1AF3",
     "1B19"
@@ -1109,7 +1109,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……でもレインさんは、[n]この国の王子なんでしょ？",
-   "en": "",
+   "en": "...But Layne-san, you're the[n]prince of this country,[n]aren't you?",
    "at": [
     "1B69",
     "1B8B"
@@ -1138,7 +1138,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "なのに僕たちなんかと[n]一緒なんて……。",
-   "en": "",
+   "en": "And you'd go with the likes[n]of us...?",
    "at": [
     "1BE5",
     "1C05"
@@ -1167,7 +1167,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "今や俺の立場もお前らと同じ、[n]罪人を逃がした悪者さ。",
-   "en": "",
+   "en": "I'm in the same boat as you[n]now: a bad guy who helped[n]criminals escape.",
    "at": [
     "1C57",
     "1C7F"
@@ -1196,7 +1196,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "城に帰ったって[n]ランドールの奴は[n]見逃しちゃくれないだろう。",
-   "en": "",
+   "en": "Even if I went back to the[n]castle, Randall would never[n]let me off.",
    "at": [
     "1CD7",
     "1CF1",
@@ -1227,7 +1227,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…それに城での退屈な生活には[n]前々から飽き飽きしてたからな[n]俺もこの国を出て旅してみたい[n]と思ってたところなのさ。",
-   "en": "",
+   "en": "...Besides, I got sick of dull[n]castle life ages ago. I've been[n]wanting to leave this country[n]and travel too.",
    "at": [
     "1D69",
     "1D91",
@@ -1260,7 +1260,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "なあセディ、いいだろ？[n]俺も仲間に入れてくれよ？",
-   "en": "",
+   "en": "Come on, Sedon, please? Let me[n]join you guys?",
    "at": [
     "1E3B",
     "1E5D"
@@ -1289,7 +1289,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ああ、レインさんさえ[n]良ければ大歓迎だよ！",
-   "en": "",
+   "en": "Sure, if it's all right with[n]you, Layne-san, we'd love to[n]have you!",
    "at": [
     "1EB7",
     "1ED7"
@@ -1318,7 +1318,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "サンキュー、セディ。[n]恩にきるぜ。",
-   "en": "",
+   "en": "Thanks a bunch, Sedon. I owe[n]you one.",
    "at": [
     "1F2D",
     "1F4D"
@@ -1347,7 +1347,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "あともうひとつ頼みがあるん[n]だがその“さん”ってのやめて[n]くれないか？",
-   "en": "",
+   "en": "One more favor, though. Could[n]you drop that \"-san\"?",
    "at": [
     "1F9B",
     "1FC1",
@@ -1378,7 +1378,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "前にも言ったけど、[n]どうもその呼ばれ方は好きに[n]なれないんでな。",
-   "en": "",
+   "en": "I told you before, I just[n]can't learn to like being[n]called that.",
    "at": [
     "2037",
     "2055",
@@ -1409,7 +1409,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ああ、レイン[n]これからもよろしく！",
-   "en": "",
+   "en": "Okay, Layne. Glad to have you[n]with us!",
    "at": [
     "20CD",
     "20E5"
@@ -1438,7 +1438,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "こっちこそよろしくな、[n]セディ、ミリィ！",
-   "en": "",
+   "en": "Same here, Sedon, Millie!",
    "at": [
     "213B",
     "215D"
@@ -1467,7 +1467,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……それじゃ行こうか！[n]エストリアって所に！",
-   "en": "",
+   "en": "...Well then, let's go! To this[n]Estoria place!",
    "at": [
     "2215",
     "2237"
@@ -1496,7 +1496,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "………んんんっ……。",
-   "en": "",
+   "en": "...Nnngh...",
    "at": [
     "22EB"
    ],
@@ -1550,7 +1550,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……大丈夫、ミュウ！？",
-   "en": "",
+   "en": "...Are you all right, May!?",
    "at": [
     "2615"
    ],
@@ -1577,7 +1577,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "……セディ……さん？",
-   "en": "",
+   "en": "...Sedon-san?",
    "at": [
     "269F"
    ],
@@ -1604,7 +1604,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "こ、ここは……？",
-   "en": "",
+   "en": "Wh-where are we...?",
    "at": [
     "2727"
    ],
@@ -1631,7 +1631,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……城下町の外だよ、[n]ランドールに追われて逃げて[n]来たんだ。",
-   "en": "",
+   "en": "...Outside the castle town.[n]Randall was after us, so we[n]ran for it.",
    "at": [
     "2779",
     "2799",
@@ -1662,7 +1662,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……それにしても助かったよ、[n]ミュウがいなかったら、[n]僕たち逃げ切れなかったよ。",
-   "en": "",
+   "en": "...But you really saved us, May.[n]We'd never have got away[n]without you.",
    "at": [
     "280B",
     "2833",
@@ -1693,7 +1693,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "……えっ？[n]私がなにかしたのですか……？",
-   "en": "",
+   "en": "...Pardon? Did I do[n]something...?",
    "at": [
     "28B1",
     "28C7"
@@ -1722,7 +1722,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……えっ？[n]覚えていないの？",
-   "en": "",
+   "en": "...Huh? You don't remember?",
    "at": [
     "2925",
     "293B"
@@ -1751,7 +1751,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "ええ、なにも……。",
-   "en": "",
+   "en": "No, nothing at all...",
    "at": [
     "29BA"
    ],
@@ -1778,7 +1778,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そ、そう……。",
-   "en": "",
+   "en": "Oh... I see...",
    "at": [
     "2A0E"
    ],
@@ -1832,7 +1832,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……まっ、まあそんなことは[n]どうでもいいじゃないか。",
-   "en": "",
+   "en": "...W-well, never mind[n]about that.",
    "at": [
     "2ADD",
     "2B03"
@@ -1861,7 +1861,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ランドールから逃げられたん[n]だし、ミュウさんもこうして[n]無事だったんだから！",
-   "en": "",
+   "en": "We got away from Randall, and[n]May-san's safe and sound, so[n]it's all good!",
    "at": [
     "2B5D",
     "2B83",
@@ -1892,7 +1892,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……そ、そうだね。",
-   "en": "",
+   "en": "...Y-yeah, you're right.",
    "at": [
     "2BFF"
    ],
@@ -1946,7 +1946,7 @@
    "speaker": "ランドールの手下",
    "box": "dialogue",
    "jp": "奴らがいたぞ！！",
-   "en": "",
+   "en": "There they are!!",
    "at": [
     "2D37"
    ],
@@ -2000,7 +2000,7 @@
    "speaker": "ランドールの手下",
    "box": "dialogue",
    "jp": "奴らを逃がすなっ！[n]その為だったら多少痛めつけてもかまわん！",
-   "en": "",
+   "en": "Don't let them get away! Rough them up a little if[n]you have to!",
    "at": [
     "31A3",
     "31C1"
@@ -2029,7 +2029,7 @@
    "speaker": "ランドールの手下",
    "box": "dialogue",
    "jp": "なんとしても奴らを捕まえて、[n]ランドール様のところに連れていくのだっ！",
-   "en": "",
+   "en": "Whatever it takes, catch them and bring them[n]to Randall-sama!",
    "at": [
     "327E",
     "32A6"
@@ -2058,7 +2058,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……レイン、どうしよう！？[n]あいつらまた僕たちを追って[n]きたよ！",
-   "en": "",
+   "en": "...Layne, what do we do!?[n]They've come after us again!",
    "at": [
     "33BA",
     "33E0",
@@ -2089,7 +2089,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……この道を抜けないとブー[n]イッドにはたどり着けない。[n]だが戻ることもできはしない。",
-   "en": "",
+   "en": "...We can't reach Booid without[n]taking this road. But we can't[n]go back, either.",
    "at": [
     "347D",
     "34A3",
@@ -2120,7 +2120,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ならば戦うしかないだろう、[n]セディ！！",
-   "en": "",
+   "en": "Then we'll just have to[n]fight, Sedon!!",
    "at": [
     "3522",
     "3548"
@@ -2149,7 +2149,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そうだね、レイン！",
-   "en": "",
+   "en": "Right, Layne!",
    "at": [
     "358F"
    ],
@@ -2176,7 +2176,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミュウは僕の後ろに隠れてて！",
-   "en": "",
+   "en": "May, hide behind me!",
    "at": [
     "3615"
    ],
@@ -2203,7 +2203,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "……いえ、セディさん、[n]私も戦いますわ！！",
-   "en": "",
+   "en": "...No, Sedon-san, I will[n]fight too!!",
    "at": [
     "36A5",
     "36C7"
@@ -2232,7 +2232,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……で、でも……。",
-   "en": "",
+   "en": "...B-but...",
    "at": [
     "374D"
    ],
@@ -2259,7 +2259,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "私だけ黙って見ているわけには[n]いきません！",
-   "en": "",
+   "en": "I cannot be the only one to[n]stand by and watch!",
    "at": [
     "37A1",
     "37C9"
@@ -2288,7 +2288,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……ミュウ……。",
-   "en": "",
+   "en": "...May...",
    "at": [
     "3817"
    ],
@@ -2315,7 +2315,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……わかった！[n]それじゃ、みんなで力を[n]合わせてここを突破しよう！！",
-   "en": "",
+   "en": "...Okay! Then let's all work[n]together and break through!!",
    "at": [
     "3869",
     "3883",
@@ -2346,7 +2346,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "ええ、セディさんっ！！",
-   "en": "",
+   "en": "Yes, Sedon-san!!",
    "at": [
     "3903"
    ],
@@ -2373,7 +2373,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "よーし、いくぞっ！！",
-   "en": "",
+   "en": "All right, here we go!!",
    "at": [
     "395B"
    ],
@@ -2400,7 +2400,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……やったね、みんな！",
-   "en": "",
+   "en": "...We did it, everyone!",
    "at": [
     "3EC2"
    ],
@@ -2427,7 +2427,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "うんっ、お兄ちゃんっ！！",
-   "en": "",
+   "en": "Yeah, Big Brother!!",
    "at": [
     "3F47"
    ],
@@ -2454,7 +2454,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……喜ぶのは早いぞ、みんな！[n]ここにいればいつまた追手が[n]来るともかぎらない。",
-   "en": "",
+   "en": "...Don't celebrate yet, guys! If[n]we stay here, more of them[n]could show up any time.",
    "at": [
     "3FCE",
     "3FF6",
@@ -2485,7 +2485,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "急いでブーイッドに向かおう！",
-   "en": "",
+   "en": "Let's hurry on to Booid!",
    "at": [
     "406D"
    ],
@@ -2512,7 +2512,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うん、わかった！！",
-   "en": "",
+   "en": "Okay, got it!!",
    "at": [
     "40C6"
    ],
@@ -2539,7 +2539,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミュウ、ミリィ、行こう！",
-   "en": "",
+   "en": "May, Millie, let's go!",
    "at": [
     "4115"
    ],
@@ -2566,7 +2566,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "うんっ、お兄ちゃん！",
-   "en": "",
+   "en": "Okay, Big Brother!",
    "at": [
     "419C"
    ],
@@ -2593,7 +2593,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "わかりました、セディさん！",
-   "en": "",
+   "en": "Yes, Sedon-san!",
    "at": [
     "421F"
    ],
@@ -2620,7 +2620,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "……ちっ、[n]フェアルード軍の奴らもう[n]出てきやがったか！",
-   "en": "",
+   "en": "...Damn, them Fairoud army[n]dogs are out here already!",
    "at": [
     "43EA",
     "4400",
@@ -2650,7 +2650,7 @@
    "speaker": "髪の長い少女",
    "box": "dialogue",
    "jp": "フェアルード滞在の帝国兵達の[n]多くが、エストリアのガルバード新城塞に[n]行っているという情報があったから、[n]警備が手薄だと思ったのに……。",
-   "en": "",
+   "en": "We had word that most of the Imperial soldiers[n]in Fairoud were off at Galbard's new fortress in[n]Estoria, so I thought it would be lightly[n]guarded...",
    "at": [
     "44CC",
     "44F4",
@@ -2683,7 +2683,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "……情報が漏れてるのは[n]お互いさまってこった。",
-   "en": "",
+   "en": "...Looks like both sides got[n]leaks, then.",
    "at": [
     "45B4",
     "45D6"
@@ -2712,7 +2712,7 @@
    "speaker": "髪の長い少女",
    "box": "dialogue",
    "jp": "あれっ、あの青い髪の人は？",
-   "en": "",
+   "en": "Oh? That person with the blue hair...",
    "at": [
     "4687"
    ],
@@ -2739,7 +2739,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "おやっ、あの女は[n]もしかしてシルバ……！？",
-   "en": "",
+   "en": "Hey, that woman... Ain't that[n]Silva...!?",
    "at": [
     "46E3",
     "46FF"
@@ -2767,7 +2767,7 @@
    "speaker": "帝国軍隊長",
    "box": "dialogue",
    "jp": "……貴様ら新兵の任務は前方の[n]解放軍の奴らをここより先に行かせぬことだ。",
-   "en": "",
+   "en": "...Your mission, recruits, is to keep those[n]Liberation Army dogs ahead from getting past[n]this point.",
    "at": [
     "4993",
     "49BB"
@@ -2796,7 +2796,7 @@
    "speaker": "帝国軍隊長",
    "box": "dialogue",
    "jp": "命に代えても、ここを死守しろ！[n]わかったなっ！！",
-   "en": "",
+   "en": "Hold this position, even at the cost of your[n]lives! Is that clear!?",
    "at": [
     "4A74",
     "4A9E"
@@ -2825,7 +2825,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "（……どうする、セディ？[n]俺たちこんな所で戦わなくちゃ[n]いけなくなっちゃったよ！）",
-   "en": "",
+   "en": "(...What now, Sedon? We're[n]gonna hafta fight out here!)",
    "at": [
     "4B26",
     "4B4A",
@@ -2856,7 +2856,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "（いや、これはチャンスだよ）",
-   "en": "",
+   "en": "(No, this is our chance.)",
    "at": [
     "4BFB"
    ],
@@ -2883,7 +2883,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "（……チャンス？[n]なんでだよ、セディ？）",
-   "en": "",
+   "en": "(...Chance? How come, Sedon?)",
    "at": [
     "4C58",
     "4C74"
@@ -2912,7 +2912,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "（このどさくさにまぎれて、[n]ここから逃げ出すのさ。）",
-   "en": "",
+   "en": "(We use all this confusion to[n]slip away.)",
    "at": [
     "4CC7",
     "4CED"
@@ -2941,7 +2941,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "（……なるほど！）",
-   "en": "",
+   "en": "(...Oh, I get it!)",
    "at": [
     "4D46"
    ],
@@ -2968,7 +2968,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "（いいか、戦うふりをしながら[n]ブーイッドに逃げるんだ！）",
-   "en": "",
+   "en": "(Listen. Act like you're[n]fighting, and run for Booid!)",
    "at": [
     "4D95",
     "4DBD"
@@ -2997,7 +2997,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "（……わかった……！）",
-   "en": "",
+   "en": "(...Understood!)",
    "at": [
     "4E46"
    ],
@@ -3024,7 +3024,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "（平原の中央まで行ったら、[n]一気に敵を振り切るぞ……！）",
-   "en": "",
+   "en": "(Once we reach the middle of[n]the plain, we shake them off[n]all at once!)",
    "at": [
     "4E99",
     "4EBF"
@@ -3053,7 +3053,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "（……オッケーッ！）",
-   "en": "",
+   "en": "(...Gotcha!)",
    "at": [
     "4F4E"
    ],
@@ -3080,7 +3080,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "よし、それじゃ行くぞ！！",
-   "en": "",
+   "en": "All right, let's go!!",
    "at": [
     "4FA4"
    ],

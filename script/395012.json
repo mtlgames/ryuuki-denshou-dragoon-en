@@ -33,7 +33,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…本当に誰もいない[n]みたいね……",
-   "en": "",
+   "en": "There really is nobody here,[n]it seems...",
    "at": [
     "021D",
     "023B"
@@ -62,7 +62,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…ああ、さすがにここまで[n]人気がないと逆に気持ち[n]悪いぜ…",
-   "en": "",
+   "en": "Yeah. When a place is this[n]deserted, it just gives you[n]the creeps...",
    "at": [
     "02B6",
     "02DA",
@@ -93,7 +93,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…まあそれも、[n]こちらにとっちゃ好都合だ。",
-   "en": "",
+   "en": "Well, that works out just[n]fine for us.",
    "at": [
     "0373",
     "038D"
@@ -122,7 +122,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "急ごうぜ、みんな。",
-   "en": "",
+   "en": "Let's get a move on,[n]everybody.",
    "at": [
     "03E4"
    ],
@@ -149,7 +149,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…セディ！",
-   "en": "",
+   "en": "...Sedon!",
    "at": [
     "0476"
    ],
@@ -204,7 +204,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…レインッ！[n]レインじゃないかっ！",
-   "en": "",
+   "en": "Layne! It's you, Layne!",
    "at": [
     "0D6F",
     "0D87"
@@ -233,7 +233,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…キュイ君、[n]プティルッ！",
-   "en": "",
+   "en": "Kyui-kun! Petil!",
    "at": [
     "0E0A",
     "0E22"
@@ -262,7 +262,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…バブっ、[n]無事だったのかっ！",
-   "en": "",
+   "en": "Bubb! You're all right!",
    "at": [
     "0E9D",
     "0EB3"
@@ -291,7 +291,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "お前達こそ[n]よく生きてたなっ！",
-   "en": "",
+   "en": "I could say the same![n]It's a wonder you guys[n]are still alive!",
    "at": [
     "0F34",
     "0F4A"
@@ -320,7 +320,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…でもレイン、[n]なんでこんなところに？",
-   "en": "",
+   "en": "But Layne, what are you doing[n]in a place like this?",
    "at": [
     "0FDA",
     "0FF4"
@@ -349,7 +349,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…あの後奇跡的に、[n]生きてこの大陸に[n]打ち上げられてさ…",
-   "en": "",
+   "en": "After all that, it was a[n]miracle. We got washed up on[n]this continent alive...",
    "at": [
     "107D",
     "109B",
@@ -380,7 +380,7 @@
    "speaker": "キュイ",
    "box": "dialogue",
    "jp": "…で、お姉ちゃんたちと[n]会うために、あちこち歩き[n]まわったんだ！",
-   "en": "",
+   "en": "And then we walked all over[n]the place, so we could see you[n]again, Big Sis!",
    "at": [
     "1138",
     "115A",
@@ -411,7 +411,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…でもこの国から出る術が[n]全然みつからなくてな…。",
-   "en": "",
+   "en": "But we just couldn't find any[n]way out of this country...",
    "at": [
     "11FB",
     "121F"
@@ -440,7 +440,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "そんなこんなで町に戻って[n]来てみたら、突然あんなのが[n]城から飛び出してきたからさ、",
-   "en": "",
+   "en": "So anyway, we'd just come[n]back to town when all of a[n]sudden those things came[n]flying out of the castle.",
    "at": [
     "1274",
     "1298",
@@ -471,7 +471,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "急いで見に来てみたら、[n]みんながいたってわけさ。",
-   "en": "",
+   "en": "We hurried over for a look,[n]and here you all were.",
    "at": [
     "1317",
     "1339"
@@ -500,7 +500,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そうだ、レイン急ごう！[n]ラファールが危ないんだ！",
-   "en": "",
+   "en": "That's right, Layne, we have[n]to hurry! Rafale is in danger!",
    "at": [
     "13CF",
     "13F3"
@@ -529,7 +529,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "危ない…！？[n]ラファールの都がか！？",
-   "en": "",
+   "en": "In danger...!? You mean the city[n]of Rafale!?",
    "at": [
     "147A",
     "1492"
@@ -558,7 +558,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…うん、あの空飛ぶ機械は[n]ラファールを攻めるための[n]武器なんだ！",
-   "en": "",
+   "en": "Yeah, those flying[n]machines are weapons for[n]attacking Rafale!",
    "at": [
     "14E5",
     "1509",
@@ -589,7 +589,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "なんだとっ！",
-   "en": "",
+   "en": "What!?",
    "at": [
     "15A8"
    ],
@@ -616,7 +616,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "僕たち、このことを伝えに[n]ラファールに戻る途中なんだ！",
-   "en": "",
+   "en": "We're on our way back to[n]Rafale to warn them!",
    "at": [
     "15F1",
     "1615"
@@ -645,7 +645,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…で、でも船もないのに[n]どうやって…。",
-   "en": "",
+   "en": "B-but how, when you don't even[n]have a ship...?",
    "at": [
     "16AF",
     "16D1"
@@ -674,7 +674,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ジェノアの飛行機械を使えば[n]あいつらに追いつける！",
-   "en": "",
+   "en": "If we use Genoa's flying[n]machine, we can catch up[n]to them!",
    "at": [
     "174E",
     "1774"
@@ -703,7 +703,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…飛行機械？[n]なんだそれ…！？",
-   "en": "",
+   "en": "A flying machine? What the[n]heck is that...!?",
    "at": [
     "17C7",
     "17DF"
@@ -732,7 +732,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "知らないのかい？[n]しょうがないなぁ、[n]それじゃボクが一から説明…",
-   "en": "",
+   "en": "You don't know? Oh, very well.[n]Then I shall explain it from[n]the very begi--",
    "at": [
     "1860",
     "187C",
@@ -763,7 +763,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "……うぐっ！！",
-   "en": "",
+   "en": "...Mmmph!!",
    "at": [
     "1DD6"
    ],
@@ -790,7 +790,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "レイン、今はラファールに[n]向かうのが先決だ！[n]事情は後で話す、いいな？",
-   "en": "",
+   "en": "Layne, getting to Rafale comes[n]first right now! I'll tell you[n]the story later, got it?",
    "at": [
     "1EDE",
     "1F02",
@@ -821,7 +821,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…わ、わかった、[n]それじゃ今はその飛行機械って[n]のがある場所に急ごう！",
-   "en": "",
+   "en": "G-got it. Then let's hurry to[n]wherever this flying machine[n]thing is!",
    "at": [
     "1FA7",
     "1FC3",
@@ -852,7 +852,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うん、[n]サンキュ、レイン！",
-   "en": "",
+   "en": "Okay! Thanks, Layne!",
    "at": [
     "2070",
     "2082"
@@ -881,7 +881,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…ゴホッ、ゴホッ…",
-   "en": "",
+   "en": "*Cough*, *cough*...",
    "at": [
     "2195"
    ],
@@ -908,7 +908,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…ひどいじゃないか、[n]リリス！",
-   "en": "",
+   "en": "That was mean, Lilith!",
    "at": [
     "229E",
     "22BE"
@@ -937,7 +937,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "ひとがせっかく説明しようと[n]してるのに、無理矢理口を[n]押さえつけるなんてさ！！",
-   "en": "",
+   "en": "Here I was, kindly trying to[n]explain, and you clamped your[n]hand over my mouth!!",
    "at": [
     "2305",
     "232B",
@@ -968,7 +968,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "そんなの後でいくらでも[n]させてあげるわ！",
-   "en": "",
+   "en": "You can explain all you[n]want later!",
    "at": [
     "245C",
     "247E"
@@ -997,7 +997,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…そ、それなら[n]いいんだけど…",
-   "en": "",
+   "en": "W-well, if that's the case, then[n]all right...",
    "at": [
     "24FF",
     "2519"
@@ -1026,7 +1026,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…約束だからね、[n]リリスッ！！",
-   "en": "",
+   "en": "That's a promise, Lilith!!",
    "at": [
     "2566",
     "2582"
@@ -1055,7 +1055,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そ、それじゃ行こうか、[n]レイン…",
-   "en": "",
+   "en": "S-so, shall we go, Layne...?",
    "at": [
     "292F",
     "2953"
@@ -1084,7 +1084,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…あっ、ああ、[n]そうだな…。",
-   "en": "",
+   "en": "Uh, yeah, let's...",
    "at": [
     "29CA",
     "29E4"
@@ -1112,7 +1112,7 @@
    "speaker": "帝国衛兵バルドアーツ",
    "box": "dialogue",
    "jp": "この先は帝国再建の要、ガルバード城塞である。[n]たとえ国民といえど、軍上層部の許可なく[n]通すわけにはいかん。",
-   "en": "",
+   "en": "Ahead lies Galbard Fortress, the cornerstone[n]of the Empire's rebirth. Citizen or not, no one[n]passes without leave from the army's high[n]command.",
    "at": [
     "3114",
     "314C",
@@ -1143,7 +1143,7 @@
    "speaker": "帝国衛兵バルドアーツ",
    "box": "dialogue",
    "jp": "痛い思いをしたくなければ早々に[n]立ち去りたまえ。",
-   "en": "",
+   "en": "If you don't want to get hurt, be gone at once.",
    "at": [
     "3231",
     "325B"
@@ -1171,7 +1171,7 @@
    "speaker": "帝国衛兵ビリースン",
    "box": "dialogue",
    "jp": "我々の任務は、門を見張ること！[n]皇帝陛下よりこの命を申しつかった以上、[n]猫一匹通しはしない！！",
-   "en": "",
+   "en": "Our duty is to watch this gate! His Majesty the[n]Emperor himself gave us this order, so not even[n]a single cat gets through!!",
    "at": [
     "330E",
     "3338",
@@ -1201,7 +1201,7 @@
    "speaker": "帝国衛兵ヴィブパーズ",
    "box": "dialogue",
    "jp": "ここは一般市民の立ち入れる場所ではないぞ！[n]さっさと城下に戻るがよい。",
-   "en": "",
+   "en": "This is no place for ordinary citizens! Get back[n]to the castle town at once.",
    "at": [
     "3425",
     "345B"
@@ -1230,7 +1230,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…セディ、戻っている[n]時間はないよ！",
-   "en": "",
+   "en": "Sedon, there's no time to[n]go back!",
    "at": [
     "34EA",
     "350A"
@@ -1259,7 +1259,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "はやくラファールに[n]向かわなきゃ！",
-   "en": "",
+   "en": "We've got to get to[n]Rafale, quick!",
    "at": [
     "3555",
     "3573"
@@ -1288,7 +1288,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…妙に静かだな…",
-   "en": "",
+   "en": "It's weirdly quiet...",
    "at": [
     "3D95"
    ],
@@ -1315,7 +1315,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…うん、城の中の[n]物々しさが嘘のようだ…",
-   "en": "",
+   "en": "Yeah. After how tense it was[n]inside the castle, you'd never[n]believe it...",
    "at": [
     "3E14",
     "3E30"
@@ -1344,7 +1344,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…兵隊さんもいませんわ…、[n]いったいどうしたのかしら…",
-   "en": "",
+   "en": "There are no soldiers here,[n]either... Whatever could have[n]happened?",
    "at": [
     "3EB5",
     "3EDB"
@@ -1373,7 +1373,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ランドール、[n]ヤツの言っていたことが[n]どうも気にかかる…。",
-   "en": "",
+   "en": "Randall... What he said has[n]really been bugging me...",
    "at": [
     "3F73",
     "3F8D",
@@ -1404,7 +1404,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…あれはいったい、[n]なにを意味してるのか…",
-   "en": "",
+   "en": "What in the world did he mean[n]by it...?",
    "at": [
     "4000",
     "401E"
@@ -1433,7 +1433,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "それに城の地下にあった[n]あの飛行機械！",
-   "en": "",
+   "en": "And then those flying machines[n]underneath the castle!",
    "at": [
     "40A5",
     "40C7"
@@ -1462,7 +1462,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "なんで廃れた帝国に[n]あんなのつくれるんだ！？",
-   "en": "",
+   "en": "How can a fallen Empire build[n]something like that!?",
    "at": [
     "4114",
     "4132"
@@ -1491,7 +1491,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…城塞内で手に入れた情報…[n]その全てが不自然すぎる…",
-   "en": "",
+   "en": "Everything we found out inside[n]the fortress... None of it[n]adds up...",
    "at": [
     "41C8",
     "41EE"
@@ -1520,7 +1520,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…いったい何をしでかそうと[n]しているんだ、ガルバードの[n]奴らは！",
-   "en": "",
+   "en": "What the hell are those[n]Galbard bastards[n]tryin' to pull!?",
    "at": [
     "4275",
     "429B",
@@ -1551,7 +1551,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…なんの音っ！？",
-   "en": "",
+   "en": "What's that noise!?",
    "at": [
     "44F8"
    ],
@@ -1578,7 +1578,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…セディ、あれ！？",
-   "en": "",
+   "en": "Sedon, look at that!?",
    "at": [
     "4806"
    ],
@@ -1605,7 +1605,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…あれは城の地下に[n]あった飛行機械！",
-   "en": "",
+   "en": "Those are the flying machines[n]from under the castle!",
    "at": [
     "54A2",
     "54C0"
@@ -1634,7 +1634,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "みんな東の方に向かって[n]飛んで行ったが…",
-   "en": "",
+   "en": "They all flew off to[n]the east...",
    "at": [
     "553F",
     "5561"
@@ -1663,7 +1663,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…あっちは確か[n]ラファールがあるほう…",
-   "en": "",
+   "en": "Surely Rafale lies in that[n]direction...",
    "at": [
     "55E0",
     "55FA"
@@ -1692,7 +1692,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "やはり奴ら、あの空飛ぶ船で[n]ラファールを襲う気かっ！",
-   "en": "",
+   "en": "I knew it! Those bastards mean[n]to hit Rafale with those[n]flying ships!",
    "at": [
     "567F",
     "56A5"
@@ -1721,7 +1721,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…大変だ！[n]早くビネア王女に[n]伝えないとっ！！",
-   "en": "",
+   "en": "Oh no! We have to tell Queen[n]Vinea right away!!",
    "at": [
     "572C",
     "5742",
@@ -1752,7 +1752,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…し、しかしあんなのに[n]追いつけるのか？",
-   "en": "",
+   "en": "B-but can we catch up to[n]things like that?",
    "at": [
     "5939",
     "595B"
@@ -1781,7 +1781,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そ、それは…",
-   "en": "",
+   "en": "W-well...",
    "at": [
     "5AC2"
    ],
@@ -1808,7 +1808,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…せめてボクの[n]飛行機械が使えれば…",
-   "en": "",
+   "en": "If only we could use my flying[n]machine, at least...",
    "at": [
     "5B4B",
     "5B65"
@@ -1837,7 +1837,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…魔法石さえ…[n]魔法石さえあれば…！",
-   "en": "",
+   "en": "A magic stone... If only we had[n]a magic stone...!",
    "at": [
     "5BE8",
     "5C02"
@@ -1866,7 +1866,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…魔法石があれば、あの[n]空飛ぶ船に追いつけるのか？",
-   "en": "",
+   "en": "If ya had a magic stone, ya[n]could catch up to those[n]flying ships?",
    "at": [
     "5FA6",
     "5FC8"
@@ -1895,7 +1895,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ああ、魔力の宿る石があれば[n]私らがここまで乗ってきた[n]飛行機械が使えるんだ。",
-   "en": "",
+   "en": "Yeah. With a stone that[n]holds magic power, we could[n]use the flying machine we[n]rode here in.",
    "at": [
     "60CF",
     "60F7",
@@ -1926,7 +1926,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…これでいけるか！？",
-   "en": "",
+   "en": "Will this do the trick!?",
    "at": [
     "61A5"
    ],
@@ -1953,7 +1953,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "あっ、魔法石！！",
-   "en": "",
+   "en": "Ah! A magic stone!!",
    "at": [
     "64B2"
    ],
@@ -1980,7 +1980,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…以前、賊退治の仕事の時に[n]そいつらが持ってた宝石さ。",
-   "en": "",
+   "en": "Some thieves had this gem on[n]'em, back when I was on a job[n]huntin' 'em down.",
    "at": [
     "65AF",
     "65D5"
@@ -2009,7 +2009,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "銃の飾りに丁度よかったんで[n]こうして、グリップに[n]ハメ込んでんのさ。",
-   "en": "",
+   "en": "It made a nice decoration for[n]my gun, so I stuck it in the[n]grip here.",
    "at": [
     "662C",
     "6652",
@@ -2040,7 +2040,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…結構気に入ってんだが、[n]この状況じゃ仕方がねぇ。[n]お前らにくれてやるよ。",
-   "en": "",
+   "en": "I kinda like it, but with things[n]like this, I got no choice. It's[n]all yours.",
    "at": [
     "66C1",
     "66E5",
@@ -2057,7 +2057,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "[!0][#50]　　セディ達[#70]は[#40]魔法石[#70]を手に入れた！　　　",
-   "en": "",
+   "en": "[!0][#50]　　Sedon's party[#70] got a [#40]magic stone[#70]!",
    "at": [
     "67C1"
    ],
@@ -2084,7 +2084,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…よし、その魔法石があれば[n]ジェノアの機械でラファール[n]まで飛べる。",
-   "en": "",
+   "en": "All right! With that magic stone, Genoa's[n]machine can fly us all the way to Rafale.",
    "at": [
     "68FB",
     "6921",
@@ -2115,7 +2115,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "セディ、急ぎましょう！",
-   "en": "",
+   "en": "Sedon, let us hurry!",
    "at": [
     "69C7"
    ],
@@ -2128,7 +2128,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "早くラファールの人たちに[n]このことを知らせないとっ！",
-   "en": "",
+   "en": "We must let the people of Rafale know[n]about this at once!",
    "at": [
     "69EE",
     "6A12"
@@ -2157,7 +2157,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…うん、行こう！！",
-   "en": "",
+   "en": "Yeah, let's go!!",
    "at": [
     "6B92"
    ],

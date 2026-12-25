@@ -18,7 +18,7 @@
    "speaker": "バスタル",
    "box": "dialogue",
    "jp": "ラファールは城下ごと湖の上に建てられた[n]湖上の都、湖はそのまま水路となり、[n]僕たちの暮らしを潤してくれている。",
-   "en": "",
+   "en": "Rafale, castle town and all, is built on top of a[n]lake. It's a city on the water, and the lake[n]itself becomes the canals that enrich our lives.",
    "at": [
     "01A7",
     "01D9",
@@ -49,7 +49,7 @@
    "speaker": "バスタル",
    "box": "dialogue",
    "jp": "自然の恵みに育まれたこの国に生を受ける、[n]これ以上の喜びが果たしてこの世に[n]あるだろうか！？",
-   "en": "",
+   "en": "To be born in this country, nurtured by the[n]blessings of nature! Could there be any greater[n]joy in this world!?",
    "at": [
     "02BC",
     "02F0",
@@ -79,7 +79,7 @@
    "speaker": "キャロット",
    "box": "dialogue",
    "jp": "礼拝堂の横に小さな建物があるでしょ？[n]あれは子供達に世界の摂理や、文化を教える[n]“学校”と呼ばれる施設なのよ。",
-   "en": "",
+   "en": "See the little building next to the chapel?[n]It's what's called a \"school,\" a place that[n]teaches children about culture and the laws[n]of the world.",
    "at": [
     "03C7",
     "03F7",
@@ -110,7 +110,7 @@
    "speaker": "キャロット",
    "box": "dialogue",
    "jp": "君達と同じくらいの歳の子供が、[n]毎日文字の書き方、数の数え方なんかを[n]お勉強しているわ。[ ]",
-   "en": "",
+   "en": "Every day, children about your age study[n]there. They learn how to write, how to count,[n]and so on.[ ]",
    "at": [
     "04DE",
     "0508",
@@ -141,7 +141,7 @@
    "speaker": "キャロット",
    "box": "dialogue",
    "jp": "どうせだから、君達も教わっていけば？",
-   "en": "",
+   "en": "Since you're here, why don't you all go and have[n]a lesson too?",
    "at": [
     "05E0"
    ],
@@ -168,7 +168,7 @@
    "speaker": "テディ",
    "box": "dialogue",
    "jp": "…ここはがっこうっていうんだよ。[n]僕たち毎日ここでべんきょうしてるんだ。",
-   "en": "",
+   "en": "This is what you call a school. We come here to[n]study every single day.",
    "at": [
     "069B",
     "06C7"
@@ -196,7 +196,7 @@
    "speaker": "エストラーク",
    "box": "dialogue",
    "jp": "なんでもラファールと北の港町ノベールとを[n]結ぶ橋が、何者かに壊されていたそうだな。",
-   "en": "",
+   "en": "I hear somebody's wrecked the bridge between[n]Rafale and Nober, the port town up north.",
    "at": [
     "0791",
     "07C5"
@@ -225,7 +225,7 @@
    "speaker": "エストラーク",
    "box": "dialogue",
    "jp": "これじゃ、当分ノベールには行き来できないな。[n]…まったく、もうすぐ他の町からも大勢人が[n]集まる建国祭だってのにどうしたものか…。",
-   "en": "",
+   "en": "Nobody will be going to Nober and back for a[n]while. And with the Founding Festival coming[n]up, when crowds come in from other towns! What[n]a mess...",
    "at": [
     "0884",
     "08BC",
@@ -256,7 +256,7 @@
    "speaker": "エストラーク",
    "box": "dialogue",
    "jp": "…おいおい、なんでもガーナの大釣り橋が[n]何者かに壊されてたっていうじゃねぇか！",
-   "en": "",
+   "en": "Hey, hey, they're saying somebody's gone and[n]wrecked the Great Bridge of Garna!",
    "at": [
     "09B5",
     "09E7"
@@ -285,7 +285,7 @@
    "speaker": "エストラーク",
    "box": "dialogue",
    "jp": "ついこないだ北の橋が壊されたと思ったら、[n]今度はガーナまで…",
-   "en": "",
+   "en": "Just the other day it was the northern bridge,[n]and now Garna, too...",
    "at": [
     "0AA4",
     "0AD8"
@@ -314,7 +314,7 @@
    "speaker": "エストラーク",
    "box": "dialogue",
    "jp": "…もうすぐ記念すべき建国１００周年祭典だと[n]いうのに、これじゃノベールやハイラッドから[n]誰もこの国に来られないじゃないか！",
-   "en": "",
+   "en": "It's almost time for the grand festival, our[n]country's 100th anniversary, and now nobody[n]can get here from Nober or Hailad!",
    "at": [
     "0B81",
     "0BB7",
@@ -344,7 +344,7 @@
    "speaker": "ディスティ",
    "box": "dialogue",
    "jp": "お魚さんっていいよね…。",
-   "en": "",
+   "en": "Aren't fishies wonderful...?",
    "at": [
     "0CAA"
    ],
@@ -371,7 +371,7 @@
    "speaker": "ディスティ",
    "box": "dialogue",
    "jp": "この透き通った水の流れに身をまかして、[n]自分だけの時を愉しむ…。",
-   "en": "",
+   "en": "They just drift along in this crystal-clear[n]water, enjoying a time that's all their own...",
    "at": [
     "0D57",
     "0D89"
@@ -400,7 +400,7 @@
    "speaker": "ディスティ",
    "box": "dialogue",
    "jp": "…私たちもお魚さんのように、[n]時を過ごせたらどんなに楽しいか…[n]想像しただけで、心が踊ってしまいます。",
-   "en": "",
+   "en": "Oh, how lovely it would be if we could spend our[n]time the way the fishies do... Just imagining it[n]sets my heart dancing.",
    "at": [
     "0E36",
     "0E5E",
@@ -430,7 +430,7 @@
    "speaker": "ティリー",
    "box": "dialogue",
    "jp": "うちの主人ったら建国祭のことしか頭にないの。[n]…もうすぐお祭りだ、お祭りだって。",
-   "en": "",
+   "en": "My husband's got nothing in his head but the[n]Founding Festival. It's \"Almost festival time!\"[n]this and \"Festival!\" that.",
    "at": [
     "0F49",
     "0F81"
@@ -459,7 +459,7 @@
    "speaker": "ティリー",
    "box": "dialogue",
    "jp": "毎日がお祭りのような生活をしているくせにね。[n]ホント、男の人って祭り好きで困っちゃうわ。",
-   "en": "",
+   "en": "And him, living like every day's a festival[n]already! Honestly, men and their festivals. What[n]can you do with them?",
    "at": [
     "1036",
     "106E"
@@ -488,7 +488,7 @@
    "speaker": "カーチス",
    "box": "dialogue",
    "jp": "…その筋の情報によれば、確かにこの辺りに[n]例のブツを売ってくれる店があるはずなのだが。",
-   "en": "",
+   "en": "According to certain sources, there should[n]definitely be a shop around here that sells[n]the goods.",
    "at": [
     "1131",
     "1165"
@@ -517,7 +517,7 @@
    "speaker": "カーチス",
    "box": "dialogue",
    "jp": "…う～ん、おかしいなぁ。",
-   "en": "",
+   "en": "Hmmm, that's odd.",
    "at": [
     "1224"
    ],
@@ -543,7 +543,7 @@
    "speaker": "衛兵バルディーン",
    "box": "dialogue",
    "jp": "最近、この国に“銃”と呼ばれる謎の武器を[n]持ち込んでは売買している輩がいるらしい…",
-   "en": "",
+   "en": "Lately, it seems there are people bringing[n]mysterious weapons called \"guns\" into this[n]country and dealing in them...",
    "at": [
     "12DD",
     "1311"
@@ -572,7 +572,7 @@
    "speaker": "衛兵バルディーン",
    "box": "dialogue",
    "jp": "なんとかその場所を突き止めようと[n]こうして町中を警備しているんだが、[n]全然それらしいヤツは見つからん…。",
-   "en": "",
+   "en": "I'm patrolling the whole town to track down[n]where they're doing it, but I haven't found[n]anyone who looks the part...",
    "at": [
     "13D4",
     "1400",
@@ -603,7 +603,7 @@
    "speaker": "衛兵バルディーン",
    "box": "dialogue",
    "jp": "まったく、[n]どこに隠れているんだか…。",
-   "en": "",
+   "en": "Blast it, where are they hiding...?",
    "at": [
     "14EB",
     "1501"
@@ -631,7 +631,7 @@
    "speaker": "エイン",
    "box": "dialogue",
    "jp": "ラファール王室は建国以来、女性が王位を[n]継承するのがしきたりとなっています。",
-   "en": "",
+   "en": "Ever since the country was founded, it has[n]been the custom in Rafale's royal family for[n]women to inherit the throne.",
    "at": [
     "15B2",
     "15E4"
@@ -660,7 +660,7 @@
    "speaker": "エイン",
    "box": "dialogue",
    "jp": "…しかし、なぜか初代国王だけは[n]男だったと聞きます。[n]いったいどうしてなんでしょうかね？",
-   "en": "",
+   "en": "And yet, for some reason, I hear that the very[n]first ruler was a man. Now why would that be,[n]I wonder?",
    "at": [
     "1699",
     "16C3",
@@ -690,7 +690,7 @@
    "speaker": "マドール",
    "box": "dialogue",
    "jp": "この像は青い目の竜が悪しき地の民を滅ぼす[n]人気小説『竜と地の決戦』に出てくる[n]ドラゴンを型どったものだ。",
-   "en": "",
+   "en": "This statue is the dragon from the popular[n]novel \"The Final Battle of Dragon and Earth.\" In[n]it, a blue-eyed dragon destroys the wicked[n]people of the earth.",
    "at": [
     "179E",
     "17D2",
@@ -721,7 +721,7 @@
    "speaker": "マドール",
    "box": "dialogue",
    "jp": "しかし、物語の竜を町の真ん中に飾るなんて、[n]この国もなかなか粋な計らいをするねぇ。",
-   "en": "",
+   "en": "Still, putting a dragon from a story right in[n]the middle of town! This country's got style, I'll[n]give it that.",
    "at": [
     "18AD",
     "18E3"
@@ -749,7 +749,7 @@
    "speaker": "ジーン",
    "box": "dialogue",
    "jp": "母さんが礼拝堂に行って来いってうるさいんだ。[n]…でも僕は神だの悪魔だのって、[n]非現実的なことは信じないタチでね。",
-   "en": "",
+   "en": "Mother keeps nagging me to go to chapel. But[n]gods and demons and unrealistic stuff like that?[n]I'm just not the type to believe in it.",
    "at": [
     "19A0",
     "19D8",
@@ -780,7 +780,7 @@
    "speaker": "ジーン",
    "box": "dialogue",
    "jp": "それでこうして礼拝が終わるまで、[n]外で時間を潰してるってわけさ。",
-   "en": "",
+   "en": "So here I am, killing time outside until the[n]service is over.",
    "at": [
     "1AB5",
     "1AE1"
@@ -808,7 +808,7 @@
    "speaker": "レイス",
    "box": "dialogue",
    "jp": "王都ラファールの国自慢は星の数ほどあるけど、[n]特筆すべきはやっぱり無敗の軍隊ね！",
-   "en": "",
+   "en": "The royal capital Rafale has as many things to[n]boast of as there are stars, but the best of[n]all has got to be our undefeated army!",
    "at": [
     "1B9D",
     "1BD5"
@@ -837,7 +837,7 @@
    "speaker": "レイス",
    "box": "dialogue",
    "jp": "北西の国フェアルードなんて、私たちの誇り、[n]ラファール騎士団が助けてあげたような[n]もンなんだから！",
-   "en": "",
+   "en": "Take Fairoud, that country in the northwest.[n]Why, you could say our pride and joy, the[n]Knights of Rafale, saved the whole place!",
    "at": [
     "1C88",
     "1CBE",
@@ -868,7 +868,7 @@
    "speaker": "レイス",
    "box": "dialogue",
    "jp": "たいへんなの、たいへんなの！[n]今朝、我が国自慢の兵隊さん達が血相変えて[n]町の外に出ていったの！",
-   "en": "",
+   "en": "It's terrible, just terrible! This morning our[n]country's proud soldiers went rushing out of[n]town, white as sheets!",
    "at": [
     "1D95",
     "1DBD",
@@ -899,7 +899,7 @@
    "speaker": "レイス",
    "box": "dialogue",
    "jp": "高貴で誇り高いラファールの兵隊さんが[n]あんなに焦っている顔を見たの、[n]私初めて！！",
-   "en": "",
+   "en": "The noble, proud soldiers of Rafale! I've never[n]seen them look so panicked in all my life!!",
    "at": [
     "1E98",
     "1EC8",
@@ -929,7 +929,7 @@
    "speaker": "謎の男３",
    "box": "dialogue",
    "jp": "ニャニャニャニャ～ァ…。",
-   "en": "",
+   "en": "Meow meow meow meooow...",
    "at": [
     "1F97"
    ],
@@ -956,7 +956,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…どうやら今日中にはお城に[n]入れないみたいだね。",
-   "en": "",
+   "en": "It looks like they won't let us[n]into the castle today.",
    "at": [
     "28FC",
     "2922"
@@ -985,7 +985,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…まあ、いいじゃん。[n]明日になれば入れてもらえる[n]かもしれないってんだから。",
-   "en": "",
+   "en": "Ah, who cares? They said they[n]might let us in tomorrow,[n]didn't they?",
    "at": [
     "29AA",
     "29CA",
@@ -1016,7 +1016,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…うん、そうだね。",
-   "en": "",
+   "en": "Yeah, you're right.",
    "at": [
     "2A4C"
    ],
@@ -1043,7 +1043,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "明日になれば女王様が[n]ミュウの故郷探しの手助けを[n]してくれるかもしれないんだ。",
-   "en": "",
+   "en": "Tomorrow, the queen might[n]help us look for May's home.",
    "at": [
     "2AA0",
     "2AC0",
@@ -1074,7 +1074,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "女王様が手伝ってくれれば、[n]きっとすぐ見つかるよ！",
-   "en": "",
+   "en": "If the queen helps us, I'm sure[n]we'll find it in no time!",
    "at": [
     "2B44",
     "2B6A"
@@ -1103,7 +1103,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…えっ、ええ……。",
-   "en": "",
+   "en": "Oh... Y-yes...",
    "at": [
     "2BF4"
    ],
@@ -1130,7 +1130,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "セディ、それじゃ明日までは[n]時間があるってわけだよな。",
-   "en": "",
+   "en": "So, Sedon, that means we've[n]got time to kill until[n]tomorrow, right?",
    "at": [
     "2C89",
     "2CAF"
@@ -1159,7 +1159,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "宿屋に行こうぜ、宿屋に！",
-   "en": "",
+   "en": "Then let's hit the inn! The inn!",
    "at": [
     "2D0B"
    ],
@@ -1186,7 +1186,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "みんな長旅で疲れてるし、[n]宿でリフレッシュしなきゃ！",
-   "en": "",
+   "en": "Everyone's worn out from the[n]long trip. We've gotta freshen[n]up at an inn!",
    "at": [
     "2D65",
     "2D89"
@@ -1215,7 +1215,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うん、そうだね。[n]それじゃ宿屋に行こうか。",
-   "en": "",
+   "en": "Yeah, good idea. Let's go to[n]the inn, then.",
    "at": [
     "2E17",
     "2E33"
@@ -1244,7 +1244,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "宿屋、宿屋ッ！！",
-   "en": "",
+   "en": "The inn! The inn!!",
    "at": [
     "2EC3"
    ],
@@ -1271,7 +1271,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…しかし我が国の常識が[n]この国の非常識とは[n]ショックだなぁ……。",
-   "en": "",
+   "en": "Still, it's a shock... What's[n]common sense in my country is[n]nonsense in this one...",
    "at": [
     "31AE",
     "31D0",
@@ -1302,7 +1302,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…レイン、さっきから[n]なんか悩んでるみたいだけど[n]いったいどうしたんだ？",
-   "en": "",
+   "en": "Layne, you've been brooding[n]over something for a while[n]now. What's eating you?",
    "at": [
     "3349",
     "3369",
@@ -1333,7 +1333,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…きっと自分の国とこの国の[n]しきたりが違うんでショックを[n]受けてるんじゃないかな…。",
-   "en": "",
+   "en": "I think he's in shock because[n]the customs here are so[n]different from his own[n]country's...",
    "at": [
     "3419",
     "343F",
@@ -1364,7 +1364,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…どういうこと？",
-   "en": "",
+   "en": "What do you mean?",
    "at": [
     "356B"
    ],
@@ -1391,7 +1391,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…レインはこう見えても[n]フェアルードの王子様[n]なんだよ。",
-   "en": "",
+   "en": "He may not look it, but Layne[n]is the prince of Fairoud.",
    "at": [
     "35EF",
     "3611",
@@ -1422,7 +1422,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ええええっ！？[n]このちゃらんぽらんな男が[n]一国の王子様っ！？",
-   "en": "",
+   "en": "Whaaaat!? This[n]good-for-nothing is a real[n]live prince!?",
    "at": [
     "3733",
     "374F",
@@ -1453,7 +1453,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…レ、レインって[n]王子様だったの！？",
-   "en": "",
+   "en": "L-Layne... is a prince!?",
    "at": [
     "37F4",
     "3810"
@@ -1482,7 +1482,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "べつに気にしなくていいよ、[n]本人はそう呼ばれるのを[n]いやがってるし。",
-   "en": "",
+   "en": "You don't have to treat him[n]any differently. He hates[n]being called that anyway.",
    "at": [
     "3891",
     "38B7",
@@ -1513,7 +1513,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "そ、そうなのか…？",
-   "en": "",
+   "en": "I-is that so...?",
    "at": [
     "3926"
    ],
@@ -1540,7 +1540,7 @@
    "speaker": "キュイ",
    "box": "dialogue",
    "jp": "…ねえねえ。",
-   "en": "",
+   "en": "Hey, hey.",
    "at": [
     "3A1D"
    ],
@@ -1567,7 +1567,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "なんだい、キュイ？",
-   "en": "",
+   "en": "What is it, Kyui?",
    "at": [
     "3A98"
    ],
@@ -1594,7 +1594,7 @@
    "speaker": "キュイ",
    "box": "dialogue",
    "jp": "その“おうじさま”[n]っておいしい？",
-   "en": "",
+   "en": "Does a \"prince\" taste good?",
    "at": [
     "3AE7",
     "3B05"
@@ -1651,7 +1651,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…い、いや、あんまり[n]おいしくないと思うよ…。",
-   "en": "",
+   "en": "Uh, n-no, I don't think they[n]taste very good...",
    "at": [
     "3BA1",
     "3BC1"
@@ -1680,7 +1680,7 @@
    "speaker": "キュイ",
    "box": "dialogue",
    "jp": "…な～んだ、[n]つまんないの。",
-   "en": "",
+   "en": "Aww... That's no fun.",
    "at": [
     "3C16",
     "3C2E"
@@ -1709,7 +1709,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…う～っ、[n]…それじゃ俺は今まで[n]変な国の王子だったのか…？",
-   "en": "",
+   "en": "Ugh... So all this time, I've been[n]the prince of a weird[n]country...?",
    "at": [
     "3CBA",
     "3CD0",
@@ -1768,7 +1768,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…さっ、さあみんな、[n]宿屋に行こうか！！",
-   "en": "",
+   "en": "C-come on, everyone, let's go[n]to the inn!!",
    "at": [
     "3E3B",
     "3E5B"
@@ -1797,7 +1797,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "う～っ…。",
-   "en": "",
+   "en": "Ugh...",
    "at": [
     "3EDC"
    ],

@@ -19,7 +19,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…ここは！？",
-   "en": "",
+   "en": "What is this place!?",
    "at": [
     "02FA"
    ],
@@ -46,7 +46,7 @@
    "speaker": "ゲイト",
    "box": "dialogue",
    "jp": "…どうやらこの先が[n]城の中心部に繋がっている[n]ようですが…。",
-   "en": "",
+   "en": "It seems the way ahead leads[n]to the heart of the castle...",
    "at": [
     "037A",
     "0398",
@@ -77,7 +77,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…中心部に行けば、[n]この城を止められるかも[n]しれないわね。",
-   "en": "",
+   "en": "If we can reach the center,[n]we might be able to stop[n]this castle.",
    "at": [
     "040C",
     "042A",
@@ -108,7 +108,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…よし、急ごう！！",
-   "en": "",
+   "en": "All right, let's hurry!!",
    "at": [
     "04CE"
    ],
@@ -135,7 +135,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "…まさかこの世界の人間が[n]こんな所まで来るとはな……。",
-   "en": "",
+   "en": "Well, well... To think that[n]humans of this world would[n]make it to such a place...",
    "at": [
     "0573",
     "0597"
@@ -164,7 +164,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "……だれっ！！？",
-   "en": "",
+   "en": "Who's there!!?",
    "at": [
     "0627"
    ],
@@ -191,7 +191,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…あいつはっ！[n]それにあの女ッ…！！",
-   "en": "",
+   "en": "It's him! And that woman...!!",
    "at": [
     "06B0",
     "06CA"
@@ -220,7 +220,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "…この時代でなら、苦労なく[n]私の野望が果たせると思った[n]のだが、どこの世界にもそれを[n]邪魔する存在がいるものだ…。",
-   "en": "",
+   "en": "In this age, I thought I could[n]fulfill my ambition with ease.[n]But every world, it seems, has[n]those who get in the way...",
    "at": [
     "089D",
     "08C3",
@@ -253,7 +253,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "……しかしそれもここまでだ。[n]貴様ら人間など、この私や[n]アルファの前では無力に[n]等しい。",
-   "en": "",
+   "en": "...But this is as far as you go.[n]Before me and Alpha, you[n]humans are all but powerless.",
    "at": [
     "097F",
     "09A7",
@@ -286,7 +286,7 @@
    "speaker": "アルファ",
    "box": "dialogue",
    "jp": "…ふふふふっ。",
-   "en": "",
+   "en": "Hee hee hee hee...",
    "at": [
     "0A6B"
    ],
@@ -313,7 +313,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "…まあ遅かれ早かれ失う命だ、[n]恐れることはない…。",
-   "en": "",
+   "en": "Well, you would lose those lives[n]sooner or later. There is[n]nothing to fear...",
    "at": [
     "0AFD",
     "0B25"
@@ -342,7 +342,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…なんだとっ！！",
-   "en": "",
+   "en": "What did you say!?",
    "at": [
     "0BAD"
    ],
@@ -369,7 +369,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "さあ死ぬがいい！！[n]二度とこの世界に人間など[n]というふざけた命が生まれぬ[n]為に！",
-   "en": "",
+   "en": "Now, die!! So that never[n]again shall this world give[n]birth to that farce of a[n]life called man!",
    "at": [
     "0C0F",
     "0C2D",
@@ -402,7 +402,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "我が僕、ジェダイよ！！[n]あのこざかしい者どもを[n]この世から葬りされ！！",
-   "en": "",
+   "en": "Jedai, my servant!! Bury these[n]impudent wretches, and rid[n]this world of them!!",
    "at": [
     "0CCF",
     "0CF1",
@@ -433,7 +433,7 @@
    "speaker": "帝王ジェダイ",
    "box": "dialogue",
    "jp": "…はっ、仰せのままに……。",
-   "en": "",
+   "en": "...Yes... As you command...",
    "at": [
     "0DA3"
    ],
@@ -460,7 +460,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…なんでガルバードの帝王が[n]あんな奴の言うことを…！！",
-   "en": "",
+   "en": "Why's the Emperor of Galbard[n]taking orders from a guy like[n]him...!?",
    "at": [
     "104D",
     "1073"
@@ -489,7 +489,7 @@
    "speaker": "帝王ジェダイ",
    "box": "dialogue",
    "jp": "…我々人間はこの世に存在[n]してはならぬ者…。",
-   "en": "",
+   "en": "We humans... must not be[n]allowed to exist in this[n]world...",
    "at": [
     "1107",
     "112B"
@@ -518,7 +518,7 @@
    "speaker": "帝王ジェダイ",
    "box": "dialogue",
    "jp": "…人は災いを呼び、[n]災いは世界を滅ぼす……。",
-   "en": "",
+   "en": "Man calls forth calamity... and[n]calamity destroys the world...",
    "at": [
     "1185",
     "11A3"
@@ -547,7 +547,7 @@
    "speaker": "帝王ジェダイ",
    "box": "dialogue",
    "jp": "…そして滅んだ世界は、[n]二度と元には戻らぬ……。",
-   "en": "",
+   "en": "And a world once destroyed...[n]shall never be as it was...",
    "at": [
     "1203",
     "1225"
@@ -576,7 +576,7 @@
    "speaker": "帝王ジェダイ",
    "box": "dialogue",
    "jp": "…人は災いの元凶！！！[n]滅べ、愚かなる地の民ども！！",
-   "en": "",
+   "en": "Man is the root of all[n]calamity!!! Perish, you foolish[n]people of the earth!!",
    "at": [
     "12B7",
     "12D9"
@@ -605,7 +605,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "ほほう、この私が肉体を[n]強化してやったジェダイを[n]破るとはな……。",
-   "en": "",
+   "en": "Oho. So you have beaten[n]Jedai, whose body I[n]strengthened with my own[n]hands...",
    "at": [
     "198F",
     "19B1",
@@ -636,7 +636,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "…私自身、貴様たちを[n]あなどっていたのかもしれん。",
-   "en": "",
+   "en": "Perhaps I, too, have been[n]taking you too lightly.",
    "at": [
     "1A37",
     "1A57"
@@ -665,7 +665,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "しかしこの時代にもこれ程まで[n]己の潜在能力を発揮できる[n]人間が生まれ始めて[n]いたとはな。",
-   "en": "",
+   "en": "To think that humans able to[n]draw out this much of their[n]potential were already being[n]born in this age.",
    "at": [
     "1AC5",
     "1AED",
@@ -698,7 +698,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "やはり一刻も早く愚かな[n]人間どもをこの世から[n]消し去らねばなるまい…。",
-   "en": "",
+   "en": "Then I must indeed wipe you[n]foolish humans from this world[n]without delay...",
    "at": [
     "1B8D",
     "1BAF",
@@ -729,7 +729,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "…いくぞ、アルファ！",
-   "en": "",
+   "en": "Come, Alpha!",
    "at": [
     "1C39"
    ],
@@ -756,7 +756,7 @@
    "speaker": "アルファ",
    "box": "dialogue",
    "jp": "…はっ、マーシュ様！！",
-   "en": "",
+   "en": "Yes, Marsh-sama!!",
    "at": [
     "1CC3"
    ],
@@ -783,7 +783,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…あいつら、逃げるわっ！！",
-   "en": "",
+   "en": "They're getting away!!",
    "at": [
     "2157"
    ],
@@ -810,7 +810,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…みんな、追うぞ！！！",
-   "en": "",
+   "en": "After them, everyone!!!",
    "at": [
     "21E5"
    ],

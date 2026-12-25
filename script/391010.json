@@ -18,7 +18,7 @@
    "speaker": "謎の声",
    "box": "dialogue",
    "jp": "ふふふっ、またカモがきやがったぜ！！",
-   "en": "",
+   "en": "Heh heh heh, more suckers for the plucking!!",
    "at": [
     "0292"
    ],
@@ -44,7 +44,7 @@
    "speaker": "謎の声２",
    "box": "dialogue",
    "jp": "どうやらガキばかりのようですぜ。[n]これなら今回の仕事は楽勝ダスね！",
-   "en": "",
+   "en": "Looks like nuthin' but brats, boss. Dis job's[n]gonna be a cinch, dat's right!",
    "at": [
     "0349",
     "0375"
@@ -73,7 +73,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……ん？",
-   "en": "",
+   "en": "...Hm?",
    "at": [
     "05EB"
    ],
@@ -100,7 +100,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……レイン、[n]なにか言った？",
-   "en": "",
+   "en": "...Layne, did you say[n]something?",
    "at": [
     "06A7",
     "06BF"
@@ -129,7 +129,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……いいや、なにも。",
-   "en": "",
+   "en": "...Nope, nothing.",
    "at": [
     "073C"
    ],
@@ -156,7 +156,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミュウは……？",
-   "en": "",
+   "en": "How about you, May...?",
    "at": [
     "0844"
    ],
@@ -183,7 +183,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "……いいえ、なにも……。",
-   "en": "",
+   "en": "...No, I did not say anything...",
    "at": [
     "08C1"
    ],
@@ -210,7 +210,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……おかしいな、[n]確かに今、誰かの話し声が[n]聞こえたんだけど……。",
-   "en": "",
+   "en": "...That's funny. I'm sure I[n]heard somebody talking[n]just now...",
    "at": [
     "0916",
     "0932",
@@ -241,7 +241,7 @@
    "speaker": "謎の声",
    "box": "dialogue",
    "jp": "こっちだ、バカガキども！！",
-   "en": "",
+   "en": "Over here, you stupid brats!!",
    "at": [
     "09FC"
    ],
@@ -268,7 +268,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……だれだっ！！？",
-   "en": "",
+   "en": "...Who's there!?",
    "at": [
     "0ACF"
    ],
@@ -294,7 +294,7 @@
    "speaker": "盗賊１",
    "box": "dialogue",
    "jp": "……おっ、こいつらガキのくせになかなかいい[n]ナリしてやがるな。",
-   "en": "",
+   "en": "...Oho, these brats are dressed up pretty fancy[n]for their age.",
    "at": [
     "0DB7",
     "0DED"
@@ -323,7 +323,7 @@
    "speaker": "盗賊１",
    "box": "dialogue",
    "jp": "……真ん中の小僧以外はな。",
-   "en": "",
+   "en": "...All but the squirt in the middle.",
    "at": [
     "0E8A"
    ],
@@ -349,7 +349,7 @@
    "speaker": "盗賊２",
    "box": "dialogue",
    "jp": "そんじゃ、残りの２人を狙えばいいんで[n]ヤンスね？",
-   "en": "",
+   "en": "So we just gotta go for da other two,[n]right, boss?",
    "at": [
     "0F35",
     "0F65"
@@ -378,7 +378,7 @@
    "speaker": "盗賊１",
    "box": "dialogue",
    "jp": "おう。[n]それに右の女はなかなか上物だな。[n]いろいろとたのしめそうだ。",
-   "en": "",
+   "en": "Yeah. And that girl on the right's a real[n]prize. I can think of all kinds of ways to[n]have fun with her.",
    "at": [
     "0FFA",
     "100C",
@@ -408,7 +408,7 @@
    "speaker": "盗賊３",
    "box": "dialogue",
    "jp": "そんじゃあ、右の女は生け捕りにしやしょう！",
-   "en": "",
+   "en": "Den let's take da girl on da right alive, boss!",
    "at": [
     "10E3"
    ],
@@ -435,7 +435,7 @@
    "speaker": "盗賊１",
    "box": "dialogue",
    "jp": "よし！[n]野郎ども、行くぞ！！！",
-   "en": "",
+   "en": "Right! Let's get 'em, boys!!",
    "at": [
     "1198",
     "11AA"
@@ -464,7 +464,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……うわっ、盗賊だっ！！[n]どうしよう、レイン、ミュウ！",
-   "en": "",
+   "en": "...Whoa, thieves!! What do we[n]do, Layne, May!?",
    "at": [
     "135A",
     "137E"
@@ -493,7 +493,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "戦いましょう、セディ！[n]他に道はありませんわ！",
-   "en": "",
+   "en": "We must fight, Sedon! There is[n]no other way!",
    "at": [
     "1489",
     "14AB"
@@ -522,7 +522,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "そうですよね、レインさん？",
-   "en": "",
+   "en": "Is that not so, Layne-san?",
    "at": [
     "14FE"
    ],
@@ -549,7 +549,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……えっ！？[n]……そ、そうだね……。",
-   "en": "",
+   "en": "...Huh!? ...R-right, sure...",
    "at": [
     "15CC",
     "15E4"
@@ -578,7 +578,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "それじゃ行きましょう、[n]セディ、レインさん！",
-   "en": "",
+   "en": "Then let us go, Sedon,[n]Layne-san!",
    "at": [
     "1669",
     "168B"
@@ -606,7 +606,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "ちょっと待ちなっ！！",
-   "en": "",
+   "en": "Hold it right there!!",
    "at": [
     "172A"
    ],
@@ -633,7 +633,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "……私たちも、[n]助太刀してやるよ。",
-   "en": "",
+   "en": "...We'll back you up.",
    "at": [
     "1C72",
     "1C8C"
@@ -661,7 +661,7 @@
    "speaker": "小さな男の子",
    "box": "dialogue",
    "jp": "してやるよ。",
-   "en": "",
+   "en": "Back you up.",
    "at": [
     "1D13"
    ],
@@ -688,7 +688,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "君たちは……",
-   "en": "",
+   "en": "You're the ones who...",
    "at": [
     "1D8E"
    ],
@@ -715,7 +715,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "ここいらの盗賊は腕が[n]立つからな。[n]そう簡単には勝てないぜ。",
-   "en": "",
+   "en": "The thieves in these parts[n]know how to fight. They won't[n]go down easy.",
    "at": [
     "1E11",
     "1E31",
@@ -746,7 +746,7 @@
    "speaker": "小さな男の子",
    "box": "dialogue",
    "jp": "そうだ、勝てないぜ。",
-   "en": "",
+   "en": "Yeah, they won't go down easy.",
    "at": [
     "1EA4"
    ],
@@ -773,7 +773,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……んなこと言って、[n]後でたんまり助太刀料[n]取るんじゃねえだろうな？",
-   "en": "",
+   "en": "...You say that now, but you're[n]gonna charge us a fat fee for[n]it later, aren't you?",
    "at": [
     "1F27",
     "1F47",
@@ -804,7 +804,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "……んなことしねぇよ！！",
-   "en": "",
+   "en": "...We'd never do that!!",
    "at": [
     "1FC4"
    ],
@@ -831,7 +831,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "それよかどうするんだ？[n]私たちの手を借りるのか、[n]借りないのか？",
-   "en": "",
+   "en": "More to the point, what'll it[n]be? You want our help or not?",
    "at": [
     "2021",
     "2043",
@@ -862,7 +862,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……うん、お願いするよ、[n]お姉さんっ！！",
-   "en": "",
+   "en": "...Yes, please help us, miss!!",
    "at": [
     "20E4",
     "2108"
@@ -891,7 +891,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "お、おい、セディ……。",
-   "en": "",
+   "en": "H-hey, Sedon...",
    "at": [
     "21E9"
    ],
@@ -918,7 +918,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "大丈夫、[n]このお姉さん達は悪い人じゃ[n]ないって！",
-   "en": "",
+   "en": "It's all right. These two aren't[n]bad people!",
    "at": [
     "226E",
     "2282",
@@ -949,7 +949,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "よし、そうと決まったら、[n]あんな盗賊さっさと[n]片付けようぜ。",
-   "en": "",
+   "en": "Okay, now that's decided,[n]let's clean up those[n]thieves, and quick.",
    "at": [
     "2329",
     "234D",
@@ -980,7 +980,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "私の名前はリリス、[n]そしてこっちがバブレート。[n]よろしくなっ！",
-   "en": "",
+   "en": "The name's Lilith, and this[n]here's Bubbrett. Good to[n]know ya!",
    "at": [
     "23B6",
     "23D4",
@@ -1011,7 +1011,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "よろしくなっ。",
-   "en": "",
+   "en": "Good to know ya.",
    "at": [
     "247B"
    ],
@@ -1038,7 +1038,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "よし、それじゃ行くか、[n]少年！！",
-   "en": "",
+   "en": "All right, let's go, kid!!",
    "at": [
     "24C6",
     "24E8"
@@ -1067,7 +1067,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うんっ！！",
-   "en": "",
+   "en": "Right!!",
    "at": [
     "255F"
    ],
@@ -1094,7 +1094,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……助かったよ、[n]リリス、バブ！",
-   "en": "",
+   "en": "...You saved us, Lilith, Bubb!",
    "at": [
     "2BD1",
     "2BED"
@@ -1123,7 +1123,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "私たちの力なら、[n]あんな盗賊ちょろいもんよ。",
-   "en": "",
+   "en": "With us two around, thieves[n]like that are a piece of cake.",
    "at": [
     "2C6A",
     "2C86"
@@ -1152,7 +1152,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "ちょろいもんよ！",
-   "en": "",
+   "en": "Piece of cake!",
    "at": [
     "2D13"
    ],
@@ -1179,7 +1179,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "……しかしお前ら、[n]どう見ても旅人って[n]感じじゃないよな……。",
-   "en": "",
+   "en": "...But you know, you lot[n]sure don't look like[n]travelers to me...",
    "at": [
     "2D92",
     "2DB0",
@@ -1210,7 +1210,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "……なのになんでこんな[n]危ない森なんかに？",
-   "en": "",
+   "en": "...So what're you doing in a[n]dangerous forest like this?",
    "at": [
     "2E21",
     "2E43"
@@ -1239,7 +1239,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……実は……",
-   "en": "",
+   "en": "...Well, you see...",
    "at": [
     "2E92"
    ],
@@ -1252,7 +1252,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0]　　[#70]今までのいきさつを[#50]リリス[#70]に話した　　",
-   "en": "",
+   "en": "[!0]　　　　[#70]Told [#50]Lilith[#70] the whole story",
    "at": [
     "2EDA"
    ],
@@ -1279,7 +1279,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "……なるほどねぇ、[n]そのお嬢ちゃんの、[n]生まれ故郷ねぇ……。",
-   "en": "",
+   "en": "...I get it. So you're after the[n]little girl's birthplace, huh...",
    "at": [
     "2F93",
     "2FB1",
@@ -1310,7 +1310,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "お嬢ちゃんではありません。[n]私はミュウといいます。",
-   "en": "",
+   "en": "I am not a little girl. My[n]name is May.",
    "at": [
     "3052",
     "3078"
@@ -1339,7 +1339,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "おやおや、[n]見かけによらずなかなか[n]気の強いことで。",
-   "en": "",
+   "en": "Well, well. Feistier than you[n]look, aren't you?",
    "at": [
     "30CB",
     "30E1",
@@ -1370,7 +1370,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……僕たち、ラファールという[n]国に行きたいんです。",
-   "en": "",
+   "en": "...We want to go to a country[n]called Rafale.",
    "at": [
     "3182",
     "31AA"
@@ -1399,7 +1399,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……そこの女王様なら、[n]ミュウの力になってくれる[n]かもしれないから……。",
-   "en": "",
+   "en": "...The queen there might be[n]able to help May...",
    "at": [
     "31FB",
     "321D",
@@ -1430,7 +1430,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "なるほどねぇ。",
-   "en": "",
+   "en": "I see, I see.",
    "at": [
     "3294"
    ],
@@ -1457,7 +1457,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "わかった！[n]……じゃあ私たちも一緒に[n]ついて行ってやるよ。",
-   "en": "",
+   "en": "Got it! ...Then we'll come along[n]with you.",
    "at": [
     "32DF",
     "32F5",
@@ -1488,7 +1488,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……えっ、ホント、[n]リリスさんっ！？",
-   "en": "",
+   "en": "...Huh? Really, Lilith-san!?",
    "at": [
     "336A",
     "3388"
@@ -1517,7 +1517,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ああ、私たちなら構わないぜ。[n]どうせ私らも行く当てのない[n]身だしな。",
-   "en": "",
+   "en": "Sure, we don't mind. It's not[n]like we've got anywhere to[n]go anyway.",
    "at": [
     "33D5",
     "33FD",
@@ -1548,7 +1548,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "おいセディ、こんな盗人、[n]仲間にしなくてもいいんじゃ[n]ないか？",
-   "en": "",
+   "en": "Hey, Sedon, do we really[n]need to team up with a thief[n]like her?",
    "at": [
     "349C",
     "34C0",
@@ -1579,7 +1579,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "うるせぇな！[n]お前なんかに盗人呼ばわり[n]されたかねぇよ！",
-   "en": "",
+   "en": "Shaddup! I ain't gonna be called[n]a thief by the likes of you!",
    "at": [
     "3561",
     "3579",
@@ -1610,7 +1610,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "まあいいじゃないか、バブ。[n]このお兄さんの言うことは[n]間違っちゃいない。",
-   "en": "",
+   "en": "It's all right, Bubb. What[n]mister here says isn't wrong.",
    "at": [
     "361C",
     "3642",
@@ -1641,7 +1641,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "で、でも……。",
-   "en": "",
+   "en": "B-but...",
    "at": [
     "36EB"
    ],
@@ -1668,7 +1668,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "……まっ、私ら、[n]しがない盗人だが、[n]腕っ節には自信がある。",
-   "en": "",
+   "en": "...Well, we may be a couple of[n]lowly thieves, but we can sure[n]handle ourselves in a fight.",
    "at": [
     "3768",
     "3784",
@@ -1699,7 +1699,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "迷惑じゃなきゃ、[n]一緒に行こうぜ。",
-   "en": "",
+   "en": "If it's no trouble, let's go[n]together.",
    "at": [
     "37F5",
     "3811"
@@ -1728,7 +1728,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うん！[n]僕は大歓迎だよ！",
-   "en": "",
+   "en": "Yes! I'd love to have you along!",
    "at": [
     "3890",
     "38A2"
@@ -1757,7 +1757,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "そちらのお兄さんは？",
-   "en": "",
+   "en": "What about you, mister?",
    "at": [
     "38EF"
    ],
@@ -1784,7 +1784,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "まあ、セディがそう言うんなら[n]俺も異存はないが……",
-   "en": "",
+   "en": "Well, if Sedon says so, I've got[n]no objection, but...",
    "at": [
     "3972",
     "399A"
@@ -1813,7 +1813,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "よし、決まりだ！！",
-   "en": "",
+   "en": "Good, then it's settled!!",
    "at": [
     "39EB"
    ],
@@ -1840,7 +1840,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "決まりだ！！",
-   "en": "",
+   "en": "It's settled!!",
    "at": [
     "3A70"
    ],
@@ -1867,7 +1867,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "……さあ行こうか、[n]王都ラファールに！",
-   "en": "",
+   "en": "...Now let's get going, to the[n]royal capital, Rafale!",
    "at": [
     "3B1F",
     "3B3D"
@@ -1896,7 +1896,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……ねぇ、リリス、[n]ひとつ聞いていい？",
-   "en": "",
+   "en": "...Hey, Lilith, can I ask you[n]something?",
    "at": [
     "3BCD",
     "3BEB"
@@ -1925,7 +1925,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…なんだ？",
-   "en": "",
+   "en": "...What?",
    "at": [
     "3C71"
    ],
@@ -1952,7 +1952,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "リリス達、なんで僕らを[n]助けてくれたの？",
-   "en": "",
+   "en": "Lilith, why did you two help us?",
    "at": [
     "3CBD",
     "3CDF"
@@ -1981,7 +1981,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……僕ら、[n]助けてもらえるようなこと[n]何もしてないのに……。",
-   "en": "",
+   "en": "...We never did anything to[n]deserve your help...",
    "at": [
     "3D31",
     "3D47",
@@ -2012,7 +2012,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "……簡単なことさ。",
-   "en": "",
+   "en": "...That's simple.",
    "at": [
     "3DC3"
    ],
@@ -2039,7 +2039,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "セディ君のことが[n]好きだからさ。",
-   "en": "",
+   "en": "It's 'cause I'm in love with[n]you, Sedon-kun.",
    "at": [
     "3E17",
     "3E33"
@@ -2068,7 +2068,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "えええっ！？",
-   "en": "",
+   "en": "Whaaaat!?",
    "at": [
     "3F27"
    ],
@@ -2122,7 +2122,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "……なんてね。",
-   "en": "",
+   "en": "...Just kidding.",
    "at": [
     "403A"
    ],
@@ -2149,7 +2149,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……えっ？",
-   "en": "",
+   "en": "...Huh?",
    "at": [
     "4120"
    ],
@@ -2176,7 +2176,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ホントは私たちも[n]ラファールに行く[n]途中なんだよ。",
-   "en": "",
+   "en": "The truth is, we're on our way[n]to Rafale too.",
    "at": [
     "419E",
     "41BA",
@@ -2207,7 +2207,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "行き先が同じなら、[n]人数が多いほうが心強いだろ？",
-   "en": "",
+   "en": "If we're headed for the same[n]place, there's safety in[n]numbers, right?",
    "at": [
     "4226",
     "4244"
@@ -2236,7 +2236,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……そ、そうなの？",
-   "en": "",
+   "en": "...O-oh, is that it?",
    "at": [
     "42A2"
    ],
@@ -2263,7 +2263,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "……あらっ、セディ君、[n]顔真っ赤だ。",
-   "en": "",
+   "en": "...Oh my, Sedon-kun, your face[n]is all red.",
    "at": [
     "42F6",
     "4318"
@@ -2292,7 +2292,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "もしかして、お姉さんの[n]言うことホンキにした？",
-   "en": "",
+   "en": "Don't tell me you took this big[n]sister seriously?",
    "at": [
     "4366",
     "4388"
@@ -2321,7 +2321,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……ち、違うよ！！",
-   "en": "",
+   "en": "...N-no, I didn't!!",
    "at": [
     "43E0"
    ],
@@ -2348,7 +2348,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ふふふっ、[n]からかい甲斐のある[n]ぼうやだこと。",
-   "en": "",
+   "en": "Heh heh, you're such a fun kid[n]to tease.",
    "at": [
     "4434",
     "444A",
@@ -2434,7 +2434,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "さっ、そんなことより[n]先を急ごうぜ。",
-   "en": "",
+   "en": "Come on, enough of that. Let's[n]get a move on.",
    "at": [
     "45BB",
     "45DB"
@@ -2463,7 +2463,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……う、うん……。",
-   "en": "",
+   "en": "...O-okay...",
    "at": [
     "462B"
    ],
@@ -2490,7 +2490,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "待ちな……。",
-   "en": "",
+   "en": "Hold on...",
    "at": [
     "4CEF"
    ],
@@ -2517,7 +2517,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "なんだい、お兄さん？",
-   "en": "",
+   "en": "What is it, mister?",
    "at": [
     "4DDE"
    ],
@@ -2544,7 +2544,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "俺の名前はレインだ。",
-   "en": "",
+   "en": "The name's Layne.",
    "at": [
     "4E61"
    ],
@@ -2571,7 +2571,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "じゃあレイン、[n]私になにか用かい？",
-   "en": "",
+   "en": "All right, Layne. What do you[n]want with me?",
    "at": [
     "4EB2",
     "4ECC"
@@ -2600,7 +2600,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "リリス、あんた[n]あれほどの魔法が使えるのに[n]なんで盗人なんかを……。",
-   "en": "",
+   "en": "Lilith, with magic as strong[n]as yours, why would you be a[n]thief...?",
    "at": [
     "4F1B",
     "4F35",
@@ -2658,7 +2658,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "……。[n]別にあんたには関係ないだろ。",
-   "en": "",
+   "en": "... That's got nothing to do[n]with you.",
    "at": [
     "5001",
     "5013"
@@ -2687,7 +2687,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "私は自分が生きたいように[n]生きている……。",
-   "en": "",
+   "en": "I live the way I want to live...",
    "at": [
     "506C",
     "5090"
@@ -2716,7 +2716,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ただそれだけのことさ……。",
-   "en": "",
+   "en": "That's all there is to it...",
    "at": [
     "50DD"
    ],

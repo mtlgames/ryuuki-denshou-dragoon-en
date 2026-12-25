@@ -18,7 +18,7 @@
    "speaker": "船員ガーダ",
    "box": "dialogue",
    "jp": "ああ、忙しい、忙しい！[n]こんなに荷物が多くちゃあ、[n]全部運び出すのに朝までかかっちまうよ！",
-   "en": "",
+   "en": "Oh, busy, busy! With this much cargo, it'll take[n]me till morning to haul it all out!",
    "at": [
     "00CC",
     "00EE",
@@ -49,7 +49,7 @@
    "speaker": "船員ガーダ",
    "box": "dialogue",
    "jp": "しかしなんでフェアルードは、[n]こんなにたくさんの食料や衣料品を[n]エストリアから運び込んだりするんだろうな？",
-   "en": "",
+   "en": "But why is Fairoud bringing in so much food and[n]clothing from Estoria, I wonder?",
    "at": [
     "01DC",
     "0204",
@@ -80,7 +80,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "おじさん、[n]僕たち、エストリア大陸に[n]行きたいんだけど…。",
-   "en": "",
+   "en": "Mister, we want to go to the[n]continent of Estoria...",
    "at": [
     "030A",
     "0320",
@@ -110,7 +110,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "それならこの船で行くのがいちばんだな。",
-   "en": "",
+   "en": "Then this ship's your best bet.",
    "at": [
     "03EF"
    ],
@@ -137,7 +137,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "私のサンライズ号は、この港で荷の[n]積み降ろしが終わればあとはエストリア北部の港、[n]ノベールに戻るだけだからね。",
-   "en": "",
+   "en": "My Sunrise just has to finish loading and[n]unloading here, and then she heads back to[n]Nober, a port in northern Estoria.",
    "at": [
     "04AC",
     "04D8",
@@ -168,7 +168,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "…しかしせっかく来てくれて悪いんだが、[n]もう客室が残ってないのだよ。",
-   "en": "",
+   "en": "...But it's a shame, after you came all this way.[n]We've no cabins left.",
    "at": [
     "05C5",
     "05F7"
@@ -196,7 +196,7 @@
    "speaker": "船員",
    "box": "dialogue",
    "jp": "船長、２号室を予約していたお客様が、[n]乗船をキャンセルするそうです。",
-   "en": "",
+   "en": "Captain, the passengers who booked cabin 2 say[n]they're canceling.",
    "at": [
     "08D5",
     "0905"
@@ -225,7 +225,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "うむ、わかった。",
-   "en": "",
+   "en": "Aye, understood.",
    "at": [
     "0A3A"
    ],
@@ -252,7 +252,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "なあ船長、その客室、[n]オレ達に使わせて[n]くれないか？",
-   "en": "",
+   "en": "Hey, Captain, could you let us[n]use that cabin?",
    "at": [
     "0C57",
     "0C77",
@@ -283,7 +283,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "…君達、旅人にしてはずいぶん若いようだが、[n]他に連れはおらんのかね？",
-   "en": "",
+   "en": "...You're mighty young for travelers. Is there[n]nobody else with you, eh?",
    "at": [
     "0D3B",
     "0D71"
@@ -312,7 +312,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うん、僕たちだけだよ。",
-   "en": "",
+   "en": "No, it's just us.",
    "at": [
     "0DF8"
    ],
@@ -339,7 +339,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "そうか、若き日の冒険ってわけか……。",
-   "en": "",
+   "en": "I see. An adventure of youth, is it...",
    "at": [
     "0EA5"
    ],
@@ -366,7 +366,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "よし、本来なら今からでは客室の予約は[n]できないのだが、特別に部屋を用意させよう。",
-   "en": "",
+   "en": "All right. By rights it's too late to book a cabin[n]now, but I'll have one made ready for you[n]specially.",
    "at": [
     "0F60",
     "0F90"
@@ -395,7 +395,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ホント、おじさん！？",
-   "en": "",
+   "en": "Really, mister!?",
    "at": [
     "0FF7"
    ],
@@ -422,7 +422,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "ああ、本当だ。[n]子供達だけで旅をしてるってのが気に入った！",
-   "en": "",
+   "en": "Aye, really. I like it, a bunch of children[n]traveling all on their own!",
    "at": [
     "10A2",
     "10BC"
@@ -451,7 +451,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "ワシも少年時代はわんぱくな小僧でな、[n]親に黙って家を飛びだし、[n]船乗りになったんじゃ。",
-   "en": "",
+   "en": "I was a rascal of a lad myself. Ran away[n]from home without a word to my folks and[n]became a sailor.",
    "at": [
     "117D",
     "11AD",
@@ -482,7 +482,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "君達を見ておると、昔のワシを見ておるみたいで、[n]どうにもこうにも協力せずにいられんわ。",
-   "en": "",
+   "en": "Looking at you lot is like looking at my old self.[n]I just can't help but lend a hand, eh?",
    "at": [
     "127E",
     "12B8"
@@ -511,7 +511,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "……それじゃ、君たちの出国許可証を[n]見せてもらえるかい。",
-   "en": "",
+   "en": "...Well then, would you show me your exit[n]permits?",
    "at": [
     "1375",
     "13A3"
@@ -540,7 +540,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "しゅっこくきょかしょう？[n]なにそれ、おじさん？",
-   "en": "",
+   "en": "Eggzit permit? What's[n]that, mister?",
    "at": [
     "1426",
     "144A"
@@ -569,7 +569,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "……おや、出国許可証を持っておらんのか？[n]それでは船に乗せることはできないな。",
-   "en": "",
+   "en": "Oh? You've no exit permits, eh? Then I can't[n]take you aboard my ship, I'm afraid.",
    "at": [
     "14F5",
     "1529"
@@ -598,7 +598,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……えっ？[n]なんで！？",
-   "en": "",
+   "en": "Huh...? Why not!?",
    "at": [
     "15BC",
     "15D2"
@@ -627,7 +627,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "出国許可証というのは、他の国へ船で渡っても[n]よいと、各港の管理局から許されたことを[n]証明する手形のことだ。",
-   "en": "",
+   "en": "An exit permit is a pass from a port's Harbor[n]Office. It proves you've leave to cross by ship[n]to another country.",
    "at": [
     "1673",
     "16A9",
@@ -658,7 +658,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "これを持たぬものはたとえ一国の王子でも、[n]国外に出ることは許されないのだよ。",
-   "en": "",
+   "en": "Without one, nobody may leave the country, lads.[n]Not even if he's the prince of the realm.",
    "at": [
     "1788",
     "17BC"
@@ -687,7 +687,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "王子でもねぇ……。",
-   "en": "",
+   "en": "Not even the prince, huh...",
    "at": [
     "184D"
    ],
@@ -714,7 +714,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "というわけだから、許可証を持たぬ者を[n]乗船させるわけにはいかないんだ。[n]ちゃんと出国手続きを済ませてから来ておくれ。",
-   "en": "",
+   "en": "So there it is. I can't let anyone aboard[n]without a permit. Get your papers in order[n]first, then come back to me.",
    "at": [
     "18F6",
     "1926",
@@ -745,7 +745,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……ねぇ、おじさん、[n]その出国許可証はどこに行ったらもらえるの？",
-   "en": "",
+   "en": "Um, sir? Where do we go to get[n]one of those exit permits?",
    "at": [
     "19ED",
     "1A0D"
@@ -774,7 +774,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "埠頭の北東に小さな建物があるだろ？[n]そこが港管理局と言って、[n]出入国の手続きをする場所になっておる。",
-   "en": "",
+   "en": "See the small building northeast of the wharf?[n]That's the Harbor Office. They handle everyone[n]coming into the country or leaving it.",
    "at": [
     "1ACE",
     "1AFC",
@@ -805,7 +805,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "船の出航は明日の夕刻。[n]それまでに許可証をもらってくれば、[n]約束通り、エストリアまで乗せていってあげるよ。",
-   "en": "",
+   "en": "We sail tomorrow at dusk. Bring me your permits[n]by then, and I'll carry you to Estoria, just as I[n]promised.",
    "at": [
     "1BDD",
     "1BFF",
@@ -836,7 +836,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "出国許可証は持ってきたかね？",
-   "en": "",
+   "en": "Have you brought your exit permits, eh?",
    "at": [
     "1DA6"
    ],
@@ -863,7 +863,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "おお君達、遅かったじゃないか。[n]もう来ないのかと思っておったぞ。",
-   "en": "",
+   "en": "Ah, there you are, lads! You took your time. I was[n]starting to think you weren't coming.",
    "at": [
     "1E66",
     "1E90"
@@ -892,7 +892,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "おじさん、[n]出国許可証持ってきたよ。",
-   "en": "",
+   "en": "Sir, we've brought our exit[n]permits.",
    "at": [
     "1F1F",
     "1F35"
@@ -907,7 +907,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0]　[#50]セディ[#70]は[#50]船長[#70]に[#40]出国許可証[#70]を提示した！　",
-   "en": "",
+   "en": "[!0]　[#50]Sedon[#70] showed the [#50]captain[#70] the [#40]exit permit[#70]!",
    "at": [
     "1F8E"
    ],
@@ -934,7 +934,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "うむ、これなら君達を船に乗せることができる。",
-   "en": "",
+   "en": "Aye, with this I can take you aboard.",
    "at": [
     "207D"
    ],
@@ -961,7 +961,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "さあ早く船に乗りたまえ。[n]もうすぐ出航するぞ。",
-   "en": "",
+   "en": "Now, up the gangway with you, quick! We sail[n]any minute.",
    "at": [
     "2140",
     "2164"
@@ -990,7 +990,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "う、うん……。",
-   "en": "",
+   "en": "Y-yeah...",
    "at": [
     "21E7"
    ],
@@ -1045,7 +1045,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "君達が最後の客だ。[n]さあ、早く船に乗りたまえ。",
-   "en": "",
+   "en": "You're the last of my passengers. Come on, lads,[n]hurry aboard!",
    "at": [
     "231B",
     "2339"
@@ -1074,7 +1074,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "君達が乗り次第、船を出航させるぞ。",
-   "en": "",
+   "en": "We cast off as soon as you're all aboard.",
    "at": [
     "23EA"
    ],
@@ -1101,7 +1101,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "おいおい君達、まだ乗船手続きが済んでおらんぞ。[n]勝手に船に乗らないでもらえるかな。",
-   "en": "",
+   "en": "Whoa there, lads! You haven't done your boarding[n]papers yet. Kindly don't go climbing onto my[n]ship as you please, eh?",
    "at": [
     "24B0",
     "24EA"
@@ -1130,7 +1130,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ねぇ、おじさん。[n]ミリィ達、東の大陸に[n]行きたいんだけど…。",
-   "en": "",
+   "en": "Hey, mister! Millie and the[n]others wanna go to the[n]eastern continent...",
    "at": [
     "25A2",
     "25BE",
@@ -1160,7 +1160,7 @@
    "speaker": "船員ガッハ",
    "box": "dialogue",
    "jp": "そりゃ簡単よ、おいらみたいに船乗りになりゃ、[n]嫌というほど船に乗れるぜ！",
-   "en": "",
+   "en": "Nothing to it! Turn sailor like me, and you'll[n]ride ships till you're sick of 'em!",
    "at": [
     "2687",
     "26BF"
@@ -1189,7 +1189,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "そうじゃなくて！[n]ミリィ達、お客として[n]乗りたいの！！",
-   "en": "",
+   "en": "Not like that! Millie and the[n]others wanna go as[n]passengers!!",
    "at": [
     "2716",
     "2732",
@@ -1220,7 +1220,7 @@
    "speaker": "船員ガッハ",
    "box": "dialogue",
    "jp": "ははは、冗談だよ、お嬢ちゃん。",
-   "en": "",
+   "en": "Ha ha ha! Only joking, little miss.",
    "at": [
     "27F5"
    ],
@@ -1247,7 +1247,7 @@
    "speaker": "船員ガッハ",
    "box": "dialogue",
    "jp": "そうだな……港においらたちの船が停泊している。[n]そこにいる船長なら、いいアドバイスを[n]くれるだろうよ。",
-   "en": "",
+   "en": "Let's see... Our ship's moored in the harbor. The[n]captain's there, and he'll have some good advice[n]for you.",
    "at": [
     "28A8",
     "28E2",
@@ -1278,7 +1278,7 @@
    "speaker": "船員ガッハ",
    "box": "dialogue",
    "jp": "うちのサンライズ号のパウエル船長は、[n]顔に似合わずとっても優しい人さ。[n]きっと力になってくれるよ。",
-   "en": "",
+   "en": "That's Captain Powell of our ship, the Sunrise.[n]You'd never guess it from his face, but he's a[n]real softy. He'll help you out for sure.",
    "at": [
     "29C7",
     "29F7",
@@ -1308,7 +1308,7 @@
    "speaker": "マリン",
    "box": "dialogue",
    "jp": "海っていいよね。[n]……私、辛いことや悲しいことがあると、[n]必ず海を見に来るの。",
-   "en": "",
+   "en": "Isn't the sea wonderful? Whenever something[n]hard or sad happens to me, I always come here to[n]look at it.",
    "at": [
     "2AD4",
     "2AF0",
@@ -1339,7 +1339,7 @@
    "speaker": "マリン",
    "box": "dialogue",
    "jp": "……だって、どんな辛いことがあってもここに[n]来るとこの広大な海原が、[n]「がんばれっ！」って励ましてくれるんですもの。",
-   "en": "",
+   "en": "Because however hard things get, when I come[n]here, this great wide ocean cheers me on. \"You[n]can do it!\" it says.",
    "at": [
     "2BC7",
     "2BFD",
@@ -1370,7 +1370,7 @@
    "speaker": "タップ",
    "box": "dialogue",
    "jp": "ぼくね、おっきくなったら船長さんになるんだ！[n]それでね、お父さんみたいに世界中を[n]かけめぐるんだ！",
-   "en": "",
+   "en": "When I get big, I'm gonna be a ship's captain![n]And I'm gonna sail all over the world, just[n]like my dad!",
    "at": [
     "2CE6",
     "2D1E",
@@ -1400,7 +1400,7 @@
    "speaker": "船員ディール",
    "box": "dialogue",
    "jp": "そこの女の子、朝からずっと波止場でぼ～っと[n]海を眺めているっス。",
-   "en": "",
+   "en": "That girl over there's been on the wharf since[n]morning, just gazin' at the sea, yessir.",
    "at": [
     "2E00",
     "2E36"
@@ -1429,7 +1429,7 @@
    "speaker": "船員ディール",
    "box": "dialogue",
    "jp": "でも海が好きなのはいいことっス。[n]海の好きな人間に悪い奴はいないっス！",
-   "en": "",
+   "en": "But lovin' the sea's a fine thing, yessir. Nobody[n]who loves the sea can be a bad person, no sir!",
    "at": [
     "2EE1",
     "2F0D"
@@ -1458,7 +1458,7 @@
    "speaker": "船員ディール",
    "box": "dialogue",
    "jp": "おいらも子供の頃から海が好きで好きで[n]しょうがなくて船乗りになったんスよ。",
-   "en": "",
+   "en": "Me too, I've loved the sea since I was a kid.[n]Loved it so much I just had to go and be a[n]sailor, yessir.",
    "at": [
     "2FC8",
     "2FF8"
@@ -1487,7 +1487,7 @@
    "speaker": "船員ディール",
    "box": "dialogue",
    "jp": "海が好きな女の子って、素敵っス……。[n]ああ……おいら彼女のことが……",
-   "en": "",
+   "en": "A girl who loves the sea... Ain't that lovely,[n]yessir... Ahh... I think I'm...",
    "at": [
     "30BE",
     "30EE"
@@ -1516,7 +1516,7 @@
    "speaker": "船員ディール",
    "box": "dialogue",
    "jp": "……い、いやなんでもないっス！[n]船乗りは硬派な男の仕事っス！[n]女にうつつを抜かしている暇はないっス！",
-   "en": "",
+   "en": "N-no, it's nothin', no sir! Sailin's a job for real[n]men, yessir! I've got no time to go moonin' over[n]girls, no sir!",
    "at": [
     "31A8",
     "31D2",
@@ -1546,7 +1546,7 @@
    "speaker": "ハウエル",
    "box": "dialogue",
    "jp": "この先は波止場だよ、[n]この町を訪れる船はみんなここに停泊するんだ。",
-   "en": "",
+   "en": "The wharf's just ahead. Every ship that visits[n]this town ties up here.",
    "at": [
     "32C7",
     "32E7"
@@ -1575,7 +1575,7 @@
    "speaker": "ハウエル",
    "box": "dialogue",
    "jp": "右に見える一段低い足場があるだろ？[n]あれは桟橋といって、潮の満ち引きに関係なく[n]船が停泊できるように海上に浮いているんだ。",
-   "en": "",
+   "en": "See that lower platform on the right? That's a[n]pier. It floats on the water, so ships can moor[n]there whether the tide's in or out.",
    "at": [
     "33B1",
     "33DF",
@@ -1606,7 +1606,7 @@
    "speaker": "ハウエル",
    "box": "dialogue",
    "jp": "今は、エストリアから来た貨物船が[n]とまっているから、興味があるのなら[n]行ってみなよ。",
-   "en": "",
+   "en": "There's a cargo ship in from Estoria right now.[n]Go and take a look if you're interested.",
    "at": [
     "34D2",
     "34FE",
@@ -1637,7 +1637,7 @@
    "speaker": "ハウエル",
    "box": "dialogue",
    "jp": "まもなく船が出航するそうだ。[n]君達もあの船に乗るのなら、急がないと[n]間に合わないぞ。",
-   "en": "",
+   "en": "I hear the ship's about to sail. If you're going[n]on it too, you'd better hurry, or you'll miss it.",
    "at": [
     "35D3",
     "35FB",
@@ -1668,7 +1668,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ダメだったね…。",
-   "en": "",
+   "en": "Well, that didn't work...",
    "at": [
     "3B95"
    ],
@@ -1695,7 +1695,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "でもセディ、[n]家に身分証明書っての、[n]あるんだろ？",
-   "en": "",
+   "en": "But Sedon, you've got those[n]identification papers at[n]home, right?",
    "at": [
     "3C14",
     "3C2C",
@@ -1726,7 +1726,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "あ、あれは…[n]…嘘なんだ。",
-   "en": "",
+   "en": "W-well, about that... I[n]made it up.",
    "at": [
     "3C97",
     "3CAF"
@@ -1755,7 +1755,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "え～っ、[n]嘘だったの、お兄ちゃん！",
-   "en": "",
+   "en": "Whaaat!? You were lying, Big[n]Brother!?",
    "at": [
     "3D2A",
     "3D3E"
@@ -1784,7 +1784,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "どうしよう、これじゃ[n]エストリア大陸に[n]行けないよ…。",
-   "en": "",
+   "en": "What do we do? We can't get[n]to the continent of Estoria[n]like this...",
    "at": [
     "3D93",
     "3DB3",
@@ -1815,7 +1815,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "あ、あの…",
-   "en": "",
+   "en": "U-um...",
    "at": [
     "3E4C"
    ],
@@ -1842,7 +1842,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ん……？[n]なんだい、ミュウ？",
-   "en": "",
+   "en": "Hm...? What is it, May?",
    "at": [
     "3E93",
     "3EA7"
@@ -1871,7 +1871,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "とりあえず、[n]この町の人に相談して[n]みませんか？",
-   "en": "",
+   "en": "Why do we not ask the people[n]of this town for advice first?",
    "at": [
     "3EF6",
     "3F0E",
@@ -1902,7 +1902,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "さっき、係官がアークランドが[n]どうとか言ってたな。",
-   "en": "",
+   "en": "That officer said something[n]about an Arkland just now.",
    "at": [
     "3FA9",
     "3FD1"
@@ -1931,7 +1931,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "よし、取り敢えず[n]その人の所に行ってみるか。",
-   "en": "",
+   "en": "All right, let's start by paying[n]this guy a visit.",
    "at": [
     "4022",
     "403E"
@@ -1960,7 +1960,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "アークランドって人の[n]お家、町の北の大きな[n]お屋敷らしいよ。",
-   "en": "",
+   "en": "They say that Arkland's house[n]is the great big mansion in[n]the north of town.",
    "at": [
     "40D1",
     "40F1",
@@ -1991,7 +1991,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "お兄ちゃん、[n]迷っちゃダメだかんね。",
-   "en": "",
+   "en": "And don't you go getting us[n]lost, Big Brother!",
    "at": [
     "415E",
     "4176"
@@ -2020,7 +2020,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "わかってるよ…。",
-   "en": "",
+   "en": "I won't...",
    "at": [
     "41FB"
    ],
@@ -2046,7 +2046,7 @@
    "speaker": "ランドール私設兵",
    "box": "dialogue",
    "jp": "見つけました！[n]間違いなく奴らです！！",
-   "en": "",
+   "en": "Found them! It's them, sir, no mistake!!",
    "at": [
     "45B8",
     "45D2"
@@ -2102,7 +2102,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "これはこれはレイン殿下、[n]こんなところでお会いするとは奇遇ですな。",
-   "en": "",
+   "en": "Well, well, Prince Layne, Your Highness! Fancy[n]meeting you in a place like this. What a[n]coincidence.",
    "at": [
     "4924",
     "4948"
@@ -2131,7 +2131,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……ったく、[n]どこが奇遇なんだよ。",
-   "en": "",
+   "en": "Sheesh... Coincidence,[n]my foot.",
    "at": [
     "49DF",
     "49F7"
@@ -2160,7 +2160,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "さんざん俺たちを[n]追い回しておいて。",
-   "en": "",
+   "en": "Not after you chased us all[n]over the place.",
    "at": [
     "4A48",
     "4A64"
@@ -2189,7 +2189,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "それは憎たらしくも、あなた方が我々から[n]さんざん逃げ回ってくれるからではないですか。",
-   "en": "",
+   "en": "Only because you were so odious as to run from[n]us all over the place, wouldn't you say?",
    "at": [
     "4B07",
     "4B39"
@@ -2218,7 +2218,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "しかし今度ばかりはどこにも逃げ場が[n]見あたりませんな。[n]これぞ袋のネズミという奴ですな、レイン殿下。",
-   "en": "",
+   "en": "This time, however, I see nowhere left for you[n]to run. Rats in a trap, as they say, Prince[n]Layne, Your Highness.",
    "at": [
     "4BF6",
     "4C24",
@@ -2249,7 +2249,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ちっ……。",
-   "en": "",
+   "en": "Tch...",
    "at": [
     "4CAB"
    ],
@@ -2276,7 +2276,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "さあ兵ども、奴らを捕まえろ！！",
-   "en": "",
+   "en": "Now, men, seize them!!",
    "at": [
     "4D46"
    ],
@@ -2303,7 +2303,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "お待ちなさ～い！！",
-   "en": "",
+   "en": "Hold it right theeere!!",
    "at": [
     "4DF5"
    ],
@@ -2330,7 +2330,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……ミリィ！！",
-   "en": "",
+   "en": "Millie!!",
    "at": [
     "504C"
    ],
@@ -2357,7 +2357,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ここはミリィが食い止める！",
-   "en": "",
+   "en": "Millie's gonna hold them[n]off here!",
    "at": [
     "519C"
    ],
@@ -2384,7 +2384,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "お兄ちゃんたちは、[n]早く船へ行って！！",
-   "en": "",
+   "en": "Big Brother, you guys hurry up[n]and get to the ship!!",
    "at": [
     "51F8",
     "5216"
@@ -2413,7 +2413,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミリィひとりじゃ無理だ！[n]それに船にも乗れなくなるぞ！",
-   "en": "",
+   "en": "You can't do it alone, Millie![n]And you'll miss the ship, too!",
    "at": [
     "529C",
     "52C0"
@@ -2442,7 +2442,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "でも誰も乗れないよりは[n]マシでしょ！？",
-   "en": "",
+   "en": "That's better than nobody[n]getting on it, isn't it!?",
    "at": [
     "531E",
     "5340"
@@ -2471,7 +2471,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "で、でも……！",
-   "en": "",
+   "en": "B-but...!",
    "at": [
     "53C2"
    ],
@@ -2498,7 +2498,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "……お兄ちゃん、ゴメン。[n]ミリィやっぱりここに残る。",
-   "en": "",
+   "en": "...Sorry, Big Brother. Millie's[n]staying here after all.",
    "at": [
     "5420",
     "5444"
@@ -2527,7 +2527,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ミリィ、やっぱりお父ちゃんと[n]お母ちゃんを残してこの国[n]出れないよ……。",
-   "en": "",
+   "en": "Millie just can't leave the[n]country and leave Daddy and[n]Mommy behind...",
    "at": [
     "54D2",
     "54FA",
@@ -2558,7 +2558,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "テへへへッ……、[n]……ミリィダメだね。[n]まだまだ甘えん坊で……。",
-   "en": "",
+   "en": "Teehee... Millie's hopeless,[n]huh? Still such a spoiled[n]little baby...",
    "at": [
     "55A2",
     "55BE",
@@ -2589,7 +2589,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミリィ……",
-   "en": "",
+   "en": "Millie...",
    "at": [
     "5638"
    ],
@@ -2616,7 +2616,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "それになにがあったのか[n]知らないけど、３人とも[n]体ボロボロじゃない！",
-   "en": "",
+   "en": "Besides, Millie doesn't know[n]what happened, but you three[n]are all beat up!",
    "at": [
     "5684",
     "56A6",
@@ -2647,7 +2647,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "今はお兄ちゃんたち３人より、[n]ミリィのほうが戦力になるよ。",
-   "en": "",
+   "en": "Right now, Millie's a better[n]fighter than all three of you.",
    "at": [
     "571E",
     "5746"
@@ -2676,7 +2676,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "だから早く行って、[n]お兄ちゃん！[n]ここはミリィにまかせて！",
-   "en": "",
+   "en": "So hurry up and go, Big[n]Brother! Leave this to Millie!",
    "at": [
     "57A4",
     "57C2",
@@ -2735,7 +2735,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "お兄ちゃん、[n]なにぐずぐずしてんのよ！",
-   "en": "",
+   "en": "Big Brother, quit dawdling!",
    "at": [
     "58B5",
     "58CD"
@@ -2792,7 +2792,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "早く行ってよ、お兄ちゃん！[n]ミリィを信じて！！",
-   "en": "",
+   "en": "Go already, Big Brother! Trust[n]Millie!!",
    "at": [
     "59AD",
     "59D3"
@@ -2849,7 +2849,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……うん、わかった！[n]ミリィ、後は頼んだよ！",
-   "en": "",
+   "en": "...Okay, got it! We're counting[n]on you, Millie!",
    "at": [
     "5AA8",
     "5AC8"
@@ -2878,7 +2878,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "オッケィ、まかせといて[n]お兄ちゃんっ！！",
-   "en": "",
+   "en": "Okey-doke! Leave it to me, Big[n]Brother!!",
    "at": [
     "5B20",
     "5B42"
@@ -2907,7 +2907,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "こらっ、このガキそこを退きなさい！",
-   "en": "",
+   "en": "You there, brat! Out of the way this instant!",
    "at": [
     "5E01"
    ],
@@ -2934,7 +2934,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ミリィは絶対どかないよっ！",
-   "en": "",
+   "en": "Nuh-uh! Millie's not[n]moving, no way!",
    "at": [
     "5E97"
    ],
@@ -2961,7 +2961,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "お前たちなんかに、[n]お兄ちゃん達を渡したり[n]しないんだからねっ！",
-   "en": "",
+   "en": "Millie's never gonna hand Big[n]Brother and his friends over[n]to the likes of you!",
    "at": [
     "5F25",
     "5F43",
@@ -2992,7 +2992,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ここはミリィに任せて、[n]お兄ちゃんたちは早く船に！！",
-   "en": "",
+   "en": "Leave this to Millie! Big[n]Brother, you guys hurry to[n]the ship!!",
    "at": [
     "6016",
     "6038"
@@ -3007,7 +3007,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "[!0]エストリア地方へ行きますか？[#66]「開発暫定版」",
-   "en": "",
+   "en": "[!0]Go to the Estoria region? [#66]\"Development build\"",
    "at": [
     "62F8"
    ],
@@ -3020,7 +3020,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "　[!0]はい[n]　[!0]いいえ",
-   "en": "",
+   "en": "　[!0]Yes[n]　[!0]No",
    "at": [
     "6341",
     "6355"

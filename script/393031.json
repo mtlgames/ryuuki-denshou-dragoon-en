@@ -19,7 +19,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…リリィ！[n]無事だったのかっ！？",
-   "en": "",
+   "en": "Lily! You're safe!?",
    "at": [
     "00D5",
     "00EB"
@@ -48,7 +48,7 @@
    "speaker": "リリィ",
    "box": "dialogue",
    "jp": "…シルバさん！！[n]なぜこんなところにっ！？",
-   "en": "",
+   "en": "Silva-san!! What are you doing in a place[n]like this!?",
    "at": [
     "0190",
     "01AC"
@@ -77,7 +77,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…なぜって、[n]もちろん君たちを助けに…",
-   "en": "",
+   "en": "Why? To save you all, of[n]course...",
    "at": [
     "0201",
     "0219"
@@ -106,7 +106,7 @@
    "speaker": "リリィ",
    "box": "dialogue",
    "jp": "…シルバさん、[n]私たちのことは気にしないで！",
-   "en": "",
+   "en": "Silva-san, please, don't worry about us!",
    "at": [
     "02C2",
     "02DC"
@@ -135,7 +135,7 @@
    "speaker": "リリィ",
    "box": "dialogue",
    "jp": "それより、一刻も早くここを離れて！[n]…じゃないと、キュイ君が…！！",
-   "en": "",
+   "en": "Just get away from here, as fast as you can! If[n]you don't, Kyui-kun will...!!",
    "at": [
     "0389",
     "03B7"
@@ -164,7 +164,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…えっ…？",
-   "en": "",
+   "en": "What...?",
    "at": [
     "0412"
    ],
@@ -191,7 +191,7 @@
    "speaker": "リリィ",
    "box": "dialogue",
    "jp": "私にはかまわずはやくここから逃げてください！[n]…じゃないと、村が…！！",
-   "en": "",
+   "en": "Never mind me, please, hurry and run! If you[n]don't, the village will...!!",
    "at": [
     "04BD",
     "04F5"
@@ -220,7 +220,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ここは！？",
-   "en": "",
+   "en": "What is this place!?",
    "at": [
     "0AF5"
    ],
@@ -247,7 +247,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…湖の底に沈む神殿…。",
-   "en": "",
+   "en": "The temple sunk at the bottom[n]of the lake...",
    "at": [
     "0B75"
    ],
@@ -274,7 +274,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "伝承通りなら蒼い目の竜が[n]その身を隠すという[n]神殿だ…。",
-   "en": "",
+   "en": "If the legend is true, this is[n]where the Blue-Eyed Dragon[n]hides itself.",
    "at": [
     "0BCD",
     "0BF1",
@@ -305,7 +305,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…こ、ここが！！",
-   "en": "",
+   "en": "Th-this is it!!",
    "at": [
     "0CDF"
    ],
@@ -332,7 +332,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…竜が隠れてるっていう！！",
-   "en": "",
+   "en": "The place where the dragon's[n]supposed to be hiding!!",
    "at": [
     "0D63"
    ],
@@ -359,7 +359,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…神殿っ！？",
-   "en": "",
+   "en": "The temple!?",
    "at": [
     "0DF5"
    ],
@@ -386,7 +386,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "そう、もし竜がいるとしたら[n]あの神殿の中だろう。",
-   "en": "",
+   "en": "Yes. If there is a dragon, it[n]will be inside that temple.",
    "at": [
     "0E75",
     "0E9B"
@@ -415,7 +415,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…セ、セディ、[n]本当に竜なんかがいる[n]神殿に行くのか？",
-   "en": "",
+   "en": "S-Sedon, are we really going[n]into a temple with an actual[n]dragon in it?",
    "at": [
     "0F32",
     "0F4C",
@@ -446,7 +446,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ミュウ達がいるなら、[n]僕は行く！",
-   "en": "",
+   "en": "If May and Lilith are in[n]there, I'm going!",
    "at": [
     "108A",
     "10AC"
@@ -475,7 +475,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "リリスもあの中にいるのか？[n]それならオイラは行くぞ！",
-   "en": "",
+   "en": "Lilith's in there too? Then[n]I'm goin'!",
    "at": [
     "112E",
     "1154"
@@ -504,7 +504,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "私はここですべての決着を[n]つけるつもりだ。",
-   "en": "",
+   "en": "I mean to settle everything,[n]right here.",
    "at": [
     "11E0",
     "1204"
@@ -533,7 +533,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…はぁ、[n]まったくこいつらは…。",
-   "en": "",
+   "en": "Haah... I swear, this bunch...",
    "at": [
     "1288",
     "129C"
@@ -562,7 +562,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…わかったよ、俺も行くよ。[n]ここでお前らを置いて帰る[n]わけにもいかんしな。",
-   "en": "",
+   "en": "All right, all right, I'm coming[n]too. I can't exactly leave you[n]lot here and go home.",
    "at": [
     "1326",
     "134C",
@@ -593,7 +593,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…よし、それじゃあ[n]みんなで行こうっ！",
-   "en": "",
+   "en": "Okay, then let's all go[n]together!",
    "at": [
     "13F8",
     "1416"
@@ -622,7 +622,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そしてミュウ達を[n]助けるんだっ！！",
-   "en": "",
+   "en": "And let's save May and Lilith!!",
    "at": [
     "146A",
     "1486"

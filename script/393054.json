@@ -19,7 +19,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……そうですか……、[n]それで村の人達、[n]みんな怯えて……。",
-   "en": "",
+   "en": "I see... So that's why everyone[n]in the village is so scared...",
    "at": [
     "0112",
     "0132",
@@ -50,7 +50,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "……既に村の娘を３人、[n]蒼い目の竜様の所に差し出した……。",
-   "en": "",
+   "en": "We have already given three village girls over[n]to the great Blue-Eyed Dragon...",
    "at": [
     "01F1",
     "0213"
@@ -79,7 +79,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "……村娘達はその優しさゆえ、[n]蒼い目の竜様が生け贄を要求する度、[n]自らの身体をアインホルンの湖に投じた……。",
-   "en": "",
+   "en": "Such was their kindness that each time the[n]great Blue-Eyed Dragon demanded a sacrifice, a[n]girl cast herself into Lake Einhorn...",
    "at": [
     "02C6",
     "02EE",
@@ -110,7 +110,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "……そして私は村長という立場にありながら、[n]彼女達の優しさに甘え、自分に娘がいるにも関わらず、[;][n]それを黙認してきた……。",
-   "en": "",
+   "en": "And I, their own Village Chief, leaned on their[n]kindness. Though I have a daughter myself,[;][n]I looked on and said nothing...",
    "at": [
     "03D7",
     "040D",
@@ -141,7 +141,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "……わが娘、シルバを守りたいがために……。",
-   "en": "",
+   "en": "All because I wished to protect my own daughter,[n]Silva...",
    "at": [
     "04F5"
    ],
@@ -168,7 +168,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "……しかしそのシルバまでもが、私の行動を良くは思っておらんかったようだ……。",
-   "en": "",
+   "en": "But it seems that even Silva did not think well[n]of what I was doing...",
    "at": [
     "05B0"
    ],
@@ -195,7 +195,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "……なぜなら今度蒼い目の竜様が現れた時には、[n]自分が生け贄になると言い始めたのだから……。",
-   "en": "",
+   "en": "For she has begun to say that the next time the[n]great Blue-Eyed Dragon appears, she herself[n]will be the sacrifice...",
    "at": [
     "068D",
     "06C5"
@@ -224,7 +224,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "……結局私は、[n]村人達の心も娘の心も分かっていなかった……。",
-   "en": "",
+   "en": "In the end, I understood neither the hearts of[n]the villagers nor my own daughter's...",
    "at": [
     "0782",
     "079C"
@@ -253,7 +253,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "……そしてなにひとつとして、[n]この村の助けとなれなかった……。",
-   "en": "",
+   "en": "And I have not been of the slightest help to[n]this village...",
    "at": [
     "0859",
     "0881"
@@ -282,7 +282,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "私は村長としても、[@]人の親としても最低の人間だ……。",
-   "en": "",
+   "en": "As a Village Chief,[@]and as a father, I am the lowest of men...",
    "at": [
     "0932"
    ],
@@ -337,7 +337,7 @@
    "speaker": "村人",
    "box": "dialogue",
    "jp": "……村長、大変ですっ！！",
-   "en": "",
+   "en": "Chief, it's terrible!!",
    "at": [
     "0A73"
    ],
@@ -364,7 +364,7 @@
    "speaker": "村人",
    "box": "dialogue",
    "jp": "……た、大変です、村長！！[n]あ、蒼い目の竜様が村はずれの湖畔にっ！！",
-   "en": "",
+   "en": "I-it's terrible, Chief!! Th-the great Blue-Eyed[n]Dragon is at the lakeshore outside the village!!",
    "at": [
     "0DD8",
     "0DFE"
@@ -393,7 +393,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "……な、なんだとっ！！",
-   "en": "",
+   "en": "Wh-what did you say!?",
    "at": [
     "0EB7"
    ],
@@ -448,7 +448,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "……わ、わかった！",
-   "en": "",
+   "en": "V-very well!",
    "at": [
     "1001"
    ],
@@ -531,7 +531,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "……ま、まだ連れて行かれてはおらんのだな？",
-   "en": "",
+   "en": "I-it has not carried her off yet, has it?",
    "at": [
     "159B"
    ],
@@ -558,7 +558,7 @@
    "speaker": "村人",
    "box": "dialogue",
    "jp": "……ええ。[n]しかし、旅人と思われる２人の少女が……！！",
-   "en": "",
+   "en": "No. But there are two girls, travelers by the[n]look of them...!!",
    "at": [
     "1654",
     "166A"
@@ -614,7 +614,7 @@
    "speaker": "村人",
    "box": "dialogue",
    "jp": "……とにかく急いでください、村長！！",
-   "en": "",
+   "en": "Please, just hurry, Chief!!",
    "at": [
     "1831"
    ],
@@ -641,7 +641,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "……ああ、分かった。",
-   "en": "",
+   "en": "Yes, I understand.",
    "at": [
     "18E6"
    ],
@@ -668,7 +668,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……２人の少女って、[n]まさか……",
-   "en": "",
+   "en": "Two girls... It couldn't be...",
    "at": [
     "1B7F",
     "1B9F"
@@ -697,7 +697,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……まずいな、[n]ミュウとリリスが危ない！",
-   "en": "",
+   "en": "This is bad. May and Lilith are[n]in danger!",
    "at": [
     "1C18",
     "1C32"
@@ -756,7 +756,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……セディ、バブ、[;][n]俺達も村はずれの湖畔に急ごう！",
-   "en": "",
+   "en": "Sedon, Bubb, [;][n]let's hurry to the[n]lakeshore too!",
    "at": [
     "1D1E",
     "1D3D"
@@ -785,7 +785,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……うん！！",
-   "en": "",
+   "en": "Right!!",
    "at": [
     "1DCA"
    ],
@@ -884,7 +884,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ここの村にはね、[n]とっても綺麗な湖があるのよ。",
-   "en": "",
+   "en": "There's this really beautiful[n]lake by the village here.",
    "at": [
     "22D5",
     "22F1"
@@ -941,7 +941,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ここんとこ、長旅でおフロに[n]入ってないから、髪や身体が[n]汚れちゃってるじゃない。",
-   "en": "",
+   "en": "We've been on the road so long[n]without a bath, we're all grimy[n]from head to toe.",
    "at": [
     "2397",
     "23BD",
@@ -972,7 +972,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "だから水浴びして、身体も心も[n]リフレッシュしなくっちゃ！",
-   "en": "",
+   "en": "So we've just got to have a[n]dip and refresh ourselves,[n]body and soul!",
    "at": [
     "2438",
     "2460"
@@ -1117,7 +1117,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……お、おいリリス、[@]俺たちは？",
-   "en": "",
+   "en": "H-hey, Lilith,[@]what about us?",
    "at": [
     "264B"
    ],
@@ -1144,7 +1144,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "……あんた、まさか乙女の水浴びに一緒に行こうなんて思ってるんじゃ……",
-   "en": "",
+   "en": "You... You're not seriously[n]thinking of tagging along when[n]young maidens go bathing...",
    "at": [
     "26A7"
    ],
@@ -1171,7 +1171,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……い、いや、[n]そういうわけじゃないけど……。",
-   "en": "",
+   "en": "N-no, that's not what I[n]meant...",
    "at": [
     "2728",
     "2742"
@@ -1200,7 +1200,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "それじゃあ、男どもはお留守番、[n]そこら辺で適当に待ってて！",
-   "en": "",
+   "en": "Then you boys are staying[n]behind. Just hang around here[n]somewhere till we're back!",
    "at": [
     "279D",
     "27C7"
@@ -1287,7 +1287,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "うん、[n]プティル、一緒に行こう。",
-   "en": "",
+   "en": "Yes. Come along with[n]us, Petil.",
    "at": [
     "28FE",
     "2910"

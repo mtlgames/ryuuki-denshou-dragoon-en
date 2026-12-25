@@ -19,7 +19,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "この先は魔獣の巣に[n]なっている。[n]どうするセディ、行くか？",
-   "en": "",
+   "en": "There's a nest of demon[n]beasts ahead. What do we do,[n]Sedon? Go in?",
    "at": [
     "2784",
     "27A2",
@@ -78,7 +78,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "よし、それじゃあ[n]一気に駆け抜けるぞ！",
-   "en": "",
+   "en": "Right, let's[n]run for it!",
    "at": [
     "28EF",
     "290B"
@@ -107,7 +107,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…わかった、[n]無駄な戦いは避けよう。",
-   "en": "",
+   "en": "OK. No point[n]fighting.",
    "at": [
     "2DB5",
     "2DCD"
@@ -136,7 +136,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…久しぶりだな、[n]この辺りに来たのは。",
-   "en": "",
+   "en": "Ages since I[n]was here...",
    "at": [
     "2F5B",
     "2F77"
@@ -165,7 +165,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…帰って来たんだ、[n]マナの村に……。",
-   "en": "",
+   "en": "Back in Mana[n]village...",
    "at": [
     "2FFA",
     "3018"
@@ -194,7 +194,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "レイン、リリス、[n]遅いよ！",
-   "en": "",
+   "en": "Layne, Lilith, you're so slow!",
    "at": [
     "31A9",
     "31C5"
@@ -223,7 +223,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "遅いよ！",
-   "en": "",
+   "en": "So slow!",
    "at": [
     "3240"
    ],
@@ -250,7 +250,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "……ごめん、ごめん。",
-   "en": "",
+   "en": "Sorry, sorry.",
    "at": [
     "32B7"
    ],
@@ -277,7 +277,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "さあラファールへ向かおうぜ！[n]まだまだ先は長いよ！！",
-   "en": "",
+   "en": "Now let's head for Rafale! We've[n]still got a long way to go!!",
    "at": [
     "3308",
     "3330"
@@ -362,7 +362,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "橋が壊れてる！！[n]これじゃあ向こう側に[n]行けないよ！",
-   "en": "",
+   "en": "The bridge is broken!! We can't[n]get to the other side!",
    "at": [
     "348F",
     "34AB",
@@ -393,7 +393,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……しょうがない、[n]別の道を探すとするか。",
-   "en": "",
+   "en": "Nothing for it. Let's look for[n]another way.",
    "at": [
     "3546",
     "3564"
@@ -435,7 +435,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ねえねえセディ、[n]村に寄ってこうよ。",
-   "en": "",
+   "en": "Hey, hey, Sedon, let's stop by[n]the village.",
    "at": [
     "3758",
     "3774"
@@ -464,7 +464,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…なんとか森を[n]抜けられたみたいだ！",
-   "en": "",
+   "en": "Looks like we made it through[n]the forest somehow!",
    "at": [
     "38D4",
     "38EE"
@@ -493,7 +493,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…王都ラファールは[n]この先の平原を[n]西に抜けた所よ。",
-   "en": "",
+   "en": "The royal capital, Rafale, is[n]west across the plain ahead.",
    "at": [
     "3971",
     "398F",
@@ -524,7 +524,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…さあ行こう、[n]みんなっ！！",
-   "en": "",
+   "en": "Come on, everybody, let's go!!",
    "at": [
     "39F6",
     "3A10"
@@ -553,7 +553,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…ノベールの町が…！[n]ノベールの町が[n]なくなってるよ！",
-   "en": "",
+   "en": "The town of Nober...! The town[n]of Nober's gone!",
    "at": [
     "3B20",
     "3B40",
@@ -584,7 +584,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "……ひっ、ひどいっ！！",
-   "en": "",
+   "en": "How... how awful!!",
    "at": [
     "3BD9"
    ],
@@ -611,7 +611,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ラファールと同じように[n]ガルバードの飛行艇の[n]空襲を受けたんだ……。",
-   "en": "",
+   "en": "Galbard's airships bombed it,[n]same as Rafale...",
    "at": [
     "3C5E",
     "3C82",
@@ -642,7 +642,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "……ちくしょうっ！！[n]ガルバードの奴らめっ！！！",
-   "en": "",
+   "en": "Damn it!! Those Galbard[n]bastards!!!",
    "at": [
     "3D27",
     "3D47"
@@ -671,7 +671,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…この荒れようじゃ[n]町には入れないな…。",
-   "en": "",
+   "en": "With everything wrecked like[n]this, we can't get into town...",
    "at": [
     "3DD0",
     "3DEE"
@@ -700,7 +700,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "……この荒れようじゃ、[n]町に入っても仕方がない……。",
-   "en": "",
+   "en": "It's such a wreck, there'd be no[n]point going in anyway...",
    "at": [
     "3E81",
     "3EA3"
@@ -729,7 +729,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "……諦めよう、セディ……。",
-   "en": "",
+   "en": "Let's give it up, Sedon...",
    "at": [
     "3EFC"
    ],
@@ -756,7 +756,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…あっ、あれは[n]ソルフォルスの飛空攻撃艇！",
-   "en": "",
+   "en": "Ah! Those are Solfors[n]gunships!",
    "at": [
     "4102",
     "411C"
@@ -785,7 +785,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…なんだ、思ったより[n]早く来たじゃない。[n]期待の飛行部隊。",
-   "en": "",
+   "en": "What do you know, they got[n]here sooner than I thought.[n]The air force we've been[n]waiting for.",
    "at": [
     "46B9",
     "46D9",
@@ -816,7 +816,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "これなら私らが、[n]敵の目を引きつける[n]必要もないみたいね。",
-   "en": "",
+   "en": "Looks like we won't even need[n]to draw the enemy's eyes.",
    "at": [
     "4744",
     "4760",
@@ -847,7 +847,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "すごいっ！[n]僕たちの技術力で、[n]あれだけの飛行機械が[n]作れるなんてっ！！",
-   "en": "",
+   "en": "Amazing! To think that our[n]technology can build flying[n]machines like those!!",
    "at": [
     "4803",
     "4819",
@@ -880,7 +880,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "あれならガルバードの[n]飛空艇団とも互角に戦える！",
-   "en": "",
+   "en": "With those, we can fight[n]Galbard's airship fleet on[n]even terms!",
    "at": [
     "48A8",
     "48C8"
@@ -909,7 +909,7 @@
    "speaker": "ゲイト",
    "box": "dialogue",
    "jp": "…ダメだ……。[n]あれではドラグーンには[n]勝てない……！！",
-   "en": "",
+   "en": "No... Those cannot defeat the[n]Dragoon...!!",
    "at": [
     "4969",
     "4983",
@@ -968,7 +968,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "な、なんの音っ！？",
-   "en": "",
+   "en": "Wh-what's that noise!?",
    "at": [
     "4ABD"
    ],
@@ -995,7 +995,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…あれを見ろ！！",
-   "en": "",
+   "en": "Hey, look at that!!",
    "at": [
     "4B3E"
    ],
@@ -1049,7 +1049,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "いったいなんなんだ、[n]このデカイ建物は！",
-   "en": "",
+   "en": "What the heck is this huge[n]building!?",
    "at": [
     "501E",
     "503E"
@@ -1078,7 +1078,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "鉄製の城だと！[n]こんなものが完成したら、[n]簡単には落とせないぜ！",
-   "en": "",
+   "en": "A castle made of iron!? If[n]they finish this thing, it ain't[n]gonna fall easy!",
    "at": [
     "50BF",
     "50D9",
@@ -1109,7 +1109,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "みんな、このことを[n]早くメリィーヌさんに[n]伝えにいこう！",
-   "en": "",
+   "en": "Come on, everyone! We have to[n]tell Merine-san about this,[n]and fast!",
    "at": [
     "5184",
     "51A2",

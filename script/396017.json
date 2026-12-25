@@ -19,7 +19,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "どうもありがとう、[n]キュイ君。",
-   "en": "",
+   "en": "Thank you so much, Kyui-kun.",
    "at": [
     "0764",
     "0782"
@@ -48,7 +48,7 @@
    "speaker": "キュイ",
    "box": "dialogue",
    "jp": "お礼なんていいよ、[n]ミリィお姉ちゃん！",
-   "en": "",
+   "en": "You don't hafta thank me, Big[n]Sis Millie!",
    "at": [
     "07FB",
     "0819"
@@ -77,7 +77,7 @@
    "speaker": "キュイ",
    "box": "dialogue",
    "jp": "ボクもみんなの[n]役に立ちたいんだっ！",
-   "en": "",
+   "en": "I wanna help everybody too!",
    "at": [
     "0868",
     "0882"
@@ -106,7 +106,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "キュイ君……。",
-   "en": "",
+   "en": "Oh, Kyui-kun...",
    "at": [
     "08D3"
    ],
@@ -133,7 +133,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…よし、それじゃいっちょ、[n]このドでかい鉄の城塞に[n]乗り込むとするかっ！！",
-   "en": "",
+   "en": "All right! What do you say we go[n]and pay this great big iron[n]fortress a visit!?",
    "at": [
     "0A8C",
     "0AB2",
@@ -164,7 +164,7 @@
    "speaker": "ゲイト",
    "box": "dialogue",
    "jp": "…これからの戦い、[n]今まで以上に厳しい[n]ものになるでしょう。",
-   "en": "",
+   "en": "The battles ahead will likely be[n]harsher than any we have[n]faced so far.",
    "at": [
     "0C90",
     "0CAE",
@@ -195,7 +195,7 @@
    "speaker": "ゲイト",
    "box": "dialogue",
    "jp": "…しかしみなさん、[n]その命、無駄にせぬように。",
-   "en": "",
+   "en": "But I ask you all, do not[n]throw your lives away.",
    "at": [
     "0D1D",
     "0D3B"
@@ -224,7 +224,7 @@
    "speaker": "ゲイト",
    "box": "dialogue",
    "jp": "死んでしまっては帝国を倒す[n]どころではなくなることを[n]忘れないでください。",
-   "en": "",
+   "en": "Please remember that if you[n]die, there can be no defeating[n]the Empire.",
    "at": [
     "0D92",
     "0DB8",
@@ -255,7 +255,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ああ、[n]わかってるっ！",
-   "en": "",
+   "en": "Yeah... I know!",
    "at": [
     "0E5F",
     "0E73"
@@ -284,7 +284,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…それじゃ行こう、[n]みんな！",
-   "en": "",
+   "en": "Then let's go, everyone!",
    "at": [
     "0EBE",
     "0EDC"
@@ -313,7 +313,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "この母なる大地を、[n]再び僕達の手に取り戻す[n]ために！！",
-   "en": "",
+   "en": "To take this mother earth back[n]into our own hands!!",
    "at": [
     "0F21",
     "0F3F",

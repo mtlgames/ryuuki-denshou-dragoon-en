@@ -19,7 +19,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "すみません、私は疲れたので[n]少し休ませて頂きます……。",
-   "en": "",
+   "en": "I am sorry, but I am tired. I[n]think I will rest a little...",
    "at": [
     "00CC",
     "00F2"
@@ -48,7 +48,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "大丈夫、ミュウ？",
-   "en": "",
+   "en": "Are you all right, May?",
    "at": [
     "017B"
    ],
@@ -75,7 +75,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "……ええ、[n]少し休めば大丈夫ですわ。",
-   "en": "",
+   "en": "Yes... I will be fine once I[n]have rested a little.",
    "at": [
     "01C8",
     "01DE"
@@ -104,7 +104,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "それよりセディさんたちは、[n]私のことは気にしないで、[n]船の中を見ていらして。",
-   "en": "",
+   "en": "Please do not worry about me,[n]Sedon-san. Go and have a look[n]around the ship, all of you.",
    "at": [
     "0233",
     "0259",
@@ -135,7 +135,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…すみません、私疲れたので[n]少し休ませて頂きます…。",
-   "en": "",
+   "en": "I am sorry, I am tired, so I[n]will rest a little...",
    "at": [
     "0312",
     "0338"
@@ -164,7 +164,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "すやすや……。",
-   "en": "",
+   "en": "Zzz... zzz...",
    "at": [
     "03E7"
    ],
@@ -191,7 +191,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……あれ、ミュウってば[n]寝ちゃってるよ。",
-   "en": "",
+   "en": "...Oh. May's fallen asleep.",
    "at": [
     "046E",
     "0490"
@@ -220,7 +220,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ここまでの道のり、[n]色々あったからな。[n]……誰だって疲れるさ。",
-   "en": "",
+   "en": "We've been through a lot[n]to get here. Anyone would[n]be tired.",
    "at": [
     "050F",
     "052D",
@@ -251,7 +251,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ましてやミュウちゃんは[n]女の子。[n]俺達以上に疲れて当然だ。",
-   "en": "",
+   "en": "And May-chan's a girl. Of[n]course she's more worn out[n]than we are.",
    "at": [
     "059E",
     "05C0",
@@ -282,7 +282,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そうだね……。",
-   "en": "",
+   "en": "I guess so...",
    "at": [
     "0629"
    ],
@@ -309,7 +309,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "俺達も少し休んでおこう。",
-   "en": "",
+   "en": "Let's get some rest ourselves.",
    "at": [
     "0674"
    ],
@@ -336,7 +336,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "エストリアに着いたら、[n]次はいつ休めるか[n]わからないんだからな。",
-   "en": "",
+   "en": "Once we're in Estoria, who[n]knows when we'll get[n]another chance.",
    "at": [
     "06C9",
     "06EB",
@@ -367,7 +367,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……うん。",
-   "en": "",
+   "en": "...Yeah.",
    "at": [
     "075A"
    ],
@@ -380,7 +380,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!4]カタ、カタ、カタ……",
-   "en": "",
+   "en": "[!4]Clatter, clatter, clatter...",
    "at": [
     "087C"
    ],
@@ -407,7 +407,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……んんんんっ。",
-   "en": "",
+   "en": "...Mmmmm.",
    "at": [
     "0953"
    ],
@@ -434,7 +434,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……ふわ～ぁ、[n]今なんか音がしたような気が。",
-   "en": "",
+   "en": "Yaaawn... I thought I heard[n]something just now.",
    "at": [
     "0B94",
     "0BAE"
@@ -463,7 +463,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "カタカタって……。",
-   "en": "",
+   "en": "Like a clatter...",
    "at": [
     "0C07"
    ],
@@ -490,7 +490,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…………ん？",
-   "en": "",
+   "en": "......Hm?",
    "at": [
     "0EA5"
    ],
@@ -517,7 +517,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……あれっ、[n]ミュウがいない……。",
-   "en": "",
+   "en": "...Huh? May's gone...",
    "at": [
     "0F80",
     "0F98"
@@ -546,7 +546,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……ねぇ、レイン起きてよ！[n]ミュウがいないんだ！！",
-   "en": "",
+   "en": "...Hey, Layne, wake up! May[n]isn't here!!",
    "at": [
     "1028",
     "104E"
@@ -575,7 +575,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……んが～っ、んが～っ……",
-   "en": "",
+   "en": "Zzzhnk... zzzhnk...",
    "at": [
     "10F5"
    ],
@@ -602,7 +602,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……おい、レイン！[n]寝ぼけてないで起きてよ！！",
-   "en": "",
+   "en": "...Come on, Layne! Stop snoring[n]and wake up!!",
    "at": [
     "114C",
     "116A"
@@ -659,7 +659,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……こりゃダメだ。[n]ひとりで探しに行くか……。",
-   "en": "",
+   "en": "...It's no use. I guess I'll go[n]look for her by myself...",
    "at": [
     "126C",
     "128A"
@@ -688,7 +688,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…ぐがぁ～っ、ぐがぁ～っ…。",
-   "en": "",
+   "en": "Grrrnk... zzzhnk...",
    "at": [
     "1345"
    ],
@@ -715,7 +715,7 @@
    "speaker": "シオン",
    "box": "dialogue",
    "jp": "やった、ついに僕たちはオヤジの呪縛から[n]逃れることができたぞ！",
-   "en": "",
+   "en": "We did it! We've finally broken free of my old[n]man's grip!",
    "at": [
     "13F8",
     "142A"
@@ -744,7 +744,7 @@
    "speaker": "シオン",
    "box": "dialogue",
    "jp": "これで僕たちは結婚できる。[n]古い慣習などに邪魔されることなくな！",
-   "en": "",
+   "en": "Now we can get married, with no moldy old[n]customs to stand in our way!",
    "at": [
     "14D1",
     "14F7"
@@ -773,7 +773,7 @@
    "speaker": "クレア",
    "box": "dialogue",
    "jp": "シオン、私のために……、[n]……ありがとう。",
-   "en": "",
+   "en": "Sion, you did this for me... Thank you.",
    "at": [
     "15B2",
     "15D6"
@@ -801,7 +801,7 @@
    "speaker": "スターム",
    "box": "dialogue",
    "jp": "お、オレは酔っちゃい、いないぜ……。",
-   "en": "",
+   "en": "I-I'm not s-seasick, okay...?",
    "at": [
     "1686"
    ],
@@ -814,7 +814,7 @@
    "speaker": "スターム",
    "box": "dialogue",
    "jp": "うえっぷ……！",
-   "en": "",
+   "en": "Urp...!",
    "at": [
     "16BB"
    ],
@@ -841,7 +841,7 @@
    "speaker": "スターム",
    "box": "dialogue",
    "jp": "こ、これから船旅を楽しもうって時に、[n]ふ、船酔いなんてしてられっかよぉ……",
-   "en": "",
+   "en": "Th-the voyage is just getting to the fun part.[n]N-no way am I getting s-seasick now...",
    "at": [
     "175C",
     "178C"
@@ -856,7 +856,7 @@
    "speaker": "スターム",
    "box": "dialogue",
    "jp": "うっ、うえっぷっぷ……！",
-   "en": "",
+   "en": "Ur... urp, urrrp...!",
    "at": [
     "17C1"
    ],
@@ -883,7 +883,7 @@
    "speaker": "スターム",
    "box": "dialogue",
    "jp": "う、うえっ……[n]ぐっ、ぐええぇぇっ……！",
-   "en": "",
+   "en": "U-urgh... Hrk, blaaargh...!",
    "at": [
     "1877",
     "1891"
@@ -911,7 +911,7 @@
    "speaker": "ジェストン",
    "box": "dialogue",
    "jp": "ワシらは今年、金婚での。[n]そのお祝いに、孫達がエストリアへの旅行を[n]プレゼントしてくれたんじゃ。",
-   "en": "",
+   "en": "This year's our golden wedding anniversary, you[n]see. The grandchildren gave us a trip to Estoria[n]to celebrate.",
    "at": [
     "194B",
     "196F",
@@ -942,7 +942,7 @@
    "speaker": "ジェストン",
    "box": "dialogue",
    "jp": "いやいや、旅行なんてほんとに久しぶりでの。[n]年甲斐もなく胸が踊ってしょうがないんじゃ。",
-   "en": "",
+   "en": "My, my, it's been ages since we went on a trip. My[n]heart's all aflutter, and at my age, too!",
    "at": [
     "1A54",
     "1A8A"
@@ -971,7 +971,7 @@
    "speaker": "ジェストン",
    "box": "dialogue",
    "jp": "ワシが髪の長い爺さん？[n]ワシは見ての通り頭のてっぺんが寂しくての。[n]長髪など夢のまた夢じゃよ。",
-   "en": "",
+   "en": "Me, an old man with long hair? As you can see,[n]it's a bit lonely up top. Long hair's a dream[n]within a dream for me, my boy.",
    "at": [
     "1B4F",
     "1B71",
@@ -1001,7 +1001,7 @@
    "speaker": "ウェルネス",
    "box": "dialogue",
    "jp": "じい様との旅行は新婚旅行以来これで２度目じゃ。",
-   "en": "",
+   "en": "This is only the second trip I've taken with the[n]old man. The first was our honeymoon.",
    "at": [
     "1C68"
    ],
@@ -1028,7 +1028,7 @@
    "speaker": "ウェルネス",
    "box": "dialogue",
    "jp": "生きている間にこうして再びじい様と旅が[n]出来るなんてのぉ。[n]まったく……長生きはするもんじゃの。",
-   "en": "",
+   "en": "To think I'd get to travel with him again while[n]we're both alive, eh? I tell you... it pays to live[n]a long life.",
    "at": [
     "1D2B",
     "1D5D",
@@ -1059,7 +1059,7 @@
    "speaker": "ウェルネス",
    "box": "dialogue",
    "jp": "うちのじい様は、この船に乗ってから１度も[n]部屋から出とらせんぞ。",
-   "en": "",
+   "en": "My old man hasn't set foot outside this cabin[n]since we came aboard.",
    "at": [
     "1E3A",
     "1E6E"
@@ -1087,7 +1087,7 @@
    "speaker": "バーク",
    "box": "dialogue",
    "jp": "……君達、聞いてくれ！[n]さっきまで確かにそこの椅子に、[n]髪の長い爺さんが座っていたんだ！",
-   "en": "",
+   "en": "...Hey, listen to this! An old man with long[n]hair was sitting in that chair a minute ago,[n]I'm sure of it!",
    "at": [
     "1F27",
     "1F49",
@@ -1118,7 +1118,7 @@
    "speaker": "バーク",
    "box": "dialogue",
    "jp": "でもそれに気づいたとたん、[n]じいさん、消えてしまったんだよ！[n]おいらの前から一瞬で！",
-   "en": "",
+   "en": "But the second I noticed him, the old guy[n]disappeared! Right in front of my eyes, in[n]a flash!",
    "at": [
     "2024",
     "204A",
@@ -1149,7 +1149,7 @@
    "speaker": "バーク",
    "box": "dialogue",
    "jp": "本当なんだ、信じてくれっ！",
-   "en": "",
+   "en": "It's true, you gotta believe me!",
    "at": [
     "211D"
    ],
@@ -1204,7 +1204,7 @@
    "speaker": "バーク",
    "box": "dialogue",
    "jp": "う～ん不思議だ。目の前にいたはずの老人が、[n]一瞬で消えてしまうなんて……。",
-   "en": "",
+   "en": "Hmm, it's a mystery. An old man right in front of[n]me, and then he's gone in a flash...",
    "at": [
     "2272",
     "22A8"
@@ -1233,7 +1233,7 @@
    "speaker": "バーク",
    "box": "dialogue",
    "jp": "ま、まさか、ユウレイじゃ！？",
-   "en": "",
+   "en": "Y-you don't think he was a g-ghost!?",
    "at": [
     "2357"
    ],
@@ -1259,7 +1259,7 @@
    "speaker": "船員モンタ",
    "box": "dialogue",
    "jp": "そこで寝てるサンドラの奴はな、[n]とにかく寝相が悪いんだ。",
-   "en": "",
+   "en": "That's Sandra sleepin' over there. The guy[n]tosses and turns somethin' awful.",
    "at": [
     "240E",
     "2438"
@@ -1288,7 +1288,7 @@
    "speaker": "船員モンタ",
    "box": "dialogue",
    "jp": "ちょっと目を離すとあちこちで転がってやがる。[n]まったく困ったもんだ。",
-   "en": "",
+   "en": "Take your eyes off him for a second, and he's[n]rolled off someplace else. He's a real handful.",
    "at": [
     "24E5",
     "251D"
@@ -1316,7 +1316,7 @@
    "speaker": "船員サンドラ",
    "box": "dialogue",
    "jp": "ぐうぐう……。",
-   "en": "",
+   "en": "Zzz... zzz...",
    "at": [
     "25D0"
    ],
@@ -1342,7 +1342,7 @@
    "speaker": "船員バイン",
    "box": "dialogue",
    "jp": "船長の部屋？[n]ああ、それなら向かって一番左の部屋がそうだ。",
-   "en": "",
+   "en": "The captain's cabin? Sure, it's the one on the[n]far left as you face that way.",
    "at": [
     "2680",
     "2698"
@@ -1371,7 +1371,7 @@
    "speaker": "船員バイン",
    "box": "dialogue",
    "jp": "…だけど船長ならさっき甲板の方に出ていったぞ。[n]船長に会いたいのなら、甲板に行ってみな。",
-   "en": "",
+   "en": "...But the captain went out on deck a while ago.[n]If you want to see him, try up there.",
    "at": [
     "2759",
     "2793"
@@ -1400,7 +1400,7 @@
    "speaker": "船員バイン",
    "box": "dialogue",
    "jp": "どうだいボウズ、[n]船長とは会えたか？",
-   "en": "",
+   "en": "Well, kid? Did you find the captain?",
    "at": [
     "285B",
     "2877"
@@ -1428,7 +1428,7 @@
    "speaker": "船員マクシス",
    "box": "dialogue",
    "jp": "へっほ、へっほ……[n]港に着く前に少し荷物を整理しておかないとな。",
-   "en": "",
+   "en": "Heave-ho, heave-ho... Gotta get some of this[n]cargo sorted before we make port.",
    "at": [
     "292D",
     "294B"
@@ -1457,7 +1457,7 @@
    "speaker": "船員マクシス",
    "box": "dialogue",
    "jp": "長髪の老人がここに来なかったかって？",
-   "en": "",
+   "en": "Did an old man with long hair come through here?",
    "at": [
     "2A14"
    ],
@@ -1484,7 +1484,7 @@
    "speaker": "船員マクシス",
    "box": "dialogue",
    "jp": "うんにゃ、俺は見てないぞ。",
-   "en": "",
+   "en": "Nuh-uh, I haven't seen him.",
    "at": [
     "2ACF"
    ],
@@ -1510,7 +1510,7 @@
    "speaker": "船員マッサ",
    "box": "dialogue",
    "jp": "軍の先頭をきって戦う騎士殿は、[n]自軍を守るため、そして己の騎士道を貫く[n]ためには自分の死をも顧みないと聞く。",
-   "en": "",
+   "en": "They say the knight who fights at the head of an[n]army gives no thought to his own death, so long[n]as he protects his men and holds to his[n]chivalry.",
    "at": [
     "2B89",
     "2BB3",
@@ -1541,7 +1541,7 @@
    "speaker": "船員マッサ",
    "box": "dialogue",
    "jp": "そういう意味ではこの危険な大海原で、[n]乗客に安全な船旅を送ってもらうべく働く我々は、[n]『船上の騎士』とも言えるのではないだろうか。",
-   "en": "",
+   "en": "In that sense, might not we who toil on these[n]perilous seas to give our passengers a safe[n]voyage be called 'knights of the ship'?",
    "at": [
     "2C9E",
     "2CCE",
@@ -1572,7 +1572,7 @@
    "speaker": "船員マッサ",
    "box": "dialogue",
    "jp": "……少なくとも俺はそう信じたい。",
-   "en": "",
+   "en": "...I, at least, would like to believe so.",
    "at": [
     "2DC9"
    ],
@@ -1599,7 +1599,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……あっ、世界地図だ。",
-   "en": "",
+   "en": "...Oh, a map of the world.",
    "at": [
     "2E5E"
    ],
@@ -1626,7 +1626,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ふ～ん、僕たちの住んでいる[n]世界ってこんな形をしてるのか。",
-   "en": "",
+   "en": "Huh, so this is what the world[n]we live in looks like.",
    "at": [
     "2EB1",
     "2ED7"
@@ -1682,7 +1682,7 @@
    "speaker": "船員バギー",
    "box": "dialogue",
    "jp": "こっちだ、ボウズたち。",
-   "en": "",
+   "en": "This way, kids.",
    "at": [
     "3428"
    ],
@@ -1709,7 +1709,7 @@
    "speaker": "船員バギー",
    "box": "dialogue",
    "jp": "ここがオメエらの部屋だ。[n]どうだ、船室とはいえなかなかいい部屋だろう？",
-   "en": "",
+   "en": "Here's yer cabin. Whaddaya think? Pretty nice[n]for a room on a ship, ain't it?",
    "at": [
     "357A",
     "359E"
@@ -1738,7 +1738,7 @@
    "speaker": "船員バギー",
    "box": "dialogue",
    "jp": "港に着くまではここを自分の部屋だと思って、[n]自由に使ってくんな。",
-   "en": "",
+   "en": "Till we make port, treat it like yer own room[n]and do as ya please.",
    "at": [
     "3659",
     "368F"
@@ -1767,7 +1767,7 @@
    "speaker": "船員バギー",
    "box": "dialogue",
    "jp": "本船は明朝エストリア北端の港町、ノベールに[n]到着する。[n]それまで存分に船旅を満喫してくれ。",
-   "en": "",
+   "en": "We'll reach Nober, a port on the northern tip of[n]Estoria, tomorrow mornin'. Till then, enjoy the[n]voyage all ya can.",
    "at": [
     "3732",
     "3768",
@@ -1798,7 +1798,7 @@
    "speaker": "船員バギー",
    "box": "dialogue",
    "jp": "それじゃあ、[n]オレは仕事があるんでこれで行かせてもらうぜ。",
-   "en": "",
+   "en": "Well, I got work to do, so I'll be on my way.",
    "at": [
     "382F",
     "3847"
@@ -1827,7 +1827,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "これからどうする、[n]ミュウ、レイン？",
-   "en": "",
+   "en": "What should we do now,[n]May? Layne?",
    "at": [
     "3CE1",
     "3CFF"
@@ -1856,7 +1856,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "セディ、[n]少し船の中を歩いてみないか？",
-   "en": "",
+   "en": "Sedon, how about a little walk[n]around the ship?",
    "at": [
     "3D7E",
     "3D92"
@@ -1885,7 +1885,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "俺、船乗るの初めてだから、[n]船の中ってどうなってるのか[n]興味あるんだよ。",
-   "en": "",
+   "en": "It's my first time on one, so I[n]wanna see what it's like inside.",
    "at": [
     "3DEB",
     "3E11",
@@ -1916,7 +1916,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うん、いいよ。",
-   "en": "",
+   "en": "Sure, let's go.",
    "at": [
     "3E84"
    ],
@@ -1943,7 +1943,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミュウも行く？",
-   "en": "",
+   "en": "Do you want to come too, May?",
    "at": [
     "3ECF"
    ],
@@ -1970,7 +1970,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…ごめんなさい、セディさん。[n]私、少し疲れたので、[n]部屋で休ませて頂きます。",
-   "en": "",
+   "en": "I am sorry, Sedon-san. I am a[n]little tired, so I will stay and[n]rest in our cabin.",
    "at": [
     "3F4C",
     "3F74",
@@ -2001,7 +2001,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ふわ～っ、[n]寒い寒い……。",
-   "en": "",
+   "en": "Brrr... It's so cold...",
    "at": [
     "4491",
     "44A7"
@@ -2030,7 +2030,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "でもミュウ、よく外に[n]出れたね。[n]ノーストン育ちの僕でも、[n]寒くてしょうがなかったのに。",
-   "en": "",
+   "en": "How could you stand it out[n]there, May? I grew up in[n]Norston, and even I was[n]freezing.",
    "at": [
     "44F2",
     "4512",
@@ -2063,7 +2063,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "……ふふっ。[n]きっと私って寒さに強いのね。",
-   "en": "",
+   "en": "Hee hee. I must be good with[n]the cold.",
    "at": [
     "45D7",
     "45EF"
@@ -2092,7 +2092,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "う～ん、[n]やっぱりミュウの故郷って[n]雪の降る地方なのかな……。",
-   "en": "",
+   "en": "Hmm, maybe your home really[n]is in a place where it[n]snows, May...",
    "at": [
     "4648",
     "465C",
@@ -2123,7 +2123,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……まっ、いいか。[n]そのことはエストリアに着いて[n]から考えよう。",
-   "en": "",
+   "en": "...Oh, well. We can think about[n]that once we get to Estoria.",
    "at": [
     "46D7",
     "46F5",
@@ -2154,7 +2154,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "それより少し寝とこうよ。[n]明け方までまだ時間あるし。",
-   "en": "",
+   "en": "Let's get some sleep. There's[n]still some time before dawn.",
    "at": [
     "4768",
     "478C"
@@ -2183,7 +2183,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "うん、そうだね、[n]セディ。",
-   "en": "",
+   "en": "Yeah, let's do that, Sedon.",
    "at": [
     "47E3",
     "47FF"
@@ -2212,7 +2212,7 @@
    "speaker": "プティル",
    "box": "dialogue",
    "jp": "ミャア～ァッ。",
-   "en": "",
+   "en": "Myaaaaay.",
    "at": [
     "4878"
    ],
@@ -2239,7 +2239,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "（よかった。[n]ミュウが元気になって……）",
-   "en": "",
+   "en": "(I'm glad. May's cheered up...)",
    "at": [
     "4904",
     "491C"
@@ -2268,7 +2268,7 @@
    "speaker": "船員",
    "box": "dialogue",
    "jp": "港だ！[n]ノベールの港が見えたぞっ！！",
-   "en": "",
+   "en": "Land ho! I can see the port of Nober!!",
    "at": [
     "4BDC",
     "4BEE"
@@ -2297,7 +2297,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……どうやら[n]到着したみたいだな。",
-   "en": "",
+   "en": "...Looks like we're here.",
    "at": [
     "4D33",
     "4D4B"
@@ -2326,7 +2326,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うん！[n]ねぇレイン、[n]早く甲板に上がろうよ！",
-   "en": "",
+   "en": "Yeah! Hey, Layne, let's go up on[n]deck, quick!",
    "at": [
     "4DD3",
     "4DE5",
@@ -2357,7 +2357,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "僕、わくわくしちゃって、[n]いてもたってもいられない！",
-   "en": "",
+   "en": "I'm so excited, I can't[n]sit still!",
    "at": [
     "4E55",
     "4E79"
@@ -2386,7 +2386,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "私もっ！[n]ねえねえ、レインさん、[n]早く行きましょ！！",
-   "en": "",
+   "en": "Me too! Come on, Layne-san,[n]let's hurry!!",
    "at": [
     "4F07",
     "4F1B",
@@ -2417,7 +2417,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "そ、そうですね……。",
-   "en": "",
+   "en": "Y-yes, let's do that...",
    "at": [
     "4F91"
    ],
@@ -2444,7 +2444,7 @@
    "speaker": "プティル",
    "box": "dialogue",
    "jp": "ミャウ、ミャウ！！",
-   "en": "",
+   "en": "Myay, myay!!",
    "at": [
     "501B"
    ],
@@ -2471,7 +2471,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ミュ、ミュウさん！[n]なっ、なんですか、それは？",
-   "en": "",
+   "en": "M-May-san! Wh-what is[n]that thing?",
    "at": [
     "506F",
     "508D"
@@ -2500,7 +2500,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "あっ、この子はプティル。[n]これから一緒に旅するの。[n]ねえ、セディッ！！",
-   "en": "",
+   "en": "Oh, this is Petil. We'll be[n]traveling together from now[n]on. Isn't that right, Sedon!!",
    "at": [
     "511B",
     "513F",
@@ -2531,7 +2531,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "な、なな……！？",
-   "en": "",
+   "en": "Wh-wh-what...!?",
    "at": [
     "51B7"
    ],
@@ -2558,7 +2558,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミュウ、行こう。[n]僕早く外が見てみたい！",
-   "en": "",
+   "en": "Come on, May. I can't wait to[n]see what's outside!",
    "at": [
     "5285",
     "52A1"
@@ -2587,7 +2587,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "『ねえ、セディッ！！』[n]だって～えっ！？",
-   "en": "",
+   "en": "'Isn't that right, Sedon!!' she[n]sayyys!?",
    "at": [
     "5370",
     "5392"
@@ -2616,7 +2616,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "い、いったいミュウさん、[n]どうしてしまったんだ！？",
-   "en": "",
+   "en": "Wh-what in the world has[n]gotten into May-san!?",
    "at": [
     "5933",
     "5957"
@@ -2645,7 +2645,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……お、俺が寝ている間に[n]あの２人に何があったと[n]いうんだ……！？",
-   "en": "",
+   "en": "Wh-what happened between[n]those two while I was[n]asleep...!?",
    "at": [
     "59B1",
     "59D5",
@@ -2676,7 +2676,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……くううううううっ！！！",
-   "en": "",
+   "en": "...Nnnnnnnngh!!!",
    "at": [
     "5A7B"
    ],

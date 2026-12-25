@@ -18,7 +18,7 @@
    "speaker": "ビビット",
    "box": "dialogue",
    "jp": "いや～ぁ、驚いた、驚いた。",
-   "en": "",
+   "en": "Well, I'll be! Don't that beat all!",
    "at": [
     "00D1"
    ],
@@ -45,7 +45,7 @@
    "speaker": "ビビット",
    "box": "dialogue",
    "jp": "なんとこの宿屋は１階が武器やアイテムなどを[n]売るお店、２階が宿屋になっているだよ。",
-   "en": "",
+   "en": "This here inn's got shops on the first floor[n]sellin' weapons and items and such, and the inn's[n]up on the second!",
    "at": [
     "017E",
     "01B4"
@@ -74,7 +74,7 @@
    "speaker": "ビビット",
    "box": "dialogue",
    "jp": "まったく、冒険に欠かせない寝食と買い物が[n]ひとつの場所でできるなんて、便利な世の中に[n]なったもんだねぇ。",
-   "en": "",
+   "en": "Eatin', sleepin' and shoppin', all you need for[n]adventurin' in one place! My, what a handy world[n]it's gotten to be.",
    "at": [
     "026D",
     "02A1",
@@ -104,7 +104,7 @@
    "speaker": "武器屋カーウ",
    "box": "dialogue",
    "jp": "いらっしゃい、冒険に欠かせない武器や防具なら[n]当店におまかせ！[n]さあ、どれが欲しいんだい？",
-   "en": "",
+   "en": "Welcome! For the weapons and armor no[n]adventure can do without, you've come to the[n]right place! So, what'll it be?",
    "at": [
     "0386",
     "03BE",
@@ -135,7 +135,7 @@
    "speaker": "武器屋カーウ",
    "box": "dialogue",
    "jp": "まあ、また武器が欲しくなったら来ておくれよ。",
-   "en": "",
+   "en": "Well, come on back if you ever need[n]another weapon.",
    "at": [
     "04A0"
    ],
@@ -161,7 +161,7 @@
    "speaker": "道具屋ウール",
    "box": "dialogue",
    "jp": "おみやげから薬草まで、[n]なんでもそろうウールの道具屋はこちらですよ～。",
-   "en": "",
+   "en": "From souvenirs to healing herbs, it's all right[n]here at Sellie's Item Shop!",
    "at": [
     "0569",
     "058B"
@@ -190,7 +190,7 @@
    "speaker": "道具屋ウール",
    "box": "dialogue",
    "jp": "ね、なんでもそろったでしょ？[n]では、またどうぞ～っ。",
-   "en": "",
+   "en": "See? We really do have it all! Come again sooon!",
    "at": [
     "0665",
     "068D"
@@ -218,7 +218,7 @@
    "speaker": "宿屋トマール",
    "box": "dialogue",
    "jp": "ようこそトマールの宿へ！[n]宿代は破格の３０ジェル、[n]どうです、お泊まりになりますか？",
-   "en": "",
+   "en": "Welcome to Stayne's Inn! A room's just 30[n]gel, dirt cheap! What do you say, will you[n]stay the night?",
    "at": [
     "0740",
     "0764",
@@ -235,7 +235,7 @@
    "speaker": "宿屋トマール",
    "box": "dialogue",
    "jp": "[!0][#70]所持金　　[%-5H024]　[#40]ジェル",
-   "en": "",
+   "en": "[!0][#70]Money　　[%-5H024]　[#40]gel",
    "at": [
     "080A"
    ],
@@ -248,7 +248,7 @@
    "speaker": "宿屋トマール",
    "box": "dialogue",
    "jp": "[!0][#70]　はい[@]　いいえ",
-   "en": "",
+   "en": "[!0][#70]　Yes[@]　No",
    "at": [
     "088C"
    ],
@@ -275,7 +275,7 @@
    "speaker": "宿屋トマール",
    "box": "dialogue",
    "jp": "ありがとうございます、[n]では、どうぞごゆっくり。",
-   "en": "",
+   "en": "Thank you very much. Please make yourselves[n]at home.",
    "at": [
     "09A9",
     "09CB"
@@ -304,7 +304,7 @@
    "speaker": "宿屋トマール",
    "box": "dialogue",
    "jp": "おはようございます。[n]それでは行ってらっしゃいませ。",
-   "en": "",
+   "en": "Good morning! Have a safe trip, now.",
    "at": [
     "0AB9",
     "0AD9"
@@ -333,7 +333,7 @@
    "speaker": "宿屋トマール",
    "box": "dialogue",
    "jp": "そうですか、[n]ではまたのご来店をお待ちしております。",
-   "en": "",
+   "en": "I see. Then I hope you'll stop by again.",
    "at": [
     "0B9B",
     "0BB3"
@@ -362,7 +362,7 @@
    "speaker": "宿屋トマール",
    "box": "dialogue",
    "jp": "お客様、まことに申し訳ありませんが、[n]お金が足りないようですのでお泊めするわけには[n]ございません。",
-   "en": "",
+   "en": "I'm terribly sorry, but you don't seem to have[n]enough money, so I'm afraid I can't put you up for[n]the night.",
    "at": [
     "0C76",
     "0CA6",
@@ -392,7 +392,7 @@
    "speaker": "ジュエル",
    "box": "dialogue",
    "jp": "ここで飲んでるお客達は、みんな他国や[n]他の町から来た旅人や観光客なの。",
-   "en": "",
+   "en": "Everybody drinking here is a traveler or a[n]tourist, from other countries or other towns.",
    "at": [
     "0D93",
     "0DC3"
@@ -421,7 +421,7 @@
    "speaker": "ジュエル",
    "box": "dialogue",
    "jp": "ブーイッドで暮らす人間は、自分らが[n]生きていくのが精いっぱいで、嗜好品にお金を[n]かけたりしないからね。",
-   "en": "",
+   "en": "The folks who live in Booid have all they can do[n]just to get by. They don't spend money on little[n]luxuries.",
    "at": [
     "0E76",
     "0EA4",
@@ -452,7 +452,7 @@
    "speaker": "ジュエル",
    "box": "dialogue",
    "jp": "だから、最近エストリア大陸からの船が[n]来てくれるのは私は大賛成なんだ。",
-   "en": "",
+   "en": "That's why I'm all for these ships we've been[n]getting from Estoria lately.",
    "at": [
     "0F83",
     "0FB3"
@@ -481,7 +481,7 @@
    "speaker": "ジュエル",
    "box": "dialogue",
    "jp": "旅行者や旅人は見知らぬ土地に来た開放感から[n]財布の紐が緩むのか、たくさんお酒を飲んで[n]いってくれるしね。",
-   "en": "",
+   "en": "Travelers feel free in a strange new place, and[n]I guess it loosens their purse strings. They[n]drink plenty before they go.",
    "at": [
     "1066",
     "109C",
@@ -512,7 +512,7 @@
    "speaker": "ジュエル",
    "box": "dialogue",
    "jp": "あんた達も旅人なんでしょ？[n]だったら１杯飲んで行かない、安くしとくよ。",
-   "en": "",
+   "en": "You're travelers too, aren't you? Then why not[n]stay for a drink? I'll give you a good price.",
    "at": [
     "1175",
     "119B"
@@ -541,7 +541,7 @@
    "speaker": "ジュエル",
    "box": "dialogue",
    "jp": "ねえねえ、そこのかっこいいお兄さん、[n]一杯飲んでかない？",
-   "en": "",
+   "en": "Hey there, handsome! Won't you stay for a drink?",
    "at": [
     "1263",
     "1293"
@@ -570,7 +570,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……そ、そうかい？[n]それじゃあ一杯だけ……。",
-   "en": "",
+   "en": "...O-oh yeah? Well then, maybe[n]just the one...",
    "at": [
     "1314",
     "1332"
@@ -599,7 +599,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "だ～め、お酒なんか飲んじゃ！[n]だいたい今はそれ所じゃ[n]ないでしょ、レイン！",
-   "en": "",
+   "en": "Nooo drinking! We've got way[n]bigger stuff to worry about[n]right now, Layne!",
    "at": [
     "13B9",
     "13E1",
@@ -630,7 +630,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "お願い、ミリィちゃん！[n]１杯だけ……",
-   "en": "",
+   "en": "Pleeease, Millie-chan! Just[n]one glass...",
    "at": [
     "1454",
     "1476"
@@ -659,7 +659,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "[>]ダ～メ！！[<]",
-   "en": "",
+   "en": "[>]Nuh-uh!![<]",
    "at": [
     "14BF"
    ],
@@ -686,7 +686,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……シクシク。[n]お酒飲みたいよぉ……。",
-   "en": "",
+   "en": "Sniff, sniff... I want my[n]drink...",
    "at": [
     "1508",
     "1522"
@@ -715,7 +715,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……これだけ見てると、[n]レインってとても僕たちを[n]助けてくれた王子様には[n]見えない……。",
-   "en": "",
+   "en": "...Looking at him now, you'd[n]never think Layne was the[n]prince who saved us...",
    "at": [
     "15A7",
     "15C9",
@@ -748,7 +748,7 @@
    "speaker": "ジュエル",
    "box": "dialogue",
    "jp": "お兄さん、気が向いたら[n]飲みにきてね。[n]待ってるわ。",
-   "en": "",
+   "en": "Come have a drink whenever you're in the mood,[n]handsome. I'll be waiting.",
    "at": [
     "16C0",
     "16E2",
@@ -778,7 +778,7 @@
    "speaker": "ネーティア",
    "box": "dialogue",
    "jp": "……私達、一生に一度の新婚旅行を[n]永遠の思い出にしようと、[n]冒険者体験の旅ってツアーで、[n]この町に来たんだけど……。",
-   "en": "",
+   "en": "...We wanted our once-in-a-lifetime honeymoon to[n]be a memory forever, so we came here on the[n]Adventurer Experience Tour, but...",
    "at": [
     "17AA",
     "17D6",
@@ -811,7 +811,7 @@
    "speaker": "ネーティア",
    "box": "dialogue",
    "jp": "彼ったら町に買い物に出たまんま、[n]もう３時間も戻ってこないの……。",
-   "en": "",
+   "en": "He went out shopping in town, and it's been[n]three whole hours. He still isn't back...",
    "at": [
     "18D1",
     "18FD"
@@ -840,7 +840,7 @@
    "speaker": "ネーティア",
    "box": "dialogue",
    "jp": "せっかくの新婚旅行なのに、[n]彼ったらどこに行ったのかしら……。",
-   "en": "",
+   "en": "This is supposed to be our honeymoon! Where[n]could he have gone...?",
    "at": [
     "19B2",
     "19D8"
@@ -869,7 +869,7 @@
    "speaker": "ネーティア",
    "box": "dialogue",
    "jp": "彼、方向オンチだから、[n]きっと宿屋の場所が解らなくなって[n]迷ってるんだわ！",
-   "en": "",
+   "en": "He's got no sense of direction. I just know he's[n]forgotten where the inn is, and now he's lost!",
    "at": [
     "1A9A",
     "1ABC",
@@ -900,7 +900,7 @@
    "speaker": "ネーティア",
    "box": "dialogue",
    "jp": "ああ、いつもながらなんて[n]間抜けな人なのかしら！",
-   "en": "",
+   "en": "Oh, honestly, the man's as big a bumbler[n]as ever!",
    "at": [
     "1B8D",
     "1BB1"
@@ -929,7 +929,7 @@
    "speaker": "ネーティア",
    "box": "dialogue",
    "jp": "……でも私ったら、その彼の間抜けさに[n]抑えきれない愛しさを感じてしまうの……[n]私って母性本能強いのかな？",
-   "en": "",
+   "en": "...But that bumbling of his just makes me love[n]him so much I can't stand it... Am I the motherly[n]type, I wonder?",
    "at": [
     "1C5C",
     "1C8C",
@@ -959,7 +959,7 @@
    "speaker": "アートネル",
    "box": "dialogue",
    "jp": "あたひね……、家出してきたのぉ……。[n]父さんが勝手に私の結婚相手を決めてきて、[n]無理矢理結婚させようとするから……。",
-   "en": "",
+   "en": "I, y'shee... I ran away from home... Father went[n]an' picked a hushband for me on hish own, an'[n]tried to make me marry him...",
    "at": [
     "1D7A",
     "1DAA",
@@ -990,7 +990,7 @@
    "speaker": "アートネル",
    "box": "dialogue",
    "jp": "たひかに私、恋人いないし、[n]結婚できるかどうかもわからないわよ……",
-   "en": "",
+   "en": "Shertainly, I've got no shweetheart, an' I dunno[n]if I'll ever get married at all...",
    "at": [
     "1E97",
     "1EBD"
@@ -1019,7 +1019,7 @@
    "speaker": "アートネル",
    "box": "dialogue",
    "jp": "[>]でもそれって愛じゃないよね、[n]愛じゃ～ぁ！[<]",
-   "en": "",
+   "en": "[>]But that's not love,[n]ish it? Not loooove![<]",
    "at": [
     "1F78",
     "1FA1"
@@ -1048,7 +1048,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……かなり酔っぱらってるな、この子。",
-   "en": "",
+   "en": "...Wow, this girl is really[n]plastered.",
    "at": [
     "201D"
    ],
@@ -1075,7 +1075,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "お酒って人を変えちゃうんですね。",
-   "en": "",
+   "en": "Drink truly does change[n]people, doesn't it?",
    "at": [
     "20B0"
    ],
@@ -1129,7 +1129,7 @@
    "speaker": "アートネル",
    "box": "dialogue",
    "jp": "……愛が欲しいのよね、愛が……。",
-   "en": "",
+   "en": "...Love'sh what I want... Love...",
    "at": [
     "21C8"
    ],
@@ -1155,7 +1155,7 @@
    "speaker": "ビスタ",
    "box": "dialogue",
    "jp": "なんでもフェアルードの若き王子様が、[n]子供に化けた悪しき魔法使いに連れ去られた[n]そうでござる。",
-   "en": "",
+   "en": "'Tis said the young prince of Fairoud hath been[n]spirited away by wicked sorcerers in the guise[n]of children!",
    "at": [
     "2286",
     "22B6",
@@ -1186,7 +1186,7 @@
    "speaker": "ビスタ",
    "box": "dialogue",
    "jp": "しかし無邪気な子供に化けて、王子を[n]連れ去るとはなんて卑劣なやり方でござろうか！[n]……拙者は絶対に許さないでござるよ！",
-   "en": "",
+   "en": "To take the shape of innocent children and[n]carry off a prince! What foul trickery! ...Never[n]shall I forgive it, forsooth!",
    "at": [
     "2389",
     "23B7",
@@ -1217,7 +1217,7 @@
    "speaker": "ビスタ",
    "box": "dialogue",
    "jp": "……卑劣な魔法使いどもめ！[n]私の視界に入ったが最後、３人まとめて[n]お縄をちょうだいしてくれるでござる！",
-   "en": "",
+   "en": "...Foul sorcerers! Once I lay eyes on them, I'll[n]clap all three in irons together, forsooth!",
    "at": [
     "24AF",
     "24D5",
@@ -1248,7 +1248,7 @@
    "speaker": "ビスタ",
    "box": "dialogue",
    "jp": "……そして賞金の３００００ジェルは[n]この正義の剣士、ビスタ様がもらうでござるよ！",
-   "en": "",
+   "en": "...And the reward of 30000 gel shall go to me,[n]Vista-sama, swordsman of justice, forsooth!",
    "at": [
     "25BA",
     "25E8"
@@ -1276,7 +1276,7 @@
    "speaker": "ゴーゴン",
    "box": "dialogue",
    "jp": "ぐわっはっは！[n]３人の魔法使いを捕まえて賞金をもらうのは[n]この怪力ゴーゴン様だ！",
-   "en": "",
+   "en": "Gwa ha ha! The one who'll catch those three[n]sorcerers and take the reward is me, the[n]mighty Gorgon-sama!",
    "at": [
     "26AD",
     "26C7",
@@ -1307,7 +1307,7 @@
    "speaker": "ゴーゴン",
    "box": "dialogue",
    "jp": "……ヒック！",
-   "en": "",
+   "en": "...Hic!",
    "at": [
     "27A4"
    ],
@@ -1333,7 +1333,7 @@
    "speaker": "クリオン",
    "box": "dialogue",
    "jp": "私は世界を旅する吟遊詩人。[n]私の役目はあらゆる地を歩き詩を愛する世界中の[n]人々に、神が我々に与えてくれた７つの[n]囁きからなる無限のメロディーを伝えること。",
-   "en": "",
+   "en": "I am a minstrel who wanders the world. I walk[n]every land to bring those who love verse the[n]endless melody born of the seven whispers God[n]gave us.",
    "at": [
     "2850",
     "2876",
@@ -1366,7 +1366,7 @@
    "speaker": "クリオン",
    "box": "dialogue",
    "jp": "音楽とはあけぼの眩しい始まりの朝も、[n]闇が支配する終演の夜も、平等に人の気持ちを[n]やすらげてくれる母なる唄……。",
-   "en": "",
+   "en": "Music is a mother's song. In the dazzling dawn[n]where all begins, in the dark-ruled night where[n]all ends, it soothes every heart alike...",
    "at": [
     "299B",
     "29CB",
@@ -1397,7 +1397,7 @@
    "speaker": "クリオン",
    "box": "dialogue",
    "jp": "あなた方もどんなに辛いことがあっても[n]決して自分達のメロディーを忘れないように。",
-   "en": "",
+   "en": "You too, however hard things may become, must[n]never forget your own melody.",
    "at": [
     "2AB2",
     "2AE2"
@@ -1426,7 +1426,7 @@
    "speaker": "クリオン",
    "box": "dialogue",
    "jp": "メロディーさえ見失わなければ、[n]どんな混沌的雑音もいくつもの秩序によって[n]生まれて来たことに気づくでしょう。",
-   "en": "",
+   "en": "So long as you do not lose sight of it, you will[n]find that even the most chaotic noise was born[n]of many harmonies.",
    "at": [
     "2B9F",
     "2BC9",
@@ -1457,7 +1457,7 @@
    "speaker": "クリオン",
    "box": "dialogue",
    "jp": "いつも心にメロディーを持つことです。[n]さすれば、その旋律に同調してくれる者達に[n]出会うこともありましょう。",
-   "en": "",
+   "en": "Always keep a melody in your heart. Then,[n]one day, you may meet others who will join[n]in your tune.",
    "at": [
     "2CBD",
     "2CED",
@@ -1488,7 +1488,7 @@
    "speaker": "クリオン",
    "box": "dialogue",
    "jp": "さあ私の唄をお聞きなさい。[n]そして自分の未来を胸の中に思い浮かべるのです。",
-   "en": "",
+   "en": "Now, listen to my song. And as you do, picture[n]your own future within your heart.",
    "at": [
     "2DCE",
     "2DF4"
@@ -1516,7 +1516,7 @@
    "speaker": "アーミィ",
    "box": "dialogue",
    "jp": "白ドングリって知ってる？",
-   "en": "",
+   "en": "Do you know about white acorns?",
    "at": [
     "2F64"
    ],
@@ -1529,7 +1529,7 @@
    "speaker": "アーミィ",
    "box": "dialogue",
    "jp": "[!0][#70]　はい[@]　いいえ",
-   "en": "",
+   "en": "[!0][#70]　Yes[@]　No",
    "at": [
     "2FE8"
    ],
@@ -1556,7 +1556,7 @@
    "speaker": "アーミィ",
    "box": "dialogue",
    "jp": "白ドングリから発せられる白色の光には、[n]邪悪なる力を浄化する作用があるの。[n]魔獣に投げつければ、少しくらいはダメージを[n]与えられるわ。",
-   "en": "",
+   "en": "The white light they give off can purify evil[n]power. Throw a white acorn at a demon beast, and[n]you'll do it at least a little harm.",
    "at": [
     "30F0",
     "3122",
@@ -1589,7 +1589,7 @@
    "speaker": "アーミィ",
    "box": "dialogue",
    "jp": "それにあまり美味しくはないけど食べる事も[n]できるし、昔の冒険者達は冒険の必需品として[n]白ドングリを持ち歩いていたほどなのよ。",
-   "en": "",
+   "en": "You can eat them too, though they don't taste[n]very nice. Adventurers of old always carried[n]white acorns as a must for the road.",
    "at": [
     "3227",
     "325B",
@@ -1620,7 +1620,7 @@
    "speaker": "アーミィ",
    "box": "dialogue",
    "jp": "白ドングリっていうのは、[n]このブーイッド周辺にしか生えない[n]北クヌギに生る、真っ白いドングリのことよ。",
-   "en": "",
+   "en": "White acorns are pure white acorns from the[n]northern oak, a tree that only grows around[n]here, near Booid.",
    "at": [
     "3351",
     "3375",
@@ -1651,7 +1651,7 @@
    "speaker": "アーミィ",
    "box": "dialogue",
    "jp": "その透き通るような白さから、[n]「山の宝石」って呼ばれてるんだけど、[n]観光客の中には本当の宝石だと思って、[n]高い値段で買っちゃう人もいるの。",
-   "en": "",
+   "en": "They're so clear and white, they're called[n]\"jewels of the mountain\". Some tourists take[n]them for real jewels and pay a fortune.",
    "at": [
     "345E",
     "3486",
@@ -1684,7 +1684,7 @@
    "speaker": "アーミィ",
    "box": "dialogue",
    "jp": "貴方達、旅の人みたいだけど騙されないようにね。[n]普通白ドングリの実なんて１０ジェルも[n]しないんだから。",
-   "en": "",
+   "en": "You look like travelers, so don't let anyone[n]fool you. A white acorn doesn't normally cost[n]even 10 gel.",
    "at": [
     "3599",
     "35D3",

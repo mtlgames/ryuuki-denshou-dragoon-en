@@ -19,7 +19,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "ふ～わぁあ！[n]なんで城の中というのは、[n]こんなに退屈なんだろうね……",
-   "en": "",
+   "en": "Haaaah-wum! Why's it always so[n]boring inside a castle...?",
    "at": [
     "0219",
     "0231",
@@ -50,7 +50,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "ふぅ、それにしてもあの子供が[n]ランドール様が探しておられた、[n]例の少女だったとはね。",
-   "en": "",
+   "en": "Phew. Still, to think that child was the very girl[n]Randall-sama has been searching for.",
    "at": [
     "030D",
     "0335",
@@ -108,7 +108,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "例の少女は明日の夜に、いつもの所から船に乗せ、[n]あのお方の所に連れて行きます。",
-   "en": "",
+   "en": "Tomorrow night, the girl in question will be put[n]aboard a ship at the usual place and taken to[n]that certain person.",
    "at": [
     "0763",
     "079D"
@@ -137,7 +137,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "それまでしっかりと見張っておきなさい。",
-   "en": "",
+   "en": "Until then, keep a close watch on her.",
    "at": [
     "084C"
    ],
@@ -164,7 +164,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "はっ、わかりました。[n]ところで、他の２人はどういたしましょう？",
-   "en": "",
+   "en": "Yes, sir, understood. By the way, what should I[n]do about the other two?",
    "at": [
     "090B",
     "092B"
@@ -193,7 +193,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "奴らも共に連れて行きます。[n]ただし、途中で海に沈んでもらうことに[n]なりますがね。",
-   "en": "",
+   "en": "They will be taken along as well. Although[n]they will be sinking to the bottom of the sea[n]on the way.",
    "at": [
     "09E4",
     "0A0A",
@@ -224,7 +224,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "とにかく、奴らを逃がさぬように、[n]しっかりと見張っておきなさい。",
-   "en": "",
+   "en": "At any rate, keep a close watch on them, and see[n]that they do not escape.",
    "at": [
     "0AD9",
     "0B05"
@@ -253,7 +253,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "はっ、わかりました、[n]キートン様っ！！",
-   "en": "",
+   "en": "Yes, sir! Understood, Keaton-sama!!",
    "at": [
     "0BBC",
     "0BDC"
@@ -282,7 +282,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "（例の少女だと……。[n]それに他の２人って……？）",
-   "en": "",
+   "en": "(The girl in question...? And[n]who are these other two...?)",
    "at": [
     "0DDB",
     "0DFB"
@@ -311,7 +311,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "（まさか……）",
-   "en": "",
+   "en": "(It can't be...)",
    "at": [
     "0E57"
    ],
@@ -365,7 +365,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……ん、[n]ふぁ～ぁ、すごく寝た……。",
-   "en": "",
+   "en": "...Mm... Haaah, I slept like[n]a log...",
    "at": [
     "10B3",
     "10C7"
@@ -394,7 +394,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "んん……[n]いったいここは……",
-   "en": "",
+   "en": "Mmm... Where in the world[n]am I...?",
    "at": [
     "1123",
     "1137"
@@ -423,7 +423,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……ろ、牢屋！？",
-   "en": "",
+   "en": "...A-A jail cell!?",
    "at": [
     "15C6"
    ],
@@ -450,7 +450,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "んんん……",
-   "en": "",
+   "en": "Mmmm...",
    "at": [
     "164F"
    ],
@@ -505,7 +505,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミリィ、[n]大丈夫、ミリィ！？",
-   "en": "",
+   "en": "Millie! Are you okay, Millie!?",
    "at": [
     "193A",
     "194E"
@@ -534,7 +534,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "んんん……[n]あっ、お兄ちゃん、[n]……おはよう。",
-   "en": "",
+   "en": "Mmmm... Oh, Big Brother... Good[n]morning.",
    "at": [
     "19D4",
     "19EA",
@@ -565,7 +565,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ふぁぁ、よく寝た…[n]んじゃ、朝ご飯たべに[n]下におりようか……。",
-   "en": "",
+   "en": "Hwaah, that was a good[n]sleep... Okay, let's go[n]downstairs and eat[n]breakfast...",
    "at": [
     "1A58",
     "1A76",
@@ -596,7 +596,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "おい、なに寝ぼけてんだよ！[n]ミリィ、ここは家じゃ[n]ないんだぞ！",
-   "en": "",
+   "en": "Hey, you're still half asleep![n]Millie, we're not at home!",
    "at": [
     "1AEC",
     "1B12",
@@ -627,7 +627,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "へっ……、[n]……んじゃあ、どこ？",
-   "en": "",
+   "en": "Huh...? ...Then where are we?",
    "at": [
     "1B80",
     "1B96"
@@ -656,7 +656,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "牢屋だよ、牢屋！",
-   "en": "",
+   "en": "In jail! We're in jail!",
    "at": [
     "1BEC"
    ],
@@ -683,7 +683,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "……ろうや、ろうや……",
-   "en": "",
+   "en": "...Injale... Injale...",
    "at": [
     "1C3E"
    ],
@@ -710,7 +710,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "牢屋あああぁっ！！？",
-   "en": "",
+   "en": "IN JAAAAIL!!?",
    "at": [
     "1D12"
    ],
@@ -737,7 +737,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そうなんだよ、朝起きたら、[n]なぜか僕たち、牢屋に[n]入れられてるんだよ！",
-   "en": "",
+   "en": "That's right! I woke up this[n]morning and somehow we'd been[n]thrown in jail!",
    "at": [
     "1D9A",
     "1DC0",
@@ -768,7 +768,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ええーーーっ！！",
-   "en": "",
+   "en": "Whaaaaaat!!",
    "at": [
     "1E36"
    ],
@@ -795,7 +795,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "な、なんでミリィ達、[n]牢屋の中にいるのっ！？",
-   "en": "",
+   "en": "Wh-Why are Millie and Big[n]Brother in jail!?",
    "at": [
     "1F04",
     "1F24"
@@ -824,7 +824,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "知らないよ！[n]僕だってなにがなにやら[n]さっぱりなんだから！",
-   "en": "",
+   "en": "I don't know! I've got no idea[n]what's going on, either!",
    "at": [
     "1FAE",
     "1FC6",
@@ -855,7 +855,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "……ミリィたち、これからどう[n]なっちゃうんだろう？",
-   "en": "",
+   "en": "...What's gonna happen to Millie[n]and Big Brother now?",
    "at": [
     "2070",
     "2098"
@@ -884,7 +884,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "それが解ったら苦労しないよ。[n]僕やミリィ、そしてミュウが[n]捕まった理由すら[n]わからないのに。",
-   "en": "",
+   "en": "If I knew that, I wouldn't be[n]worried. I don't even know[n]why you and me and May got[n]caught, Millie.",
    "at": [
     "20EE",
     "2116",
@@ -917,7 +917,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……………！？[n]ミュウは！？",
-   "en": "",
+   "en": "......!? Where's May!?",
    "at": [
     "2348",
     "2362"
@@ -946,7 +946,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "そういえば、[n]ミュウさんがいない…。",
-   "en": "",
+   "en": "Now that you mention it,[n]May-san's not here...",
    "at": [
     "23E2",
     "23FA"
@@ -975,7 +975,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "セディ……さん？",
-   "en": "",
+   "en": "Sedon... -san?",
    "at": [
     "2493"
    ],
@@ -1002,7 +1002,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……ミュウ！！？",
-   "en": "",
+   "en": "...May!!?",
    "at": [
     "2517"
    ],
@@ -1029,7 +1029,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミュウ、ミュウなんだね！[n]大丈夫かい、ミュウ！？",
-   "en": "",
+   "en": "May! That's you, isn't it, May!?[n]Are you all right!?",
    "at": [
     "2626",
     "264A"
@@ -1058,7 +1058,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "ええ…、[n]それより[n]セディさん達は…？",
-   "en": "",
+   "en": "Yes... But what about you,[n]Sedon-san, and Millie-chan...?",
    "at": [
     "26D4",
     "26E8",
@@ -1089,7 +1089,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "僕は大丈夫。[n]心配しないで。",
-   "en": "",
+   "en": "I'm fine. Don't worry.",
    "at": [
     "2750",
     "2768"
@@ -1118,7 +1118,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "それより、ミュウ。[n]ミュウも牢屋の中なの！？",
-   "en": "",
+   "en": "But what about you, May? Are[n]you in a cell too!?",
    "at": [
     "27B8",
     "27D6"
@@ -1147,7 +1147,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "ええ……。",
-   "en": "",
+   "en": "Yes...",
    "at": [
     "2830"
    ],
@@ -1174,7 +1174,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そ、そうなのか……。",
-   "en": "",
+   "en": "O-Oh... I see...",
    "at": [
     "287C"
    ],
@@ -1201,7 +1201,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "うるせえぞ！[n]てめえら静かにしてろっ！！",
-   "en": "",
+   "en": "Shut your traps! Keep it quiet in there!!",
    "at": [
     "2AD3",
     "2AEB"
@@ -1230,7 +1230,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "（……見張りがいるのか。[n]これじゃ、逃げようなんて[n]うかつに言えないな……）",
-   "en": "",
+   "en": "(...So there's a guard. Then[n]we'd better not talk about[n]escaping out loud...)",
    "at": [
     "2C81",
     "2CA5",
@@ -1261,7 +1261,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "とりあえず、[n]城から逃げよう！",
-   "en": "",
+   "en": "First things first, let's get[n]out of the castle!",
    "at": [
     "3373",
     "338B"
@@ -1290,7 +1290,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "え～っ、あなた王子様でしょう[n]なんでお城から逃げなくちゃ[n]なんないの？",
-   "en": "",
+   "en": "Whaaat? But you're the prince![n]Why do you have to run away[n]from the castle?",
    "at": [
     "340A",
     "3432",
@@ -1321,7 +1321,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "この国じゃ、オレ達王族には[n]なんの権力もないんだ！",
-   "en": "",
+   "en": "In this country, we royals[n]don't have any power at all!",
    "at": [
     "34A1",
     "34C7"
@@ -1350,7 +1350,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ここにいちゃ、お前たちを[n]守りきれない！",
-   "en": "",
+   "en": "If we stay here, I can't[n]protect you!",
    "at": [
     "351A",
     "353E"
@@ -1379,7 +1379,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "とにかく今は一刻を争う！[n]牢屋に戻りたくなかったら[n]オレの言うことを聞け！",
-   "en": "",
+   "en": "Anyway, there's not a moment[n]to lose! If you don't want to go[n]back to jail, do as I say!",
    "at": [
     "3589",
     "35AD",
@@ -1410,7 +1410,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "（くそっ、ミュウの為にも[n]何とかしないと……）",
-   "en": "",
+   "en": "(Darn it, I've got to do[n]something, for May's[n]sake too...)",
    "at": [
     "388F",
     "38B3"
@@ -1439,7 +1439,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "（一体どうすれば……？）",
-   "en": "",
+   "en": "(But what am I supposed[n]to do...?)",
    "at": [
     "3904"
    ],
@@ -1452,7 +1452,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0][#70]　火事だぁあああ！！[@]　妹が病気で苦しそう……。[@]　ペンダントいらない……？[@]　エリーネ王妃に言いつけてやる！",
-   "en": "",
+   "en": "[!0][#70]　Fiiiiire!![@]　My sister's sick and in pain...[@]　Don't you want this pendant...?[@]　I'll tell Queen Eline on you!",
    "at": [
     "3992"
    ],
@@ -1479,7 +1479,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "（同じ手を[n]何度も使っても[n]しかたがないな）",
-   "en": "",
+   "en": "(It's no use trying the same[n]trick over and over.)",
    "at": [
     "3B0D",
     "3B23",
@@ -1510,7 +1510,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "火事だぁああああーーーっ！！",
-   "en": "",
+   "en": "Fiiiiiiiiiiire!!",
    "at": [
     "3C1E"
    ],
@@ -1537,7 +1537,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "うるさいぞ、[n]いったいどうしたんだ。",
-   "en": "",
+   "en": "Quiet down! What's all this about?",
    "at": [
     "3CDE",
     "3CF6"
@@ -1566,7 +1566,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "大変です！[n]牢屋の中でボヤが！",
-   "en": "",
+   "en": "It's terrible! There's a fire in[n]our cell!",
    "at": [
     "3D7B",
     "3D91"
@@ -1595,7 +1595,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "ふん、……ものが燃える臭いなんか全然せんぞ。[n]守衛歴２０年の私が、その程度の嘘で[n]騙されるとでも思ったか？",
-   "en": "",
+   "en": "Hmph... I don't smell anything burning at all. I've[n]been a jailer for 20 years. Did you think a lie[n]like that would fool me?",
    "at": [
     "3E36",
     "3E6E",
@@ -1626,7 +1626,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "怪我したくなかったら、おとなしくしていろ。",
-   "en": "",
+   "en": "If you don't want to get hurt, behave[n]yourselves.",
    "at": [
     "3F47"
    ],
@@ -1653,7 +1653,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "すみません、おじさん、[n]妹がお腹がいたいって、[n]苦しそうなんだけど……。",
-   "en": "",
+   "en": "Excuse me, mister. My sister[n]says her tummy hurts, and she[n]looks like she's in pain...",
    "at": [
     "401B",
     "403D",
@@ -1684,7 +1684,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "お前達はたとえどんな事があろうと、[n]牢から出すなと、ランドール様に言われている。",
-   "en": "",
+   "en": "Randall-sama told me not to let you out of that[n]cell, no matter what happens.",
    "at": [
     "411B",
     "4149"
@@ -1713,7 +1713,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "たとえ牢中でお前達が死んでも、[n]指示がなければ絶対に出したりしねぇ。",
-   "en": "",
+   "en": "Even if you die in there, you ain't coming out[n]unless I get the order.",
    "at": [
     "4208",
     "4232"
@@ -1742,7 +1742,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "ハラが痛くなるのは勝手だが、[n]俺様に言ったって、薬ひとつ出さねぇからな。",
-   "en": "",
+   "en": "Have all the bellyaches you like, but don't come[n]crying to me. You won't get so much as a pill.",
    "at": [
     "42E9",
     "4311"
@@ -1771,7 +1771,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "（ランドールだって…？）",
-   "en": "",
+   "en": "(Did he say Randall...?)",
    "at": [
     "43BB"
    ],
@@ -1798,7 +1798,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "（…どういうことなんだ？）",
-   "en": "",
+   "en": "(...What does this mean?)",
    "at": [
     "4410"
    ],
@@ -1825,7 +1825,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "（しょうがない…母さんから[n]貰ったこのペンダントを……）",
-   "en": "",
+   "en": "(No choice... I'll have to[n]use this pendant Mother[n]gave me...)",
    "at": [
     "44B8",
     "44DE"
@@ -1854,7 +1854,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "おじさん……、これを見て",
-   "en": "",
+   "en": "Mister... look at this.",
    "at": [
     "4537"
    ],
@@ -1881,7 +1881,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "おっ……、いいペンダントだな。",
-   "en": "",
+   "en": "Ooh... That's a fine pendant.",
    "at": [
     "45F3"
    ],
@@ -1908,7 +1908,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "こ……これで僕たちをここから[n]出してくれない？",
-   "en": "",
+   "en": "W-Will you let us out of[n]here for it?",
    "at": [
     "4680",
     "46A8"
@@ -1964,7 +1964,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "………よかろう。",
-   "en": "",
+   "en": "......Very well.",
    "at": [
     "47F2"
    ],
@@ -1991,7 +1991,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "やった～ぁ！！",
-   "en": "",
+   "en": "Yaaay!!",
    "at": [
     "483F"
    ],
@@ -2018,7 +2018,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "……なんてな。",
-   "en": "",
+   "en": "...Or not.",
    "at": [
     "48E0"
    ],
@@ -2045,7 +2045,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……え？",
-   "en": "",
+   "en": "...Huh?",
    "at": [
     "492B"
    ],
@@ -2072,7 +2072,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "ふふふ、私くらいベテランの守衛になると、[n]囚人をおちょくるのも、楽しみのひとつなのだ。",
-   "en": "",
+   "en": "Heh heh heh. When you're a jailer as seasoned as[n]me, teasing the prisoners is one of the joys of[n]the job.",
    "at": [
     "49C6",
     "49FA"
@@ -2101,7 +2101,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "一瞬、牢を出られるという喜びを与えて[n]おきながら、その喜びを無惨に砕く快感！！",
-   "en": "",
+   "en": "For one moment, you give them the joy of[n]getting out... then you smash that joy to[n]pieces! What a thrill!!",
    "at": [
     "4AB9",
     "4AE9"
@@ -2130,7 +2130,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "あ～あ、これがあるから、[n]守衛は辞められねぇんだよな！",
-   "en": "",
+   "en": "Ahh, this is why I could never quit being[n]a jailer!",
    "at": [
     "4BA4",
     "4BC8"
@@ -2159,7 +2159,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "（な、なんてひどい[n]守衛なんだ……！）",
-   "en": "",
+   "en": "(Wh-What a horrible jailer...!)",
    "at": [
     "4C6E",
     "4C8C"
@@ -2188,7 +2188,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "こら、守衛！[n]早く僕たちをここから[n]出さないと、エリーネ王妃に[n]いいつけるぞ！",
-   "en": "",
+   "en": "Hey, jailer! Let us out of[n]here right now, or I'll tell[n]Queen Eline on you!",
    "at": [
     "4D32",
     "4D4A",
@@ -2221,7 +2221,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "僕たちはエリーネ王妃と[n]知り合いなんだからな！",
-   "en": "",
+   "en": "Queen Eline is a friend of[n]ours, you know!",
    "at": [
     "4DDB",
     "4DFD"
@@ -2250,7 +2250,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "エリーネ王妃と知り合いだと？[n]ふん、そんな戯れ言誰が信じるか。",
-   "en": "",
+   "en": "A friend of Queen Eline's, are you? Hah, who'd[n]believe that nonsense?",
    "at": [
     "4EB7",
     "4EDF"
@@ -2279,7 +2279,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "まあ、たとえそれが本当だとしても、[n]ちっとも恐くはないがな。[n]もはや消えゆく権力者など、恐れるに足りず！[n]これからは我らランドール様の時代なのだ！",
-   "en": "",
+   "en": "Well, even if it's true, it doesn't scare me one[n]bit. She's a ruler on her way out, nothing to be[n]afraid of! From now on, the age belongs to us[n]and Randall-sama!",
    "at": [
     "4F92",
     "4FC0",
@@ -2312,7 +2312,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "がっはっはっは！！",
-   "en": "",
+   "en": "Gah hah hah hah!!",
    "at": [
     "50D5"
    ],
@@ -2339,7 +2339,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "（……効果なしか）",
-   "en": "",
+   "en": "(...No effect, huh?)",
    "at": [
     "516C"
    ],
@@ -2366,7 +2366,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "（……う～ん、[n]やっぱりダメか…）",
-   "en": "",
+   "en": "(...Hmm, I knew it wouldn't[n]work...)",
    "at": [
     "520C",
     "5226"
@@ -2395,7 +2395,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "（…関係ないけど、[n]あの守衛、なんかに似てる…）",
-   "en": "",
+   "en": "(...This has nothing to do with[n]it, but that jailer reminds me[n]of something...)",
    "at": [
     "52B2",
     "52D0"

@@ -19,7 +19,7 @@
    "speaker": "帝国兵",
    "box": "dialogue",
    "jp": "ここがお前たち兵役志願者の控え室だ。",
-   "en": "",
+   "en": "This is the waiting room for you military[n]volunteers.",
    "at": [
     "0102"
    ],
@@ -46,7 +46,7 @@
    "speaker": "帝国兵",
    "box": "dialogue",
    "jp": "あとでお前たちの兵士としての適合能力を調べる[n]テストがある。",
-   "en": "",
+   "en": "Later there will be a test to see if you're fit to[n]be soldiers.",
    "at": [
     "01B7",
     "01EF"
@@ -75,7 +75,7 @@
    "speaker": "帝国兵",
    "box": "dialogue",
    "jp": "それまでこの部屋で待機していろ。",
-   "en": "",
+   "en": "Wait in this room until then.",
    "at": [
     "028E"
    ],

@@ -5,3 +5,7 @@ pipeline.md §Marker: after a rebuild, ignore tour logs and shots older than the
 platform-ps1.md: "unused" zeros after the EXE's last strings can be live gp-relative variables; filling them hung the boot.
 emulator-qa.md: the unicorn engine maps PS1 RAM at physical 0, not 0x80000000.
 platform-ps1.md: mkpsxiso 2.30 writes a data+audio dump as one .bin (= the tracks concatenated); split at the generated cue's INDEX 00 to get the dump's two tracks back.
+graphics.md: a redrawn image that still shows Japanese in game: the archive had a second copy inside a per-scene "pack" file; search the archive for the original's packed bytes before and after the build.
+graphics.md: sprites cut one glyph (a currency letter) out of a list picture; after moving a column, look for other draws with the old u.
+translation.md: rows of two texts that share one box need a joint row check, not one per text.
+translation.md: a name + title check (殿 -> -dono) must skip 殿下.

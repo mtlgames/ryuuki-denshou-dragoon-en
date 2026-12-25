@@ -19,7 +19,7 @@
    "speaker": "女王ビネア",
    "box": "dialogue",
    "jp": "…本当に困りましたわ……。",
-   "en": "",
+   "en": "...Oh, this is truly troubling...",
    "at": [
     "04D3"
    ],
@@ -160,7 +160,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "実は僕たち、女王様にお願いが[n]あってここまで来たんです。",
-   "en": "",
+   "en": "We came all the way here[n]because we have a favor to ask[n]you, Your Majesty.",
    "at": [
     "077A",
     "07A2"
@@ -321,7 +321,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…えっ、ホントですか！？",
-   "en": "",
+   "en": "...Huh? Really!?",
    "at": [
     "0B92"
    ],
@@ -500,7 +500,7 @@
    "speaker": "女王ビネア",
    "box": "dialogue",
    "jp": "みんな私に任せてくださいな。[n]必ずミュウさんの生まれ育った国を[n]探してさしあげます。",
-   "en": "",
+   "en": "Leave everything to me. I promise I shall find[n]the country where May-san was born and raised.",
    "at": [
     "140C",
     "1434",
@@ -561,7 +561,7 @@
    "speaker": "女王ビネア",
    "box": "dialogue",
    "jp": "…今、事情あって城の兵達は外に出払っています。[n]彼らが帰り次第各国に向かわせますので、[n]それまで城下の賑わいでも楽しんでいてください。",
-   "en": "",
+   "en": "The castle's soldiers are away on certain[n]business. When they return, I shall send them[n]out to each country. Until then, please enjoy[n]the bustle of our castle town.",
    "at": [
     "1995",
     "19CF",
@@ -592,7 +592,7 @@
    "speaker": "女王ビネア",
    "box": "dialogue",
    "jp": "宿はこちらで用意しますから、[n]ミュウさんの故郷が見つかるまで遠慮せず、[n]この国にいてくださいね。",
-   "en": "",
+   "en": "We shall arrange an inn for you, so please feel[n]free to stay in this country until May-san's[n]home is found.",
    "at": [
     "1ABE",
     "1AE6",
@@ -623,7 +623,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ホント！？[n]ありがとう、女王さまっ！！",
-   "en": "",
+   "en": "Really!? Thank you, Your[n]Majesty!!",
    "at": [
     "1BA1",
     "1BB7"
@@ -652,7 +652,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミュウ、これで君の故郷が[n]見つかってそこの空気を吸えば",
-   "en": "",
+   "en": "May, now we'll find your home![n]And once you breathe the air[n]there...",
    "at": [
     "1C0E",
     "1C32"
@@ -681,7 +681,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "きっと記憶を[n]取り戻せるよ！絶対に！！",
-   "en": "",
+   "en": "I'm sure you'll get your[n]memories back! I just know it!!",
    "at": [
     "1C8B",
     "1CA3"
@@ -710,7 +710,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…ええ、そうね。",
-   "en": "",
+   "en": "...Yes, you are right.",
    "at": [
     "1D2A"
    ],
@@ -737,7 +737,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "よかったな、ミュウ。",
-   "en": "",
+   "en": "Good for you, May.",
    "at": [
     "1DB3"
    ],
@@ -764,7 +764,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…ありがとう、バブさん。",
-   "en": "",
+   "en": "...Thank you, Bubb-san.",
    "at": [
     "1E36"
    ],
@@ -791,7 +791,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "でも、[n]ミュウのこと面倒見てくれる[n]人が見つかったンなら、",
-   "en": "",
+   "en": "But if ya found somebody to[n]look after ya, May...",
    "at": [
     "1E8F",
     "1EA1",
@@ -822,7 +822,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "オイラたちの旅も終わりだな。",
-   "en": "",
+   "en": "Guess that's the end of[n]our trip.",
    "at": [
     "1F1E"
    ],
@@ -849,7 +849,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…あっ……。",
-   "en": "",
+   "en": "...Oh...",
    "at": [
     "1FA9"
    ],
@@ -931,7 +931,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "まっ、まあよかったじゃない！[n]なんにせよ目的が達成できて。",
-   "en": "",
+   "en": "W-well, hey, that's good news,[n]isn't it! We did what we set out[n]to do, after all.",
    "at": [
     "2554",
     "257C"
@@ -1020,7 +1020,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そ、そうだけど……。",
-   "en": "",
+   "en": "...I-I guess so, but...",
    "at": [
     "2731"
    ],
@@ -1047,7 +1047,7 @@
    "speaker": "キュイ",
    "box": "dialogue",
    "jp": "…ミュウお姉ちゃん、[n]いなくなっちゃうの……？",
-   "en": "",
+   "en": "Are you gonna go away, Big[n]Sis May...?",
    "at": [
     "27B6",
     "27D6"
@@ -1194,7 +1194,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…そういえば女王様、[n]先ほどなにか悩んでいた[n]みたいですけど……。",
-   "en": "",
+   "en": "By the way, Your Majesty, you[n]seemed to be troubled by[n]something earlier...",
    "at": [
     "32C0",
     "32E0",
@@ -1225,7 +1225,7 @@
    "speaker": "女王ビネア",
    "box": "dialogue",
    "jp": "…そうなのです、実は最近この国の周辺で[n]妙なことが次々と起こっているのです……",
-   "en": "",
+   "en": "Yes, I was. The truth is, strange things have[n]been happening around this country lately, one[n]after another...",
    "at": [
     "33A5",
     "33D7"
@@ -1340,7 +1340,7 @@
    "speaker": "近衛兵",
    "box": "dialogue",
    "jp": "只今、ガーナの大釣り橋に行っていた兵士が一人[n]帰って来たのですが……",
-   "en": "",
+   "en": "One of the soldiers who had gone to the Great[n]Bridge of Garna has just come back, but...",
    "at": [
     "49EA",
     "4A22"
@@ -1427,7 +1427,7 @@
    "speaker": "ビネア女王",
    "box": "dialogue",
    "jp": "それでその兵士は……！？",
-   "en": "",
+   "en": "And how is that soldier...!?",
    "at": [
     "4C41"
    ],
@@ -1602,7 +1602,7 @@
    "speaker": "ビネア女王",
    "box": "dialogue",
    "jp": "…新しい調査団を編成して、もう一度ガーナ橋の[n]様子を見に行かせなければ……。",
-   "en": "",
+   "en": "We must form a new party of investigators, and[n]send them to see how things stand at the Garna[n]bridge...",
    "at": [
     "50FD",
     "5135"
@@ -1631,7 +1631,7 @@
    "speaker": "大臣バブリート",
    "box": "dialogue",
    "jp": "…派兵はいけませんぞ、女王様！[n]これ以上この城から兵がいなくなったら、[n]もしもの時にだれがこの城を守るのですか！！",
-   "en": "",
+   "en": "You mustn't send more troops, Your Majesty! If[n]any more soldiers leave this castle, who's to[n]defend it when the worst happens, eh!!",
    "at": [
     "5641",
     "566B",
@@ -1662,7 +1662,7 @@
    "speaker": "ビネア女王",
    "box": "dialogue",
    "jp": "しかしバブリート、[n]ガーナに向かった兵士達の身の上が心配です。",
-   "en": "",
+   "en": "But Bublied, I am worried for the soldiers who[n]went to Garna.",
    "at": [
     "5BAB",
     "5BC9"
@@ -1691,7 +1691,7 @@
    "speaker": "ビネア女王",
    "box": "dialogue",
    "jp": "この城の守りが薄くなっても、[n]一刻もはやくガーナの様子を見に行かせるのが[n]先決だと私は考えます。",
-   "en": "",
+   "en": "Even if it leaves this castle poorly defended, I[n]believe the first thing we must do is send[n]someone to see how things stand at Garna, as[n]quickly as possible.",
    "at": [
     "5C82",
     "5CAA",
@@ -1750,7 +1750,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…女王様、[n]僕たちがそこに行って来るよ！",
-   "en": "",
+   "en": "Your Majesty, we'll go there!",
    "at": [
     "5E22",
     "5E38"
@@ -1807,7 +1807,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うん、女王様にミュウの故郷に[n]関する手がかりを探して[n]貰ってる間、僕たち暇だし。",
-   "en": "",
+   "en": "Yeah. We've got nothing to do[n]while you're looking for clues[n]about May's home for us, Your[n]Majesty.",
    "at": [
     "63BB",
     "63E3",
@@ -1838,7 +1838,7 @@
    "speaker": "ビネア女王",
    "box": "dialogue",
    "jp": "でもあなた達のような少年に、こんな危険なことを[n]させるわけにはまいりませんわ。",
-   "en": "",
+   "en": "But I could not possibly let young people like[n]you do something so dangerous.",
    "at": [
     "64AE",
     "64E8"
@@ -1867,7 +1867,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "そんな心配なら不要だぜ、",
-   "en": "",
+   "en": "No need to worry about that.",
    "at": [
     "6575"
    ],
@@ -1894,7 +1894,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "俺たち、ここに来るまでに[n]信じられない体験をたくさん[n]してきたんだから。",
-   "en": "",
+   "en": "We've been through a whole lot[n]of unbelievable stuff on the[n]way here, after all.",
    "at": [
     "65CA",
     "65EE",
@@ -1955,7 +1955,7 @@
    "speaker": "ビネア女王",
    "box": "dialogue",
    "jp": "…甘えん坊の…竜ですか……？",
-   "en": "",
+   "en": "A dragon who's... a spoiled little baby...?",
    "at": [
     "672E"
    ],
@@ -2102,7 +2102,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "だから少々のことじゃ[n]驚かないし、そこに危険が[n]あったとしてもへっちゃらさ。",
-   "en": "",
+   "en": "So it takes a lot to surprise[n]us, and even if there's a little[n]danger, it's nothing to us.",
    "at": [
     "69C4",
     "69E4",
@@ -2249,7 +2249,7 @@
    "speaker": "ビネア女王",
    "box": "dialogue",
    "jp": "…あなた方は、[n]なんとも不思議な子供たちですね……。",
-   "en": "",
+   "en": "You really are the most curious children...",
    "at": [
     "6D47",
     "6D61"
@@ -2336,7 +2336,7 @@
    "speaker": "ビネア女王",
    "box": "dialogue",
    "jp": "…ふふふっ、[n]きっと、あなたのお仲間の方々も、その瞳を信じて、",
-   "en": "",
+   "en": "Hee hee. I'm sure your companions believe in[n]those eyes, too...",
    "at": [
     "6F38",
     "6F50"
@@ -2365,7 +2365,7 @@
    "speaker": "ビネア女王",
    "box": "dialogue",
    "jp": "こうして君の歩もうとする道をともに歩んでくれて[n]いるのですね。",
-   "en": "",
+   "en": "...and that is why they walk beside you on the[n]path you mean to take.",
    "at": [
     "700F",
     "7049"
@@ -2516,7 +2516,7 @@
    "speaker": "ビネア女王",
    "box": "dialogue",
    "jp": "そこに我が国の兵士たちが大勢いるはずですので、[n]彼らがどうしているかを見てきてください。",
-   "en": "",
+   "en": "Many of our country's soldiers should be there,[n]so please find out how they are faring.",
    "at": [
     "73F0",
     "742A"
@@ -2545,7 +2545,7 @@
    "speaker": "ビネア女王",
    "box": "dialogue",
    "jp": "…ただし無理はしないでくださいね、[n]危険だと思ったら、[n]いつでも帰ってきていいのですよ。",
-   "en": "",
+   "en": "But please do not push yourselves. If you sense[n]any danger, you may come back at any time.",
    "at": [
     "74E1",
     "750F",
@@ -2636,7 +2636,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ああ、そりゃもう！[n]地酒のうまいのを樽でよこしな。[n]一気に飲んでやるよ！！",
-   "en": "",
+   "en": "Oh, you bet! Bring me your[n]best local sake, a whole[n]barrel of it. I'll down it in[n]one go!!",
    "at": [
     "775E",
     "777C",
@@ -2697,7 +2697,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "そ、そんな…[n]いいだろ、一杯だけ…？",
-   "en": "",
+   "en": "A-aw, come on... Just one cup's[n]okay, isn't it...?",
    "at": [
     "7894",
     "78AC"
@@ -2754,7 +2754,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ああ…、ミリィちゃんがいなく[n]なったから、これでやっと酒が[n]飲めると思ったのに、",
-   "en": "",
+   "en": "Aw, man... With Millie-chan[n]gone, I thought I could finally[n]have a drink...",
    "at": [
     "7948",
     "7970",
@@ -2785,7 +2785,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "今度はミュウちゃんか……。",
-   "en": "",
+   "en": "And now it's May-chan...",
    "at": [
     "79E9"
    ],
@@ -2812,7 +2812,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "俺、いったいいつになったら、[n]酒飲めるんだろ…。",
-   "en": "",
+   "en": "When am I ever gonna get to[n]have a drink...?",
    "at": [
     "7A40",
     "7A68"

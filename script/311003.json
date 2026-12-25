@@ -19,7 +19,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "よし、なんとか[n]勝てたみたいだ！！",
-   "en": "",
+   "en": "All right, looks like we managed[n]to win!!",
    "at": [
     "07CB",
     "07E5"
@@ -48,7 +48,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "よし、帝国軍の奴らから[n]逃げ出せたぞ！",
-   "en": "",
+   "en": "All right, we got away from[n]the Imperial army!",
    "at": [
     "0C69",
     "0C8B"
@@ -77,7 +77,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…僕たち、死んじゃうの！？[n]こ、こんなところで…！",
-   "en": "",
+   "en": "...Are we going to die!? H-here,[n]of all places...!",
    "at": [
     "0D4F",
     "0D75"
@@ -106,7 +106,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…だめだ、…やはり[n]帝国軍から逃れられないのか！",
-   "en": "",
+   "en": "...It's no good... We can't get[n]away from the Imperial army[n]after all!",
    "at": [
     "0E16",
     "0E34"
@@ -135,7 +135,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…よし、[n]逃げるぞみんな！",
-   "en": "",
+   "en": "...Okay, everyone, run for it!",
    "at": [
     "0EEC",
     "0F00"
@@ -163,7 +163,7 @@
    "speaker": "帝国兵",
    "box": "dialogue",
    "jp": "くそっ、新兵どもが逃げ出したぞ！[n]捕まえろ！",
-   "en": "",
+   "en": "Damn it, the recruits are running off![n]Catch them!",
    "at": [
     "0FA1",
     "0FCD"
@@ -191,7 +191,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…セディ、[n]兵士達が追って来たぜ！！",
-   "en": "",
+   "en": "...Sedon, the soldiers are[n]comin' after us!!",
    "at": [
     "104A",
     "1060"
@@ -219,7 +219,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "捕まったら今度こそ殺される！[n]今は逃げることだけを[n]考えるんだ！！",
-   "en": "",
+   "en": "If they catch us, this time we[n]die! Think only about running!!",
    "at": [
     "10E7",
     "110F",

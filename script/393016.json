@@ -18,7 +18,7 @@
    "speaker": "民宿の女主人リリアン",
    "box": "dialogue",
    "jp": "いらっしゃいませ。[n]当宿は一晩８０ジェルとなっていますが、[n]お泊まりになりますか？",
-   "en": "",
+   "en": "Welcome. A night at our inn is 80 gel. Would you[n]like to stay?",
    "at": [
     "0116",
     "0134",
@@ -35,7 +35,7 @@
    "speaker": "民宿の女主人リリアン",
    "box": "dialogue",
    "jp": "[!0][#70]所持金　　[%-5H024]　[#40]ジェル",
-   "en": "",
+   "en": "[!0][#70]Money　　[%-5H024]　[#40]gel",
    "at": [
     "01DE"
    ],
@@ -48,7 +48,7 @@
    "speaker": "民宿の女主人リリアン",
    "box": "dialogue",
    "jp": "[!0][#70]　はい[@]　いいえ",
-   "en": "",
+   "en": "[!0][#70]　Yes[@]　No",
    "at": [
     "0260"
    ],
@@ -75,7 +75,7 @@
    "speaker": "民宿の女主人リリアン",
    "box": "dialogue",
    "jp": "こんな時にお客さんが来るなんて…。[n]…当宿は一晩８０ジェルとなっていますが、[n]お泊まりになりますか？",
-   "en": "",
+   "en": "To think we'd have guests at a time like[n]this... A night at our inn is 80 gel. Would you[n]like to stay?",
    "at": [
     "0373",
     "03A1",
@@ -134,7 +134,7 @@
    "speaker": "民宿の女主人リリアン",
    "box": "dialogue",
    "jp": "ありがとうございます、[n]では、どうぞごゆっくり。",
-   "en": "",
+   "en": "Thank you very much. Please make yourselves[n]at home.",
    "at": [
     "05F4",
     "0616"
@@ -163,7 +163,7 @@
    "speaker": "民宿の女主人リリアン",
    "box": "dialogue",
    "jp": "……おはようございます。[n]それでは行ってらっしゃいませ。",
-   "en": "",
+   "en": "Good morning. Have a safe journey.",
    "at": [
     "071D",
     "0741"
@@ -192,7 +192,7 @@
    "speaker": "民宿の女主人リリアン",
    "box": "dialogue",
    "jp": "……そうですか、[n]ではまたのご来店をお待ちしておりますわ……。",
-   "en": "",
+   "en": "I see. Then we look forward to seeing you[n]another time...",
    "at": [
     "080B",
     "0827"
@@ -221,7 +221,7 @@
    "speaker": "民宿の女主人リリアン",
    "box": "dialogue",
    "jp": "お客様、まことに申し訳ありませんが、[n]お金が足りないようですのでお泊めするわけには[n]ございません。",
-   "en": "",
+   "en": "I'm terribly sorry, but you don't seem to have[n]enough money, so I'm afraid we can't put you up[n]for the night.",
    "at": [
     "08F8",
     "0928",
@@ -252,7 +252,7 @@
    "speaker": "冒険者カーツ",
    "box": "dialogue",
    "jp": "この村の人達、[n]なんだかえらく落ち込んでるんだよな……。",
-   "en": "",
+   "en": "The people in this village all seem[n]awfully down...",
    "at": [
     "0A12",
     "0A2C"
@@ -281,7 +281,7 @@
    "speaker": "冒険者カーツ",
    "box": "dialogue",
    "jp": "理由を聞いても教えてくれないし……。[n]いったい何があったんだろうねぇ？",
-   "en": "",
+   "en": "I ask them why, but they won't tell me... What on[n]earth happened here, I wonder?",
    "at": [
     "0AEB",
     "0B1B"
@@ -310,7 +310,7 @@
    "speaker": "冒険者カーツ",
    "box": "dialogue",
    "jp": "…この村にあんな化け物がいたなんて…。[n]それで村人がみんな、怯えていたのか……。",
-   "en": "",
+   "en": "To think there was a monster like that at this[n]village... So that's why the villagers were all so[n]scared...",
    "at": [
     "0BD8",
     "0C0A"
@@ -339,7 +339,7 @@
    "speaker": "冒険者カーツ",
    "box": "dialogue",
    "jp": "…しかしいつまでもここにいると[n]こっちまで犠牲になりかねないな…。[n]さっさとこんな村から出ていくとするか……。",
-   "en": "",
+   "en": "But if I hang around here, I could end up a[n]victim myself... I'd better clear out of this[n]village, and quick...",
    "at": [
     "0CC9",
     "0CF3",
@@ -369,7 +369,7 @@
    "speaker": "ハウゼン",
    "box": "dialogue",
    "jp": "……なぜワシの娘が蒼い目の竜に連れていかれて、[n]バウディの奴の娘が残っているんだ！！",
-   "en": "",
+   "en": "Why was MY daughter taken by the[n]Blue-Eyed Dragon, while that Baudy's[n]daughter is still here!?",
    "at": [
     "0DF2",
     "0E2C"
@@ -398,7 +398,7 @@
    "speaker": "ハウゼン",
    "box": "dialogue",
    "jp": "本来ならば真っ先にシルバが[n]生け贄になるべきじゃないのかっ…！！",
-   "en": "",
+   "en": "By rights, shouldn't Silva have been the very[n]first one sacrificed...!?",
    "at": [
     "0EE3",
     "0F09"
@@ -427,7 +427,7 @@
    "speaker": "ハウゼン",
    "box": "dialogue",
    "jp": "ああ、なぜこんなことになったんだ…。[n]ワシの可愛い娘エリーナ…。",
-   "en": "",
+   "en": "Oh, how did it ever come to this... My darling[n]daughter, Elena...",
    "at": [
     "0FC6",
     "0FF6"
@@ -456,7 +456,7 @@
    "speaker": "ハウゼン",
    "box": "dialogue",
    "jp": "再び娘の顔を見ることが出来るとは……。[n]私は世界で一番の幸せ者だ！",
-   "en": "",
+   "en": "To think I'd get to see my daughter's face[n]again... I'm the happiest man in the world!",
    "at": [
     "10A9",
     "10DB"
@@ -484,7 +484,7 @@
    "speaker": "ダディエル",
    "box": "dialogue",
    "jp": "……蒼い目の竜様は生け贄の娘達のほかに、[n]なぜか果物や洋服を要求するんだ……",
-   "en": "",
+   "en": "Besides the girls for the sacrifice, the great[n]Blue-Eyed Dragon demands fruit and clothes,[n]for some reason...",
    "at": [
     "119E",
     "11D2"
@@ -513,7 +513,7 @@
    "speaker": "ダディエル",
    "box": "dialogue",
    "jp": "しかし竜がそんなものを貰って、[n]いったいどうしようっていうんだろ……？",
-   "en": "",
+   "en": "But what in the world would a dragon want with[n]things like that...?",
    "at": [
     "1289",
     "12B3"
@@ -542,7 +542,7 @@
    "speaker": "ダディエル",
    "box": "dialogue",
    "jp": "蒼い目の竜様が現れたんだってな……。[n]また犠牲が増えるのか……。",
-   "en": "",
+   "en": "So the great Blue-Eyed Dragon's appeared... That[n]means even more victims...",
    "at": [
     "1374",
     "13A4"
@@ -571,7 +571,7 @@
    "speaker": "ダディエル",
    "box": "dialogue",
    "jp": "湖の竜の正体は大蛇だったらしいが……。[n]なぜ大蛇が娘たちを連れ去ったりしたんだろう？",
-   "en": "",
+   "en": "They say the dragon in the lake was really a[n]giant snake... But why would a giant snake carry[n]off our girls?",
    "at": [
     "1459",
     "148B"
@@ -600,7 +600,7 @@
    "speaker": "ダディエル",
    "box": "dialogue",
    "jp": "村に平和が訪れたのはいいんだが、[n]それだけが解せないんだよな……。",
-   "en": "",
+   "en": "I'm glad there's peace in the village and all, but[n]that's the one thing I just can't figure out...",
    "at": [
     "154C",
     "1578"
@@ -628,7 +628,7 @@
    "speaker": "道具屋店主エディン",
    "box": "dialogue",
    "jp": "……今は商売をする気分じゃないんだ……。[n]悪いが帰ってくれるか……。",
-   "en": "",
+   "en": "I'm in no mood for business[n]right now... Sorry, but could[n]you please leave...?",
    "at": [
     "164C",
     "1680"
@@ -657,7 +657,7 @@
    "speaker": "道具屋店主エディン",
    "box": "dialogue",
    "jp": "ちきしょう、また蒼い目の竜の奴が[n]出やがったか！[n]どれだけ我々を苦しめれば気が済むんだ、[n]奴は！！",
-   "en": "",
+   "en": "Damn it, the Blue-Eyed[n]Dragon's shown up again! How[n]much must we suffer before[n]that beast is satisfied!!",
    "at": [
     "173D",
     "1769",
@@ -690,7 +690,7 @@
    "speaker": "道具屋店主エディン",
    "box": "dialogue",
    "jp": "いらっしゃいませ……。[n]道具屋はこちらとなっております……。",
-   "en": "",
+   "en": "Welcome... This is the item shop...",
    "at": [
     "1860",
     "1882"
@@ -719,7 +719,7 @@
    "speaker": "道具屋店主エディン",
    "box": "dialogue",
    "jp": "……ありがとうございます……。",
-   "en": "",
+   "en": "...Thank you very much...",
    "at": [
     "1958"
    ],
@@ -746,7 +746,7 @@
    "speaker": "道具屋店主エディン",
    "box": "dialogue",
    "jp": "いらっしゃいませっ！[n]新装開店、エディンの道具屋は[n]こちらとなっておりますっ！！！",
-   "en": "",
+   "en": "Welcome! Edin's Item Shop, all spruced up for its[n]grand reopening, is right here!!!",
    "at": [
     "1A19",
     "1A39",
@@ -777,7 +777,7 @@
    "speaker": "道具屋店主エディン",
    "box": "dialogue",
    "jp": "どうだい、うちはモノの新鮮さじゃあ、どこにも[n]負けないってことがお分かりいただけたかな？[n]新しい道具は使っても安心だよ！",
-   "en": "",
+   "en": "Well? Now do you see that nobody beats our[n]shop when it comes to fresh goods? With[n]brand-new tools, you can rest easy!",
    "at": [
     "1B31",
     "1B69",
@@ -807,7 +807,7 @@
    "speaker": "マティ",
    "box": "dialogue",
    "jp": "主人はああやってカウンターに座ってはいるけど[n]もう商売をする気はないみたい……。",
-   "en": "",
+   "en": "My husband sits at the counter like that, but I[n]don't think he has any heart left for[n]business...",
    "at": [
     "1C62",
     "1C9A"
@@ -836,7 +836,7 @@
    "speaker": "マティ",
    "box": "dialogue",
    "jp": "でもそれも仕方ないわ。[n]だって大事な１人娘を失ってしまったのですもの、[n]……うううっ。",
-   "en": "",
+   "en": "But who could blame him? We've lost our precious[n]only daughter, after all... *sob*...",
    "at": [
     "1D4D",
     "1D6F",
@@ -867,7 +867,7 @@
    "speaker": "マティ",
    "box": "dialogue",
    "jp": "……もう蒼い目の竜様を恐れる必要はないわ……。[n]だって私達の娘はもういないんですもの、[n]……うううっ。",
-   "en": "",
+   "en": "We've no need to fear the great Blue-Eyed[n]Dragon anymore... Because our daughter is[n]already gone... *sob*...",
    "at": [
     "1E4E",
     "1E88",
@@ -898,7 +898,7 @@
    "speaker": "マティ",
    "box": "dialogue",
    "jp": "娘が、娘が帰って来たの！[n]……これでまた、幸せな日々が戻るのね……。",
-   "en": "",
+   "en": "My daughter, my daughter's come home! Now our[n]happy days will come back again...",
    "at": [
     "1F5F",
     "1F83"
@@ -926,7 +926,7 @@
    "speaker": "ガルフ",
    "box": "dialogue",
    "jp": "……う……！！[n]わが家には見ての通り息子しかおらんよ。",
-   "en": "",
+   "en": "Urk...!! A-as you can see, there's nobody but a[n]son in this house.",
    "at": [
     "2052",
     "206C"
@@ -955,7 +955,7 @@
    "speaker": "ガルフ",
    "box": "dialogue",
    "jp": "う、うちには息子しかおらんからの、[n]蒼い目の竜様が現れたってちっとも恐くは[n]ないぞ！",
-   "en": "",
+   "en": "W-we've only got a son, so even if the great[n]Blue-Eyed Dragon's shown up, we're not a bit[n]scared, no sir!",
    "at": [
     "2129",
     "2157",
@@ -986,7 +986,7 @@
    "speaker": "ガルフ",
    "box": "dialogue",
    "jp": "……うちのピピは可愛いからな。[n]女の子と間違えて、竜に連れ去られないか[n]びくびくしっぱなしだったよ。",
-   "en": "",
+   "en": "Our Pipi's such a cute little thing, you[n]see. I was scared stiff the whole time that[n]the dragon would take him for a girl and[n]carry him off.",
    "at": [
     "2228",
     "2252",
@@ -1016,7 +1016,7 @@
    "speaker": "ピピ",
    "box": "dialogue",
    "jp": "ママ～ッ、[n]ズボンがきついよぉ。",
-   "en": "",
+   "en": "Mommyyy, these pants are too tiiight.",
    "at": [
     "2343",
     "2359"
@@ -1045,7 +1045,7 @@
    "speaker": "ピピ",
    "box": "dialogue",
    "jp": "ねえねえママ、[n]ピピも蒼い目の竜様を見に行きたいよ～っ！",
-   "en": "",
+   "en": "Mommy, Mommy, Pipi wants to go see the great[n]Blue-Eyed Dragon tooo!",
    "at": [
     "2402",
     "241C"
@@ -1074,7 +1074,7 @@
    "speaker": "ピピ",
    "box": "dialogue",
    "jp": "僕ね、よく女の子に間違えられるんだ！",
-   "en": "",
+   "en": "You know what? People think I'm a girl all[n]the time!",
    "at": [
     "24D9"
    ],
@@ -1100,7 +1100,7 @@
    "speaker": "マーサ",
    "box": "dialogue",
    "jp": "…子供が男の子で本当によかったわ。[n]ほっほっほ……。",
-   "en": "",
+   "en": "I'm so very glad our child is a boy. Oh ho[n]ho ho...",
    "at": [
     "25A2",
     "25D0"
@@ -1129,7 +1129,7 @@
    "speaker": "マーサ",
    "box": "dialogue",
    "jp": "駄目よ、ピピッ！[n]今日はお家から出ることは[n]許しませんからねっ！！",
-   "en": "",
+   "en": "No, Pipi! You are not setting foot outside this[n]house today, do you hear me!?",
    "at": [
     "2677",
     "2693",
@@ -1160,7 +1160,7 @@
    "speaker": "マーサ",
    "box": "dialogue",
    "jp": "…湖の竜はなぜ女性ばかりを襲ったのかしら？[n]考えてみると不思議よね……。",
-   "en": "",
+   "en": "Why did the dragon in the lake only go after[n]women, I wonder? It's strange, when you think[n]about it...",
    "at": [
     "2764",
     "279A"
@@ -1188,7 +1188,7 @@
    "speaker": "ファズ",
    "box": "dialogue",
    "jp": "…一月程前、湖の中央から蒼く輝く光が[n]天高く登っていった……。",
-   "en": "",
+   "en": "About a month ago, a shining blue light rose[n]from the middle of the lake, high up into the[n]heavens...",
    "at": [
     "285B",
     "288B"
@@ -1217,7 +1217,7 @@
    "speaker": "ファズ",
    "box": "dialogue",
    "jp": "それからじゃ、アインホルンの湖に眠ると[n]言われる湖の守り神『蒼い目の竜』がこの村を[n]苦しめ始めたのは……。",
-   "en": "",
+   "en": "It was after that, mark my words, that the[n]Blue-Eyed Dragon, the guardian god said to sleep[n]in Lake Einhorn, began to torment this[n]village...",
    "at": [
     "2934",
     "2966",
@@ -1248,7 +1248,7 @@
    "speaker": "ファズ",
    "box": "dialogue",
    "jp": "……そうか、[n]また蒼い目の竜様がお現れになったか……。",
-   "en": "",
+   "en": "I see... So the great Blue-Eyed Dragon has[n]appeared once more...",
    "at": [
     "2A49",
     "2A61"
@@ -1277,7 +1277,7 @@
    "speaker": "ファズ",
    "box": "dialogue",
    "jp": "…この村を襲っておったのは蒼い目の竜様では[n]なかったのか……。",
-   "en": "",
+   "en": "So it wasn't the great Blue-Eyed Dragon that was[n]attacking this village, eh...",
    "at": [
     "2B20",
     "2B56"
@@ -1306,7 +1306,7 @@
    "speaker": "ファズ",
    "box": "dialogue",
    "jp": "…村に伝わる伝承は、真にはならなかった。[n]しかしワシにはどうもこのまま事が終わるとは[n]思えん……。",
-   "en": "",
+   "en": "So the village legend did not come true. But[n]somehow, I can't believe this is the end of it...",
    "at": [
     "2BF9",
     "2C2D",
@@ -1336,7 +1336,7 @@
    "speaker": "ルーミ",
    "box": "dialogue",
    "jp": "…お父さんったら２度と[n]この家から出ないでくれって、[n]泣きながら頼んでくるの。",
-   "en": "",
+   "en": "My dad keeps begging me in tears never to set[n]foot outside this house again.",
    "at": [
     "2D06",
     "2D28",
@@ -1367,7 +1367,7 @@
    "speaker": "ルーミ",
    "box": "dialogue",
    "jp": "まったく…、[n]これじゃ神殿にいたときと変わりないわ。",
-   "en": "",
+   "en": "Honestly... This is no different from when I was[n]in the temple.",
    "at": [
     "2DF9",
     "2E11"
@@ -1396,7 +1396,7 @@
    "speaker": "ルーミ",
    "box": "dialogue",
    "jp": "まだキュイ君がいてくれただけ、[n]神殿のほうが良かったかも…。",
-   "en": "",
+   "en": "At least the temple had Kyui-kun. Maybe I was[n]better off there...",
    "at": [
     "2EC8",
     "2EF2"
@@ -1425,7 +1425,7 @@
    "speaker": "キュイ",
    "box": "dialogue",
    "jp": "…へへっ。",
-   "en": "",
+   "en": "Heh heh...",
    "at": [
     "2F7D"
    ],
@@ -1452,7 +1452,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "ううううっ…、[n]私は村長としても、人の親としても、[n]最低の人間だ…。",
-   "en": "",
+   "en": "Ohhh... As a Village Chief, and as a father, I am[n]the lowest of men...",
    "at": [
     "304B",
     "3065",
@@ -1483,7 +1483,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "…旅の者よ、必ずシルバを連れ戻してくれ。[n]頼んだぞ……。",
-   "en": "",
+   "en": "Travelers, bring Silva back, whatever it takes.[n]I am counting on you...",
    "at": [
     "3140",
     "3174"
@@ -1512,7 +1512,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "ありがとう、旅の人！[n]話はみんなシルバから聞いたよ。",
-   "en": "",
+   "en": "Thank you, travelers! Silva has told me[n]everything.",
    "at": [
     "3226",
     "3246"
@@ -1541,7 +1541,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "…湖に巣喰う大蛇を倒してくれた上に、[n]さらわれた娘達まで助け出してもらって…",
-   "en": "",
+   "en": "You slew the giant snake that nested in the[n]lake, and rescued the stolen girls besides...",
    "at": [
     "32FB",
     "332B"
@@ -1570,7 +1570,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "本当になんとお礼を言ったらよいか…。",
-   "en": "",
+   "en": "Truly, I do not know how to thank you...",
    "at": [
     "33E8"
    ],
@@ -1597,7 +1597,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "…これは村の者みんなからの心からのお礼じゃ。[n]少ないが取っておいてくれ。",
-   "en": "",
+   "en": "This is a token of heartfelt thanks from[n]everyone in the village. It is not much, but[n]please, take it.",
    "at": [
     "34A3",
     "34DB"
@@ -1612,7 +1612,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "[!0]　[#50]セディ[#70]は[#40]２００ジェル[#70]を手に入れた！　　",
-   "en": "",
+   "en": "[!0]　　　　　　[#50]Sedon[#70] got [#40]200 gel[#70]!",
    "at": [
     "3531"
    ],
@@ -1639,7 +1639,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "…しかし、シルバが無事戻ってきてよかった。[n]このままシルバがいなくなっていたら、[n]ワシは…、ワシは…！",
-   "en": "",
+   "en": "Ah, but I am so glad Silva came back safe. If I[n]had lost her for good, I... I would have...!",
    "at": [
     "3639",
     "366F",
@@ -1670,7 +1670,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "私は自分ひとりで何でも[n]できると思っていた…。",
-   "en": "",
+   "en": "I thought I could do anything,[n]all on my own...",
    "at": [
     "372F",
     "3751"
@@ -1699,7 +1699,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…そして自分の考えこそが、[n]絶対正しいと思っていた……。",
-   "en": "",
+   "en": "And I believed that my way[n]of thinking was the only[n]right one...",
    "at": [
     "37A4",
     "37CA"
@@ -1728,7 +1728,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "しかし君たちと共に戦い、[n]それが間違いであることが[n]わかったよ……。",
-   "en": "",
+   "en": "But fighting at your side, I've[n]come to see that I was[n]wrong...",
    "at": [
     "3823",
     "3847",
@@ -1787,7 +1787,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…おじさん、[n]村長さんでしょ？",
-   "en": "",
+   "en": "Sir, you're the Village Chief,[n]aren't you?",
    "at": [
     "3A04",
     "3A1C"
@@ -1816,7 +1816,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "…いかにも、私はこのマナの村の村長…",
-   "en": "",
+   "en": "Indeed, I am the Village Chief of this village[n]of Mana...",
    "at": [
     "3ABD"
    ],
@@ -1843,7 +1843,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "…いや、今の私に村長などと語る資格は[n]ないかもしれん…。",
-   "en": "",
+   "en": "No... Perhaps I no longer have the right to call[n]myself Village Chief...",
    "at": [
     "3B72",
     "3BA2"
@@ -1872,7 +1872,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…このおやじも、[n]なんだか暗ぇなぁ。",
-   "en": "",
+   "en": "This old guy's kind of a gloomy[n]one too, huh.",
    "at": [
     "3C23",
     "3C3F"
@@ -1901,7 +1901,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…うん…。",
-   "en": "",
+   "en": "Yeah...",
    "at": [
     "3CC0"
    ],
@@ -1928,7 +1928,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ねぇ、おじさん、[n]…この村の人、みんな[n]暗いんだけど…。",
-   "en": "",
+   "en": "Um, sir... Everybody in this[n]village seems so gloomy...",
    "at": [
     "3D07",
     "3D23",
@@ -1959,7 +1959,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…なにか悪いことでも[n]あったの…？",
-   "en": "",
+   "en": "Did something bad happen[n]here...?",
    "at": [
     "3D90",
     "3DB0"
@@ -1988,7 +1988,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "…君達みたいな子供に話したところで、[n]なんにも解決しやしないよ…。",
-   "en": "",
+   "en": "Telling children like you would not solve a single[n]thing...",
    "at": [
     "3E4D",
     "3E7D"
@@ -2017,7 +2017,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…俺はこいつらと違って、[n]子供じゃないんだがな…。",
-   "en": "",
+   "en": "Unlike these two, I'm no child,[n]you know...",
    "at": [
     "3F08",
     "3F2C"
@@ -2046,7 +2046,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ねえ、そんなこと言わず[n]話してみてよ！",
-   "en": "",
+   "en": "Please, don't say that. Tell us[n]about it!",
    "at": [
     "3FB3",
     "3FD7"
@@ -2075,7 +2075,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…確かに僕たち、[n]まだ子供かもしれない！",
-   "en": "",
+   "en": "I know we might still be[n]children!",
    "at": [
     "4022",
     "403E"
@@ -2104,7 +2104,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "でも何もできないなんて[n]決めつけるのはやめてよ！",
-   "en": "",
+   "en": "But please don't just[n]decide that there's[n]nothing we can do!",
    "at": [
     "4091",
     "40B3"
@@ -2160,7 +2160,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "…そうだな、[n]隠したからといってどうなるものでもない。[n]そんなに興味があるのなら聞かせてやろう…",
-   "en": "",
+   "en": "You are right. Hiding it will not change a[n]thing. If you wish to know so badly, then I[n]shall tell you...",
    "at": [
     "4223",
     "423B",
@@ -2191,7 +2191,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "このマナの村の、呪われた伝承を！！",
-   "en": "",
+   "en": "The cursed legend of this village of Mana!!",
    "at": [
     "4328"
    ],
@@ -2218,7 +2218,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…えっ…！？",
-   "en": "",
+   "en": "...Huh...!?",
    "at": [
     "43B9"
    ],
@@ -2245,7 +2245,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "…この村には、我々地上の民がこの大地に足を[n]降ろしたときに伝えられたという、伝承がある…。",
-   "en": "",
+   "en": "In this village there is a legend, said to have[n]been handed down since we, the people of the[n]earth, first set foot upon this land...",
    "at": [
     "4465",
     "449B"
@@ -2274,7 +2274,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "まずことの始まりを理解してもらうためには、[n]この伝承を聞いてもらわねばならん…。",
-   "en": "",
+   "en": "To understand how it all began, you must first[n]hear this legend...",
    "at": [
     "455A",
     "4590"
@@ -2289,7 +2289,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "[#70][!0]　　　　[!4]我々プリアティーズの大地の民は、[n][!0]　[n][#70][!0]　[!4]遥か昔に星々の神フィルソレイナ様のお力により[n][!0]　[n][#70][!0]　[!4]大空に輝くあまたの星達が地上に振り下ろされ、[n][!0]　[n][#70][!0]　　　[!4]その命が大地に育まれ、生まれた民……。",
-   "en": "",
+   "en": "[#70][!0]　[!4]Long ago, Filsoreina-sama, goddess of the stars,[n][!0]　[n][#70][!0]　　[!4]cast countless stars of heaven to the ground.[n][!0]　[n][#70][!0]　[!4]There the land nurtured them to life, and so were[n][!0]　[n][#70][!0]　　[!4]born we, the people of the earth of Priaties...",
    "at": [
     "4671",
     "46AC",
@@ -2314,7 +2314,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "[#70][!0]　　　[!4]その時、天から振り下ろされた星達は、[n][!0]　[n][#70][!0]　　[!4]生命を得ると共にに２本の脚で歩く自由を、[n][!0]　[n][#70][!0]　　　　　[!4]手に入れることとなる……。",
-   "en": "",
+   "en": "[#70][!0]　　[!4]When the stars cast from heaven gained life,[n][!0]　[n][#70][!0]　　　　　[!4]they gained with it the freedom[n][!0]　[n][#70][!0]　　　　　[!4]to walk the land upon two legs...",
    "at": [
     "47CA",
     "4807",
@@ -2335,7 +2335,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "[#70][!0]　　　　[!4]……しかし自由を手に入れた星達は、[n][!0]　[n][#70][!0]　　[!4]その自由を己の欲望に転化させてしまった……。",
-   "en": "",
+   "en": "[#70][!0]　　　[!4]But the stars that had won their freedom[n][!0]　[n][#70][!0]　[!4]soon turned that freedom to their own desires...",
    "at": [
     "48CA",
     "4907",
@@ -2352,7 +2352,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "[#70][!0]　　　　　[!4]最初はささいな物欲だったが、[n][!0]　[n][#70][!0][!4]それが独占欲、さらには支配欲へと変化していくのに[n][!0]　[n][#70][!0]　　　　[!4]さほど時間はかからなかった……。",
-   "en": "",
+   "en": "[#70][!0]　　　[!4]At first it was a petty greed for things,[n][!0]　[n][#70][!0]　　[!4]but little time had passed before it grew to[n][!0]　[n][#70][!0]　　　[!4]a lust to possess, and then a lust to rule...",
    "at": [
     "4987",
     "49C0",
@@ -2373,7 +2373,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "[#70][!0]　[!4]やがて支配をもくろむ者と、それに対抗する者、[n][!0]　[n][#70][!0]　　　　　　[!4]世界は大きく二分し、[n][!0]　[n][#70][!0][!4]互いの勢力がぶつかり合うことで生まれた戦火は、[n][!0]　[n][#70][!0]　　　　[!4]瞬く間に世界を被い尽くした……。",
-   "en": "",
+   "en": "[#70][!0]　　　　[!4]In time, the world was split in two:[n][!0]　[n][#70][!0]　　[!4]those who would rule, and those who resisted.[n][!0]　[n][#70][!0]　[!4]And the flames of war, born where they clashed,[n][!0]　[n][#70][!0]　　　[!4]engulfed the world in the blink of an eye...",
    "at": [
     "4A8B",
     "4ACC",
@@ -2398,7 +2398,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "[#70][!0]　[!4]……それを見かねた星々の神フィルソレイナは、[n][!0]　[n][#70][!0]　　　[!4]その忌まわしい戦いを終わらせようと、[n][!0]　[n][#70][!0][!4]大空で最も蒼く、大きな星をこの地に落とした……。",
-   "en": "",
+   "en": "[#70][!0]　　[!4]Filsoreina, goddess of the stars, could bear it[n][!0]　[n][#70][!0]　　[!4]no more. To end that hateful war, she let fall[n][!0]　[n][#70][!0]　　[!4]the bluest, greatest star in all the heavens...",
    "at": [
     "4BD8",
     "4C19",
@@ -2419,7 +2419,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "[#70][!0]　[!4]蒼き星は大地にてその姿を巨大な竜とした……。[n][!0]　[n][#70][!0][!4]……しかし、地の民はその竜の姿にたじろぐどころか[n][!0]　[n][#70][!0]　　　　[!4]逆に魅了されていくのだった……。",
-   "en": "",
+   "en": "[#70][!0]　　[!4]On land, the blue star became a mighty dragon...[n][!0]　[n][#70][!0]　　[!4]Yet the people of the earth did not shrink from[n][!0]　[n][#70][!0]　　　[!4]the sight of it, but fell under its spell...",
    "at": [
     "4CE6",
     "4D27",
@@ -2440,7 +2440,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "[#70][!0]　　　　　　[!4]……しかしそれもそのはず、[n][!0]　[n][#70][!0]　[!4]二枚の見事な翼、そしてなによりもその蒼く輝く[n][!0]　[n][#70][!0]　　　[!4]澄んだ瞳はこの世のものとは思えない[n][!0]　[n][#70][!0]　　　　　　[!4]美しさだったのだから……。",
-   "en": "",
+   "en": "[#70][!0]　　[!4]And little wonder, for its two splendid wings,[n][!0]　[n][#70][!0]　　　[!4]and above all its clear eyes, shining blue,[n][!0]　[n][#70][!0]　　　　　　　　　[!4]were of a beauty[n][!0]　[n][#70][!0]　　　　　[!4]that seemed not of this world...",
    "at": [
     "4DF2",
     "4E2B",
@@ -2465,7 +2465,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "[#70][!0]　　　[!4]……蒼き瞳の竜はその翼をはためかせ、[n][!0]　[n][#70][!0][!4]大空に舞い上がると、己の姿に魅了される人々に、[n][!0]　[n][#70][!0]　　　　　　[!4]こう語りかけた……。",
-   "en": "",
+   "en": "[#70][!0]　　[!4]The Blue-Eyed Dragon beat its wings and soared[n][!0]　[n][#70][!0]　　[!4]into the sky, and to the people entranced by[n][!0]　[n][#70][!0]　　　　　[!4]its form, it spoke these words...",
    "at": [
     "4F3D",
     "4F7A",
@@ -2486,7 +2486,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "[#70][!0][!4]『我の瞳を欲する者は、我の前にその姿を示せ……』[n][!0]　[n][#70][!0]　　　　　　　　　[!4]と……。",
-   "en": "",
+   "en": "[#70][!0]　　[!4]'Let all who desire my eyes come before me...'[n][!0]　[n][#70][!0]　　　　　　　　　[!4]So it spoke...",
    "at": [
     "503B",
     "507E",
@@ -2503,7 +2503,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "[#70][!0][!4]……地の民の殆どは蒼い目の竜の語りかけるがままに[n][!0]　[n][#70][!0]　　　　　[!4]竜の前に集まっていった……。[n][!0]　[n][#70][!0]　　[!4]その美しく透明な蒼色の瞳に魅了されて……。",
-   "en": "",
+   "en": "[#70][!0]　　　[!4]Most of the people of the earth did as the[n][!0]　[n][#70][!0]　　[!4]Blue-Eyed Dragon bade, and gathered before it,[n][!0]　[n][#70][!0]　[!4]spellbound by those clear and lovely blue eyes...",
    "at": [
     "50E8",
     "512B",
@@ -2524,7 +2524,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "[#70][!0][!4]……しかし蒼い目の竜は次の瞬間、何も語らず、[n][!0]　[n][#70][!0]　[!4]彼らを灼熱の炎で取り囲むのだった……。",
-   "en": "",
+   "en": "[#70][!0]　　[!4]But then the Blue-Eyed Dragon, without a word,[n][!0]　[n][#70][!0]　　　[!4]ringed them all about with searing flames...",
    "at": [
     "51F2",
     "5231",
@@ -2541,7 +2541,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "[#70][!0][!4]炎にかこまれた民は、しかしその場を逃げようとせず、[n][!0]　[n][#70][!0]　[!4]蒼き目の竜を見つめ、そしてその姿を消してゆく。",
-   "en": "",
+   "en": "[#70][!0]　　[!4]Yet the people made no move to flee the flames.[n][!0]　[n][#70][!0]　　[!4]Gazing at the Blue-Eyed Dragon, they vanished.",
    "at": [
     "52A9",
     "52EE",
@@ -2558,7 +2558,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "[#70][!0][!4]……炎は３日３晩燃え続け、４日目の朝、昨日までの[n][!0]　[n][#70][!0]　[!4]業火が嘘のように消えてしまった後には、美しい[n][!0]　[n][#70][!0]　　　　[!4]湖が辺り一面に広がっていた……。",
-   "en": "",
+   "en": "[#70][!0]　　[!4]For three days and nights the fires raged. On[n][!0]　[n][#70][!0]　[!4]the fourth morning they were gone like a dream,[n][!0]　[n][#70][!0]　　[!4]and a beautiful lake lay where they had been...",
    "at": [
     "536E",
     "53B1",
@@ -2579,7 +2579,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "[#70][!0]　[!4]……その後蒼い目の竜は、自分の役目を果たすと[n][!0]　[n][#70][!0]　[!4]その湖の中にその身を沈め、そして永い眠りに[n][!0]　[n][#70][!0]　　　　　　　[!4]ついたという……。",
-   "en": "",
+   "en": "[#70][!0]　　[!4]The Blue-Eyed Dragon, its duty now fulfilled,[n][!0]　[n][#70][!0]　　　[!4]sank its body into the waters of that lake,[n][!0]　[n][#70][!0]　　[!4]and there, they say, fell into a long sleep...",
    "at": [
     "547A",
     "54BB",
@@ -2600,7 +2600,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "[#70][!0]　[!4]いつしか、再び地の民が過ちを犯さんとするとき、[n][!0]　[n][#70][!0]　　　[!4]再び自分の役目を果たす時まで……。",
-   "en": "",
+   "en": "[#70][!0]　　[!4]...until the day it must fulfill its duty again,[n][!0]　[n][#70][!0]　　[!4]should the people of the earth sin once more...",
    "at": [
     "557A",
     "55BD",
@@ -2631,7 +2631,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "…これがこの地に伝わる蒼い目の竜の伝承じゃ。",
-   "en": "",
+   "en": "That is the legend of the Blue-Eyed Dragon, as[n]it has been handed down in this land.",
    "at": [
     "56E8"
    ],
@@ -2658,7 +2658,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "そしてこの村の東に広がる湖こそ、[n]蒼い目の竜が眠ったとされるアインホルンの湖…。",
-   "en": "",
+   "en": "And the lake that lies to the east of this[n]village is the very one where the Blue-Eyed[n]Dragon is said to have gone to sleep: Lake[n]Einhorn...",
    "at": [
     "57A5",
     "57D1"
@@ -2687,7 +2687,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "しかし、我々村人はこの話はあくまで伝承であり、[n]昔話のようなものだと思っておった…。",
-   "en": "",
+   "en": "Yet we villagers thought of it as only a legend,[n]no more than a tale of old...",
    "at": [
     "5890",
     "58CA"
@@ -2716,7 +2716,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "…しかし、一月程前、[n]伝承が現実になったのだ…。",
-   "en": "",
+   "en": "But about a month ago, the legend became[n]reality...",
    "at": [
     "597F",
     "599F"
@@ -2745,7 +2745,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "そう、伝承に記された蒼い目の竜が…",
-   "en": "",
+   "en": "Yes, the Blue-Eyed Dragon told of in the[n]legend...",
    "at": [
     "5A4A"
    ],
@@ -2771,7 +2771,7 @@
    "speaker": "村長夫人カティア",
    "box": "dialogue",
    "jp": "今度、蒼い目の竜様が現れなさったら、[n]私の大切な娘、シルバがいなくなってしまう…。",
-   "en": "",
+   "en": "The next time the great Blue-Eyed[n]Dragon appears, my precious daughter[n]Silva will be gone...",
    "at": [
     "5BC4",
     "5BF4"
@@ -2800,7 +2800,7 @@
    "speaker": "村長夫人カティア",
    "box": "dialogue",
    "jp": "…でも、私はどうしてやることもできない…、[n]母として娘を守ることすら私には…。",
-   "en": "",
+   "en": "But there is nothing I can do for her... I am her[n]mother, and I cannot even protect my own[n]daughter...",
    "at": [
     "5CBB",
     "5CF1"
@@ -2829,7 +2829,7 @@
    "speaker": "村長夫人カティア",
    "box": "dialogue",
    "jp": "…ああ、シルバ……、[n]あなたがいなくなってしまうなんて私…。",
-   "en": "",
+   "en": "Oh, Silva... If I were to lose you, I...",
    "at": [
     "5DB9",
     "5DD9"
@@ -2858,7 +2858,7 @@
    "speaker": "村長夫人カティア",
    "box": "dialogue",
    "jp": "…シルバが生きて帰って来てくれるなんて…。[n]本当によかった……。",
-   "en": "",
+   "en": "To think that Silva would come back to us[n]alive... Thank goodness...",
    "at": [
     "5EA0",
     "5ED6"
@@ -2887,7 +2887,7 @@
    "speaker": "村長夫人カティア",
    "box": "dialogue",
    "jp": "……あ、蒼い目の竜様が現れたですって！？",
-   "en": "",
+   "en": "Th-the great Blue-Eyed Dragon has appeared!?",
    "at": [
     "5F8B"
    ],
@@ -2914,7 +2914,7 @@
    "speaker": "村長夫人カティア",
    "box": "dialogue",
    "jp": "……ああ、遂に恐れていた日が来てしまった！[n]シルバがいなくなってしまう日が……。",
-   "en": "",
+   "en": "Oh, the day I have dreaded has come at last! The[n]day I lose my Silva...",
    "at": [
     "604E",
     "6084"
@@ -2942,7 +2942,7 @@
    "speaker": "クロア",
    "box": "dialogue",
    "jp": "……今度蒼い目の竜様が現れたら、[n]お姉ちゃんがいなくなるなんて嘘だよね？",
-   "en": "",
+   "en": "It's not true that Big Sis is gonna go away[n]when the great Blue-Eyed Dragon comes next[n]time, is it?",
    "at": [
     "6154",
     "6180"
@@ -2971,7 +2971,7 @@
    "speaker": "クロア",
    "box": "dialogue",
    "jp": "僕のお姉ちゃんはとっても強いんだ！[n]１人でマジュウを３びきもやっつけるんだよ！",
-   "en": "",
+   "en": "My big sis is super strong! She can beat three[n]whole demon beasts all by herself!",
    "at": [
     "6242",
     "6270"
@@ -3000,7 +3000,7 @@
    "speaker": "クロア",
    "box": "dialogue",
    "jp": "だから湖から悪い竜が出てきたって、[n]自慢の弓でスパパーン、ってやっつけて[n]くれるよ！",
-   "en": "",
+   "en": "So even if a bad dragon comes out of the lake,[n]she'll take her trusty bow and go pew, pew, pew,[n]and beat it!",
    "at": [
     "632B",
     "6359",
@@ -3031,7 +3031,7 @@
    "speaker": "クロア",
    "box": "dialogue",
    "jp": "…シルバお姉ちゃん、いなくなっちゃうの？",
-   "en": "",
+   "en": "Is Big Sis Silva gonna go away?",
    "at": [
     "642A"
    ],
@@ -3058,7 +3058,7 @@
    "speaker": "クロア",
    "box": "dialogue",
    "jp": "……やっぱりお姉ちゃんが、[n]湖の竜をやっつけてくれたんだ！！",
-   "en": "",
+   "en": "I knew it! My big sis beat the dragon in[n]the lake!!",
    "at": [
     "64E9",
     "650F"
@@ -3087,7 +3087,7 @@
    "speaker": "クロア",
    "box": "dialogue",
    "jp": "どうだい、[n]僕の言った通りになったでしょ！？",
-   "en": "",
+   "en": "See? It turned out just like I said, didn't it!?",
    "at": [
     "65C0",
     "65D6"
@@ -3128,7 +3128,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そうですか…、[n]それで村の人達、[n]みんな怯えて…。",
-   "en": "",
+   "en": "I see... So that's why everyone[n]in the village is so scared...",
    "at": [
     "76FD",
     "7717",
@@ -3159,7 +3159,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "…既に村の娘を３人、[n]蒼い目の竜様の所に差し出した…。",
-   "en": "",
+   "en": "We have already given three village girls over[n]to the great Blue-Eyed Dragon...",
    "at": [
     "77D4",
     "77F4"
@@ -3188,7 +3188,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "…村娘達はその優しさゆえ、[n]蒼い目の竜様が生け贄を要求する度、[n]自らの身体をアインホルンの湖に投じた…。",
-   "en": "",
+   "en": "Such was their kindness that each time the[n]great Blue-Eyed Dragon demanded a sacrifice, a[n]girl cast herself into Lake Einhorn...",
    "at": [
     "78A5",
     "78CB",
@@ -3219,7 +3219,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "そして私は村長という立場にありながら、[n]彼女達の優しさに甘え、自分に娘がいるにも[n]関わらず、それを黙認してきた…。",
-   "en": "",
+   "en": "And I, their own Village Chief, leaned on their[n]kindness. Though I have a daughter myself, I[n]looked on and said nothing...",
    "at": [
     "79B2",
     "79E4",
@@ -3250,7 +3250,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "…わが娘、シルバを守りたいがために…。",
-   "en": "",
+   "en": "All because I wished to protect my own daughter,[n]Silva...",
    "at": [
     "7AC9"
    ],
@@ -3277,7 +3277,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "しかしそのシルバまでもが、[n]私の判断を良くは思っておらんかったようだ…。",
-   "en": "",
+   "en": "But it seems that even Silva did not think well[n]of what I had decided...",
    "at": [
     "7B85",
     "7BAB"
@@ -3306,7 +3306,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "なぜなら今度蒼い目の竜様が現れた時には、[n]自分が生け贄になると言い始めたのだから…。",
-   "en": "",
+   "en": "For she has begun to say that the next time the[n]great Blue-Eyed Dragon appears, she herself[n]will be the sacrifice...",
    "at": [
     "7C68",
     "7C9C"
@@ -3335,7 +3335,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "…結局私は、村の者の気持ちも、[n]娘の心もわからぬ愚か者…。",
-   "en": "",
+   "en": "In the end, I am a fool who understood neither[n]the feelings of the villagers nor my own[n]daughter's heart...",
    "at": [
     "7D5C",
     "7D86"
@@ -3364,7 +3364,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "村長としても、[n]人の親としても最低の人間だ…。",
-   "en": "",
+   "en": "As a Village Chief, and as a father, I am the[n]lowest of men...",
    "at": [
     "7E31",
     "7E4B"
@@ -3420,7 +3420,7 @@
    "speaker": "村人",
    "box": "dialogue",
    "jp": "…村長、大変ですっ！！",
-   "en": "",
+   "en": "Chief, it's terrible!!",
    "at": [
     "7F5A"
    ],
@@ -3447,7 +3447,7 @@
    "speaker": "村人",
    "box": "dialogue",
    "jp": "…た、大変です、村長！！[n]あ、蒼い目の竜様が村はずれの湖畔にっ！！",
-   "en": "",
+   "en": "I-it's terrible, Chief!! Th-the great Blue-Eyed[n]Dragon is at the lakeshore outside the village!!",
    "at": [
     "82B1",
     "82D5"
@@ -3476,7 +3476,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "…な、なんだとっ！！",
-   "en": "",
+   "en": "Wh-what did you say!?",
    "at": [
     "838E"
    ],
@@ -3503,7 +3503,7 @@
    "speaker": "村人",
    "box": "dialogue",
    "jp": "急いでくださいっ！！",
-   "en": "",
+   "en": "Please, hurry!!",
    "at": [
     "8431"
    ],
@@ -3530,7 +3530,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "…わ、わかった！",
-   "en": "",
+   "en": "V-very well!",
    "at": [
     "84D6"
    ],
@@ -3557,7 +3557,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "……と、ところで、シルバは？",
-   "en": "",
+   "en": "B-by the way, where is Silva?",
    "at": [
     "886E"
    ],
@@ -3584,7 +3584,7 @@
    "speaker": "村人",
    "box": "dialogue",
    "jp": "シルバさんは湖畔に向かいました！",
-   "en": "",
+   "en": "Silva-san went to the lakeshore!",
    "at": [
     "8999"
    ],
@@ -3611,7 +3611,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "…なんじゃと…！！",
-   "en": "",
+   "en": "What...!!",
    "at": [
     "8A4A"
    ],
@@ -3638,7 +3638,7 @@
    "speaker": "村人",
    "box": "dialogue",
    "jp": "…いえ、シルバさんは無事です。[n]竜に捕らえられてはいません。",
-   "en": "",
+   "en": "No, Silva-san is safe. The dragon hasn't[n]caught her.",
    "at": [
     "8AEB",
     "8B15"
@@ -3667,7 +3667,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "…そ、そうか……。",
-   "en": "",
+   "en": "I... I see...",
    "at": [
     "8BC2"
    ],
@@ -3694,7 +3694,7 @@
    "speaker": "村人",
    "box": "dialogue",
    "jp": "…そのかわり、旅人と思われる２人の少女が…！",
-   "en": "",
+   "en": "But there are two girls instead, travelers by[n]the look of them...!",
    "at": [
     "8C63"
    ],
@@ -3749,7 +3749,7 @@
    "speaker": "村人",
    "box": "dialogue",
    "jp": "…とにかく急いでください、村長！！",
-   "en": "",
+   "en": "Please, just hurry, Chief!!",
    "at": [
     "8DF3"
    ],
@@ -3776,7 +3776,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "…あっ、ああ、[n]わかった！",
-   "en": "",
+   "en": "Y-yes, I understand!",
    "at": [
     "8EA6",
     "8EC0"
@@ -3805,7 +3805,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…２人の少女って、[n]まさか…",
-   "en": "",
+   "en": "Two girls... It couldn't be...",
    "at": [
     "9137",
     "9155"
@@ -3834,7 +3834,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…まずいな、[n]ミュウとリリスが危ない！",
-   "en": "",
+   "en": "This is bad. May and Lilith are in danger!",
    "at": [
     "91CC",
     "91E4"
@@ -3863,7 +3863,7 @@
    "speaker": "バブ",
    "box": "dialogue",
    "jp": "えっ！！[n]リリスが危ないのか！！",
-   "en": "",
+   "en": "What!! Lilith's in danger!?",
    "at": [
     "9269",
     "927D"
@@ -3892,7 +3892,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…セディ、バブ、[n]俺達も村はずれの[n]湖畔に急ごう！",
-   "en": "",
+   "en": "Sedon, Bubb, let's hurry to the lakeshore too!",
    "at": [
     "92D0",
     "92EC",
@@ -3923,7 +3923,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…うん！！",
-   "en": "",
+   "en": "Right!!",
    "at": [
     "9385"
    ],

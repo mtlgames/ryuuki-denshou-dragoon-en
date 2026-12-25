@@ -19,7 +19,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…いたっ、ランドール！[n]たくさんの兵を[n]引き連れているわ！",
-   "en": "",
+   "en": "...There he is, Randall! And he[n]has a whole army with him!",
    "at": [
     "00FC",
     "011E",
@@ -50,7 +50,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ちくしょう！[n]なんとかここで食い止めないと[n]ブーイッドへの進入を許したら[n]大変なことになる！",
-   "en": "",
+   "en": "Damn it! If we don't stop them[n]here somehow and they get into[n]Booid, we're in deep trouble!",
    "at": [
     "01BE",
     "01D6",
@@ -83,7 +83,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…あれっ、あの人は……。",
-   "en": "",
+   "en": "...Huh? That man over there...",
    "at": [
     "02B1"
    ],
@@ -110,7 +110,7 @@
    "speaker": "ゲイト",
    "box": "dialogue",
    "jp": "…貴様をこの先に通す[n]わけにはいかん！！",
-   "en": "",
+   "en": "...I cannot let you go any[n]farther!!",
    "at": [
     "03F0",
     "0410"
@@ -138,7 +138,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "…ふっふっ、誰かと思えば[n]ゲイトじゃないですか？",
-   "en": "",
+   "en": "...Heh heh, well, well. If it[n]isn't Gate.",
    "at": [
     "049A",
     "04BE"
@@ -167,7 +167,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "まだ懲りずに私に盾突こう[n]というのですか？",
-   "en": "",
+   "en": "Have you not learned your[n]lesson? Do you still mean to[n]stand against me?",
    "at": [
     "051A",
     "053E"
@@ -196,7 +196,7 @@
    "speaker": "ゲイト",
    "box": "dialogue",
    "jp": "…私はどうなってもいい……。[n]しかしこれ以上レムリアの人々[n]を苦しめることは私が許さん！",
-   "en": "",
+   "en": "...I do not care what becomes[n]of me... But I will not let you[n]make the people of Lemuria[n]suffer any more!",
    "at": [
     "0798",
     "07C0",
@@ -227,7 +227,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "そんなおいぼれた姿で、[n]何が出来るというのですか…。",
-   "en": "",
+   "en": "And what, pray, do you think[n]you can do in that decrepit[n]body...?",
    "at": [
     "087C",
     "089E"
@@ -256,7 +256,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "…まあいいでしょう、[n]ただし今度はそんな姿に[n]なるだけじゃ済みませんよ。",
-   "en": "",
+   "en": "...Oh, very well. But this time,[n]you will not get off with[n]merely looking like that.",
    "at": [
     "0900",
     "0920",
@@ -287,7 +287,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "…この偉大なるランドール様に[n]逆らったことを、死をもって[n]償ってもらいますからね。",
-   "en": "",
+   "en": "...You will pay with your life[n]for defying me, the great[n]Randall-sama.",
    "at": [
     "09A2",
     "09CA",
@@ -318,7 +318,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…あれはミュウにプティルを[n]くれたおじいさん……。",
-   "en": "",
+   "en": "...That's the old man who gave[n]Petil to May...",
    "at": [
     "0AF6",
     "0B1C"
@@ -347,7 +347,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "一人であの軍隊に挑もうと[n]しているぞ！[n]早く助けなきゃ！！",
-   "en": "",
+   "en": "He's going to take on that[n]whole army by himself! We have[n]to help him, quick!!",
    "at": [
     "0BA6",
     "0BCA",
@@ -378,7 +378,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "よし行くぞ、みんな！",
-   "en": "",
+   "en": "Okay, let's go, everyone!",
    "at": [
     "0C36"
    ],
@@ -405,7 +405,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…ああ、セディ！！",
-   "en": "",
+   "en": "...Yeah, Sedon!!",
    "at": [
     "0CB9"
    ],
@@ -432,7 +432,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…おじいさんっ！",
-   "en": "",
+   "en": "...Sir!",
    "at": [
     "1513"
    ],
@@ -445,7 +445,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>][!0][#50]セディ[<][@]",
-   "en": "",
+   "en": "[>][!0][#50]Sedon[<][@]",
    "at": [
     "16EC"
    ],
@@ -458,7 +458,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]おじいさんが……！[n]おじいさんが若者に……！！[<]",
-   "en": "",
+   "en": "[>]The old man...! He's turned young...!![<]",
    "at": [
     "170B",
     "172A"
@@ -473,7 +473,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>][!0][#50]ゲイト[<][@]",
-   "en": "",
+   "en": "[>][!0][#50]Gate[<][@]",
    "at": [
     "1768"
    ],
@@ -486,7 +486,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]……魔法がとけた……。[<]",
-   "en": "",
+   "en": "[>]...The spell is broken...[<]",
    "at": [
     "1787"
    ],
@@ -513,7 +513,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…あなたはいったい！？",
-   "en": "",
+   "en": "...Who in the world are you!?",
    "at": [
     "191E"
    ],
@@ -540,7 +540,7 @@
    "speaker": "ゲイト",
    "box": "dialogue",
    "jp": "…君はあの不思議な少女と[n]一緒にいた少年……。",
-   "en": "",
+   "en": "...You are the boy who was[n]with that mysterious girl...",
    "at": [
     "19A8",
     "19CC"
@@ -569,7 +569,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…あんた、その姿はなぜ…？",
-   "en": "",
+   "en": "...Hey, how come you look like[n]that now...?",
    "at": [
     "1A54"
    ],
@@ -596,7 +596,7 @@
    "speaker": "ゲイト",
    "box": "dialogue",
    "jp": "…ランドールに[n]魔法をかけられていたのだ。",
-   "en": "",
+   "en": "...Randall had cast a[n]spell on me.",
    "at": [
     "1AB0",
     "1ACA"
@@ -625,7 +625,7 @@
    "speaker": "ゲイト",
    "box": "dialogue",
    "jp": "…奴の陰謀にいち早く[n]気づいてしまった為に……。",
-   "en": "",
+   "en": "...Because I was the first to[n]see through his plot...",
    "at": [
     "1B26",
     "1B46"
@@ -654,7 +654,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そうだったんだ……。",
-   "en": "",
+   "en": "...So that's what happened...",
    "at": [
     "1BD4"
    ],
@@ -681,7 +681,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ゲイトさん、[n]俺たちと共に帝国と戦って[n]くれませんか！？",
-   "en": "",
+   "en": "...Gate-san, will you fight the[n]Empire with us!?",
    "at": [
     "1C6D",
     "1C87",
@@ -712,7 +712,7 @@
    "speaker": "ゲイト",
    "box": "dialogue",
    "jp": "…ああ、喜んで協力させて[n]もらうよ。",
-   "en": "",
+   "en": "...Yes. I would be glad to[n]help you.",
    "at": [
     "1D2F",
     "1D53"
@@ -741,7 +741,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ありがとう、[n]ゲイトさんっ！",
-   "en": "",
+   "en": "Thank you, Gate-san!",
    "at": [
     "1D9F",
     "1DB7"
@@ -770,7 +770,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…やった！",
-   "en": "",
+   "en": "...Yay!",
    "at": [
     "1E95"
    ],
@@ -797,7 +797,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…どうしたの、[n]ミリィ、嬉しそうだけど。",
-   "en": "",
+   "en": "...What is it, Millie? You[n]look happy.",
    "at": [
     "1F65",
     "1F7F"
@@ -826,7 +826,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "だってゲイトさん、とっても[n]かっこいいんですもの！",
-   "en": "",
+   "en": "Well, Gate-san is just so[n]handsome!",
    "at": [
     "205D",
     "2083"
@@ -855,7 +855,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そういう問題なの？",
-   "en": "",
+   "en": "...Is that what this is about?",
    "at": [
     "210D"
    ],
@@ -882,7 +882,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "うん、そういう問題だよ。",
-   "en": "",
+   "en": "Yep, that's what this[n]is about.",
    "at": [
     "2163"
    ],
@@ -909,7 +909,7 @@
    "speaker": "ゲイト",
    "box": "dialogue",
    "jp": "…はははははっ、[n]それじゃ行きましょうか、[n]皆さん。",
-   "en": "",
+   "en": "...Hahahaha! Well then, shall we[n]be going, everyone?",
    "at": [
     "23ED",
     "2409",

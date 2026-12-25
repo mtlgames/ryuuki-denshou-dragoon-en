@@ -19,7 +19,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "お久しぶりです、[n]ジル村長！",
-   "en": "",
+   "en": "It's been a long time, Village[n]Chief Jill!",
    "at": [
     "00D9",
     "00F5"
@@ -48,7 +48,7 @@
    "speaker": "ジル村長",
    "box": "dialogue",
    "jp": "…はて、誰じゃったかのう……？[n]ワシはお主のことは知らぬが……。",
-   "en": "",
+   "en": "Hmm, now who might you be...? I don't believe I[n]know you, young man...",
    "at": [
     "0192",
     "01BC"
@@ -77,7 +77,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "いやだなぁ村長、[n]僕だよ。",
-   "en": "",
+   "en": "Oh, come on, Chief, it's me.",
    "at": [
     "0219",
     "0235"
@@ -106,7 +106,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "セディだよっ！",
-   "en": "",
+   "en": "It's Sedon!",
    "at": [
     "027A"
    ],
@@ -133,7 +133,7 @@
    "speaker": "ジル村長",
    "box": "dialogue",
    "jp": "…な、なんと！！[n]セ、セディ……！？",
-   "en": "",
+   "en": "Wh-what's this!! S-Sedon...!?",
    "at": [
     "031B",
     "0337"
@@ -162,7 +162,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そうだよ、[n]僕の顔、忘れたのかい、[n]村長？",
-   "en": "",
+   "en": "That's right. Did you forget[n]my face, Chief?",
    "at": [
     "0386",
     "039C",
@@ -193,7 +193,7 @@
    "speaker": "ジル村長",
    "box": "dialogue",
    "jp": "…いや、あまりにも大きくなっていたもの[n]じゃから、気づかなかったわい……。",
-   "en": "",
+   "en": "No, it's just that you've grown so big, I didn't[n]recognize you, my boy...",
    "at": [
     "0457",
     "0489"
@@ -222,7 +222,7 @@
    "speaker": "ジル村長",
    "box": "dialogue",
    "jp": "そうか、本当にセディなのか…。",
-   "en": "",
+   "en": "I see, so it really is you, Sedon...",
    "at": [
     "053E"
    ],
@@ -249,7 +249,7 @@
    "speaker": "ジル村長",
    "box": "dialogue",
    "jp": "…よくこんな時代に生きて帰って来てくれた。[n]私は嬉しいよ、村長として、[n]そしてセディを幼い頃から知っている者として…。",
-   "en": "",
+   "en": "You did well to come back alive, in times like[n]these. I'm so glad, as village chief, and as one[n]who's known you since you were little, Sedon...",
    "at": [
     "05EF",
     "0625",
@@ -280,7 +280,7 @@
    "speaker": "ジル村長",
    "box": "dialogue",
    "jp": "セディ、よく村に戻って来てくれた。[n]村長としてこれほど嬉しいことはない…。",
-   "en": "",
+   "en": "Sedon, how good of you to come back to the[n]village. As village chief, nothing could make me[n]happier...",
    "at": [
     "071C",
     "074A"
@@ -309,7 +309,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…よっ、グレッグ！",
-   "en": "",
+   "en": "Hey there, Greg!",
    "at": [
     "07EC"
    ],
@@ -335,7 +335,7 @@
    "speaker": "グレッグ",
    "box": "dialogue",
    "jp": "…セディ！？[n]お前、セディなのかっ！？",
-   "en": "",
+   "en": "Sedon!? Is that you, Sedon!?",
    "at": [
     "0891",
     "08A9"
@@ -364,7 +364,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そうだよ、[n]見ればわかるだろ？",
-   "en": "",
+   "en": "Yeah, can't you tell by looking?",
    "at": [
     "08FE",
     "0914"
@@ -393,7 +393,7 @@
    "speaker": "グレッグ",
    "box": "dialogue",
    "jp": "テメェ、よく帰って来やがったなぁ！",
-   "en": "",
+   "en": "You son of a gun, you actually came back!",
    "at": [
     "09B9"
    ],
@@ -420,7 +420,7 @@
    "speaker": "グレッグ",
    "box": "dialogue",
    "jp": "３年も戻らないから、[n]どこかでのたれ死んだかと思ったぞ！",
-   "en": "",
+   "en": "Three years you're gone! I figured you'd dropped[n]dead in a ditch somewhere!",
    "at": [
     "0A6E",
     "0A8E"
@@ -449,7 +449,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…大丈夫さ、[n]この通り、元気、元気！",
-   "en": "",
+   "en": "I'm fine. See? Fit as a fiddle!",
    "at": [
     "0AED",
     "0B05"
@@ -478,7 +478,7 @@
    "speaker": "グレッグ",
    "box": "dialogue",
    "jp": "…こ、この野郎、[n]ホントに心配させやがって……。",
-   "en": "",
+   "en": "Y-you jerk, you really had me worried...",
    "at": [
     "0BAE",
     "0BCA"
@@ -507,7 +507,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "あれ、グレッグ泣いてんの？",
-   "en": "",
+   "en": "Huh? Greg, are you crying?",
    "at": [
     "0C25"
    ],
@@ -534,7 +534,7 @@
    "speaker": "グレッグ",
    "box": "dialogue",
    "jp": "ち、違うって…、[n]こ、このオレが涙なんか流すわけねぇだろ…？",
-   "en": "",
+   "en": "N-no way... L-like I'd ever shed a tear...",
    "at": [
     "0CD2",
     "0CEE"
@@ -563,7 +563,7 @@
    "speaker": "グレッグ",
    "box": "dialogue",
    "jp": "…お前が旅立つ前に一緒にいた、[n]ミュウとかいう女の子はどうしたんだ…？",
-   "en": "",
+   "en": "That girl who was with you before you left, May[n]or whatever... What happened to her...?",
    "at": [
     "0DBB",
     "0DE5"
@@ -592,7 +592,7 @@
    "speaker": "グレッグ",
    "box": "dialogue",
    "jp": "…まさか、嫁さんにしたりしてないだろうな！？",
-   "en": "",
+   "en": "Don't tell me you went and made her your wife!?",
    "at": [
     "0E9E"
    ],
@@ -646,7 +646,7 @@
    "speaker": "ニーチャ",
    "box": "dialogue",
    "jp": "…すいません……[n]今は営業してないんです…。",
-   "en": "",
+   "en": "I'm sorry... We're not open for business[n]right now...",
    "at": [
     "0FF8",
     "1014"
@@ -675,7 +675,7 @@
    "speaker": "ニーチャ",
    "box": "dialogue",
    "jp": "…お酒というお酒をみんな、[n]帝国の兵士達に皆持っていかれてしまって…。",
-   "en": "",
+   "en": "The Imperial soldiers took all our liquor, every[n]last bottle...",
    "at": [
     "10C1",
     "10E7"
@@ -704,7 +704,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "なに言ってるの、ニーチャさん。[n]僕だよ、セディだよ！",
-   "en": "",
+   "en": "What are you talking about,[n]Nicha-san? It's me, Sedon!",
    "at": [
     "1180",
     "11AA"
@@ -733,7 +733,7 @@
    "speaker": "ニーチャ",
    "box": "dialogue",
    "jp": "えっ、セディ君っ！？[n]ホントにセディ君なのっ！？",
-   "en": "",
+   "en": "What, Sedon-kun!? Is it really you, Sedon-kun!?",
    "at": [
     "1251",
     "1271"
@@ -762,7 +762,7 @@
    "speaker": "ニーチャ",
    "box": "dialogue",
    "jp": "うわ～っ、大きくなったわね。[n]こんな好青年があのセディ君と同一人物だなんて、[n]信じられない。",
-   "en": "",
+   "en": "Wooow, look how you've grown! I can't believe this[n]fine young man is the same person as that little[n]Sedon-kun.",
    "at": [
     "131E",
     "1346",
@@ -793,7 +793,7 @@
    "speaker": "ニーチャ",
    "box": "dialogue",
    "jp": "セディ君、私ね……",
-   "en": "",
+   "en": "Sedon-kun, you know, I...",
    "at": [
     "1431"
    ],
@@ -820,7 +820,7 @@
    "speaker": "ニーチャ",
    "box": "dialogue",
    "jp": "…いいえ、なんでもない…。[n]それよりセディ君、もうどこへも行かないでね…。",
-   "en": "",
+   "en": "No, it's nothing... Never mind that, Sedon-kun,[n]please don't go away again...",
    "at": [
     "14D6",
     "14FC"
@@ -849,7 +849,7 @@
    "speaker": "ニーチャ",
    "box": "dialogue",
    "jp": "ずっとこの村にいてちょうだい……。",
-   "en": "",
+   "en": "Stay here in this village, always...",
    "at": [
     "15BD"
    ],
@@ -876,7 +876,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "こんちはっ、ビネル婆ちゃん！",
-   "en": "",
+   "en": "Hello there, Granny Vinell!",
    "at": [
     "165B"
    ],
@@ -902,7 +902,7 @@
    "speaker": "ビネル婆さん",
    "box": "dialogue",
    "jp": "お、お主はセディ！！[n]帰って来ておったのか！？",
-   "en": "",
+   "en": "Oh, it's you, Sedon!! You've come back!?",
    "at": [
     "170E",
     "172E"
@@ -931,7 +931,7 @@
    "speaker": "ビネル婆さん",
    "box": "dialogue",
    "jp": "…そうか、そうか、[n]よく無事にノーストンに戻って来なさった。",
-   "en": "",
+   "en": "I see, I see. How good that you've made it back to[n]Norston safe and sound.",
    "at": [
     "17DD",
     "17FB"
@@ -960,7 +960,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "婆ちゃん、元気？",
-   "en": "",
+   "en": "Are you keeping well, Granny?",
    "at": [
     "1860"
    ],
@@ -987,7 +987,7 @@
    "speaker": "ビネル婆さん",
    "box": "dialogue",
    "jp": "ああ、わしは見ての通りピンピンしておる。",
-   "en": "",
+   "en": "Oh, I'm fit as can be, as you see.",
    "at": [
     "1907"
    ],
@@ -1014,7 +1014,7 @@
    "speaker": "ビネル婆さん",
    "box": "dialogue",
    "jp": "…しかしレイモンドさんには、[n]この寒い村はこたえたようだ……。",
-   "en": "",
+   "en": "But for Raymond-san, it seems the cold of this[n]village was hard to bear...",
    "at": [
     "19C6",
     "19EE"
@@ -1043,7 +1043,7 @@
    "speaker": "ビネル婆さん",
    "box": "dialogue",
    "jp": "…お主がもう少し早く[n]村に帰って来てくれていればのう…。",
-   "en": "",
+   "en": "If only you had come back to the village a little[n]sooner...",
    "at": [
     "1AA5",
     "1AC5"
@@ -1072,7 +1072,7 @@
    "speaker": "ビネル婆さん",
    "box": "dialogue",
    "jp": "早くテセラさんの所に行ってあげなさい。[n]テセラさんもセディの顔を見れば少しは元気を[n]出してくれるじゃろうて…。",
-   "en": "",
+   "en": "Hurry and go to Tessera-san. I'm sure one look[n]at your face will cheer her up a little, Sedon...",
    "at": [
     "1B8E",
     "1BC0",
@@ -1103,7 +1103,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "…北風がまたいちだんと[n]厳しくなってきたわ…。",
-   "en": "",
+   "en": "The north wind has grown even[n]harsher...",
    "at": [
     "1C96",
     "1CB8"
@@ -1132,7 +1132,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "…身も、そして心をも[n]凍りつけるノーストンの北風が。",
-   "en": "",
+   "en": "The north wind of Norston,[n]that freezes the body, and[n]even the heart...",
    "at": [
     "1D10",
     "1D30"
@@ -1161,7 +1161,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "母さん、ただいま！！",
-   "en": "",
+   "en": "Mother, I'm home!!",
    "at": [
     "1DC7"
    ],
@@ -1215,7 +1215,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "…セ、セディ、[n]セディなのっ！！？",
-   "en": "",
+   "en": "S-Sedon... Sedon, is it you!!?",
    "at": [
     "2081",
     "209B"
@@ -1244,7 +1244,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ただいま、母さんっ！！",
-   "en": "",
+   "en": "I'm home, Mother!!",
    "at": [
     "2121"
    ],
@@ -1271,7 +1271,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "…ふたりとも……[n]…こんなに大きくなって。[n]よく帰って来てくれたわね…。",
-   "en": "",
+   "en": "Both of you... You've grown[n]so big. I'm so glad you've[n]come home...",
    "at": [
     "2179",
     "2195",
@@ -1302,7 +1302,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "元気だったかい、母さん？",
-   "en": "",
+   "en": "Have you been well, Mother?",
    "at": [
     "2249"
    ],
@@ -1329,7 +1329,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "…ええ、母さんは全然大丈夫。",
-   "en": "",
+   "en": "Yes, your mother is[n]just fine.",
    "at": [
     "22A3"
    ],
@@ -1384,7 +1384,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "…ところでセディ、[n]ミュウさんの故郷は[n]見つかりましたか？",
-   "en": "",
+   "en": "Tell me, Sedon, did you find[n]May-san's home?",
    "at": [
     "2355",
     "2373",
@@ -1443,7 +1443,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……実は……ミュウとは[n]途中で、はぐれて[n]しまったんだ。",
-   "en": "",
+   "en": "Well... May and I got separated[n]along the way.",
    "at": [
     "246B",
     "248D",
@@ -1474,7 +1474,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "…そうだったの……。",
-   "en": "",
+   "en": "I see...",
    "at": [
     "252B"
    ],
@@ -1501,7 +1501,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "…でもセディ、[n]諦めちゃだめよ。",
-   "en": "",
+   "en": "But Sedon, you mustn't[n]give up.",
    "at": [
     "25B3",
     "25CD"
@@ -1530,7 +1530,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "あなたがミュウさんと旅だった[n]あの日の気持ちを忘れてなけ[n]れば、きっとまた会えるわ。",
-   "en": "",
+   "en": "If you still remember how you[n]felt the day you set out with[n]May-san, you'll surely meet[n]her again.",
    "at": [
     "261F",
     "2647",
@@ -1561,7 +1561,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…うん……。",
-   "en": "",
+   "en": "Yeah...",
    "at": [
     "26C9"
    ],
@@ -1588,7 +1588,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…ところで父さんは？",
-   "en": "",
+   "en": "By the way, where is Father?",
    "at": [
     "2B4F"
    ],
@@ -1642,7 +1642,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "…と、父さんは………",
-   "en": "",
+   "en": "Y-your father...",
    "at": [
     "2C31"
    ],
@@ -1669,7 +1669,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "…亡くなりました…。[n]ちょうどひとつきほど前に…。",
-   "en": "",
+   "en": "He passed away... Just about a[n]month ago...",
    "at": [
     "2C87",
     "2CA7"
@@ -1753,7 +1753,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "…父さんの墓は西の外れに[n]あります。",
-   "en": "",
+   "en": "Your father's grave is at the[n]western edge of the village.",
    "at": [
     "2E03",
     "2E27"
@@ -1782,7 +1782,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "セディ、ミリィ、ふたりとも[n]父さんに会いに行ってあげて。",
-   "en": "",
+   "en": "Sedon, Millie, go and see your[n]father, both of you.",
    "at": [
     "2E73",
     "2E99"
@@ -1811,7 +1811,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "…２人の元気な姿を見れば、[n]きっとあの人も喜ぶわ。",
-   "en": "",
+   "en": "I'm sure he'll be happy to[n]see the two of you looking[n]so well.",
    "at": [
     "2EF7",
     "2F1D"
@@ -1840,7 +1840,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "いつか世界が平和になった時、",
-   "en": "",
+   "en": "Someday, when there's peace in[n]the world,",
    "at": [
     "3043"
    ],
@@ -1853,7 +1853,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "セディとミリィ、そして[n]２人のお嫁さんとお婿さんの[n]５人でこの村で静かに暮らす…",
-   "en": "",
+   "en": "the five of us, Sedon and[n]Millie, and Sedon's bride and[n]Millie's groom, will live quietly[n]in this village...",
    "at": [
     "3085",
     "30A7",
@@ -1884,7 +1884,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "…そんな日が、[n]来るといいわね……。",
-   "en": "",
+   "en": "I do hope such a day[n]will come...",
    "at": [
     "3126",
     "3140"
@@ -1913,7 +1913,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "こんにちは、[n]マッシュさん。",
-   "en": "",
+   "en": "Hello, Mash-san.",
    "at": [
     "31D0",
     "31E8"
@@ -1942,7 +1942,7 @@
    "speaker": "マッシュ",
    "box": "dialogue",
    "jp": "おお、セディじゃないか！？[n]いつ村に戻って来たんだ？",
-   "en": "",
+   "en": "Oh, if it isn't Sedon!? When did you get back to[n]the village?",
    "at": [
     "3289",
     "32AF"
@@ -1971,7 +1971,7 @@
    "speaker": "マッシュ",
    "box": "dialogue",
    "jp": "しかし大きくなったなぁ。[n]ワシより背が高いんじゃねぇか？",
-   "en": "",
+   "en": "But my, how you've grown. You might even be[n]taller than me, eh?",
    "at": [
     "335A",
     "337E"
@@ -2000,7 +2000,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そ、そうかなぁ。",
-   "en": "",
+   "en": "Y-you think so?",
    "at": [
     "33D9"
    ],
@@ -2027,7 +2027,7 @@
    "speaker": "マッシュ",
    "box": "dialogue",
    "jp": "…ああ、わずか３年前であのチビ坊主が、[n]こんなに大きくなるなんて驚いたよ。",
-   "en": "",
+   "en": "Yeah, just three years ago you were such a[n]little squirt, and now look how big you are.[n]I'm amazed.",
    "at": [
     "347E",
     "34B0"
@@ -2056,7 +2056,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "チビ坊主はないでしょ、[n]チビ坊主は！",
-   "en": "",
+   "en": "Little squirt? Come on, that's[n]just mean!",
    "at": [
     "350F",
     "3531"
@@ -2085,7 +2085,7 @@
    "speaker": "マッシュ",
    "box": "dialogue",
    "jp": "…すまん、すまん。[n]それよりセディ、もう家には帰ったのか？",
-   "en": "",
+   "en": "Sorry, sorry. But tell me, Sedon, have you been[n]home yet?",
    "at": [
     "35D0",
     "35EE"
@@ -2114,7 +2114,7 @@
    "speaker": "マッシュ",
    "box": "dialogue",
    "jp": "まだだったら早く家に帰って、テセラさんに[n]元気な顔を見せてやれよ。",
-   "en": "",
+   "en": "If you haven't, hurry home and let Tessera-san[n]see you alive and well.",
    "at": [
     "36A7",
     "36DB"
@@ -2143,7 +2143,7 @@
    "speaker": "マッシュ",
    "box": "dialogue",
    "jp": "そしてテセラさんを元気づけてやってくれ…。",
-   "en": "",
+   "en": "And please, cheer Tessera-san up for us...",
    "at": [
     "3786"
    ],
@@ -2170,7 +2170,7 @@
    "speaker": "マッシュ",
    "box": "dialogue",
    "jp": "早く家に帰って、[n]テセラさんを元気づけてやんな…。",
-   "en": "",
+   "en": "Hurry home and cheer Tessera-san up, now...",
    "at": [
     "3853",
     "386F"

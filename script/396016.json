@@ -33,7 +33,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…な、なんだ！[n]この建物はっ！！？",
-   "en": "",
+   "en": "Wh-what is this!? What is this[n]building!?",
    "at": [
     "01A0",
     "01BA"
@@ -62,7 +62,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "なんでしゅか、[n]このお城は！？",
-   "en": "",
+   "en": "What ish thish cashtle!?",
    "at": [
     "0250",
     "026A"
@@ -91,7 +91,7 @@
    "speaker": "帝国衛兵バルドアーツ",
    "box": "dialogue",
    "jp": "ここはガルバード帝国の新要塞、[n]ドラグーン城だ。",
-   "en": "",
+   "en": "This is the Galbard Empire's new stronghold,[n]Castle Dragoon.",
    "at": [
     "0340",
     "036A"
@@ -120,7 +120,7 @@
    "speaker": "帝国衛兵ビリースン",
    "box": "dialogue",
    "jp": "この先は貴様らのような者が[n]来るところではない！[n]帰れ、帰れ！！",
-   "en": "",
+   "en": "The likes of you have no business beyond this[n]point! Go home! Go on, get out!!",
    "at": [
     "041D",
     "0443",
@@ -150,7 +150,7 @@
    "speaker": "帝国兵ガディアル",
    "box": "dialogue",
    "jp": "マーシュ様がおっしゃっていた。[n]このドラグーン城はやがて世界を震撼させる、[n]神の力をも超越した存在だと。",
-   "en": "",
+   "en": "Marsh-sama said so himself. Soon this Castle[n]Dragoon will shake the world, a thing that[n]surpasses even the power of the gods.",
    "at": [
     "0512",
     "053C",

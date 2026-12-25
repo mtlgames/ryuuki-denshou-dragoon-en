@@ -18,7 +18,7 @@
    "speaker": "帝国衛兵ガルバ",
    "box": "dialogue",
    "jp": "ここは見張りの塔。[n]ここと本城とは繋がっており、外部の情報を[n]迅速に軍上層部に伝えられるようになっている。",
-   "en": "",
+   "en": "This is the watchtower. It's connected to the[n]main castle, so that news from outside can be[n]passed to the army's high command at once.",
    "at": [
     "0168",
     "0186",
@@ -49,7 +49,7 @@
    "speaker": "帝国衛兵ガルバ",
    "box": "dialogue",
    "jp": "これこそ軍事帝国がほこる情報伝達システム、[n]常に戦うことを前提に考えた組織体系が[n]明日の戦を勝ち抜くのだ。",
-   "en": "",
+   "en": "This is the communications system our military[n]empire is so proud of. An organization that[n]always assumes it will have to fight is what will[n]win tomorrow's war.",
    "at": [
     "027F",
     "02B5",
@@ -79,7 +79,7 @@
    "speaker": "帝国兵リガー",
    "box": "dialogue",
    "jp": "お前ら、傭兵志望者か？[n]それならマーシュ参謀の所に行くがいい。[ ]",
-   "en": "",
+   "en": "You lot want to be mercenaries? Then go and[n]see Strategist Marsh.[ ]",
    "at": [
     "039A",
     "03BC"
@@ -108,7 +108,7 @@
    "speaker": "帝国兵リガー",
    "box": "dialogue",
    "jp": "マーシュ様は、いつもジェダイ陛下に[n]付き添うよう謁見の間におられることが多い。[n]入室の際、くれぐれも粗相のないようにな。",
-   "en": "",
+   "en": "Marsh-sama is usually in the audience chamber,[n]at His Majesty Jedai's side. When you go in, make[n]absolutely sure you mind your manners.",
    "at": [
     "047A",
     "04A8",
@@ -138,7 +138,7 @@
    "speaker": "帝国衛兵カチュオン",
    "box": "dialogue",
    "jp": "いよいよ本当の戦か…！[n]キンチョーするなぁ……！",
-   "en": "",
+   "en": "So it's a real war at last...! Man, I'm so[n]nervous...!",
    "at": [
     "05A9",
     "05CB"
@@ -166,7 +166,7 @@
    "speaker": "帝国兵オーウィッド",
    "box": "dialogue",
    "jp": "衛兵ビルゲルの奴、また侍女達の部屋を[n]勝手に覗いてたのがバレて怒られてやがんの。",
-   "en": "",
+   "en": "That guard Bilgel got caught peeping into the[n]maids' room again, and he got chewed out for it.",
    "at": [
     "068D",
     "06BD"
@@ -195,7 +195,7 @@
    "speaker": "帝国兵オーウィッド",
    "box": "dialogue",
    "jp": "…まあ、あいつは色っぽい女性を見ると理性が[n]みんな吹っ飛んじまうような奴だからな。[n]何度怒られたって、またやるんだろうな。",
-   "en": "",
+   "en": "Well, show him a sexy woman and every bit of his[n]reason goes flying out the window. He can get[n]chewed out all they like, he'll only do it again.",
    "at": [
     "0784",
     "07BA",
@@ -226,7 +226,7 @@
    "speaker": "帝国兵オーウィッド",
    "box": "dialogue",
    "jp": "城塞の中は野郎ばかりで色気がねぇ。[n]だから城付きの侍女たちは、[n]俺たち兵士の憧れよ！",
-   "en": "",
+   "en": "There's nothing but guys in this fortress. Not a[n]drop of sex appeal. That's why the castle maids[n]are the darlings of us soldiers!",
    "at": [
     "08BA",
     "08E8",
@@ -256,7 +256,7 @@
    "speaker": "帝国銃兵ルガール",
    "box": "dialogue",
    "jp": "ハイラッドって国から大量に仕入れた、[n]この銃って武器は最高にイカスぜェ。",
-   "en": "",
+   "en": "We bought up piles of these weapons called guns[n]from some country called Hailad, and they're the[n]coolest thing ever.",
    "at": [
     "09C3",
     "09F3"
@@ -285,7 +285,7 @@
    "speaker": "帝国銃兵ルガール",
    "box": "dialogue",
    "jp": "なんたってオレみたいに剣術二流、魔法も[n]使えねぇって無能力者にも第一線で戦える[n]力を与えてくれるんだからよぉ。",
-   "en": "",
+   "en": "I mean, I'm second-rate with a sword and can't[n]use magic. But even a no-talent like me gets the[n]power to fight on the front lines!",
    "at": [
     "0AB0",
     "0AE2",
@@ -315,7 +315,7 @@
    "speaker": "帝国魔術師ガープ",
    "box": "dialogue",
    "jp": "剣の力、魔法の力、そして機械の力。[n]我々ガルバードは１０年の歳月を費やし、[n]それら全てを得る最強の軍隊を作り出した。",
-   "en": "",
+   "en": "The power of the sword, the power of magic, and[n]the power of machines. Over ten years, we of[n]Galbard have built the mightiest army, one that[n]has them all.",
    "at": [
     "0BD3",
     "0C01",
@@ -346,7 +346,7 @@
    "speaker": "帝国魔術師ガープ",
    "box": "dialogue",
    "jp": "もはや我が軍に一点の死角なし！[n]我が軍が全世界をその手中に納めジェダイ様が[n]その覇者として君臨する日はもう目の前だ！",
-   "en": "",
+   "en": "Our army no longer has a single blind spot! The[n]day it takes the whole world in its hands, and[n]Jedai-sama reigns as its ruler, is right before[n]our eyes!",
    "at": [
     "0CF6",
     "0D20",
@@ -376,7 +376,7 @@
    "speaker": "帝国兵デスハワード",
    "box": "dialogue",
    "jp": "まさかこんな時にラファールの騎士どもが[n]視察に来るなんてな。",
-   "en": "",
+   "en": "Who'd have thought the knights of Rafale would[n]come on an inspection at a time like this?",
    "at": [
     "0E21",
     "0E53"
@@ -405,7 +405,7 @@
    "speaker": "帝国兵デスハワード",
    "box": "dialogue",
    "jp": "我々の動きを知られた以上、国に帰すわけには[n]いかぬから、皆牢にブチ込んでやったよ。",
-   "en": "",
+   "en": "Now that they know what we're up to, we can't[n]let them go home, so we threw the lot of them in[n]the dungeon.",
    "at": [
     "0F04",
     "0F3A"
@@ -434,7 +434,7 @@
    "speaker": "帝国兵デスハワード",
    "box": "dialogue",
    "jp": "しかし考えようによってはこれは好都合。[n]ラファール軍は、要である騎士団が捕らえられ、[n]最後の望みすら失ったってわけだ。",
-   "en": "",
+   "en": "But look at it another way, and this works out[n]nicely. With the knights at its core captured,[n]Rafale's army has lost even its last hope.",
    "at": [
     "0FFD",
     "102F",
@@ -465,7 +465,7 @@
    "speaker": "帝国兵デスハワード",
    "box": "dialogue",
    "jp": "まったく愚かなやつらよ、[n]はっはっは！！",
-   "en": "",
+   "en": "What utter fools they are. Hahaha!!",
    "at": [
     "1124",
     "1148"
@@ -493,7 +493,7 @@
    "speaker": "帝国衛兵カプル",
    "box": "dialogue",
    "jp": "コラッ、城内をうろうろしてる暇があったら、[n]戦の準備でもせぬかっ！",
-   "en": "",
+   "en": "Hey! If you've got time to wander around the[n]castle, go get ready for battle!",
    "at": [
     "11F5",
     "122B"
@@ -522,7 +522,7 @@
    "speaker": "帝国衛兵カプル",
    "box": "dialogue",
    "jp": "作戦発動の号令は今にでも出るぞ！",
-   "en": "",
+   "en": "The order to launch the operation could come[n]at any moment!",
    "at": [
     "12DA"
    ],
@@ -548,7 +548,7 @@
    "speaker": "帝国衛兵エスピード",
    "box": "dialogue",
    "jp": "お前らもマヌケなラファールの騎士どもを[n]からかいに来たのか？",
-   "en": "",
+   "en": "Did you lot come to make fun of those idiot[n]knights from Rafale too?",
    "at": [
     "139D",
     "13CF"
@@ -577,7 +577,7 @@
    "speaker": "帝国衛兵エスピード",
    "box": "dialogue",
    "jp": "みんなバカ面さらしてやがるぜ、[n]お前らもせいぜいからかってやりな。",
-   "en": "",
+   "en": "They're all sitting there looking like fools. Go[n]on, have your fun with them.",
    "at": [
     "1480",
     "14AA"
@@ -605,7 +605,7 @@
    "speaker": "帝国衛兵ハミッド",
    "box": "dialogue",
    "jp": "現在厳戒令が出ているゆえ、[n]許可なき者の本城への出入りは[n]制限されている。",
-   "en": "",
+   "en": "We are under martial law at present, so no one[n]may enter or leave the main castle without[n]permission.",
    "at": [
     "1574",
     "159A",
@@ -636,7 +636,7 @@
    "speaker": "帝国衛兵ハミッド",
    "box": "dialogue",
    "jp": "作戦行動開始とともに、[n]この先への出入りは禁止される。",
-   "en": "",
+   "en": "Once the operation begins, no one will be[n]allowed to go in or out past this point.",
    "at": [
     "1673",
     "1695"
@@ -665,7 +665,7 @@
    "speaker": "帝国衛兵ハミッド",
    "box": "dialogue",
    "jp": "…お前たち、もちろん知っていたよな？",
-   "en": "",
+   "en": "You lot did know that, of course, didn't you?",
    "at": [
     "174E"
    ],
@@ -691,7 +691,7 @@
    "speaker": "帝国衛兵ジドール",
    "box": "dialogue",
    "jp": "現在“永遠の週末作戦”発動準備下にある。[n]上官からの命令あるまで城内で待機するように。",
-   "en": "",
+   "en": "We are now preparing to launch \"Operation[n]Eternal Weekend\". Stand by inside the castle[n]until your superiors give the order.",
    "at": [
     "181A",
     "184E"
@@ -720,7 +720,7 @@
    "speaker": "帝国衛兵ジドール",
    "box": "dialogue",
    "jp": "遂に“永遠の週末”作戦が発動された。[n]今まさにガルバード帝国が世界の覇権を[n]握る時が来たのだ！",
-   "en": "",
+   "en": "\"Operation Eternal Weekend\" has been launched[n]at last. The time has come for the Galbard[n]Empire to take mastery of the world!",
    "at": [
     "191B",
     "194B",
@@ -750,7 +750,7 @@
    "speaker": "帝国衛兵ジュピタ",
    "box": "dialogue",
    "jp": "この先は謁見の間である。[n]ジェダイ様は寛大なお方ゆえ一般兵の上申にも[n]心よく耳を傾けてくださる。",
-   "en": "",
+   "en": "Ahead is the audience chamber. Jedai-sama is a[n]generous man, and gladly lends an ear even to[n]the reports of common soldiers.",
    "at": [
     "1A35",
     "1A59",
@@ -781,7 +781,7 @@
    "speaker": "帝国衛兵ジュピタ",
    "box": "dialogue",
    "jp": "ジェダイ様に申し出たいことがあるのならば、[n]遠慮せずに入るがいい、民兵よ。",
-   "en": "",
+   "en": "If there is something you wish to say to[n]Jedai-sama, go in without hesitation, militiamen.",
    "at": [
     "1B44",
     "1B7A"
@@ -810,7 +810,7 @@
    "speaker": "帝国衛兵ジュピタ",
    "box": "dialogue",
    "jp": "現在は作戦行動中だぞ！[n]うろうろせず、早く持ち場に戻らぬか！",
-   "en": "",
+   "en": "We're in the middle of an operation! Stop[n]wandering around and get back to your posts!",
    "at": [
     "1C39",
     "1C5B"
@@ -838,7 +838,7 @@
    "speaker": "帝国衛兵サタン",
    "box": "dialogue",
    "jp": "現在は待機命令が出ているはずだぞ！[n]城内をうろうろせず、持ち場に戻れ！",
-   "en": "",
+   "en": "You should be under orders to stand by![n]Don't wander around the castle. Get back[n]to your posts!",
    "at": [
     "1D25",
     "1D53"
@@ -867,7 +867,7 @@
    "speaker": "帝国衛兵サタン",
    "box": "dialogue",
    "jp": "現在城内は厳戒態勢下にある。[n]ゆえに王の間への入室は許可できん！",
-   "en": "",
+   "en": "The castle is now on high alert. I cannot allow[n]you into the throne room!",
    "at": [
     "1E14",
     "1E3C"
@@ -895,7 +895,7 @@
    "speaker": "帝国衛兵ハデス",
    "box": "dialogue",
    "jp": "この先は客室となっている。[n]現在はフェアルード国王、[n]ランドール閣下がいらしておられる。",
-   "en": "",
+   "en": "Ahead are the guest rooms. His Excellency[n]Randall, King of Fairoud, is staying with us at[n]present.",
    "at": [
     "1F04",
     "1F2A",
@@ -926,7 +926,7 @@
    "speaker": "帝国衛兵ハデス",
    "box": "dialogue",
    "jp": "ランドール様ならラファール襲撃をご覧に[n]なるため飛空巡洋艦のほうに向かわれたぞ。",
-   "en": "",
+   "en": "Randall-sama has gone to the cruiser, so that he[n]can watch the attack on Rafale.",
    "at": [
     "200F",
     "2041"
@@ -954,7 +954,7 @@
    "speaker": "侍女ガーナ",
    "box": "dialogue",
    "jp": "いよいよ戦争が始まるんですってね。[n]またたくさんの人が死んでいくのですね…。",
-   "en": "",
+   "en": "They say the war is finally about to begin. So[n]many people are going to die again...",
    "at": [
     "2104",
     "2132"
@@ -982,7 +982,7 @@
    "speaker": "侍女エリィ",
    "box": "dialogue",
    "jp": "早くお客様にお食事を持って行きませんと。[n]せっせ、せっせ……。",
-   "en": "",
+   "en": "I must hurry and take our guest his meal.[n]Busy, busy...",
    "at": [
     "21FC",
     "2230"
@@ -1011,7 +1011,7 @@
    "speaker": "侍女エリィ",
    "box": "dialogue",
    "jp": "ああ、もう戦争が始まっちゃった！[n]ランドール様へのお食事の準備が[n]間に合いませんでしたわ。",
-   "en": "",
+   "en": "Oh no, the war's already started! I didn't get[n]Randall-sama's meal ready in time.",
    "at": [
     "22DF",
     "230B",
@@ -1041,7 +1041,7 @@
    "speaker": "侍女ハミルン",
    "box": "dialogue",
    "jp": "ここは私たち侍女の控え室よ！[n]勝手に入って来ないで欲しいわ！",
-   "en": "",
+   "en": "This is our maids' waiting room! We'd rather you[n]didn't come barging in!",
    "at": [
     "23EA",
     "2412"
@@ -1070,7 +1070,7 @@
    "speaker": "侍女ハミルン",
    "box": "dialogue",
    "jp": "…ヘンなことしたら、[n]マーシュ様に言いつけてやるんだから！",
-   "en": "",
+   "en": "If you try anything funny, I'll tell[n]Marsh-sama on you!",
    "at": [
     "24C7",
     "24E7"
@@ -1098,7 +1098,7 @@
    "speaker": "帝国衛兵ジード",
    "box": "dialogue",
    "jp": "この先は客室である。[n]ランドール様に御用があるのならば行ってよい。",
-   "en": "",
+   "en": "Ahead are the guest rooms. If you have[n]business with Randall-sama, you may go in.",
    "at": [
     "25B1",
     "25D1"
@@ -1127,7 +1127,7 @@
    "speaker": "帝国衛兵ジード",
    "box": "dialogue",
    "jp": "ランドール様なら今さっき出て行かれたぞ。",
-   "en": "",
+   "en": "Randall-sama just left a moment ago.",
    "at": [
     "269C"
    ],
@@ -1153,7 +1153,7 @@
    "speaker": "秘書ディルス",
    "box": "dialogue",
    "jp": "…ったく、こんな国に力を貸して、[n]我々が得することなんてあるのかねぇ…。",
-   "en": "",
+   "en": "Honestly, what do we stand to gain by lending[n]our strength to a country like this...?",
    "at": [
     "2761",
     "278D"
@@ -1181,7 +1181,7 @@
    "speaker": "秘書ハウゼン",
    "box": "dialogue",
    "jp": "ランドール＝ガプルアード。[n]…我が主ながら、あの底知れぬ野望、[n]そして巧みな策略には恐怖すら感じる…。",
-   "en": "",
+   "en": "Randall Gapluard. He may be my own master, but[n]that bottomless ambition and those cunning[n]schemes of his downright terrify me...",
    "at": [
     "2850",
     "2876",
@@ -1212,7 +1212,7 @@
    "speaker": "秘書ハウゼン",
    "box": "dialogue",
    "jp": "さすが戦うことなく国ひとつ手に入れた人だ…。[n]寄らば大樹…、あのお方には付き従うが[n]得策というものだな。",
-   "en": "",
+   "en": "What else would you expect of a man who won a[n]whole country without a fight... Seek shelter[n]under the biggest tree, they say. Following him[n]is the wise choice.",
    "at": [
     "2961",
     "2999",
@@ -1242,7 +1242,7 @@
    "speaker": "帝国兵ファルス",
    "box": "dialogue",
    "jp": "技術者の連中はなんであんなに待遇がいいんだ？[n]毎日あのヘンテコな船を建造してるだけなのに、[n]俺達より旨いもの食ってたくさん給金もらって…",
-   "en": "",
+   "en": "Why do those engineers get treated so well?[n]All they do every day is build those weird[n]ships, and they eat better than us and get[n]paid a heap...",
    "at": [
     "2A7C",
     "2AB4",
@@ -1273,7 +1273,7 @@
    "speaker": "帝国兵ファルス",
    "box": "dialogue",
    "jp": "…まったく、本当に戦争する気はあるのかね？[n]俺にはあの機械が勝利をもたらしてくれるなんて[n]まったく想像できんよ。",
-   "en": "",
+   "en": "Honestly, do they even mean to fight a war? I[n]can't imagine for a second that those machines[n]will bring us victory.",
    "at": [
     "2BB1",
     "2BE7",
@@ -1303,7 +1303,7 @@
    "speaker": "帝国衛兵ガルバック",
    "box": "dialogue",
    "jp": "この先は見張りの塔の展望室だ。",
-   "en": "",
+   "en": "Ahead is the watchtower's lookout room.",
    "at": [
     "2CD8"
    ],
@@ -1329,7 +1329,7 @@
    "speaker": "騎士ガーディー",
    "box": "dialogue",
    "jp": "…ちきしょう、ガルバードの奴らめ！[n]我々を牢に閉じこめいったい何をするつもりだ！",
-   "en": "",
+   "en": "Damn those Galbard scum! What do they mean to[n]do, locking us up in a dungeon!?",
    "at": [
     "2DA0",
     "2DCE"
@@ -1357,7 +1357,7 @@
    "speaker": "騎士リッド",
    "box": "dialogue",
    "jp": "…我が部隊がいつまでも国に戻らなければ、[n]ビネア女王様が必ず異変に気づき、[n]援軍を送ってくれる。",
-   "en": "",
+   "en": "If our unit doesn't return home, Queen[n]Vinea-sama is certain to notice that something[n]is wrong and send reinforcements.",
    "at": [
     "2E9E",
     "2ED2",
@@ -1388,7 +1388,7 @@
    "speaker": "騎士リッド",
    "box": "dialogue",
    "jp": "その時はこの屈辱、[n]何倍にもして返してやるからな！",
-   "en": "",
+   "en": "And when that happens, I'll pay them back for[n]this humiliation many times over!",
    "at": [
     "2FA7",
     "2FC5"
@@ -1416,7 +1416,7 @@
    "speaker": "帝国衛兵ガブス",
    "box": "dialogue",
    "jp": "この先は本城だ、[n]許可のない者は通すわけにはいかん。",
-   "en": "",
+   "en": "Ahead is the main castle. No one without[n]permission may pass.",
    "at": [
     "308B",
     "30A7"
@@ -1444,7 +1444,7 @@
    "speaker": "騎士団隊長バイウェル",
    "box": "dialogue",
    "jp": "…私としたことがうかつだった。[n]まさかガルバードの邪悪な野望がこのような形で[n]目覚めておろうとは…。",
-   "en": "",
+   "en": "How could I have been so careless? To think[n]that Galbard's wicked ambition would awaken in[n]such a form...",
    "at": [
     "3188",
     "31B2",
@@ -1475,7 +1475,7 @@
    "speaker": "騎士団隊長バイウェル",
    "box": "dialogue",
    "jp": "…しかしこうして捕らえられ、[n]牢に閉じこめられてはどうすることもできん…。",
-   "en": "",
+   "en": "But captured and locked in a dungeon like this,[n]there is nothing I can do...",
    "at": [
     "3299",
     "32C1"
@@ -1504,7 +1504,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…おじさん達、[n]ラファールの騎士様！？",
-   "en": "",
+   "en": "Are you the knights from[n]Rafale, sir!?",
    "at": [
     "3366",
     "3380"
@@ -1533,7 +1533,7 @@
    "speaker": "騎士団隊長バイウェル",
    "box": "dialogue",
    "jp": "…貴様らガルバードの者に話すことなど[n]なにひとつない…。",
-   "en": "",
+   "en": "I have nothing whatsoever to say to you[n]Galbard folk...",
    "at": [
     "342F",
     "345F"
@@ -1562,7 +1562,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…違うよ、僕たち[n]ラファールから来たんだ！",
-   "en": "",
+   "en": "That's not it! We came[n]from Rafale!",
    "at": [
     "34AE",
     "34CA"
@@ -1591,7 +1591,7 @@
    "speaker": "騎士団隊長バイウェル",
    "box": "dialogue",
    "jp": "……………！！[n]…ラファールからじゃと！？",
-   "en": "",
+   "en": "......!! From Rafale, you say!?",
    "at": [
     "357B",
     "3595"
@@ -1620,7 +1620,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…うん、[n]正確には僕たち旅の途中、[n]ラファールに寄って…",
-   "en": "",
+   "en": "Yeah. Well, to be exact, we[n]were on a journey, and we[n]stopped by Rafale...",
    "at": [
     "35EC",
     "3600",
@@ -1651,7 +1651,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…セディ、全部説明してたら[n]日が暮れちまうよ…。",
-   "en": "",
+   "en": "Sedon, if you explain it all,[n]the sun'll go down on us...",
    "at": [
     "36A7",
     "36CD"
@@ -1680,7 +1680,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…オホン、",
-   "en": "",
+   "en": "*Ahem*.",
    "at": [
     "371E"
    ],
@@ -1693,7 +1693,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ここは私が端的に[n]説明をば……",
-   "en": "",
+   "en": "Allow me to put it in a[n]nutshell...",
    "at": [
     "3739",
     "3755"
@@ -1722,7 +1722,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…旅の途中運河に落ちて、[n]空飛ぶ機械により大陸横断、[n]神父に頼まれあんたらのこと、[n]探しに来たってわけさ。",
-   "en": "",
+   "en": "We fell in a canal, crossed a[n]continent by flying machine,[n]and a Father asked us to look[n]for you lot. The end.",
    "at": [
     "379E",
     "37C2",
@@ -1782,7 +1782,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "その途中にマール、[n]セディと出会ったでしゅよ！",
-   "en": "",
+   "en": "And on the way, Marl[n]met Shedon!",
    "at": [
     "393C",
     "395A"
@@ -1838,7 +1838,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ま、まぁ、簡単にいえば[n]そうなんだけだけど…",
-   "en": "",
+   "en": "W-well, put simply, I guess[n]that's about right...",
    "at": [
     "3AA5",
     "3AC9"
@@ -1867,7 +1867,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…実は、ウラナス神父様が、[n]お城に入ったまま出てこない[n]騎士様達のことを心配してて…",
-   "en": "",
+   "en": "You see, Father Uranus was[n]worried because the knights[n]went into the castle and never[n]came out...",
    "at": [
     "3B1A",
     "3B40",
@@ -1898,7 +1898,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…それで僕たち、[n]神父様に頼まれて様子を[n]こっそり見に来たんだ。",
-   "en": "",
+   "en": "So he asked us to sneak in and[n]see how you were doing.",
    "at": [
     "3BBF",
     "3BDB",
@@ -1929,7 +1929,7 @@
    "speaker": "騎士団隊長バイウェル",
    "box": "dialogue",
    "jp": "…そうか……、[n]ウラナス神父の使いの者であったか…。",
-   "en": "",
+   "en": "I see... So it was Father Uranus who sent you...",
    "at": [
     "3CAC",
     "3CC6"
@@ -1958,7 +1958,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…僕たちの言うこと、[n]信じてもらえないかな…？",
-   "en": "",
+   "en": "Won't you believe what we're[n]saying...?",
    "at": [
     "3D68",
     "3D88"
@@ -2014,7 +2014,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "騎士様、信じてください！[n]私達は決して嘘をついたり[n]しません！",
-   "en": "",
+   "en": "Sir knight, please believe us![n]We would never tell you a lie!",
    "at": [
     "3EBE",
     "3EE2",
@@ -2045,7 +2045,7 @@
    "speaker": "騎士団隊長バイウェル",
    "box": "dialogue",
    "jp": "…そうだな、[n]君たちの瞳…、[n]その輝きが偽りのものとは思えない…",
-   "en": "",
+   "en": "Yes... Your eyes... I cannot believe that the[n]light in them is false...",
    "at": [
     "3FB8",
     "3FD0",
@@ -2076,7 +2076,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…では、[n]信じてくれるのですね？",
-   "en": "",
+   "en": "Then you do believe us?",
    "at": [
     "407B",
     "408F"
@@ -2105,7 +2105,7 @@
    "speaker": "騎士団隊長バイウェル",
    "box": "dialogue",
    "jp": "ああ、もちろんだ。",
-   "en": "",
+   "en": "Yes, of course.",
    "at": [
     "413E"
    ],
@@ -2132,7 +2132,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "ありがとうございますっ、[n]騎士様っ！",
-   "en": "",
+   "en": "Thank you so very much,[n]sir knight!",
    "at": [
     "418D",
     "41B1"
@@ -2161,7 +2161,7 @@
    "speaker": "騎士団隊長バイウェル",
    "box": "dialogue",
    "jp": "私はラファール騎士団の隊長バイウェル。[n]よろしくな、少年たち。",
-   "en": "",
+   "en": "I am Biwell, captain of the knights of Rafale.[n]Good to meet you, young ones.",
    "at": [
     "4254",
     "4286"
@@ -2190,7 +2190,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "僕はセディ、[n]よろしくっ。",
-   "en": "",
+   "en": "I'm Sedon. Nice to meet you!",
    "at": [
     "430B",
     "4323"
@@ -2219,7 +2219,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…でも騎士様たち[n]なんで牢屋なんかに…？",
-   "en": "",
+   "en": "But why are you knights in a[n]dungeon...?",
    "at": [
     "436C",
     "4388"
@@ -2248,7 +2248,7 @@
    "speaker": "騎士団隊長バイウェル",
    "box": "dialogue",
    "jp": "…それはガルバードがこれから犯そうとする[n]過ちをラファールに伝えられては困るからじゃ。",
-   "en": "",
+   "en": "Because it would not do for them if we told[n]Rafale of the wrong that Galbard is about[n]to commit.",
    "at": [
     "4437",
     "446B"
@@ -2277,7 +2277,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…あやまち？",
-   "en": "",
+   "en": "The wrong...?",
    "at": [
     "44D4"
    ],
@@ -2304,7 +2304,7 @@
    "speaker": "騎士団隊長バイウェル",
    "box": "dialogue",
    "jp": "…奴らは私達の知らぬ所で着々と、[n]戦力を保持し、整えていた……",
-   "en": "",
+   "en": "Where we could not see it, they have been[n]steadily keeping up their forces and making them[n]ready...",
    "at": [
     "4579",
     "45A5"
@@ -2333,7 +2333,7 @@
    "speaker": "騎士団隊長バイウェル",
    "box": "dialogue",
    "jp": "そして再びあの惨劇を繰り返そうとしている！",
-   "en": "",
+   "en": "And they mean to repeat that tragedy all[n]over again!",
    "at": [
     "465A"
    ],
@@ -2360,7 +2360,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…それってまさか[n]“黄昏し週末”のことじゃ…",
-   "en": "",
+   "en": "You don't mean... the \"Twilight[n]Weekend\"...?",
    "at": [
     "46F3",
     "470F"
@@ -2389,7 +2389,7 @@
    "speaker": "騎士団隊長バイウェル",
    "box": "dialogue",
    "jp": "…そう。[n]そしてそれを私達は知ってしまったばかりに[n]こうして捕まってしまった。",
-   "en": "",
+   "en": "I do. And because we found that out, we were[n]captured, as you see.",
    "at": [
     "47C2",
     "47D6",
@@ -2420,7 +2420,7 @@
    "speaker": "騎士団隊長バイウェル",
    "box": "dialogue",
    "jp": "…一刻もはやくこのことをビネア女王と[n]メリィーヌ王女に知らせたいのだが…。",
-   "en": "",
+   "en": "I want to let Queen Vinea and Princess Merine[n]know of this as soon as I possibly can, but...",
    "at": [
     "48BD",
     "48ED"
@@ -2449,7 +2449,7 @@
    "speaker": "騎士団隊長バイウェル",
    "box": "dialogue",
    "jp": "頼む少年、私の代わりにビネア女王に[n]このことを伝えてはくれないだろうか？",
-   "en": "",
+   "en": "I beg you, lad. Will you not take this news to[n]Queen Vinea in my place?",
    "at": [
     "49AA",
     "49D8"
@@ -2478,7 +2478,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うん、もちろんだよ！[n]まかせといて！",
-   "en": "",
+   "en": "Yeah, of course! Leave[n]it to me!",
    "at": [
     "4A6B",
     "4A8B"
@@ -2507,7 +2507,7 @@
    "speaker": "騎士団隊長バイウェル",
    "box": "dialogue",
    "jp": "…どうやらガルバードには秘密兵器があるらしい。[n]いくらラファール軍が無敗の軍隊とはいえ、[n]不意打ちを喰らっては、被害も増える。",
-   "en": "",
+   "en": "It seems that Galbard has a secret weapon.[n]Rafale's army may be undefeated, but if it is[n]taken by surprise, the losses will be all the[n]greater.",
    "at": [
     "4B32",
     "4B6C",
@@ -2538,7 +2538,7 @@
    "speaker": "騎士団隊長バイウェル",
    "box": "dialogue",
    "jp": "頼んだぞ、少年。[n]必ずこの危機をビネア女王様にお伝えしてくれ。",
-   "en": "",
+   "en": "I am counting on you, lad. You must warn Queen[n]Vinea-sama of this danger, whatever happens.",
    "at": [
     "4C5D",
     "4C79"
@@ -2567,7 +2567,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "騎士様たちは、[n]これからどうするの？",
-   "en": "",
+   "en": "What will you knights do now?",
    "at": [
     "4D42",
     "4D5C"
@@ -2596,7 +2596,7 @@
    "speaker": "騎士団隊長バイウェル",
    "box": "dialogue",
    "jp": "…大丈夫、我々は隙を見て逃げ出す。[n]それよりビネア女王様の件、頼んだぞ。",
-   "en": "",
+   "en": "Do not worry. We will watch for our chance and[n]escape. More importantly, get word to Queen[n]Vinea-sama. I am counting on you.",
    "at": [
     "4E0F",
     "4E3D"
@@ -2624,7 +2624,7 @@
    "speaker": "帝国衛兵ビルゲル",
    "box": "dialogue",
    "jp": "なんだ、お前らは？",
-   "en": "",
+   "en": "Who the hell are you?",
    "at": [
     "4F07"
    ],
@@ -2637,7 +2637,7 @@
    "speaker": "帝国衛兵ビルゲル",
    "box": "dialogue",
    "jp": "[!0]方向キーの左、右で会話するキャラクタを[n][!0]選択してください",
-   "en": "",
+   "en": "[!0]Press left or right to choose the[n][!0]character who will do the talking",
    "at": [
     "5015",
     "5049"
@@ -2870,7 +2870,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "僕たちマーシュって人に[n]会いたいんだけど…。",
-   "en": "",
+   "en": "We'd like to see somebody[n]called Marsh...",
    "at": [
     "5700",
     "5722"
@@ -2899,7 +2899,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…マーシュさんと[n]いう人はどちらに…？",
-   "en": "",
+   "en": "Where might we find a person[n]named Marsh-san...?",
    "at": [
     "57E6",
     "5802"
@@ -2928,7 +2928,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "私たち、マーシュと[n]いう人を探している。",
-   "en": "",
+   "en": "We're looking for a man[n]named Marsh.",
    "at": [
     "58F9",
     "5917"
@@ -2957,7 +2957,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "兵隊しゃん、[n]マーシュしゃんはどこですか？",
-   "en": "",
+   "en": "Mishter sholdier, where ish[n]Marsh-shan?",
    "at": [
     "59DB",
     "59F3"
@@ -2986,7 +2986,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "ぼ、僕たち、[n]マーシュ参謀という方を[n]探しているのですが…。",
-   "en": "",
+   "en": "W-we're looking for a[n]gentleman called Strategist[n]Marsh...",
    "at": [
     "5AC1",
     "5AD9",
@@ -3017,7 +3017,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "おい、マーシュって[n]ヤツはどこだ？",
-   "en": "",
+   "en": "Hey, where's this Marsh guy?",
    "at": [
     "5BC1",
     "5BDF"
@@ -3046,7 +3046,7 @@
    "speaker": "帝国衛兵ビルゲル",
    "box": "dialogue",
    "jp": "マーシュ様に面会したいだと…？[n]そんな話は聞いておらんぞ！",
-   "en": "",
+   "en": "You want to see Marsh-sama...? I haven't heard[n]anything about that!",
    "at": [
     "5C99",
     "5CC3"
@@ -3075,7 +3075,7 @@
    "speaker": "帝国衛兵ビルゲル",
    "box": "dialogue",
    "jp": "さあ、さっさと帰った帰った！",
-   "en": "",
+   "en": "Go on, go home, go home!",
    "at": [
     "5D78"
    ],
@@ -3102,7 +3102,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "よお、兵士さん、[n]マーシュってヤツは[n]どこだ？",
-   "en": "",
+   "en": "Hey there, soldier. Where's[n]this Marsh guy?",
    "at": [
     "5E25",
     "5E41",
@@ -3133,7 +3133,7 @@
    "speaker": "帝国衛兵ビルゲル",
    "box": "dialogue",
    "jp": "マーシュ様に面会したいだと？[n]そんな話は聞いておらん！！",
-   "en": "",
+   "en": "You wish to see Marsh-sama? I've been told[n]nothing of the kind!!",
    "at": [
     "5F02",
     "5F2A"
@@ -3190,7 +3190,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…そんなつれないこと[n]言わないでさ～ぁ、教えてョ、[n]カッコイイお兄さん。",
-   "en": "",
+   "en": "Oh, don't be so cold, now.[n]Won't you tell me, you[n]handsome thing?",
    "at": [
     "6038",
     "6058",
@@ -3221,7 +3221,7 @@
    "speaker": "帝国衛兵ビルゲル",
    "box": "dialogue",
    "jp": "…か、かっこいいお兄さん！？",
-   "en": "",
+   "en": "...H-handsome thing!?",
    "at": [
     "612F"
    ],
@@ -3248,7 +3248,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…これって一目惚れって[n]言うのかしら…。",
-   "en": "",
+   "en": "...Could this be what they call[n]love at first sight...?",
    "at": [
     "6188",
     "61AA"
@@ -3277,7 +3277,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…私、あなたを見てると、[n]胸の高まりが止まらない…。",
-   "en": "",
+   "en": "...When I look at you, my heart[n]starts pounding and just[n]won't stop...",
    "at": [
     "61F7",
     "621B"
@@ -3306,7 +3306,7 @@
    "speaker": "帝国衛兵ビルゲル",
    "box": "dialogue",
    "jp": "…一目惚れ！？",
-   "en": "",
+   "en": "...Love at first sight!?",
    "at": [
     "62D0"
    ],
@@ -3333,7 +3333,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…私、あなたに言わなきゃ[n]ならないことがあるわ…。",
-   "en": "",
+   "en": "...There's something I simply[n]must tell you...",
    "at": [
     "631B",
     "633F"
@@ -3362,7 +3362,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…でもその前に、[n]マーシュって人に[n]会わなければならないの…。",
-   "en": "",
+   "en": "...But before that, I have to[n]meet this person called[n]Marsh...",
    "at": [
     "6394",
     "63B0",
@@ -3393,7 +3393,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "おねがい、私を通して。[n]もし、あなたが私のお願いを[n]聞いてくれたら……。",
-   "en": "",
+   "en": "Please, let me through. And[n]if you'd do me this little[n]favor, well...",
    "at": [
     "6423",
     "6445",
@@ -3424,7 +3424,7 @@
    "speaker": "帝国衛兵ビルゲル",
    "box": "dialogue",
    "jp": "聞いてくれたら…！？",
-   "en": "",
+   "en": "If I do you this favor...!?",
    "at": [
     "651A"
    ],
@@ -3451,7 +3451,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ごにょ、ごにょ、ごにょ…",
-   "en": "",
+   "en": "Psst, psst, psst...",
    "at": [
     "656B"
    ],
@@ -3478,7 +3478,7 @@
    "speaker": "帝国衛兵ビルゲル",
    "box": "dialogue",
    "jp": "…………□△○♪×！！",
-   "en": "",
+   "en": "............#$%&*@!!",
    "at": [
     "661E"
    ],
@@ -3505,7 +3505,7 @@
    "speaker": "帝国衛兵ビルゲル",
    "box": "dialogue",
    "jp": "女、ここは自由に通ってよいぞ。",
-   "en": "",
+   "en": "Woman, you may come and go here as you please.",
    "at": [
     "6755"
    ],
@@ -3532,7 +3532,7 @@
    "speaker": "帝国衛兵ビルゲル",
    "box": "dialogue",
    "jp": "…ただしあの約束、忘れるなよ？",
-   "en": "",
+   "en": "...But don't you forget that promise, eh?",
    "at": [
     "680E"
    ],
@@ -3559,7 +3559,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "わかってるわョ。",
-   "en": "",
+   "en": "I know, I know, silly.",
    "at": [
     "689B"
    ],
@@ -3586,7 +3586,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ねぇ、リリス、[n]なんて言ったの？",
-   "en": "",
+   "en": "...Hey, Lilith, what did you[n]say to him?",
    "at": [
     "691A",
     "6936"
@@ -3615,7 +3615,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "子供は[n]知らなくてもいいことよ。",
-   "en": "",
+   "en": "Nothing a kid needs to[n]know about.",
    "at": [
     "6983",
     "6995"
@@ -3644,7 +3644,7 @@
    "speaker": "帝国衛兵ビルゲル",
    "box": "dialogue",
    "jp": "…むふふふふ。",
-   "en": "",
+   "en": "...Mmm, heh heh heh heh.",
    "at": [
     "6A53"
    ],
@@ -3670,7 +3670,7 @@
    "speaker": "帝国衛兵ジルバーン",
    "box": "dialogue",
    "jp": "こら民間人、誰の許しを得て、[n]ここに入ってきたっ！",
-   "en": "",
+   "en": "Hey, civilians! Who gave you permission to come[n]in here!?",
    "at": [
     "6B04",
     "6B2C"
@@ -3685,7 +3685,7 @@
    "speaker": "帝国衛兵ジルバーン",
    "box": "dialogue",
    "jp": "[!0]方向キーの左、右で会話するキャラクタを[n][!0]選択してください",
-   "en": "",
+   "en": "[!0]Press left or right to choose the[n][!0]character who will do the talking.",
    "at": [
     "6C47",
     "6C7B"
@@ -3918,7 +3918,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ねえ兵隊さん、[n]マーシュって人はどこ？",
-   "en": "",
+   "en": "Excuse me, Mr. Soldier,[n]where's someone called Marsh?",
    "at": [
     "7286",
     "72A0"
@@ -3947,7 +3947,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "私たち、マーシュって人に[n]会いたいんです…。",
-   "en": "",
+   "en": "We would like to meet a person[n]called Marsh...",
    "at": [
     "7366",
     "738A"
@@ -3976,7 +3976,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "私たち、マーシュって人、[n]探してんだけど…。",
-   "en": "",
+   "en": "We're looking for some guy[n]called Marsh...",
    "at": [
     "744C",
     "7470"
@@ -4005,7 +4005,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "マーシュという人は[n]どこにいるんだ？",
-   "en": "",
+   "en": "Where is the man called Marsh?",
    "at": [
     "7532",
     "7550"
@@ -4034,7 +4034,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "マーシュしゃん、[n]どこ、どこ～っ！？",
-   "en": "",
+   "en": "Marsh-shan, where are you,[n]where are youuu!?",
    "at": [
     "7610",
     "762C"
@@ -4063,7 +4063,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "オレはここに雇われに[n]きた傭兵だ。",
-   "en": "",
+   "en": "I'm a mercenary. Came here to[n]get hired.",
    "at": [
     "7721",
     "7741"
@@ -4092,7 +4092,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "門兵に、マーシュと[n]いうヤツに会いに行けと[n]言われたもんでな。",
-   "en": "",
+   "en": "Guard at the gate told me to[n]go see some guy name of[n]Marsh, ya see.",
    "at": [
     "778A",
     "77A8",
@@ -4123,7 +4123,7 @@
    "speaker": "帝国衛兵ジルバーン",
    "box": "dialogue",
    "jp": "ダメだ、ダメだ。[n]この先は関係者以外は立ち入り厳禁！",
-   "en": "",
+   "en": "No, no, no. Beyond this point is strictly off[n]limits to all but authorized personnel!",
    "at": [
     "788A",
     "78A6"
@@ -4152,7 +4152,7 @@
    "speaker": "帝国衛兵ジルバーン",
    "box": "dialogue",
    "jp": "マーシュ様の直接のお許しでもない限り、[n]通すわけにはいかん！！",
-   "en": "",
+   "en": "Unless you have leave from Marsh-sama himself,[n]I cannot let you pass!!",
    "at": [
     "7965",
     "7997"
@@ -4181,7 +4181,7 @@
    "speaker": "帝国衛兵ジルバーン",
    "box": "dialogue",
    "jp": "さあ早くここから立ち去りたまえ、[n]いうことを聞かないとたとえ民間人でも[n]牢屋にぶち込むぞ！！",
-   "en": "",
+   "en": "Now clear out of here at once. If you don't do[n]as you're told, I'll throw you in the dungeon,[n]civilians or not!!",
    "at": [
     "7A4A",
     "7A76",
@@ -4212,7 +4212,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "あ、あの…[n]ぼ、ボクたち…",
-   "en": "",
+   "en": "U-um... W-we, uh...",
    "at": [
     "7B4D",
     "7B63"
@@ -4241,7 +4241,7 @@
    "speaker": "帝国衛兵ジルバーン",
    "box": "dialogue",
    "jp": "…し、失礼しましたっ！！[n]技術者の方とはつゆ知らず無礼なことを！！",
-   "en": "",
+   "en": "...M-my apologies!! I had no idea you were an[n]engineer, sir! Forgive my rudeness!!",
    "at": [
     "7C0E",
     "7C32"
@@ -4270,7 +4270,7 @@
    "speaker": "帝国衛兵ジルバーン",
    "box": "dialogue",
    "jp": "…さあ中にどうぞ、[n]作業は順調に進んでおります。",
-   "en": "",
+   "en": "...Please, go right in. The work is coming along[n]smoothly.",
    "at": [
     "7CF7",
     "7D15"
@@ -4326,7 +4326,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "（…なんで通してくれたの？）",
-   "en": "",
+   "en": "(...Why did he let us through?)",
    "at": [
     "7E77"
    ],
@@ -4353,7 +4353,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…さあ……。[n]なにがなんだか…",
-   "en": "",
+   "en": "...W-well... I haven't the[n]faintest idea...",
    "at": [
     "7F04",
     "7F1C"
@@ -4382,7 +4382,7 @@
    "speaker": "帝国衛兵ジルバーン",
    "box": "dialogue",
    "jp": "さあ中へどうぞ、[n]作業は順調に進んでおります。",
-   "en": "",
+   "en": "Please, go right in. The work is coming along[n]smoothly.",
    "at": [
     "7FD4",
     "7FF0"
@@ -4410,7 +4410,7 @@
    "speaker": "帝国衛兵ウルディアス",
    "box": "dialogue",
    "jp": "ジェダイ様より、[n]この先には誰も通すなと言われている。",
-   "en": "",
+   "en": "I have orders from Jedai-sama to let no one past[n]this point.",
    "at": [
     "80B2",
     "80CE"
@@ -4439,7 +4439,7 @@
    "speaker": "帝国衛兵ウルディアス",
    "box": "dialogue",
    "jp": "よって軍の兵といえども、[n]ここより先、許可なき者は通すことはできん。",
-   "en": "",
+   "en": "Therefore, not even a soldier of our own army[n]may go any further without permission.",
    "at": [
     "8191",
     "81B5"
@@ -4454,7 +4454,7 @@
    "speaker": "帝国衛兵ウルディアス",
    "box": "dialogue",
    "jp": "[!0]方向キーの左、右で会話するキャラクタを[n][!0]選択してください",
-   "en": "",
+   "en": "[!0]Press left or right to choose the[n][!0]character who will do the talking.",
    "at": [
     "82EB",
     "831F"
@@ -4687,7 +4687,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…僕たち、マーシュさんに[n]会いたいんだけど…",
-   "en": "",
+   "en": "...We'd like to meet[n]Marsh-san, but...",
    "at": [
     "892A",
     "894E"
@@ -4716,7 +4716,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "マーシュさんという方は[n]どちらに…？",
-   "en": "",
+   "en": "Where might we find the[n]gentleman called Marsh-san...?",
    "at": [
     "8A10",
     "8A32"
@@ -4745,7 +4745,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "マーシュって人、[n]探してんだけど知らない？",
-   "en": "",
+   "en": "We're looking for a guy called[n]Marsh. Seen him around?",
    "at": [
     "8AEE",
     "8B0A"
@@ -4774,7 +4774,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "マーシュという者は、[n]どこにいるんだ？",
-   "en": "",
+   "en": "Where is this man[n]called Marsh?",
    "at": [
     "8BD2",
     "8BF2"
@@ -4803,7 +4803,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "マーシュって人の所に[n]行きたいんだけど…。",
-   "en": "",
+   "en": "We'd, um, like to go and see a[n]person called Marsh...",
    "at": [
     "8CE7",
     "8D07"
@@ -4832,7 +4832,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "マーシュさんって人に[n]会わしちゃくれねぇかい？",
-   "en": "",
+   "en": "Think ya could let us see this[n]Marsh-san fella?",
    "at": [
     "8DCB",
     "8DEB"
@@ -4861,7 +4861,7 @@
    "speaker": "帝国衛兵ウルディアス",
    "box": "dialogue",
    "jp": "マーシュ様に会いたいだと？[n]ふざけたことを言うな！！",
-   "en": "",
+   "en": "You want to see Marsh-sama? Don't talk[n]nonsense!!",
    "at": [
     "8EB3",
     "8ED9"
@@ -4890,7 +4890,7 @@
    "speaker": "帝国衛兵ウルディアス",
    "box": "dialogue",
    "jp": "我が軍の作戦参謀であらせられるマーシュ様は[n]今が一番お忙しい時！貴様ら民間人に会う[n]暇などないわ！",
-   "en": "",
+   "en": "Marsh-sama is our army's chief strategist, and[n]this is his very busiest hour! He has no time to[n]waste on civilians like you!",
    "at": [
     "8F90",
     "8FC6",
@@ -4921,7 +4921,7 @@
    "speaker": "帝国衛兵ウルディアス",
    "box": "dialogue",
    "jp": "さあ、さっさと城から出ていきな、[n]痛い目に合わないうちにな。",
-   "en": "",
+   "en": "Now get out of this castle, and be quick about[n]it, before you get hurt.",
    "at": [
     "90A5",
     "90D1"
@@ -4950,7 +4950,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "ねぇ、ねぇ、[n]マーシュしゃんって[n]どこにいるんでしゅ？",
-   "en": "",
+   "en": "Hey, hey, where ish[n]Marsh-shan?",
    "at": [
     "9178",
     "9190",
@@ -5008,7 +5008,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "…どうしたんでしゅか？",
-   "en": "",
+   "en": "...What'sh wrong?",
    "at": [
     "92AE"
    ],
@@ -5035,7 +5035,7 @@
    "speaker": "帝国衛兵ウルディアス",
    "box": "dialogue",
    "jp": "…あ、愛らしい…。",
-   "en": "",
+   "en": "...S-so adorable...",
    "at": [
     "9363"
    ],
@@ -5062,7 +5062,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "兵隊しゃん、[n]目つきが危ないでしゅよ…。",
-   "en": "",
+   "en": "Mishter sholdier, you've got a[n]shcary look in your eyesh...",
    "at": [
     "93E4",
     "93FC"
@@ -5091,7 +5091,7 @@
    "speaker": "帝国衛兵ウルディアス",
    "box": "dialogue",
    "jp": "…き、君、名前なんていうの？",
-   "en": "",
+   "en": "...Y-you there, what's your name?",
    "at": [
     "94B5"
    ],
@@ -5118,7 +5118,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "マールでしゅ。",
-   "en": "",
+   "en": "Marl ish Marl.",
    "at": [
     "9540"
    ],
@@ -5145,7 +5145,7 @@
    "speaker": "帝国衛兵ウルディアス",
    "box": "dialogue",
    "jp": "マール君か…、[n]名前も素敵だ…。",
-   "en": "",
+   "en": "Marl-kun, is it... Even your name is lovely...",
    "at": [
     "95ED",
     "9607"
@@ -5174,7 +5174,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "兵隊のおじさん、[n]目がうつろでしゅ…。",
-   "en": "",
+   "en": "Mishter sholdier, your eyesh[n]look all glazhed over...",
    "at": [
     "9686",
     "96A2"
@@ -5203,7 +5203,7 @@
    "speaker": "帝国衛兵ウルディアス",
    "box": "dialogue",
    "jp": "…この男臭い城塞の中で、[n]こんな愛らしい女の子が見れるなんて…。",
-   "en": "",
+   "en": "...To think I'd get to see such an adorable little[n]girl, in this fortress that reeks of men...",
    "at": [
     "97DC",
     "9800"
@@ -5232,7 +5232,7 @@
    "speaker": "帝国衛兵ウルディアス",
    "box": "dialogue",
    "jp": "…ああ、幸せ…。",
-   "en": "",
+   "en": "...Ahh, such bliss...",
    "at": [
     "98C5"
    ],
@@ -5259,7 +5259,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "兵隊のおじさん、[n]変でしゅ…",
-   "en": "",
+   "en": "Mishter sholdier, you're[n]shtrange...",
    "at": [
     "9944",
     "9960"
@@ -5288,7 +5288,7 @@
    "speaker": "帝国衛兵ウルディアス",
    "box": "dialogue",
    "jp": "…はぁ、可愛すぎる…。[n]まるで砂漠に咲く一輪の花のようだ…",
-   "en": "",
+   "en": "...Haaah, too cute... Like a single flower[n]blooming in the desert...",
    "at": [
     "9A14",
     "9A36"
@@ -5316,7 +5316,7 @@
    "speaker": "帝国兵ザッド",
    "box": "dialogue",
    "jp": "おいおい、貴様ら！[n]こんなところになんか用か？",
-   "en": "",
+   "en": "Hey, hey, you lot! You got some business in a[n]place like this?",
    "at": [
     "9B8C",
     "9BAA"
@@ -5331,7 +5331,7 @@
    "speaker": "帝国兵ザッド",
    "box": "dialogue",
    "jp": "[!0][#70]　はい[@]　いいえ",
-   "en": "",
+   "en": "[!0][#70]　Yes[@]　No",
    "at": [
     "9C25"
    ],
@@ -5358,7 +5358,7 @@
    "speaker": "帝国兵ザッド",
    "box": "dialogue",
    "jp": "なにっ！！現在は廃墟となっているとはいえ、[n]かつては軍事要塞として名を馳せた[n]このガルバード城にくるとは貴様らまさか…",
-   "en": "",
+   "en": "What!! It may be a ruin now, but this place was[n]once a famed military stronghold. If you've come[n]here to Galbard Castle, don't tell me you're...",
    "at": [
     "9D31",
     "9D67",
@@ -5389,7 +5389,7 @@
    "speaker": "帝国兵ザッド",
    "box": "dialogue",
    "jp": "城を見学しに来たのかっ！！[n]うむうむ、古きを訪ね、新しきを知る。[n]まだ若いのによい心がけだ。",
-   "en": "",
+   "en": "...here to tour the castle!! Good, good. \"Visit[n]the old, and learn the new,\" as they say. A fine[n]attitude in ones so young.",
    "at": [
     "9E52",
     "9E78",
@@ -5420,7 +5420,7 @@
    "speaker": "帝国兵ザッド",
    "box": "dialogue",
    "jp": "どうせ今は使われてない城だ、[n]さあさあ、中に入って自由に見学するがいい。",
-   "en": "",
+   "en": "Nobody uses this castle now anyway. Come on,[n]come on, go in and look around as you please.",
    "at": [
     "9F59",
     "9F81"
@@ -5449,7 +5449,7 @@
    "speaker": "帝国兵ザッド",
    "box": "dialogue",
    "jp": "さあさあ好奇心旺盛な若者達よ、[n]由緒正しきガルバード城をとくと見てきなさい！",
-   "en": "",
+   "en": "Come, come, you young folk so full of[n]curiosity, take a good long look at the grand[n]old Galbard Castle!",
    "at": [
     "A04D",
     "A077"
@@ -5478,7 +5478,7 @@
    "speaker": "帝国兵ザッド",
    "box": "dialogue",
    "jp": "そうか、別に用というわけではないのか…。",
-   "en": "",
+   "en": "I see. So you don't really have any[n]business here...",
    "at": [
     "A141"
    ],
@@ -5505,7 +5505,7 @@
    "speaker": "帝国兵ザッド",
    "box": "dialogue",
    "jp": "…そうだよな…今時盗賊だってこんな古びた城に[n]来てはくれねぇよな…。",
-   "en": "",
+   "en": "...Yeah, figures... These days not even a thief[n]would bother coming to a worn-out old castle[n]like this...",
    "at": [
     "A200",
     "A238"
@@ -5520,7 +5520,7 @@
    "speaker": "帝国兵ザッド",
    "box": "dialogue",
    "jp": "シクシク……。",
-   "en": "",
+   "en": "Sob, sob...",
    "at": [
     "A25F"
    ],
@@ -5547,7 +5547,7 @@
    "speaker": "侍女エリィ",
    "box": "dialogue",
    "jp": "は～ぁ、なんで私がこんな城の後片づけを[n]しなくちゃならないのよ。",
-   "en": "",
+   "en": "Haaah, why do I have to be the one to clean up a[n]castle like this?",
    "at": [
     "A308",
     "A33A"
@@ -5576,7 +5576,7 @@
    "speaker": "侍女エリィ",
    "box": "dialogue",
    "jp": "もう廃屋になることが決定してるんだから、[n]別に汚いままでいいじゃないのよ、ねぇ。",
-   "en": "",
+   "en": "It's already been decided they're going to[n]abandon it, so why not just leave it[n]dirty? Right?",
    "at": [
     "A3E7",
     "A41B"
@@ -5605,7 +5605,7 @@
    "speaker": "侍女ハミルン",
    "box": "dialogue",
    "jp": "ジェダイ様はいったいこのガルバード国を[n]どうするおつもりなのかしら。",
-   "en": "",
+   "en": "What in the world does Jedai-sama intend to do[n]with this land of Galbard?",
    "at": [
     "A4DE",
     "A510"
@@ -5634,7 +5634,7 @@
    "speaker": "侍女ハミルン",
    "box": "dialogue",
    "jp": "本国を支えてきた要人の多くをラファールに[n]建設中の新城塞へとお移しになられ、この国に[n]残るのは一部の兵士と、力なき国民のみ。",
-   "en": "",
+   "en": "Most of the key figures who held up the homeland[n]have moved to the new fortress being built in[n]Rafale. All that's left here are a few soldiers[n]and the powerless common people.",
    "at": [
     "A5C3",
     "A5F7",
@@ -5665,7 +5665,7 @@
    "speaker": "侍女ハミルン",
    "box": "dialogue",
    "jp": "…まさか、王はこの国をお見捨てになられる[n]おつもりでは…。",
-   "en": "",
+   "en": "...Surely His Majesty doesn't mean to abandon[n]this country...?",
    "at": [
     "A6EA",
     "A71E"
@@ -5694,7 +5694,7 @@
    "speaker": "帝国兵ファルス",
    "box": "dialogue",
    "jp": "この地下牢はもう長く使っていない。[n]なんせ今の法律では罪人を捕まえる必要が[n]ないからな。",
-   "en": "",
+   "en": "This dungeon hasn't been used in a long time.[n]Under today's laws, you see, there's no need to[n]lock criminals up.",
    "at": [
     "A7CD",
     "A7FB",
@@ -5725,7 +5725,7 @@
    "speaker": "帝国兵ファルス",
    "box": "dialogue",
    "jp": "帝国に逆らう者は即刻斬首刑。[n]それが今の法律、しいては世界の正義だ。",
-   "en": "",
+   "en": "Anyone who defies the Empire is beheaded on[n]the spot. That is the law today, and so the[n]justice of the world.",
    "at": [
     "A8D2",
     "A8FA"
@@ -5753,7 +5753,7 @@
    "speaker": "帝国兵ガルバック",
    "box": "dialogue",
    "jp": "この先には見張り塔があるが、[n]今じゃ誰も使っちゃいねぇ。",
-   "en": "",
+   "en": "There's a watchtower up ahead, but nobody uses[n]it anymore.",
    "at": [
     "A9C1",
     "A9E9"
@@ -5782,7 +5782,7 @@
    "speaker": "帝国兵ガルバック",
    "box": "dialogue",
    "jp": "城主に棄てられた城なんて単なる石の塊さ、[n]もはや守る必要はねえんだからよ。",
-   "en": "",
+   "en": "A castle abandoned by its lord is just a[n]heap of stone. No need to guard it any[n]longer, is there?",
    "at": [
     "AA9E",
     "AAD2"
@@ -5823,7 +5823,7 @@
    "speaker": "伝令兵",
    "box": "dialogue",
    "jp": "作戦準備だ！[n]第１攻撃部隊の者は地下会議室に集まれ！",
-   "en": "",
+   "en": "Prepare for the operation! All members of the[n]1st Assault Unit, assemble in the underground[n]conference room!",
    "at": [
     "BAC6",
     "BADE"
@@ -5879,7 +5879,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…大丈夫、ミュウ？",
-   "en": "",
+   "en": "...Are you all right, May?",
    "at": [
     "BC82"
    ],
@@ -5906,7 +5906,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…え、ええ。",
-   "en": "",
+   "en": "...Y-yes.",
    "at": [
     "BD03"
    ],
@@ -5933,7 +5933,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…一度城の外に戻ろう。",
-   "en": "",
+   "en": "...Let's go back outside the[n]castle for now.",
    "at": [
     "BD4C"
    ],
@@ -5960,7 +5960,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…だ、駄目、セディ！[n]わ、私達にはまだやらなければ[n]ならないことがあるでしょ…？",
-   "en": "",
+   "en": "...N-no, Sedon! There is still[n]something that we must do, is[n]there not...?",
    "at": [
     "BDD1",
     "BDF1",
@@ -5991,7 +5991,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…で、でも…",
-   "en": "",
+   "en": "...B-but...",
    "at": [
     "BE72"
    ],
@@ -6018,7 +6018,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…私なら大丈夫です、[n]だから行きましょう、セディ。",
-   "en": "",
+   "en": "...I am all right. So let us go[n]on, Sedon.",
    "at": [
     "BEED",
     "BF0D"
@@ -6047,7 +6047,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…う、うん、[n]ミュウがそう言うなら…",
-   "en": "",
+   "en": "...O-okay, May, if you say so...",
    "at": [
     "BF98",
     "BFB0"

@@ -19,7 +19,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "…ついに、ついに世紀の大発明完成の時がきた！[n]地の民である我々に、大空への旅立ちを[n]約束してくれる機械の完成する日が！",
-   "en": "",
+   "en": "At last, at long last, the great invention of[n]the century is complete! The day of the machine[n]that promises us people of the earth a journey[n]into the skies!",
    "at": [
     "01B2",
     "01EA",
@@ -50,7 +50,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "苦節１０年…[n]今まで幾度となく実験してきたにも関わらず、[n]その機体が宙を舞うことはなかった…。",
-   "en": "",
+   "en": "Ten long years of toil... Experiment after[n]experiment, and never once did my craft dance[n]in the air...",
    "at": [
     "02CD",
     "02E5",
@@ -81,7 +81,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "しかし、しか～し！！[n]今度の機体は新思想の機体構造により[n]今までの１０分の１までの軽量化を実現！[n]今度こそ、今度こそ成功確実じゃ！！",
-   "en": "",
+   "en": "But! BUT!! This time, thanks to an all-new design,[n]I've made the craft ten times lighter than[n]before! This time, THIS time, it cannot fail!!",
    "at": [
     "03D0",
     "03F0",
@@ -114,7 +114,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "そしてワシの開発した新型魔力増幅[n]エンジンシステム！略して“ＭＡＥＳ”！[n]これにより従来の燃焼型機関を凌ぐエネルギーを[n]このコンパクトさで得ることができるのだ！",
-   "en": "",
+   "en": "And then there's my new Magic Amplifying Engine[n]System! \"MAES\" for short! It's this compact, yet[n]it puts out more energy than any old[n]combustion engine!",
    "at": [
     "0503",
     "052F",
@@ -147,7 +147,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "あとはジェノアの奴が触媒である魔法石を[n]持ってくればすぐにでも実験ができるのだが…。",
-   "en": "",
+   "en": "Now if Genoa would only bring me a magic stone[n]for the catalyst, I could start the experiment[n]this instant...",
    "at": [
     "0652",
     "0684"
@@ -176,7 +176,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "あやつ、いったいなにをしておるんじゃ！[n]研究所を出て１０時間は経つというのに！",
-   "en": "",
+   "en": "What the devil is that boy doing!? It's been ten[n]hours since he left the laboratory!",
    "at": [
     "0741",
     "0773"
@@ -205,7 +205,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "ジェノアの奴いったいどこで油売っとるんじゃ！[n]あやつが魔法石を持ってこねば、実験が[n]始められんではないか！",
-   "en": "",
+   "en": "Where in blazes is that Genoa loafing about!? If[n]he doesn't bring me a magic stone, I can't start[n]the experiment!",
    "at": [
     "0835",
     "086D",
@@ -236,7 +236,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "こらジェノア！魔法石ひとつ探すのに[n]いつまでかかっとるんじゃ！",
-   "en": "",
+   "en": "You there, Genoa! How long does it take you to[n]find one little magic stone!?",
    "at": [
     "0951",
     "097F"
@@ -265,7 +265,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "ご、ごめんなさい！[n]ベンディ博士！！",
-   "en": "",
+   "en": "S-Sorry! I'm so sorry,[n]Dr. Bendy!!",
    "at": [
     "0A0A",
     "0A28"
@@ -294,7 +294,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "…それで魔法石は[n]見つかったのかね？",
-   "en": "",
+   "en": "Well? Did you find a magic stone?",
    "at": [
     "0AC9",
     "0AE5"
@@ -323,7 +323,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…い、いえ…、[n]それがまだ…。",
-   "en": "",
+   "en": "N-No... Um, not yet...",
    "at": [
     "0B36",
     "0B50"
@@ -352,7 +352,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "なんじゃと！[n]このバカ弟子がっ！",
-   "en": "",
+   "en": "What!? You fool of an apprentice!",
    "at": [
     "0BEF",
     "0C07"
@@ -381,7 +381,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "さっさと探しに行ってこいっ！[n]見つかるまでは帰ってこんでよいからなっ！",
-   "en": "",
+   "en": "Get out there and look for one, now! And don't[n]bother coming back until you've found it!",
    "at": [
     "0CAA",
     "0CD2"
@@ -410,7 +410,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "はっ、はいっ！！",
-   "en": "",
+   "en": "Y-Yes, sir!!",
    "at": [
     "0D39"
    ],
@@ -437,7 +437,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "こらジェノア、なにをぼさっとしておる！[n]さっさと魔法石を探しに行ってこいっ！",
-   "en": "",
+   "en": "Genoa! What are you standing around gawping[n]for!? Get out there and look for a magic[n]stone, now!",
    "at": [
     "0DEA",
     "0E1C"
@@ -466,7 +466,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "見つかるまでは帰ってこんでよい！",
-   "en": "",
+   "en": "Don't bother coming back until you've found it!",
    "at": [
     "0ED1"
    ],
@@ -493,7 +493,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…ベンディ博士、[n]見つけました！魔法石っ！",
-   "en": "",
+   "en": "Dr. Bendy, I found one! A[n]magic stone!",
    "at": [
     "0F68",
     "0F84"
@@ -522,7 +522,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "おお、まさしくこれは！[n]この石さえあれば飛行機械のエンジンを[n]離陸に必要な回転数までまわすことができる！",
-   "en": "",
+   "en": "Ohh, this is it, the genuine article! With this[n]stone, I can get the flying machine's engine[n]turning fast enough for takeoff!",
    "at": [
     "10CF",
     "10F1",
@@ -553,7 +553,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "よかったですね、博士。[n]これで長年の研究が[n]報われます！",
-   "en": "",
+   "en": "I'm so glad, Doctor. All those[n]years of research will finally[n]pay off!",
    "at": [
     "11BC",
     "11DE",
@@ -584,7 +584,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "ああ、よくやってくれた…ジェノア君。[n]さすがは私の助手じゃ。",
-   "en": "",
+   "en": "Yes, you've done well... Genoa-kun. That's my[n]assistant for you.",
    "at": [
     "1299",
     "12C9"
@@ -613,7 +613,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "ありがとうございます、[n]ベンディ博士！",
-   "en": "",
+   "en": "Thank you very much,[n]Dr. Bendy!",
    "at": [
     "131E",
     "1340"
@@ -642,7 +642,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ひこうきかい？[n]あのへんてこな船のこと？",
-   "en": "",
+   "en": "Fly-ing... ma-chine? You mean[n]that funny-looking ship?",
    "at": [
     "13CC",
     "13E8"
@@ -671,7 +671,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…そうか、君たちには、[n]まだあれがなにか話して[n]なかったっけ。",
-   "en": "",
+   "en": "Oh, right. I, um, haven't[n]told you people what it is[n]yet, have I?",
    "at": [
     "14B6",
     "14D8",
@@ -702,7 +702,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…船じゃないの？",
-   "en": "",
+   "en": "...It isn't a ship?",
    "at": [
     "16C0"
    ],
@@ -729,7 +729,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…まぁ、似たような[n]ものだけど…。",
-   "en": "",
+   "en": "W-Well, it's something along[n]those lines...",
    "at": [
     "1741",
     "175F"
@@ -758,7 +758,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "さてジェノア、テスト飛行の準備じゃ！[n]コイツを外に運び出すぞ！",
-   "en": "",
+   "en": "Now then, Genoa, get ready for the test flight![n]We're hauling this beauty outside!",
    "at": [
     "184D",
     "187D"
@@ -787,7 +787,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "はい、ベンディ博士！",
-   "en": "",
+   "en": "Yes, Dr. Bendy!",
    "at": [
     "1950"
    ],
@@ -814,7 +814,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "ゴメン、ボク達これから、[n]コイツを飛ばすための準備を[n]しなくちゃいけないんだ。",
-   "en": "",
+   "en": "Sorry. We have to get this[n]thing ready to fly now.",
    "at": [
     "1A1F",
     "1A43",
@@ -845,7 +845,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "悪いけど、[n]暫く待っててくれるかな？",
-   "en": "",
+   "en": "I'm sorry, but could you wait[n]for a while?",
    "at": [
     "1AC0",
     "1AD6"
@@ -874,7 +874,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…私たちとの[n]約束はどうすんのよ！？",
-   "en": "",
+   "en": "And what about your[n]promise to us!?",
    "at": [
     "1B5D",
     "1B75"
@@ -903,7 +903,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "それはコイツのテストが[n]終わった後、必ず果たすよ。",
-   "en": "",
+   "en": "I'll keep it, I swear, as soon[n]as the test is over.",
    "at": [
     "1BCA",
     "1BEC"
@@ -932,7 +932,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "さあジェノア、[n]作業に入るぞ！",
-   "en": "",
+   "en": "Come on, Genoa, let's get to work!",
    "at": [
     "1CA6",
     "1CC0"
@@ -961,7 +961,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "はい、ベンディ博士っ！",
-   "en": "",
+   "en": "Yes, Dr. Bendy!",
    "at": [
     "1D89"
    ],

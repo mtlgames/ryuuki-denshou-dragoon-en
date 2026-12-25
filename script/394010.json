@@ -47,7 +47,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…この町、[n]誰もいませんわ…。",
-   "en": "",
+   "en": "There is no one in this town...",
    "at": [
     "0337",
     "034D"
@@ -76,7 +76,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…どうしたんだろう、[n]町の人たちは…。",
-   "en": "",
+   "en": "What happened to all the[n]townspeople, I wonder...?",
    "at": [
     "03CE",
     "03EE"
@@ -105,7 +105,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "この町は…？",
-   "en": "",
+   "en": "What town is this...?",
    "at": [
     "0483"
    ],
@@ -132,7 +132,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ブルックの町さ。[n]木々の緑がとっても[n]綺麗な町なんだ。",
-   "en": "",
+   "en": "It's Brook. A town with trees[n]all around, all green and[n]beautiful.",
    "at": [
     "04FE",
     "051A",
@@ -163,7 +163,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…ホント、樹木の[n]いい香りがする…。",
-   "en": "",
+   "en": "You're right. I can smell the[n]trees. It's nice...",
    "at": [
     "05B7",
     "05D3"
@@ -192,7 +192,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "リリス、この町のこと[n]詳しいんだね。",
-   "en": "",
+   "en": "You sure know a lot about this[n]town, Lilith.",
    "at": [
     "0654",
     "0674"
@@ -248,7 +248,7 @@
    "speaker": "小柄な女の子",
    "box": "dialogue",
    "jp": "…えっしょ、[n]えっしょっ！！",
-   "en": "",
+   "en": "...Upshy-daishy,[n]upshy-daishy!!",
    "at": [
     "078E",
     "07A6"
@@ -276,7 +276,7 @@
    "speaker": "リリィベル",
    "box": "dialogue",
    "jp": "あれ、こんな時にお客さんとは珍しいわね。[n]あなた達ラファールから来たの？[n]それともハイラッド？",
-   "en": "",
+   "en": "Oh, my, we don't often get visitors at a time[n]like this. Did you all come from Rafale? Or[n]from Hailad?",
    "at": [
     "0889",
     "08BD",
@@ -293,7 +293,7 @@
    "speaker": "リリィベル",
    "box": "dialogue",
    "jp": "[!0][#70]　ラファールから[@]",
-   "en": "",
+   "en": "[!0][#70]　From Rafale[@]",
    "at": [
     "095D"
    ],
@@ -306,7 +306,7 @@
    "speaker": "リリィベル",
    "box": "dialogue",
    "jp": "[!0][#70]　ハイラッドから",
-   "en": "",
+   "en": "[!0][#70]　From Hailad",
    "at": [
     "0976"
    ],
@@ -333,7 +333,7 @@
    "speaker": "リリィベル",
    "box": "dialogue",
    "jp": "…えっ、ラファールから来たの！？",
-   "en": "",
+   "en": "...Huh? You came from Rafale!?",
    "at": [
     "0A81"
    ],
@@ -360,7 +360,7 @@
    "speaker": "リリィベル",
    "box": "dialogue",
    "jp": "…エストリアの南北を結ぶガーナの釣り橋が[n]落ちたって聞いたからラファールからは、[n]当分誰も来れないと思ってたのに。",
-   "en": "",
+   "en": "I heard that the Garna suspension bridge, the[n]one linking north and south Estoria, had fallen,[n]so I thought nobody could come from Rafale for[n]a good while.",
    "at": [
     "0B36",
     "0B6A",
@@ -391,7 +391,7 @@
    "speaker": "リリィベル",
    "box": "dialogue",
    "jp": "…それにしてもよく橋を渡らず来れたわね。",
-   "en": "",
+   "en": "I'm amazed you got here without crossing[n]the bridge.",
    "at": [
     "0C51"
    ],
@@ -404,7 +404,7 @@
    "speaker": "リリィベル",
    "box": "dialogue",
    "jp": "…もしかして泳いできた？",
-   "en": "",
+   "en": "You didn't swim here, did you?",
    "at": [
     "0C8A"
    ],
@@ -431,7 +431,7 @@
    "speaker": "リリィベル",
    "box": "dialogue",
    "jp": "…え～っ、ハイラッドから！？[ ]",
-   "en": "",
+   "en": "...Whaaat, from Hailad!?[ ]",
    "at": [
     "0D43"
    ],
@@ -458,7 +458,7 @@
    "speaker": "リリィベル",
    "box": "dialogue",
    "jp": "…確かにガーナの大釣り橋が落ちた今となっては[n]この町との間を行き来できるのは、西の砂漠を[n]横切った先にあるハイラッドだけだけど…",
-   "en": "",
+   "en": "True, now that the Great Bridge of Garna is[n]down, the only place folks can still come and go[n]from is Hailad, across the desert to the west...",
    "at": [
     "0DF5",
     "0E2D",
@@ -489,7 +489,7 @@
    "speaker": "リリィベル",
    "box": "dialogue",
    "jp": "でもここ最近、ブルックとハイラッドの間…[n]西のプルト砂漠に盗賊が出るって話じゃない？",
-   "en": "",
+   "en": "But don't they say there've been bandits lately[n]between Brook and Hailad... in the Pluto Desert[n]to the west?",
    "at": [
     "0F1E",
     "0F52"
@@ -518,7 +518,7 @@
    "speaker": "リリィベル",
    "box": "dialogue",
    "jp": "それなのによくこんな時に[n]ここまで無事たどり着けたわね…。",
-   "en": "",
+   "en": "I'm amazed you made it here safely at a time[n]like this...",
    "at": [
     "1011",
     "1035"
@@ -533,7 +533,7 @@
    "speaker": "リリィベル",
    "box": "dialogue",
    "jp": "…もしかして山を渡って来た？",
-   "en": "",
+   "en": "You didn't come over the mountains, did you?",
    "at": [
     "1066"
    ],
@@ -559,7 +559,7 @@
    "speaker": "リリィーベル",
    "box": "dialogue",
    "jp": "ここはエストリア最南端、[n]木々の緑の映える町、ブルックよ。",
-   "en": "",
+   "en": "This is Brook, at the southernmost tip of[n]Estoria, a town that glows with the green of[n]its trees.",
    "at": [
     "1124",
     "1148"
@@ -588,7 +588,7 @@
    "speaker": "リリィーベル",
    "box": "dialogue",
    "jp": "…またハイラッドのお金持ちが別荘を持つ[n]避暑地としても有名なのよ。",
-   "en": "",
+   "en": "It's also famous as a summer resort where the[n]rich folks of Hailad keep their villas.",
    "at": [
     "11FF",
     "1231"
@@ -616,7 +616,7 @@
    "speaker": "吟遊詩人ベルエル",
    "box": "dialogue",
    "jp": "この町全体に美しい木漏れ日を[n]もたらしてくれていた千年樹…",
-   "en": "",
+   "en": "The Thousand-Year Tree, which let its[n]beautiful dappled sunlight fall over all[n]this town...",
    "at": [
     "12F3",
     "131B"
@@ -645,7 +645,7 @@
    "speaker": "吟遊詩人ベルエル",
    "box": "dialogue",
    "jp": "…しかしもうあれを見ることはできません、[n]おそらく永遠に……。",
-   "en": "",
+   "en": "Alas, we can look on it no more. Perhaps not[n]ever again...",
    "at": [
     "13D2",
     "1406"
@@ -702,7 +702,7 @@
    "speaker": "吟遊詩人ベルエル",
    "box": "dialogue",
    "jp": "…私は年に１回この地を訪れて、[n]千年樹の下で詩を奏でるのが楽しみでした…。",
-   "en": "",
+   "en": "Once a year I would visit this place. To play my[n]verses beneath the Thousand-Year Tree was my[n]great joy...",
    "at": [
     "1546",
     "1570"
@@ -731,7 +731,7 @@
    "speaker": "吟遊詩人ベルエル",
    "box": "dialogue",
    "jp": "しかしもう、あの木漏れ日に抱かれて[n]リュートを弾くことはできないのですね…。",
-   "en": "",
+   "en": "And now I can never again play my lute in the[n]embrace of that dappled sunlight...",
    "at": [
     "1635",
     "1663"
@@ -759,7 +759,7 @@
    "speaker": "ガリアン",
    "box": "dialogue",
    "jp": "…最近、西のプルト砂漠に謎の盗賊団が現れ、[n]砂漠を渡る旅人を襲っているらしい。",
-   "en": "",
+   "en": "Word is a mysterious gang of bandits has[n]turned up lately in the Pluto Desert to the[n]west, attacking travelers who cross it.",
    "at": [
     "172B",
     "1761"
@@ -788,7 +788,7 @@
    "speaker": "ガリアン",
    "box": "dialogue",
    "jp": "この町の人間はまだ犠牲になってはいないが、[n]すでに他の町の行商人や旅人の中には[n]身ぐるみはがれたものもいるって話だ。",
-   "en": "",
+   "en": "Nobody from this town has fallen victim yet, but[n]I hear some peddlers and travelers from other[n]towns have been robbed of everything they had.",
    "at": [
     "1816",
     "184C",
@@ -819,7 +819,7 @@
    "speaker": "ガリアン",
    "box": "dialogue",
    "jp": "君たちも見たところ旅人のようだが、[n]命が惜しかったらプルトの砂漠に近づく[n]のだけはやめときな。",
-   "en": "",
+   "en": "You look like travelers yourselves. If you value[n]your lives, whatever you do, don't go near the[n]Pluto Desert.",
    "at": [
     "1931",
     "195F",
@@ -850,7 +850,7 @@
    "speaker": "ガリアン",
    "box": "dialogue",
    "jp": "…王都ラファールの女王様に盗賊討伐を[n]お願いしたいのだが、ガーナの釣り橋が[n]渡れないと使いの者を送ることもできん…。",
-   "en": "",
+   "en": "I'd like to ask the queen in the capital, Rafale,[n]to put the bandits down, but we can't even send[n]a messenger while the Garna suspension bridge[n]is out...",
    "at": [
     "1A41",
     "1A71",
@@ -881,7 +881,7 @@
    "speaker": "ガリアン",
    "box": "dialogue",
    "jp": "…だれか代わりに[n]盗賊をやっつけてくれないかなぁ。",
-   "en": "",
+   "en": "...I wish somebody would go and beat those[n]bandits for us.",
    "at": [
     "1B5C",
     "1B78"
@@ -909,7 +909,7 @@
    "speaker": "リーザ",
    "box": "dialogue",
    "jp": "…千年樹が切られたのと[n]盗賊が出没し始めたのはちょうど同じ頃。",
-   "en": "",
+   "en": "The Thousand-Year Tree was cut down, and the[n]bandits started to show up at just about the[n]same time.",
    "at": [
     "1C2F",
     "1C51"
@@ -938,7 +938,7 @@
    "speaker": "リーザ",
    "box": "dialogue",
    "jp": "…なにか関係があるのかしら…？",
-   "en": "",
+   "en": "I wonder if there's some connection...?",
    "at": [
     "1D08"
    ],
@@ -964,7 +964,7 @@
    "speaker": "ハミュレン",
    "box": "dialogue",
    "jp": "町長ったら、千年樹を売り渡して手に入れた[n]お金を独り占めにして！",
-   "en": "",
+   "en": "That mayor! He sold off the Thousand-Year[n]Tree, and now he's keeping all the money for[n]himself!",
    "at": [
     "1DC1",
     "1DF5"
@@ -993,7 +993,7 @@
    "speaker": "ハミュレン",
    "box": "dialogue",
    "jp": "まったく、町長のくせに[n]なんて強突く張りなことでしょう。",
-   "en": "",
+   "en": "Honestly, and he calls himself a mayor! What a[n]greedy old miser!",
    "at": [
     "1EA0",
     "1EC2"
@@ -1022,7 +1022,7 @@
    "speaker": "ニワトリ",
    "box": "dialogue",
    "jp": "…コケッ、コケコケ…。",
-   "en": "",
+   "en": "...Bawk, bawk-bawk...",
    "at": [
     "1F80"
    ],
@@ -1048,7 +1048,7 @@
    "speaker": "ハートフィル",
    "box": "dialogue",
    "jp": "ここはハイラッドのお金持ち、[n]ルーカスさんの別荘よ。",
-   "en": "",
+   "en": "This is the villa of Lucas-san, one of the rich[n]men of Hailad.",
    "at": [
     "2033",
     "205B"
@@ -1077,7 +1077,7 @@
    "speaker": "ニワトリ",
    "box": "dialogue",
    "jp": "…コケッ、コケコケッ…。",
-   "en": "",
+   "en": "...Bawk, bawk-bawk-bawk...",
    "at": [
     "210F"
    ],
@@ -1103,7 +1103,7 @@
    "speaker": "オプト婆さん",
    "box": "dialogue",
    "jp": "…永きにわたり村を守ってくれておった[n]千年樹が名も知らぬ男たちに[n]切られてしもうた…。",
-   "en": "",
+   "en": "The Thousand-Year Tree watched over[n]our village for so many years, and now[n]some men whose names we don't even know[n]have cut it down...",
    "at": [
     "21CB",
     "21FB",
@@ -1134,7 +1134,7 @@
    "speaker": "オプト婆さん",
    "box": "dialogue",
    "jp": "…これでこの町はなんの名所もない、[n]ただの田舎町になってしまった…。",
-   "en": "",
+   "en": "Now this town hasn't a single sight to its name.[n]It's become just another country town...",
    "at": [
     "22CC",
     "22FA"
@@ -1191,7 +1191,7 @@
    "speaker": "オプト婆さん",
    "box": "dialogue",
    "jp": "…そういえば、千年樹に住み着いておった[n]少年はどこにいったのかのう。",
-   "en": "",
+   "en": "Come to think of it, where has that boy gone,[n]eh? The one who made his home in the[n]Thousand-Year Tree...",
    "at": [
     "2442",
     "2474"
@@ -1220,7 +1220,7 @@
    "speaker": "オプト婆さん",
    "box": "dialogue",
    "jp": "あの頃は人の家に勝手に入り込んでは、[n]人ん家の果物は捕るは、洋服は盗むはで[n]たいそう苦労させられたが…",
-   "en": "",
+   "en": "Back in the day, he'd march right into people's[n]houses, taking our fruit and stealing our[n]clothes. Oh, the trouble he gave us...",
    "at": [
     "2527",
     "2557",
@@ -1251,7 +1251,7 @@
    "speaker": "オプト婆さん",
    "box": "dialogue",
    "jp": "こうしていなくなってみると、[n]なんだか寂しいのぉ…。",
-   "en": "",
+   "en": "But now that he's gone like this, it's a bit[n]lonely somehow, eh...?",
    "at": [
     "2638",
     "2660"
@@ -1279,7 +1279,7 @@
    "speaker": "ミワーズ",
    "box": "dialogue",
    "jp": "…さっき道具屋の横で大きな荷物をかついで[n]ドタバタしてる女の子を見かけたんだけど…[n]彼女、大丈夫だったかな？",
-   "en": "",
+   "en": "I just saw a girl stumbling around by the item[n]shop with a huge load on her back... I wonder if[n]she was all right.",
    "at": [
     "270F",
     "2743",
@@ -1334,7 +1334,7 @@
    "speaker": "小柄な女の子",
    "box": "dialogue",
    "jp": "ふぇ～ん、道具袋が持ち上がらないでしゅう！",
-   "en": "",
+   "en": "Waaah, Marl can't lift the item shack!",
    "at": [
     "3821"
    ],
@@ -1361,7 +1361,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "・・・なんなの、この子は？",
-   "en": "",
+   "en": "...What is it with this kid?",
    "at": [
     "3885"
    ],
@@ -1388,7 +1388,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "・・・袋に持ち上げられてる・・・。",
-   "en": "",
+   "en": "...The bag's lifting her.",
    "at": [
     "38D9"
    ],
@@ -1415,7 +1415,7 @@
    "speaker": "小柄な女の子",
    "box": "dialogue",
    "jp": "ねぇ、そこのお姉しゃん！[n]見てないで助けてくだしゃいよぉ！！",
-   "en": "",
+   "en": "Um, big shish over there! Don't jusht watch, help[n]me, pleashe!!",
    "at": [
     "393B",
     "395F"
@@ -1457,7 +1457,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "それじゃこの袋を[n]後ろから押してあげるから、[n]イッキに持ち上げるんだよ。",
-   "en": "",
+   "en": "All right, I'll push the bag[n]from behind, and you heave it[n]up in one go.",
    "at": [
     "3B72",
     "3B8E",
@@ -1488,7 +1488,7 @@
    "speaker": "小柄な女の子",
    "box": "dialogue",
    "jp": "うん、わかりましゅた！",
-   "en": "",
+   "en": "Okay, I undershtand!",
    "at": [
     "3C48"
    ],
@@ -1515,7 +1515,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…えいっ！！",
-   "en": "",
+   "en": "...Hup!!",
    "at": [
     "3ED2"
    ],
@@ -1542,7 +1542,7 @@
    "speaker": "小柄な女の子",
    "box": "dialogue",
    "jp": "…うわああっ！！",
-   "en": "",
+   "en": "...Waaaah!!",
    "at": [
     "3F58"
    ],
@@ -1569,7 +1569,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…お、おい君っ、[n]大丈夫かい？",
-   "en": "",
+   "en": "H-Hey, are you all right?",
    "at": [
     "40E7",
     "4103"
@@ -1598,7 +1598,7 @@
    "speaker": "小柄な女の子",
    "box": "dialogue",
    "jp": "…ふにゅ、[n]ふにゅ～っ。",
-   "en": "",
+   "en": "...Funyuuu... Funyuuuuu...",
    "at": [
     "4189",
     "419F"
@@ -1627,7 +1627,7 @@
    "speaker": "小柄な女の子",
    "box": "dialogue",
    "jp": "…お姉しゃんたち、[n]たしゅけてくれてありがとう。",
-   "en": "",
+   "en": "Thank you for helping me, big[n]shishtersh.",
    "at": [
     "4734",
     "4752"
@@ -1656,7 +1656,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…体、[n]大丈夫ですか？",
-   "en": "",
+   "en": "Are you hurt at all?",
    "at": [
     "47E2",
     "47F4"
@@ -1685,7 +1685,7 @@
    "speaker": "小柄な女の子",
    "box": "dialogue",
    "jp": "ぜんぜんだいじょうぶでしゅ！[n]マールは強い子でしゅ！",
-   "en": "",
+   "en": "Not one bit! Marl ish a[n]shtrong girl!",
    "at": [
     "484A",
     "4872"
@@ -1714,7 +1714,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "そう、よかった。",
-   "en": "",
+   "en": "I see. I am so glad.",
    "at": [
     "48FC"
    ],
@@ -1741,7 +1741,7 @@
    "speaker": "小柄な女の子",
    "box": "dialogue",
    "jp": "…ところでみなしゃん、[n]旅のかたでしゅか？",
-   "en": "",
+   "en": "Shay, are you all travelersh?",
    "at": [
     "4954",
     "4976"
@@ -1770,7 +1770,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そうだけど、[n]それがどうしたの？",
-   "en": "",
+   "en": "We are, but why do you ask?",
    "at": [
     "49FC",
     "4A14"
@@ -1799,7 +1799,7 @@
    "speaker": "小柄な女の子",
    "box": "dialogue",
    "jp": "お願いでしゅ！！[n]マールも一緒に連れてって[n]くだしゃいませんか！！",
-   "en": "",
+   "en": "Pleashe!! Won't you take Marl[n]along with you!?",
    "at": [
     "4A6E",
     "4A8A",
@@ -1872,7 +1872,7 @@
    "speaker": "小柄な女の子",
    "box": "dialogue",
    "jp": "マールのお仕事は運び屋さん。[n]旅のかたの荷物を持ってあげるのが仕事でしゅ！",
-   "en": "",
+   "en": "Marl'sh job ish being a porter. Marl carriesh[n]travelersh' bagsh for them!",
    "at": [
     "4BD4",
     "4BFC"
@@ -1901,7 +1901,7 @@
    "speaker": "小柄な女の子",
    "box": "dialogue",
    "jp": "でもまえの冒険者さんたちとはぐれてしまって、[n]マール、この町から出られなくなって[n]しまったんでしゅ。",
-   "en": "",
+   "en": "But Marl got shplit up from the lasht[n]adventurersh, and now Marl can't leave[n]thish town.",
    "at": [
     "4C68",
     "4CA0",
@@ -1932,7 +1932,7 @@
    "speaker": "小柄な女の子",
    "box": "dialogue",
    "jp": "おねがいでしゅ、おねがいでしゅ！！[n]マールを仲間にしてくださいでしゅ！！",
-   "en": "",
+   "en": "Pleashe, pleashe!! Let Marl join you!!",
    "at": [
     "4D20",
     "4D4E"
@@ -1961,7 +1961,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・でも・・・。",
-   "en": "",
+   "en": "...But...",
    "at": [
     "4DAC"
    ],
@@ -1988,7 +1988,7 @@
    "speaker": "小柄な女の子",
    "box": "dialogue",
    "jp": "おねがいでしゅ、おねがいでしゅ、[n]おねがいでしゅ！！",
-   "en": "",
+   "en": "Pleashe, pleashe, pretty pleashe!!",
    "at": [
     "4DFE",
     "4E2A"
@@ -2017,7 +2017,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・どうしよう、リリス？",
-   "en": "",
+   "en": "...What should we do, Lilith?",
    "at": [
     "4E76"
    ],
@@ -2044,7 +2044,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "別にいいんじゃない？[n]いて困るわけでもないし。",
-   "en": "",
+   "en": "Why not? It's not like she'd be in the way.",
    "at": [
     "4ECA",
     "4EEA"
@@ -2073,7 +2073,7 @@
    "speaker": "小柄な女の子",
    "box": "dialogue",
    "jp": "そうでしゅ、そうでしゅ、[n]マールがいても困らないでしゅ！[n]だから一緒に連れてってくだしゃいな！",
-   "en": "",
+   "en": "That'sh right, that'sh right! Marl won't be in the[n]way! Sho pleashe take Marl along!",
    "at": [
     "4F42",
     "4F66",
@@ -2104,7 +2104,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うん、わかった。[n]そこまで頼まれたら断れないよ。",
-   "en": "",
+   "en": "All right, then. I can't say no when you beg me[n]like that.",
    "at": [
     "4FEE",
     "500A"
@@ -2133,7 +2133,7 @@
    "speaker": "小柄な女の子",
    "box": "dialogue",
    "jp": "ほんとうでしゅかっ！！[n]わ～い、やったぁ、やったぁ！！",
-   "en": "",
+   "en": "Really and truly!? Yaaay! Marl did it, Marl did it!!",
    "at": [
     "5068",
     "508A"
@@ -2176,7 +2176,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "あたちの名前はマール、",
-   "en": "",
+   "en": "My name ish Marl!",
    "at": [
     "51C8"
    ],
@@ -2189,7 +2189,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "これからよろしく[n]おねがいしましゅ。",
-   "en": "",
+   "en": "Pleashed to meet you all.",
    "at": [
     "51EF",
     "520B"
@@ -2218,7 +2218,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "これからはパーティー全体の[n]道具はみんなマールが持って[n]あげましゅね。",
-   "en": "",
+   "en": "From now on, Marl will[n]carry all the itemsh for[n]the whole party.",
    "at": [
     "52CD",
     "52F3",
@@ -2235,7 +2235,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "[!0]　　　　[#40]パーティー所有アイテム[#70]を　　　　[n][!0]　　　[#50]マール　[#70]が持つことになった！　　　",
-   "en": "",
+   "en": "[!0]　　　　　[#50]Marl[#70] will now carry[n][!0]　　　　all of the [#40]party's items[#70]!",
    "at": [
     "53BC",
     "53F8"
@@ -2264,7 +2264,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "それじゃ行きましょう、[n]みなしゃん！",
-   "en": "",
+   "en": "All right, let'sh go, everybody!",
    "at": [
     "54AE",
     "54D0"

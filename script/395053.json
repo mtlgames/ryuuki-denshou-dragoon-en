@@ -19,7 +19,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…こんな所に城下町が…",
-   "en": "",
+   "en": "...A castle town, in a place[n]like this...",
    "at": [
     "02EA"
    ],
@@ -46,7 +46,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "とりあえず、宿を探そう。[n]私、長旅で疲れちゃった。",
-   "en": "",
+   "en": "First things first, let's find[n]an inn. I'm beat after that[n]long trip.",
    "at": [
     "036F",
     "0393"
@@ -75,7 +75,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ミュウもそれでいい？",
-   "en": "",
+   "en": "...Is that okay with you[n]too, May?",
    "at": [
     "03E8"
    ],
@@ -102,7 +102,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "ええ、いいですわ。",
-   "en": "",
+   "en": "Yes, that would be fine.",
    "at": [
     "046D"
    ],
@@ -129,7 +129,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…それじゃ、みんな、[n]宿を探そうか。",
-   "en": "",
+   "en": "...Okay then, everyone, let's[n]look for an inn.",
    "at": [
     "04BC",
     "04DC"
@@ -158,7 +158,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "賛成っ！！",
-   "en": "",
+   "en": "Agreed!!",
    "at": [
     "0559"
    ],
@@ -185,7 +185,7 @@
    "speaker": "男の声",
    "box": "dialogue",
    "jp": "…ランドール閣下、こちらです。",
-   "en": "",
+   "en": "...This way, Your Excellency Randall.",
    "at": [
     "0611"
    ],
@@ -240,7 +240,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "誰か来たでしゅ！",
-   "en": "",
+   "en": "Shomebody'sh coming!",
    "at": [
     "0812"
    ],
@@ -266,7 +266,7 @@
    "speaker": "兵士",
    "box": "dialogue",
    "jp": "ランドール閣下。この先の城塞で、[n]ジェダイ皇帝陛下とマーシュ様がお待ちです。",
-   "en": "",
+   "en": "Your Excellency Randall. His Majesty Emperor[n]Jedai and Marsh-sama await you in the[n]fortress ahead.",
    "at": [
     "169E",
     "16CA"
@@ -295,7 +295,7 @@
    "speaker": "兵士",
    "box": "dialogue",
    "jp": "城までは我々がご案内します。",
-   "en": "",
+   "en": "We will escort you to the castle.",
    "at": [
     "177D"
    ],
@@ -350,7 +350,7 @@
    "speaker": "兵士",
    "box": "dialogue",
    "jp": "それでは参りましょう。",
-   "en": "",
+   "en": "Now then, let us be on our way.",
    "at": [
     "189B"
    ],
@@ -377,7 +377,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…あの人は……",
-   "en": "",
+   "en": "...That man is...",
    "at": [
     "1C3A"
    ],
@@ -404,7 +404,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…あ、[n]あれはランドール！！",
-   "en": "",
+   "en": "...Ah, that's Randall!!",
    "at": [
     "1CB7",
     "1CC9"
@@ -433,7 +433,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…知り合いかい？",
-   "en": "",
+   "en": "...Someone you know?",
    "at": [
     "20D9"
    ],
@@ -460,7 +460,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "僕たちを殺そうとした[n]悪い奴だ…。",
-   "en": "",
+   "en": "He's a bad man. He tried to[n]kill us...",
    "at": [
     "2158",
     "2178"
@@ -489,7 +489,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…殺そうとした！？",
-   "en": "",
+   "en": "...Tried to kill you!?",
    "at": [
     "21F3"
    ],
@@ -516,7 +516,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…しかしなぜあいつが[n]この国に…！",
-   "en": "",
+   "en": "...But why is he in this[n]country...!",
    "at": [
     "2242",
     "2262"
@@ -573,7 +573,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "…ふっふっ、[n]ついにこの日が来たか…",
-   "en": "",
+   "en": "...Heh heh. So the day has come[n]at last...",
    "at": [
     "264B",
     "2663"
@@ -602,7 +602,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "私をバカにした[n]愚かな人間どもをこの世から[n]駆逐できる日が！！",
-   "en": "",
+   "en": "The day I can wipe from this[n]world the foolish humans who[n]made a fool of me!!",
    "at": [
     "26BA",
     "26D4",
@@ -633,7 +633,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "くっくっく、[n]ここまで来るのに３年もの[n]月日をかけてしまったが、[n]それだけの価値はあった。",
-   "en": "",
+   "en": "Heh heh heh. It cost me 3 long[n]years to come this far, but it[n]was well worth it.",
    "at": [
     "274D",
     "2765",
@@ -666,7 +666,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "マーシュの奴が揃えたあの鉄の[n]兵団があれば、ラファールとい[n]えど、陥落は必至。",
-   "en": "",
+   "en": "With that iron legion that[n]fellow Marsh has[n]assembled, even Rafale is[n]certain to fall.",
    "at": [
     "2806",
     "282E",
@@ -697,7 +697,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "…いや、それだけではない！[n]この私を侮辱した、すべての[n]人間に制裁を与えられる！",
-   "en": "",
+   "en": "...No, that is not all! I can[n]punish every last human who[n]ever insulted me!",
    "at": [
     "28A9",
     "28CF",
@@ -728,7 +728,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ランドールッ！",
-   "en": "",
+   "en": "...Randall!",
    "at": [
     "2C02"
    ],
@@ -755,7 +755,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "…おやおや、[n]これはまたとびきり[n]珍しいお客さんですねぇ。",
-   "en": "",
+   "en": "...My, my. What exceedingly rare[n]guests we have here.",
    "at": [
     "2C94",
     "2CAC",
@@ -786,7 +786,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "…しかしこの城塞の中に[n]どうやって入って来たの[n]ですかな、セディ君？",
-   "en": "",
+   "en": "...But however did you get[n]inside this fortress,[n]Sedon-kun?",
    "at": [
     "2DC5",
     "2DE7",
@@ -817,7 +817,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ランドール！[n]あのときの恨みは[n]今でも忘れてないぞっ！",
-   "en": "",
+   "en": "...Randall! I still haven't[n]forgiven you for what you[n]did to us!",
    "at": [
     "2E91",
     "2EAB",
@@ -848,7 +848,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "…騙されるほうが[n]いけないのですよ。",
-   "en": "",
+   "en": "...The fault lies with those who[n]let themselves be deceived,[n]you see.",
    "at": [
     "2F23",
     "2F3F"
@@ -877,7 +877,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "フェアルードの[n]国民のようにね…。",
-   "en": "",
+   "en": "Just like the people of[n]Fairoud...",
    "at": [
     "2F97",
     "2FB1"
@@ -906,7 +906,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…フェアルード！？",
-   "en": "",
+   "en": "...Fairoud!?",
    "at": [
     "3005"
    ],
@@ -933,7 +933,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "フェアルードの[n]現在の王はこのランドール。",
-   "en": "",
+   "en": "The present king of Fairoud is[n]none other than I, Randall.",
    "at": [
     "305D",
     "3077"
@@ -962,7 +962,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "そう、国のすべての力は私が[n]掌握しておるのですよ。",
-   "en": "",
+   "en": "Yes, all the power in the land[n]is in my grasp, you see.",
    "at": [
     "30D7",
     "30FD"
@@ -991,7 +991,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…なんだって！",
-   "en": "",
+   "en": "...What!?",
    "at": [
     "3155"
    ],
@@ -1018,7 +1018,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…あんた、よっぽど[n]腹黒い男みたいだね…。",
-   "en": "",
+   "en": "...You're rotten right to the[n]core, aren't you...",
    "at": [
     "31D7",
     "31F5"
@@ -1047,7 +1047,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "…おやおや、[n]今日は珍客の多い日だ。",
-   "en": "",
+   "en": "...My, my. Today is quite the day[n]for rare visitors.",
    "at": [
     "3251",
     "3269"
@@ -1076,7 +1076,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "まさか魔法都市の[n]お姫様まで一緒とはね。",
-   "en": "",
+   "en": "To think the princess of the[n]city of magic is here with you[n]as well.",
    "at": [
     "32C5",
     "32E1"
@@ -1105,7 +1105,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…貴様、[n]なぜそのことを！？",
-   "en": "",
+   "en": "...You! How do you know[n]about that!?",
    "at": [
     "3588",
     "359C"
@@ -1134,7 +1134,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "…そりゃ知っていますとも、[n]私はこう見えてもウェルディー[n]ン生まれのウェルディーン育ち[n]ですからねぇ。",
-   "en": "",
+   "en": "...But of course I know. I may[n]not look it, but I was born in[n]Weldeen and raised in Weldeen,[n]you see.",
    "at": [
     "3626",
     "364C",
@@ -1167,7 +1167,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "なんだとっ！？",
-   "en": "",
+   "en": "What did you say!?",
    "at": [
     "371E"
    ],
@@ -1194,7 +1194,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "おや、驚いている[n]ようですねぇ。",
-   "en": "",
+   "en": "Oh? You seem surprised.",
    "at": [
     "3772",
     "378E"
@@ -1223,7 +1223,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "…では驚きついでに、[n]もうひとついいことを教えて[n]さしあげましょうか？",
-   "en": "",
+   "en": "...Then, while you are at it,[n]shall I tell you one more nice[n]little thing?",
    "at": [
     "37E2",
     "3802",
@@ -1254,7 +1254,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "ウェルディーンの都を殺し屋を[n]雇って破壊させたのは、なにを[n]隠そう私です。",
-   "en": "",
+   "en": "The one who hired an assassin[n]and had the city of Weldeen[n]destroyed was, to be frank,[n]none other than I.",
    "at": [
     "3882",
     "38AA",
@@ -1312,7 +1312,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "なんて酷いことを！",
-   "en": "",
+   "en": "How could you do something[n]so awful!",
    "at": [
     "39C3"
    ],
@@ -1339,7 +1339,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "私は酷くなんてありません。[n]みな愚かな人間がいけないの[n]ですよ…",
-   "en": "",
+   "en": "I am not awful in the least. It[n]is all the fault of those[n]foolish humans...",
    "at": [
     "3A4D",
     "3A73",
@@ -1370,7 +1370,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "この私を愚弄した人間がねっ！",
-   "en": "",
+   "en": "Those humans who mocked me!",
    "at": [
     "3AE7"
    ],
@@ -1397,7 +1397,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…許さない、",
-   "en": "",
+   "en": "...I won't forgive this...",
    "at": [
     "3B77"
    ],
@@ -1410,7 +1410,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "貴様だけは絶対に許さないっ！",
-   "en": "",
+   "en": "You're the one person I will[n]never, ever forgive!",
    "at": [
     "3B94"
    ],
@@ -1437,7 +1437,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "…おっとっ！",
-   "en": "",
+   "en": "...Whoops!",
    "at": [
     "3E25"
    ],
@@ -1464,7 +1464,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…き、消えたっ！",
-   "en": "",
+   "en": "...H-he vanished!",
    "at": [
     "4028"
    ],
@@ -1491,7 +1491,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "…私は無益な戦いはしない[n]主義でね。",
-   "en": "",
+   "en": "...I make it a rule never to[n]fight a pointless battle,[n]you see.",
    "at": [
     "4297",
     "42BB"
@@ -1520,7 +1520,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…逃げるのか、[n]ランドールっ！！",
-   "en": "",
+   "en": "...Running away, Randall!?",
    "at": [
     "44E3",
     "44FD"
@@ -1549,7 +1549,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "君たちが強いことは[n]十分にわかっています。",
-   "en": "",
+   "en": "I am well aware that you are[n]all strong.",
    "at": [
     "4585",
     "45A3"
@@ -1578,7 +1578,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "こんな所で戦って[n]死にたくはありませんからね。",
-   "en": "",
+   "en": "And I have no wish to fight in[n]such a place and die, you see.",
    "at": [
     "45FF",
     "461B"
@@ -1607,7 +1607,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "それじゃ私は失礼しますよ。[n]この後行われる殺戮ショーを[n]楽しみたいのでね。",
-   "en": "",
+   "en": "Now, if you will excuse me. I[n]wish to enjoy the slaughter[n]show that is about to begin.",
    "at": [
     "467D",
     "46A3",
@@ -1638,7 +1638,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "それでは縁があったら[n]また会いましょう、諸君。",
-   "en": "",
+   "en": "Well then, if fate allows, let[n]us meet again, one and all.",
    "at": [
     "4721",
     "4741"
@@ -1667,7 +1667,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…待てっ、[n]ランドール！！",
-   "en": "",
+   "en": "...Wait, Randall!!",
    "at": [
     "4B8E",
     "4BA4"
@@ -1695,7 +1695,7 @@
    "speaker": "兵士の声",
    "box": "dialogue",
    "jp": "マーシュ様より作戦開始の号令が出された！",
-   "en": "",
+   "en": "Marsh-sama has given the order to begin the[n]operation!",
    "at": [
     "4C54"
    ],
@@ -1722,7 +1722,7 @@
    "speaker": "兵士の声",
    "box": "dialogue",
    "jp": "第一機甲部隊から第三機甲部隊まで、[n]各自持ち場につき作戦開始行動を開始ッ！",
-   "en": "",
+   "en": "1st through 3rd Armored Units, take up your[n]posts and begin operations!",
    "at": [
     "4D0F",
     "4D3D"
@@ -1751,7 +1751,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…んっ？[n]なんの合図！？",
-   "en": "",
+   "en": "...Huh? What's that signal!?",
    "at": [
     "4F13",
     "4F27"
@@ -1780,7 +1780,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "とりあえず外に出てみようぜ、[n]ここにいたんじゃ状況が[n]わからねぇ！！",
-   "en": "",
+   "en": "Let's get outside for now. We[n]ain't gonna know what's goin' on[n]if we stay in here!!",
    "at": [
     "4FA4",
     "4FCC",

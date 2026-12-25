@@ -19,7 +19,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "すみません！[n]出国許可証ください！",
-   "en": "",
+   "en": "Excuse me! Exit[n]permits, please!",
    "at": [
     "013C",
     "0154"
@@ -47,7 +47,7 @@
    "speaker": "係官デニス",
    "box": "dialogue",
    "jp": "出国許可証かい？",
-   "en": "",
+   "en": "Exit permits, is it?",
    "at": [
     "01F7"
    ],
@@ -74,7 +74,7 @@
    "speaker": "係官デニス",
    "box": "dialogue",
    "jp": "それじゃあ、そこの机の書類に必要事項を書いて、[n]身分証明書といっしょに提出してくれ。",
-   "en": "",
+   "en": "Then fill in the form on that desk and hand it[n]in together with your identification papers.",
    "at": [
     "0296",
     "02D0"
@@ -103,7 +103,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "えっ……、身分証明書？[n]それってなんなの？",
-   "en": "",
+   "en": "Huh? Identification papers?[n]What are those?",
    "at": [
     "0331",
     "0353"
@@ -132,7 +132,7 @@
    "speaker": "係官デニス",
    "box": "dialogue",
    "jp": "君たちがこの国の民であることを確認するための[n]証明書だよ。",
-   "en": "",
+   "en": "Papers that confirm you're citizens of this[n]country.",
    "at": [
     "03F4",
     "042C"
@@ -161,7 +161,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "（ねえ、レインさん、[n]身分証明書持ってる？）",
-   "en": "",
+   "en": "(Hey, Layne-san, do you have[n]any identification papers?)",
    "at": [
     "04B1",
     "04D1"
@@ -190,7 +190,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "（持ってるわけないだろ、[n]そんなもの）",
-   "en": "",
+   "en": "(Of course I don't. Who carries[n]that stuff?)",
    "at": [
     "0556",
     "057A"
@@ -219,7 +219,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "（ミュウは…[n]持ってるわけないか…）",
-   "en": "",
+   "en": "(And May... No, you couldn't[n]have any...)",
    "at": [
     "05F5",
     "060D"
@@ -248,7 +248,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "（ごめんなさい…）",
-   "en": "",
+   "en": "(I am sorry...)",
    "at": [
     "0692"
    ],
@@ -275,7 +275,7 @@
    "speaker": "係官デニス",
    "box": "dialogue",
    "jp": "君たち、[n]まさか証明書を持っていないんじゃあ……",
-   "en": "",
+   "en": "Don't tell me you kids haven't got any papers...",
    "at": [
     "0742",
     "0756"
@@ -304,7 +304,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "い、いや！！",
-   "en": "",
+   "en": "N-no, we do!!",
    "at": [
     "07EB"
    ],
@@ -331,7 +331,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…すみません、ちょっと家に[n]忘れてきたみたいで…。",
-   "en": "",
+   "en": "...Sorry, sir, I guess I left[n]them at home...",
    "at": [
     "0866",
     "088C"
@@ -360,7 +360,7 @@
    "speaker": "係官デニス",
    "box": "dialogue",
    "jp": "そうかい…でもそれじゃあ、[n]出国許可証は発行できないなぁ。",
-   "en": "",
+   "en": "I see... But in that case, I can't issue you any[n]exit permits.",
    "at": [
     "0931",
     "0957"
@@ -389,7 +389,7 @@
    "speaker": "係官デニス",
    "box": "dialogue",
    "jp": "これはアークランド様が定めた決まり、[n]絶対に破ることはできないんだ。",
-   "en": "",
+   "en": "That's the rule Arkland-sama laid down, and it[n]can't be broken for anyone.",
    "at": [
     "0A04",
     "0A34"
@@ -418,7 +418,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…アークランド様？",
-   "en": "",
+   "en": "...Arkland-sama?",
    "at": [
     "0A8F"
    ],
@@ -445,7 +445,7 @@
    "speaker": "係官デニス",
    "box": "dialogue",
    "jp": "町の北側に大きなお屋敷があるだろ？[n]あれがこの町を治める、アークランド様の[n]お屋敷さ。",
-   "en": "",
+   "en": "You know the big mansion in the north of[n]town? That belongs to Arkland-sama, who[n]runs this place.",
    "at": [
     "0B30",
     "0B5E",
@@ -476,7 +476,7 @@
    "speaker": "係官デニス",
    "box": "dialogue",
    "jp": "アークランド様は他国との[n]貿易を一手に引き受けている商人。",
-   "en": "",
+   "en": "Arkland-sama is a merchant. All the trade with[n]other countries goes through his hands.",
    "at": [
     "0C29",
     "0C4D"
@@ -505,7 +505,7 @@
    "speaker": "係官デニス",
    "box": "dialogue",
    "jp": "フェアルードのお偉いさんとも交友のある、[n]この町の実力者さ。",
-   "en": "",
+   "en": "He's on friendly terms with the bigwigs in[n]Fairoud, too. He's the most powerful man[n]in town.",
    "at": [
     "0CFC",
     "0D30"
@@ -534,7 +534,7 @@
    "speaker": "係官デニス",
    "box": "dialogue",
    "jp": "悪いがちゃんと証明書を持ってこないと、[n]出港許可を出すわけにはいかないねぇ。",
-   "en": "",
+   "en": "Sorry, but unless you bring me proper papers, I[n]can't give you leave to sail.",
    "at": [
     "0DD1",
     "0E03"
@@ -563,7 +563,7 @@
    "speaker": "係官デニス",
    "box": "dialogue",
    "jp": "身分証明書がなければ、[n]出国許可証は発行できないよ。",
-   "en": "",
+   "en": "Without identification papers, I can't issue an[n]exit permit.",
    "at": [
     "0ED1",
     "0EF3"
@@ -591,7 +591,7 @@
    "speaker": "ガウイン",
    "box": "dialogue",
    "jp": "おい、あんた、[n]昨日頼んでおいた出国許可証できてるか？",
-   "en": "",
+   "en": "Hey, you! Is that exit permit I asked for[n]yesterday ready?",
    "at": [
     "0FAF",
     "0FC9"
@@ -620,7 +620,7 @@
    "speaker": "係官デニス",
    "box": "dialogue",
    "jp": "申し訳ありません、当方の書類の手違いで、[n]まだ手続きが終わってないんですよ。",
-   "en": "",
+   "en": "I'm terribly sorry, sir. There was a mix-up with[n]the forms on our end, and it's still being[n]processed.",
    "at": [
     "1084",
     "10B8"
@@ -649,7 +649,7 @@
    "speaker": "ガウイン",
    "box": "dialogue",
    "jp": "なんだと！[n]今日までにできるって、[n]この前言ったじゃねぇか！",
-   "en": "",
+   "en": "What!? You told me it'd be ready by today!",
    "at": [
     "116D",
     "1183",
@@ -680,7 +680,7 @@
    "speaker": "係官デニス",
    "box": "dialogue",
    "jp": "ええ、ですが、[n]こちらにも都合というものがありまして……",
-   "en": "",
+   "en": "Yes, sir, but we do have our own circumstances[n]to consider...",
    "at": [
     "1252",
     "126C"
@@ -709,7 +709,7 @@
    "speaker": "ガウイン",
    "box": "dialogue",
    "jp": "あんたの都合なんか聞いちゃいないんだよ、[n]もしワシが船に乗り遅れたら、[n]あんたどう責任取るつもりだね？",
-   "en": "",
+   "en": "I don't give a hoot about your circumstances![n]If I miss my ship, how are you going to make it[n]up to me, eh?",
    "at": [
     "1332",
     "1366",
@@ -740,7 +740,7 @@
    "speaker": "係官デニス",
    "box": "dialogue",
    "jp": "そ、そう言われましても……。",
-   "en": "",
+   "en": "W-well, when you put it like that, sir...",
    "at": [
     "1441"
    ],
@@ -766,7 +766,7 @@
    "speaker": "シオン",
    "box": "dialogue",
    "jp": "……もう過去を振り返るのはよそう、クレア。[n]東の大陸、エストリアで僕たちの新しい未来を[n]ともにつくろうじゃないか。",
-   "en": "",
+   "en": "Let's stop looking back at the past, Claire.[n]Let's build a new future together, in Estoria,[n]the eastern continent.",
    "at": [
     "14FB",
     "1531",
@@ -797,7 +797,7 @@
    "speaker": "シオン",
    "box": "dialogue",
    "jp": "クレア……[n]大好きだよ……。",
-   "en": "",
+   "en": "Claire... I love you so much...",
    "at": [
     "161D",
     "1633"
@@ -825,7 +825,7 @@
    "speaker": "クレア",
    "box": "dialogue",
    "jp": "ありがとう、シオン……、[n]私、とってもうれしいわ……。",
-   "en": "",
+   "en": "Thank you, Sion... You've made me so happy...",
    "at": [
     "16E1",
     "1705"
@@ -854,7 +854,7 @@
    "speaker": "クレア",
    "box": "dialogue",
    "jp": "シオン……、[n]私、一生あなたについて行く……。",
-   "en": "",
+   "en": "Sion... I'll follow you for the rest of my life...",
    "at": [
     "17BD",
     "17D5"
@@ -882,7 +882,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "はぁ……、[n]なんでアークランドさんは、[n]今頃になって私なんかを……。",
-   "en": "",
+   "en": "Haah... Why would Arkland-san[n]want someone like me, after[n]all this time...?",
    "at": [
     "1871",
     "1887",
@@ -913,7 +913,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "カッシュ教えて……、こんな時[n]私はどうしたらいいの……？",
-   "en": "",
+   "en": "Tell me, Cash... What should I[n]do at a time like this...?",
    "at": [
     "1906",
     "192E"
@@ -942,7 +942,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "はあ……、[n]ニーチャとタップったら、[n]いったいどこに行ったの[n]かしら……。",
-   "en": "",
+   "en": "Haah... Nicha and Tapp... Where[n]in the world have those two[n]gone...?",
    "at": [
     "19C2",
     "19D8",
@@ -975,7 +975,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "あんなに一人じゃ出かけない[n]ように言っておいたのに……。",
-   "en": "",
+   "en": "And after I told them so many[n]times not to go out alone...",
    "at": [
     "1A67",
     "1A8D"
@@ -1003,7 +1003,7 @@
    "speaker": "船員バギー",
    "box": "dialogue",
    "jp": "ぶつ、ぶつ、ぶつ……[n]こちとら朝から荷の積み降ろしをしてるってのに、[n]アークランドさん、応援もよこしてくんねぇ。",
-   "en": "",
+   "en": "Grumble, grumble... Here I am unloadin' cargo[n]since mornin', and that Arkland-san won't even[n]send me a hand.",
    "at": [
     "1B4B",
     "1B6B",
@@ -1034,7 +1034,7 @@
    "speaker": "船員バギー",
    "box": "dialogue",
    "jp": "まったく、オレっち荷物運びやるために[n]船乗りになったんじゃねぇっての。",
-   "en": "",
+   "en": "Sheesh, I didn't turn sailor just to go luggin'[n]boxes around.",
    "at": [
     "1C64",
     "1C94"
@@ -1063,7 +1063,7 @@
    "speaker": "船員バギー",
    "box": "dialogue",
    "jp": "ぶつ、ぶつ……[n]ふ～うっ、まったくこの町は船乗りを[n]いったいなんだと思ってやがるんだ！",
-   "en": "",
+   "en": "Grumble, grumble... Whew! What the heck does[n]this town take us sailors for, anyway!?",
    "at": [
     "1D54",
     "1D6E",
@@ -1093,7 +1093,7 @@
    "speaker": "タータ",
    "box": "dialogue",
    "jp": "すやすや……",
-   "en": "",
+   "en": "Zzz... zzz...",
    "at": [
     "1E55"
    ],
@@ -1119,7 +1119,7 @@
    "speaker": "ゴーゲン",
    "box": "dialogue",
    "jp": "ここブーイッドは、私達のような稼ぎの[n]少ない者にとっちゃあ、とても住みにくい町だ…。",
-   "en": "",
+   "en": "For people like us, who don't earn much, Booid is[n]a very hard town to live in...",
    "at": [
     "1F01",
     "1F31"
@@ -1148,7 +1148,7 @@
    "speaker": "ゴーゲン",
    "box": "dialogue",
    "jp": "ここでは金を持つことが絶対的権力であり、[n]それを持たぬものは彼らの掌で踊らされ、[n]細々とした生活を送るしかない。",
-   "en": "",
+   "en": "Here, having money is absolute power. Those[n]without it dance in the palms of those who have[n]it, and scrape out a meager living.",
    "at": [
     "1FF2",
     "2026",
@@ -1179,7 +1179,7 @@
    "speaker": "ゴーゲン",
    "box": "dialogue",
    "jp": "……わ、私は男として恥ずかしいよ！[n]女房、子供に食事も満足にさせてやれないなんて。",
-   "en": "",
+   "en": "I-I'm ashamed of myself as a man! I can't even[n]feed my wife and children properly.",
    "at": [
     "2109",
     "2137"
@@ -1208,7 +1208,7 @@
    "speaker": "ゴーゲン",
    "box": "dialogue",
    "jp": "も、もう少し私に甲斐性があれば、[n]エレンやタータにひもじい思いなど[n]させずにすむものを…。",
-   "en": "",
+   "en": "If... if only I were a better provider, Ellen and[n]Tata would never have to go hungry...",
    "at": [
     "2203",
     "222F",
@@ -1238,7 +1238,7 @@
    "speaker": "エレン",
    "box": "dialogue",
    "jp": "お父さんはあんなこと言ってるけど、[n]私は別に貧しいことを恨んだり[n]悲しんだりしてません。",
-   "en": "",
+   "en": "My father says those things, but I don't resent[n]being poor, and it doesn't make me sad.",
    "at": [
     "230F",
     "233D",
@@ -1269,7 +1269,7 @@
    "speaker": "エレン",
    "box": "dialogue",
    "jp": "だってお金なんて所詮、欲深い人間の手によって[n]作られた価値観でしかないでしょ？",
-   "en": "",
+   "en": "After all, money is only a value made up by[n]greedy human hands, isn't it?",
    "at": [
     "240C",
     "2444"
@@ -1298,7 +1298,7 @@
    "speaker": "エレン",
    "box": "dialogue",
    "jp": "私はむしろ、そんなものに振り回されず、[n]鳥や動物達のように欲に捕らわれることなく[n]生きていけることに感謝したいくらいです。",
-   "en": "",
+   "en": "If anything, I'm grateful we can live like the[n]birds and beasts, not ruled by money or caught[n]up in greed.",
    "at": [
     "24F5",
     "2527",
@@ -1329,7 +1329,7 @@
    "speaker": "エレン",
    "box": "dialogue",
    "jp": "ひときれのパンを美味しいと食べる人もいれば、[n]どんな豪華なディナーを出しても[n]文句を言う人もいる。",
-   "en": "",
+   "en": "Some people enjoy a single slice of bread. Others[n]complain however grand a dinner you set in front[n]of them.",
    "at": [
     "261F",
     "2657",
@@ -1360,7 +1360,7 @@
    "speaker": "エレン",
    "box": "dialogue",
    "jp": "私達は、たとえどんな立場であろうとも[n]前者を選べる人間になりたい……そう思います。",
-   "en": "",
+   "en": "Whatever our station in life, I'd like us to be[n]people who can choose to be the former... That's[n]how I feel.",
    "at": [
     "2726",
     "2756"
@@ -1388,7 +1388,7 @@
    "speaker": "エバーズ",
    "box": "dialogue",
    "jp": "北の方に大きな屋敷が見えるだろ？[n]あれがこの町を牛耳る、アークランドの屋敷さ。",
-   "en": "",
+   "en": "See the big mansion up north? That's Arkland's[n]place. He's got this whole town under his thumb.",
    "at": [
     "2822",
     "284E"
@@ -1417,7 +1417,7 @@
    "speaker": "エバーズ",
    "box": "dialogue",
    "jp": "わしらがいくら働いても、どんなに観光客が[n]たくさん来ても、儲かるのはアークランドの[n]奴ばかりで、我々町民は彼から雀の涙ほどの[n]給料を貰うだけ。",
-   "en": "",
+   "en": "However hard we work, however many tourists[n]turn up, Arkland's the only one who profits. All[n]he pays us townsfolk is a pittance.",
    "at": [
     "290D",
     "2941",
@@ -1450,7 +1450,7 @@
    "speaker": "エバーズ",
    "box": "dialogue",
    "jp": "しかし不思議なのは、なぜアークランドの奴が、[n]あれだけの財を一代で築いたかなんだよな。[n]わずか１０年前はオレと同じ、ただの船乗り[n]だったんだぜ？",
-   "en": "",
+   "en": "What beats me is how Arkland made a fortune like[n]that in one lifetime. Only 10 years ago he was a[n]plain old sailor, same as me!",
    "at": [
     "2A4C",
     "2A84",
@@ -1483,7 +1483,7 @@
    "speaker": "エバーズ",
    "box": "dialogue",
    "jp": "は～ぁ、バカバカしくて仕事をする気にも[n]なれねぇ。[n]今日は休みだ、休みだ。",
-   "en": "",
+   "en": "Haaah... It's all so stupid, I can't even be[n]bothered to work. I'm taking the day off.[n]Day off!",
    "at": [
     "2B98",
     "2BCA",
@@ -1513,7 +1513,7 @@
    "speaker": "クオート",
    "box": "dialogue",
    "jp": "バート、[n]お行儀よく、座って待っていなさい。",
-   "en": "",
+   "en": "Bart, sit down and wait, like a good boy.",
    "at": [
     "2C96",
     "2CAA"
@@ -1542,7 +1542,7 @@
    "speaker": "クオート",
    "box": "dialogue",
    "jp": "昔はタマゴなんて安い食べ物[n]だったんだがね……。",
-   "en": "",
+   "en": "Eggs used to be such a cheap thing to eat,[n]you know...",
    "at": [
     "2D6A",
     "2D90"
@@ -1571,7 +1571,7 @@
    "speaker": "クオート",
    "box": "dialogue",
    "jp": "「黄昏し週末」後のタマゴ不足の時に、外国から[n]高いタマゴを買うようになって以来、すっかり[n]高級な食べ物になってしまった。",
-   "en": "",
+   "en": "In the egg shortage after the Twilight[n]Weekend, we started buying pricey foreign[n]ones. They've been a luxury ever since.",
    "at": [
     "2E37",
     "2E6F",
@@ -1602,7 +1602,7 @@
    "speaker": "クオート",
    "box": "dialogue",
    "jp": "それにしても外国産のタマゴって、[n]どうしてこんなに高いんだろうね？",
-   "en": "",
+   "en": "Still, I wonder why foreign eggs cost so much?",
    "at": [
     "2F56",
     "2F82"
@@ -1630,7 +1630,7 @@
    "speaker": "バート",
    "box": "dialogue",
    "jp": "わ～い、わ～い！[n]今日はママ特製のオムライスだ！",
-   "en": "",
+   "en": "Yay, yay! It's Mommy's special omelet rice today!",
    "at": [
     "3039",
     "3055"
@@ -1658,7 +1658,7 @@
    "speaker": "リーン",
    "box": "dialogue",
    "jp": "……せっせ、せっせ！[n]ひさしぶりのタマゴ料理ですものね、[n]腕によりをかけて、美味しいオムライスを[n]つくらなくっちゃ。",
-   "en": "",
+   "en": "...Busy, busy! It's been so long since we had[n]eggs. I'll have to pull out all the stops and make[n]a really tasty omelet rice.",
    "at": [
     "3111",
     "3131",
@@ -1691,7 +1691,7 @@
    "speaker": "リーン",
    "box": "dialogue",
    "jp": "ほんとうは、バートに毎日タマゴを食べさせて[n]あげたいのよ。",
-   "en": "",
+   "en": "To tell you the truth, I wish I could give Bart[n]eggs every single day.",
    "at": [
     "323F",
     "3275"
@@ -1720,7 +1720,7 @@
    "speaker": "リーン",
    "box": "dialogue",
    "jp": "でもタマゴって高価な食べ物でしょ？",
-   "en": "",
+   "en": "But eggs are expensive, aren't they?",
    "at": [
     "3314"
    ],
@@ -1747,7 +1747,7 @@
    "speaker": "リーン",
    "box": "dialogue",
    "jp": "だから月に１度だけタマゴの日を決めて、[n]その日だけは美味しいタマゴをみんなで[n]食べることにしてるの。",
-   "en": "",
+   "en": "So we picked one day a month to be Egg Day. On[n]that day, and only that day, we all sit down to[n]some nice, tasty eggs.",
    "at": [
     "33C7",
     "33F9",
@@ -1778,7 +1778,7 @@
    "speaker": "ガーナ",
    "box": "dialogue",
    "jp": "町の人の中にはアークランド様のことを[n]悪く言う者もいますが、それは間違った解釈です。[n]旦那様は、本当はとっても優しいお方ですの。",
-   "en": "",
+   "en": "Some of the townsfolk speak ill of Arkland-sama,[n]but they've got him all wrong. The master is[n]truly a very kind man.",
    "at": [
     "34DD",
     "350D",
@@ -1809,7 +1809,7 @@
    "speaker": "ガーナ",
    "box": "dialogue",
    "jp": "旦那様の言うとおりにしていれば、[n]食べ物にも衣料にも、もちろんタマゴにも[n]困らない。",
-   "en": "",
+   "en": "As long as you do what the master says, you'll[n]never want for food or clothing. Or for[n]eggs, of course.",
    "at": [
     "3602",
     "362E",
@@ -1840,7 +1840,7 @@
    "speaker": "ガーナ",
    "box": "dialogue",
    "jp": "だから私達家族は、アークランド様がこの町の[n]領主になられて以来、ずっとお仕えしていますの。",
-   "en": "",
+   "en": "That is why our family has served Arkland-sama[n]ever since he became lord of this town.",
    "at": [
     "36FB",
     "3731"
@@ -1869,7 +1869,7 @@
    "speaker": "ガーナ",
    "box": "dialogue",
    "jp": "毎日美味しいタマゴが食べられるのは、[n]アークランド様のおかげ。[n]これはアークランド様に永遠の忠誠を[n]誓った者だけに与えられた特権ですわ。",
-   "en": "",
+   "en": "We eat delicious eggs every day, all thanks to[n]Arkland-sama. It's a privilege for those who've[n]sworn him their eternal loyalty.",
    "at": [
     "37FB",
     "382B",
@@ -1901,7 +1901,7 @@
    "speaker": "ミリモア",
    "box": "dialogue",
    "jp": "私達のような力も持たない一町民が、[n]何の心配も不安も抱くことなく、[n]平穏無事に生きていく術、",
-   "en": "",
+   "en": "How can powerless townsfolk like us live out our[n]lives in peace, without a single worry or fear?",
    "at": [
     "3941",
     "396F",
@@ -1932,7 +1932,7 @@
    "speaker": "ミリモア",
    "box": "dialogue",
    "jp": "それは己が生活を営む場所において、最も力を[n]持つ者にへつらい従って生きて行くこと。",
-   "en": "",
+   "en": "By fawning on whoever holds the most power in[n]the place where we live, and doing as they say.",
    "at": [
     "3A44",
     "3A7A"
@@ -1961,7 +1961,7 @@
    "speaker": "ミリモア",
    "box": "dialogue",
    "jp": "だって、所詮この世には支配する者とされる者の[n]２種類の人間しかいない訳じゃない。",
-   "en": "",
+   "en": "After all, there are only two kinds of people[n]in this world. Those who rule, and those who[n]are ruled.",
    "at": [
     "3B33",
     "3B6B"
@@ -1990,7 +1990,7 @@
    "speaker": "ミリモア",
    "box": "dialogue",
    "jp": "それならいち早く自分の立場を把握し、分相応の[n]生き方を見つけた方が幸せに決まっているわ。",
-   "en": "",
+   "en": "So of course you'll be happier if you learn your[n]place early, and find a way of life that suits it.",
    "at": [
     "3C20",
     "3C58"
@@ -2019,7 +2019,7 @@
    "speaker": "ミリモア",
    "box": "dialogue",
    "jp": "動物や鳥、魚や虫の世界にだって強弱関係が[n]あるでしょ？",
-   "en": "",
+   "en": "Even among beasts and birds, fish and[n]insects, there are the strong and the weak,[n]aren't there?",
    "at": [
     "3D20",
     "3D54"
@@ -2048,7 +2048,7 @@
    "speaker": "ミリモア",
    "box": "dialogue",
    "jp": "私達は生き物として当然の生き方をしているだけ。",
-   "en": "",
+   "en": "We're only living the way any living thing[n]naturally does.",
    "at": [
     "3DF3"
    ],
@@ -2074,7 +2074,7 @@
    "speaker": "召使いメリーナ",
    "box": "dialogue",
    "jp": "せっせ、せっせ……[n]ああ、早く掃除を終わらせないと[n]アークランド様が婚約者を連れて来て[n]しまいますわ！",
-   "en": "",
+   "en": "Busy, busy... Oh, I must finish the cleaning[n]quickly, or Arkland-sama will be back with his[n]fiancee!",
    "at": [
     "3EC7",
     "3EE5",
@@ -2107,7 +2107,7 @@
    "speaker": "召使いメリーナ",
    "box": "dialogue",
    "jp": "アークランド様に愛されるなんて……[n]ああ、なんて相手の女性は幸せなんだろう……。",
-   "en": "",
+   "en": "To be loved by Arkland-sama... Ahh, what a lucky[n]woman she must be...",
    "at": [
     "3FEF",
     "401D"
@@ -2135,7 +2135,7 @@
    "speaker": "料理長カッポ",
    "box": "dialogue",
    "jp": "今日のディナーは大変だぞ！[n]もしアークランド様の御機嫌を損ねる[n]ようなものを作りでもしたら……。",
-   "en": "",
+   "en": "Today's dinner is serious business! If I[n]make anything that puts Arkland-sama in a[n]bad mood...",
    "at": [
     "40ED",
     "4113",
@@ -2166,7 +2166,7 @@
    "speaker": "料理長カッポ",
    "box": "dialogue",
    "jp": "うう……考えただけでも冷や汗が出てくる……。[n]よし、今日は材料選びから気合いを[n]いれなくては！",
-   "en": "",
+   "en": "Urgh... Just thinking about it brings me out in a[n]cold sweat... Right! Today I go all out, starting[n]with the ingredients!",
    "at": [
     "41F8",
     "4230",
@@ -2197,7 +2197,7 @@
    "speaker": "料理長カッポ",
    "box": "dialogue",
    "jp": "前菜のタマゴ料理は何がいいかな……。[n]トリフュと黄身の和え物にするか……[n]それとも、ゆで卵と野菜のサラダにするか……[n]……う～ん、迷うなぁ。",
-   "en": "",
+   "en": "What egg dish for the starter...? Egg yolk[n]tossed with truffles... Or a boiled egg and[n]vegetable salad... Hmm, decisions, decisions.",
    "at": [
     "430C",
     "433C",
@@ -2229,7 +2229,7 @@
    "speaker": "ディプル",
    "box": "dialogue",
    "jp": "ふぇ～ん……[n]どこかで身分証明書を落としたせいで、[n]ラファールの町に帰れなくなっちゃったよぉ。",
-   "en": "",
+   "en": "Waaah... I dropped my identification papers[n]somewhere, and now I can't get home to Rafale!",
    "at": [
     "4456",
     "446E",
@@ -2260,7 +2260,7 @@
    "speaker": "ディプル",
    "box": "dialogue",
    "jp": "たまには旅行もいいかなって、[n]奮発してこんな遠くまで遊びにきたのに……！",
-   "en": "",
+   "en": "I thought a trip might be nice for once, so I[n]splurged and came all this way for some fun...!",
    "at": [
     "455B",
     "4583"
@@ -2289,7 +2289,7 @@
    "speaker": "ディプル",
    "box": "dialogue",
    "jp": "やっぱり休みは家でゴロゴロしてればよかった。",
-   "en": "",
+   "en": "I should've spent my vacation lazing around at[n]home after all.",
    "at": [
     "4640"
    ],
@@ -2316,7 +2316,7 @@
    "speaker": "ディプル",
    "box": "dialogue",
    "jp": "なんでこの国は船に乗るのにこんな面倒くさい[n]規律を設けてるんだ……。[n]おかげでおいらは一生……帰れない……。",
-   "en": "",
+   "en": "Why's this country got such a pain of a rule[n]just to get on a ship...? Thanks to that, I'll[n]never... ever... get home...",
    "at": [
     "470A",
     "4740",
@@ -2347,7 +2347,7 @@
    "speaker": "ディプル",
    "box": "dialogue",
    "jp": "……いや、帰るんだ、帰るんだ！",
-   "en": "",
+   "en": "...No! I'm going home! I'm going home!",
    "at": [
     "481D"
    ],
@@ -2374,7 +2374,7 @@
    "speaker": "ディプル",
    "box": "dialogue",
    "jp": "どんな手段を使ってでも帰ってやるからな！！",
-   "en": "",
+   "en": "I'm getting home, whatever it takes!!",
    "at": [
     "48CE"
    ],
@@ -2400,7 +2400,7 @@
    "speaker": "エドゥ",
    "box": "dialogue",
    "jp": "まったく家の女どもは……[n]あんなケチなオヤジにゴマをするため、[n]毎日屋敷に掃除や洗濯、炊事の手伝いに行きおる。",
-   "en": "",
+   "en": "Honestly, the women in my house... Off to the[n]mansion every day to cook, clean and wash, just[n]to butter up that old skinflint.",
    "at": [
     "4996",
     "49BA",
@@ -2431,7 +2431,7 @@
    "speaker": "エドゥ",
    "box": "dialogue",
    "jp": "まったく、あいつらには人間としての[n]プライドはないのか！？",
-   "en": "",
+   "en": "Honestly, haven't they got any pride as human[n]beings!?",
    "at": [
     "4AA9",
     "4AD7"
@@ -2460,7 +2460,7 @@
    "speaker": "エドゥ",
    "box": "dialogue",
    "jp": "オレはあの２人が目を覚ますまでは、[n]ぜったいに口をきかんぞ！",
-   "en": "",
+   "en": "Until those two open their eyes, I'm not[n]speaking a single word to them!",
    "at": [
     "4B7E",
     "4BAC"
@@ -2489,7 +2489,7 @@
    "speaker": "エドゥ",
    "box": "dialogue",
    "jp": "オレにだって男としてのプライドがあるからな、[n]たとえ死んでも、アークランドの言うことなんぞ[n]聞くものか！！",
-   "en": "",
+   "en": "I've got my pride as a man, too. I'd sooner die[n]than do a thing that Arkland says!!",
    "at": [
     "4C60",
     "4C98",
@@ -2519,7 +2519,7 @@
    "speaker": "警備兵ジャムル",
    "box": "dialogue",
    "jp": "しかしアークランド様もうまい商売を[n]考えたもんだ。",
-   "en": "",
+   "en": "You've got to hand it to Arkland-sama, though.[n]He sure dreamed up a nice little business.",
    "at": [
     "4D84",
     "4DB2"
@@ -2548,7 +2548,7 @@
    "speaker": "警備兵ジャムル",
    "box": "dialogue",
    "jp": "この町の人間がタマゴ好きなのにつけ込んで、[n]エストリアから安いタマゴを輸入して[n]高く売りさばく。",
-   "en": "",
+   "en": "He knows how this town loves its eggs. So he[n]brings in cheap ones from Estoria and sells them[n]at a high price.",
    "at": [
     "4E59",
     "4E8F",
@@ -2579,7 +2579,7 @@
    "speaker": "警備兵ジャムル",
    "box": "dialogue",
    "jp": "そしてその差益を取り込むだけで、[n]これだけの富を築くとはね。",
-   "en": "",
+   "en": "And just by pocketing the difference, he's[n]built up a fortune like this.",
    "at": [
     "4F66",
     "4F92"
@@ -2608,7 +2608,7 @@
    "speaker": "警備兵ジャムル",
    "box": "dialogue",
    "jp": "まさに金のタマゴとは、このことだ。",
-   "en": "",
+   "en": "If that's not a golden egg, I don't know what is.",
    "at": [
     "5045"
    ],
@@ -2635,7 +2635,7 @@
    "speaker": "警備兵ジャムル",
    "box": "dialogue",
    "jp": "我々にはアークランド様のような商才は[n]ないからな。[n]アークランド様に従って、甘い汁を[n]吸っているのが性に合っているのさ。",
-   "en": "",
+   "en": "We don't have Arkland-sama's head for business.[n]Following him around and getting a taste of the[n]gravy suits us just fine.",
    "at": [
     "510B",
     "513B",
@@ -2667,7 +2667,7 @@
    "speaker": "警備兵ウェルド",
    "box": "dialogue",
    "jp": "ガモン様が執事としてこの屋敷に来られてから、[n]アークランド様が少し変わったような気が[n]するんだよな。",
-   "en": "",
+   "en": "Ever since Gamon-sama came to this mansion[n]as butler, it feels like Arkland-sama's[n]changed a little.",
    "at": [
     "5247",
     "527F",
@@ -2697,7 +2697,7 @@
    "speaker": "ウェルド",
    "box": "dialogue",
    "jp": "なんかこう、男らしくなったというか……。",
-   "en": "",
+   "en": "He's sort of... I don't know, more of a man...",
    "at": [
     "5352"
    ],
@@ -2724,7 +2724,7 @@
    "speaker": "警備兵ウェルド",
    "box": "dialogue",
    "jp": "アークランド様は商才はあっても、[n]女の事となるとからっきしだと思っていたのに。",
-   "en": "",
+   "en": "I always figured Arkland-sama had a head[n]for business, but was hopeless when it[n]came to women.",
    "at": [
     "541E",
     "544A"
@@ -2753,7 +2753,7 @@
    "speaker": "ウェルド",
    "box": "dialogue",
    "jp": "好きな女をさらいに行くなんて、[n]なかなかカッコいいじゃねえか、[n]アークランド様！",
-   "en": "",
+   "en": "And now he goes and carries off the woman he[n]loves! Pretty cool of you, Arkland-sama!",
    "at": [
     "5509",
     "5533",
@@ -2784,7 +2784,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "心配するなよ。[n]君の母さんと弟はきっと[n]僕たちが助けてくるから！",
-   "en": "",
+   "en": "Don't worry. We'll save your[n]mother and your brother, I[n]promise!",
    "at": [
     "55E9",
     "5603",
@@ -2815,7 +2815,7 @@
    "speaker": "ニーチャ",
    "box": "dialogue",
    "jp": "う、うん……。[n]ありがとう……、お兄ちゃん……。",
-   "en": "",
+   "en": "O-okay... Thank you, mister...",
    "at": [
     "56CA",
     "56E4"
@@ -2844,7 +2844,7 @@
    "speaker": "ニーチャ",
    "box": "dialogue",
    "jp": "……お兄ちゃん、ママとタップを助けて……。",
-   "en": "",
+   "en": "...Please, mister, save Mommy and Tapp...",
    "at": [
     "57A7"
    ],
@@ -2871,7 +2871,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "本当にセディさんたち[n]だけで大丈夫ですか…？",
-   "en": "",
+   "en": "Sedon-san, will you two truly[n]be all right by yourselves...?",
    "at": [
     "584D",
     "586D"
@@ -2900,7 +2900,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "心配しなくても大丈夫！[n]それよりミュウ…",
-   "en": "",
+   "en": "We'll be fine, don't worry! But[n]listen, May...",
    "at": [
     "58F2",
     "5914"
@@ -2929,7 +2929,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "ええ、わかっています。[n]この子のことは私達に[n]まかせてください。",
-   "en": "",
+   "en": "Yes, I understand. Please[n]leave this child to us.",
    "at": [
     "5961",
     "5983",
@@ -2960,7 +2960,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "大丈夫だよ、[n]お兄ちゃんっ！！",
-   "en": "",
+   "en": "We'll be fine, Big Brother!!",
    "at": [
     "5A24",
     "5A3C"
@@ -2989,7 +2989,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ああ、[n]ミュウ、ミリィ！！",
-   "en": "",
+   "en": "Right. May, Millie!!",
    "at": [
     "5A89",
     "5A9B"
@@ -3018,7 +3018,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "ここは私達に[n]まかせてください。",
-   "en": "",
+   "en": "Please leave things[n]here to us.",
    "at": [
     "5B2C",
     "5B44"
@@ -3047,7 +3047,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "セディさん達は早く[n]アークランドのところへ！",
-   "en": "",
+   "en": "Sedon-san, please hurry, both[n]of you! You must get to[n]Arkland!",
    "at": [
     "5B93",
     "5BB1"
@@ -3076,7 +3076,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "お兄ちゃん、あんな悪い奴、[n]軽くやっつけちゃって！",
-   "en": "",
+   "en": "Go beat up that big meanie,[n]Big Brother! It'll be a snap!",
    "at": [
     "5C45",
     "5C6B"
@@ -3105,7 +3105,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "分かってる。[n]きっと２人を助けてくるよ！",
-   "en": "",
+   "en": "I know. We'll save them both, I[n]promise!",
    "at": [
     "5CF0",
     "5D08"
@@ -3134,7 +3134,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "お兄ちゃん、気をつけてね。",
-   "en": "",
+   "en": "Be careful, Big Brother.",
    "at": [
     "5DA1"
    ],
@@ -3160,7 +3160,7 @@
    "speaker": "警備兵バイズ",
    "box": "dialogue",
    "jp": "この先は立ち入り禁止である。[n]なぜならこの先は……",
-   "en": "",
+   "en": "Beyond this point is off limits. The reason[n]being, beyond this point there's...",
    "at": [
     "5E5F",
     "5E87"
@@ -3189,7 +3189,7 @@
    "speaker": "警備兵バイズ",
    "box": "dialogue",
    "jp": "……おっと、口が滑るところだった。",
-   "en": "",
+   "en": "...Whoops, I nearly let it slip.",
    "at": [
     "5F32"
    ],
@@ -3216,7 +3216,7 @@
    "speaker": "警備兵バイズ",
    "box": "dialogue",
    "jp": "この先に何があるのかは教えられんが、[n]とにかく立入禁止なのだ！",
-   "en": "",
+   "en": "I can't tell you what's beyond this point, but[n]it's off limits, and that's that!",
    "at": [
     "5FF6",
     "6026"
@@ -3244,7 +3244,7 @@
    "speaker": "船員レイス",
    "box": "dialogue",
    "jp": "あの警備の男、[n]朝からあの場所に立ったまま、[n]１歩も動かねぇんだ。",
-   "en": "",
+   "en": "That guard's been standin' on that spot since[n]mornin'. Hasn't budged an inch.",
    "at": [
     "60D9",
     "60F3",
@@ -3275,7 +3275,7 @@
    "speaker": "船員レイス",
    "box": "dialogue",
    "jp": "もしかして俺達の仕事ぶりを見張ってんのかな？",
-   "en": "",
+   "en": "You think maybe he's keepin' an eye on how[n]we work?",
    "at": [
     "61C4"
    ],
@@ -3301,7 +3301,7 @@
    "speaker": "召使いカーサ",
    "box": "dialogue",
    "jp": "えっ、アークランド様ですか？[n]アークランド様は只今私用で、ミレム様宅に[n]出かけておりますわ。",
-   "en": "",
+   "en": "Pardon? Arkland-sama? He is out on private[n]business at the moment, at Mirem-sama's house.",
    "at": [
     "628D",
     "62B5",
@@ -3332,7 +3332,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "セディ、[n]今は後戻りしている暇はないぞ！",
-   "en": "",
+   "en": "Sedon, we've got no time to[n]turn back now!",
    "at": [
     "6372",
     "6386"
@@ -3361,7 +3361,7 @@
    "speaker": "ニーチャ",
    "box": "dialogue",
    "jp": "……すぅ、すぅ……ママぁ……",
-   "en": "",
+   "en": "...Zzz, zzz... Mommy...",
    "at": [
     "6444"
    ],
@@ -3388,7 +3388,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "……ニーチャさん、[n]気持ちよさそうに[n]寝てますわね。",
-   "en": "",
+   "en": "Nicha-san looks so very[n]peaceful, sleeping there.",
    "at": [
     "64CF",
     "64ED",
@@ -3419,7 +3419,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……これじゃ、この子に[n]ミリィの行方を聞いても[n]無駄だな…。",
-   "en": "",
+   "en": "...Well, no use asking this kid[n]where Millie went...",
    "at": [
     "6586",
     "65A8",
@@ -3478,7 +3478,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "あれ……？",
-   "en": "",
+   "en": "Huh...?",
    "at": [
     "670A"
    ],
@@ -3505,7 +3505,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……ミリィがいない……？",
-   "en": "",
+   "en": "...Millie's not here...?",
    "at": [
     "6751"
    ],
@@ -3532,7 +3532,7 @@
    "speaker": "ニーチャ",
    "box": "dialogue",
    "jp": "すやすや…。",
-   "en": "",
+   "en": "Zzz... zzz...",
    "at": [
     "6F2A"
    ],
@@ -3559,7 +3559,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ふぁ～あ、[n]やっと寝付いてくれた。",
-   "en": "",
+   "en": "*Yawn*... She's finally asleep.",
    "at": [
     "6FAA",
     "6FC0"
@@ -3588,7 +3588,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "とても悲しかったのでしょう。[n]お母様と弟さんのことが…。",
-   "en": "",
+   "en": "She must have been so very[n]sad... about her mother and[n]her brother.",
    "at": [
     "7045",
     "706D"
@@ -3644,7 +3644,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…お兄ちゃんたち、[n]大丈夫かな…。",
-   "en": "",
+   "en": "Think Big Brother and Layne[n]are okay...?",
    "at": [
     "7115",
     "7133"
@@ -3673,7 +3673,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…セディさんと[n]レインさんは強い方です。",
-   "en": "",
+   "en": "Sedon-san and Layne-san[n]are strong.",
    "at": [
     "717E",
     "7198"
@@ -3702,7 +3702,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "今は信じて待ちましょう…",
-   "en": "",
+   "en": "For now, let us believe in[n]them and wait...",
    "at": [
     "71ED"
    ],
@@ -3729,7 +3729,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "うん…。",
-   "en": "",
+   "en": "Yeah...",
    "at": [
     "7242"
    ],
@@ -3756,7 +3756,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…セディさんっ！？",
-   "en": "",
+   "en": "...Sedon-san!?",
    "at": [
     "73FF"
    ],
@@ -3783,7 +3783,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…ん……？[n]お兄ちゃんが[n]どうかしたの？",
-   "en": "",
+   "en": "Huh...? What about Big[n]Brother?",
    "at": [
     "7480",
     "7496",
@@ -3814,7 +3814,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "セディさんが危ない！",
-   "en": "",
+   "en": "Sedon-san is in danger!",
    "at": [
     "74F9"
    ],
@@ -3841,7 +3841,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "……えっ？[n]それってどういうこと！？",
-   "en": "",
+   "en": "...Huh? What do you mean, in[n]danger!?",
    "at": [
     "754A",
     "7560"

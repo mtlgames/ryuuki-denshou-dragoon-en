@@ -63,7 +63,7 @@
    "speaker": "道具屋ザクレ",
    "box": "dialogue",
    "jp": "もうお済みですか？[n]もっとよく品定めなすっても構わないんですよ。",
-   "en": "",
+   "en": "Finished already? You're quite welcome to take[n]your time and look things over, you know.",
    "at": [
     "047A",
     "0498"
@@ -152,7 +152,7 @@
    "speaker": "武器屋ビグザ",
    "box": "dialogue",
    "jp": "あらまあ、いらっしゃいまし！[n]ハイラッドが誇る名工による[n]匠の技をとくとご覧ください！",
-   "en": "",
+   "en": "My, my, welcome! Please feast your eyes on the[n]skill of Hailad's proud master craftsmen!",
    "at": [
     "074D",
     "0775",
@@ -183,7 +183,7 @@
    "speaker": "武器屋ビグザ",
    "box": "dialogue",
    "jp": "どうです、他ではちょっとマネできない[n]この細工は。[n]一度手に取ったら手放せないでしょう？[n]またいらしてくださいね！",
-   "en": "",
+   "en": "What do you think? Workmanship nobody else can[n]match. Once you pick it up, you can't put it[n]down, can you? Do come again!",
    "at": [
     "0863",
     "0893",
@@ -216,7 +216,7 @@
    "speaker": "武器屋ビグザ",
    "box": "dialogue",
    "jp": "ハイラッドが誇る名工は代が替わっても腕に[n]変わりはない。[n]ま、そこの処をわかって頂きたいんだけど…",
-   "en": "",
+   "en": "Hailad's proud master craftsmen may change[n]with the generations, but their skill never[n]does. Well, I do hope you'll appreciate that...",
    "at": [
     "0990",
     "09C4",
@@ -247,7 +247,7 @@
    "speaker": "武器屋ビグザ",
    "box": "dialogue",
    "jp": "欲しいモノはあったかい？[n]結構、美術品としてもイケるんじゃないかと[n]思ってるんだけど…",
-   "en": "",
+   "en": "Find anything you wanted? I think they'd do[n]pretty nicely as works of art, too...",
    "at": [
     "0AB2",
     "0AD6",
@@ -278,7 +278,7 @@
    "speaker": "防具屋エルメ",
    "box": "dialogue",
    "jp": "防具っていうのは、手入れが大事なのよ。[n]その点ウチのは完璧よ、保証つきなんだから！",
-   "en": "",
+   "en": "With armor, it's the care that counts. And ours[n]is perfect, guaranteed!",
    "at": [
     "0BC0",
     "0BF2"
@@ -337,7 +337,7 @@
    "speaker": "防具屋エルメ",
    "box": "dialogue",
    "jp": "防具の手入れってのは手間がかかっていけねえや。[n]まったくもう、やんなっちゃうよ。",
-   "en": "",
+   "en": "Looking after armor is such a pain. Man, I'm sick[n]and tired of it.",
    "at": [
     "0DA7",
     "0DE1"
@@ -366,7 +366,7 @@
    "speaker": "防具屋エルメ",
    "box": "dialogue",
    "jp": "もうお帰りかい？[n]もっと買っておいらの手入れの手間を減らして[n]おくれよ。",
-   "en": "",
+   "en": "Leaving already? Buy some more, would ya, and[n]save me the trouble of polishing it all!",
    "at": [
     "0EAD",
     "0EC9",
@@ -397,7 +397,7 @@
    "speaker": "銃器屋フラウフ",
    "box": "dialogue",
    "jp": "どんなに良くできた剣や防具を装備した強者にも、[n]三歩離れて銃で狙えば勝利はあなたのもの。[n]銃に勝る武器はありません。",
-   "en": "",
+   "en": "Even against the mightiest warrior in the[n]finest sword and armor, step back three[n]paces, aim a gun, and victory is yours. No[n]weapon beats a gun.",
    "at": [
     "0FAF",
     "0FE9",
@@ -428,7 +428,7 @@
    "speaker": "銃器屋フラウフ",
    "box": "dialogue",
    "jp": "銃を持つ者は撃つことよりも撃たないことに気を[n]遣わなければいけません。[n]それを忘れないようにしましょう。",
-   "en": "",
+   "en": "Those who carry a gun must think less about[n]when to fire it than about when not to. Let's[n]not forget that.",
    "at": [
     "10E5",
     "111D",
@@ -459,7 +459,7 @@
    "speaker": "銃器屋フラウフ",
    "box": "dialogue",
    "jp": "最近は銃を使った強盗とかが増えているんで、[n]銃を売るなっていやがらせされてるの。[n]あなたは買いに来たの？",
-   "en": "",
+   "en": "There've been more robberies with guns lately,[n]so people harass me and tell me to stop selling[n]them. Are you here to buy?",
    "at": [
     "1200",
     "1236",
@@ -519,7 +519,7 @@
    "speaker": "カイズ",
    "box": "dialogue",
    "jp": "わたしはカイズ。空想科学小説家を目指し、[n]日夜文学に勤しんでいる者だ。",
-   "en": "",
+   "en": "I am Kaiz. I aim to be a science fiction[n]novelist, and devote myself to literature day[n]and night.",
    "at": [
     "141A",
     "144E"
@@ -548,7 +548,7 @@
    "speaker": "カイズ",
    "box": "dialogue",
    "jp": "いやいや……文学はいいぞっ！[n]紙に書かれる言葉、一字一句から心に[n]伝わってくる感動はなにものにも代え難い！",
-   "en": "",
+   "en": "Ah, literature is wonderful! The emotion that[n]flows into your heart from each and every word[n]on the page... nothing can replace it!",
    "at": [
     "14FB",
     "1523",
@@ -579,7 +579,7 @@
    "speaker": "カイズ",
    "box": "dialogue",
    "jp": "う～ん……。[n]ついに念願の空想科学小説を手がける[n]作家になることができたのだが……。",
-   "en": "",
+   "en": "Hmmm... At long last I'm a published author of[n]science fiction, just as I always dreamed.[n]And yet...",
    "at": [
     "1610",
     "1628",
@@ -610,7 +610,7 @@
    "speaker": "カイズ",
    "box": "dialogue",
    "jp": "……この飛行機械全盛時代、[n]なにを書いても現実にすら追いつけない……。",
-   "en": "",
+   "en": "In this golden age of flying machines, nothing I[n]write can even catch up with reality...",
    "at": [
     "1709",
     "172F"
@@ -639,7 +639,7 @@
    "speaker": "カイズ",
    "box": "dialogue",
    "jp": "こ、こうなったら読者の失笑覚悟で大空を舞う[n]鉄の城を出してやる！[n]これならいくらなんでも現実になることは[n]ないだろう！！",
-   "en": "",
+   "en": "V-very well, let my readers laugh! I'll write[n]about an iron castle soaring through the sky![n]Surely even that will never become real!!",
    "at": [
     "17EA",
     "1820",
@@ -671,7 +671,7 @@
    "speaker": "フローリア",
    "box": "dialogue",
    "jp": "…戦争だって学問なのよ。[n]例えば敵の攻撃を受け流しつつ進軍する方法。",
-   "en": "",
+   "en": "War is a science too, you know. Take how to[n]advance while turning aside the enemy's attacks.",
    "at": [
     "1922",
     "1946"
@@ -700,7 +700,7 @@
    "speaker": "フローリア",
    "box": "dialogue",
    "jp": "それは相手の動きの幅を読み、ギリギリの[n]位置で待機し敵が突っ込んできた[n]ところを袋叩きにする。",
-   "en": "",
+   "en": "You judge how far they can move, wait just at[n]the edge of it, and when they come charging in,[n]everybody gangs up on them.",
    "at": [
     "1A05",
     "1A37",
@@ -731,7 +731,7 @@
    "speaker": "フローリア",
    "box": "dialogue",
    "jp": "これが戦いのセオリーってヤツよ。[n]死にたくなかったら覚えときなさい。",
-   "en": "",
+   "en": "That's the basic theory of battle. Remember it[n]if you don't want to die.",
    "at": [
     "1B0C",
     "1B38"
@@ -760,7 +760,7 @@
    "speaker": "フローリア",
    "box": "dialogue",
    "jp": "戦って個人の腕も大切だけど、[n]結局最後には、数の勝負になっちゃうのよね。",
-   "en": "",
+   "en": "Personal skill matters in a fight, but in the[n]end, it comes down to numbers.",
    "at": [
     "1BF5",
     "1C1D"
@@ -789,7 +789,7 @@
    "speaker": "フローリア",
    "box": "dialogue",
    "jp": "１対１で戦った時、その能力が五分五分なら、[n]２対１なら１００パーセント勝てる。[n]数の優位性とはそういうもの。",
-   "en": "",
+   "en": "If one-on-one is an even match, then[n]two-on-one wins 100 percent of the time. That's[n]what the advantage of numbers means.",
    "at": [
     "1CDC",
     "1D12",
@@ -820,7 +820,7 @@
    "speaker": "フローリア",
    "box": "dialogue",
    "jp": "もちろん個々の能力も重要だけど、[n]あまり自分を過信せず、時には仲間を頼ることも[n]戦の心得のひとつよ。",
-   "en": "",
+   "en": "Of course, personal ability counts too. But[n]don't be too sure of yourself. Relying on your[n]friends now and then is another rule of war.",
    "at": [
     "1DF1",
     "1E1D",
@@ -850,7 +850,7 @@
    "speaker": "スタッフ１",
    "box": "dialogue",
    "jp": "どうも、こばやしです。[n]トラウマソーセージって知ってる？",
-   "en": "",
+   "en": "Hi, I'm Kobayashi. Ever heard of the trauma[n]sausage?",
    "at": [
     "1F04",
     "1F26"
@@ -878,7 +878,7 @@
    "speaker": "スタッフ２",
    "box": "dialogue",
    "jp": "わたしは大阪系東北人、ラクーターひろせ。[n]わたしはいつもシリアスな人間と言われてます。[n]これからは大阪が世界の中心になると[n]思うんですけどね。",
-   "en": "",
+   "en": "I'm Rakuter Hirose, a northerner, Osaka[n]style. People always tell me how serious I[n]am. I think Osaka will be the center of the[n]world from now on.",
    "at": [
     "1FE1",
     "2015",
@@ -910,7 +910,7 @@
    "speaker": "スタッフ３",
    "box": "dialogue",
    "jp": "わたしはかつて社長を目指し、もう社長だ。[n]社長はいいぞ～っ、椅子の上で眠れるし、[n]仕事は大変だ。[n]最近押○守に似てると言われて困っている。",
-   "en": "",
+   "en": "I once aimed to be a company president, and now[n]I am one. It's great! You can sleep in your chair,[n]and the work is hard. Lately I'm troubled by[n]people saying I look like Mamoru O*hii.",
    "at": [
     "2128",
     "215C",
@@ -942,7 +942,7 @@
    "speaker": "スタッフ４",
    "box": "dialogue",
    "jp": "わたしはプログラムのＨ佐藤さんだ。[n]眠いのでもうすぐ寝ます。",
-   "en": "",
+   "en": "I'm the programmer, H. Sato-san. I'm sleepy, so[n]I'll be going to bed soon.",
    "at": [
     "226B",
     "2299"
@@ -970,7 +970,7 @@
    "speaker": "スタッフ５",
    "box": "dialogue",
    "jp": "わたしはミスターＭの代理、小豆さん。[n]現在彼はさくら休暇中で不在です。[n]ミスターＭは恋人募集中。いや知らんけど。",
-   "en": "",
+   "en": "I'm Azuki-san, standing in for Mister M. He's away[n]right now on his Sakura vacation. Mister M is[n]looking for a girlfriend. Not that I'd know.",
    "at": [
     "234C",
     "237C",
@@ -1000,7 +1000,7 @@
    "speaker": "スタッフ６",
    "box": "dialogue",
    "jp": "オス、オラ、ナカバだ。[n]みんな、オラにちょっとずつときめきを[n]分けてくれ。",
-   "en": "",
+   "en": "Hey, it's me, Nakaba! Everybody, lend me just a[n]little of your heartthrobs!",
    "at": [
     "246B",
     "248D",
@@ -1030,7 +1030,7 @@
    "speaker": "スタッフ７",
    "box": "dialogue",
    "jp": "わたしはデバッカー武藤。[n]今日来たばっかりでまだよくわからんす。",
-   "en": "",
+   "en": "I'm Muto, the debugger. I only got here today,[n]so I dunno much yet.",
    "at": [
     "2564",
     "2588"
@@ -1058,7 +1058,7 @@
    "speaker": "スタッフ８",
    "box": "dialogue",
    "jp": "私はよそから臨時で来た外注者かがわんだ。[n]留守録に自分の歌を入れておいたら社長さんに[n]思い切りバカって言われてしまった。[n]しくしくしく…",
-   "en": "",
+   "en": "I'm Kagawan, a freelancer brought in from[n]outside. I put my own song on the answering[n]machine, and the president flat out called me an[n]idiot. Sniff, sniff...",
    "at": [
     "2649",
     "267D",
@@ -1090,7 +1090,7 @@
    "speaker": "スタッフ９",
    "box": "dialogue",
    "jp": "わたしはこんななりだが、実は１７歳だ。[n]回りの人々が気を利かせてか、わたしに遠慮して[n]結婚しないのが悩みだ。",
-   "en": "",
+   "en": "I may look like this, but I'm actually 17. My[n]trouble is that everyone around me is so[n]considerate, they put off getting married for[n]my sake.",
    "at": [
     "278A",
     "27BC",
@@ -1120,7 +1120,7 @@
    "speaker": "スタッフ１０",
    "box": "dialogue",
    "jp": "オレ兵藤。[n]早く人間になりたい。[n]じゃあな。",
-   "en": "",
+   "en": "Name's Hyodo. I wanna hurry up and become[n]human. See ya.",
    "at": [
     "28A7",
     "28BD",
@@ -1150,7 +1150,7 @@
    "speaker": "スタッフ１１",
    "box": "dialogue",
    "jp": "オレはふりかけ男忍仁樹。[n]ふりかけたくってしょうがないなぁ。[n]とりあえずビブーティ発射！",
-   "en": "",
+   "en": "I'm the sprinkle man, Hitoki Shinobu. I'm just[n]itching to sprinkle something. For now,[n]vibhuti, fire!",
    "at": [
     "2984",
     "29A8",
@@ -1180,7 +1180,7 @@
    "speaker": "スタッフ１２",
    "box": "dialogue",
    "jp": "あんまり構わないでくれ。[n]これから俺、あぶないク○リ[n]キメるんだから。",
-   "en": "",
+   "en": "Don't mind me. I'm about to do some[n]dangerous d*ugs.",
    "at": [
     "2A8D",
     "2AB1",
@@ -1210,7 +1210,7 @@
    "speaker": "スタッフ１３",
    "box": "dialogue",
    "jp": "ぼくをーたん。[n]現在彼女募集中。[n]携帯所持済。犬死覚悟！押忍！",
-   "en": "",
+   "en": "Me Wotan. Now seeking girlfriend. Cell phone,[n]got one. Ready to die like a dog! Osu!",
    "at": [
     "2B84",
     "2B9E",
@@ -1240,7 +1240,7 @@
    "speaker": "スタッフ１４",
    "box": "dialogue",
    "jp": "私が企画・脚本の別府だ。[n]疲れたのでそろそろ帰りたいけど帰れない。[n]ガーン。",
-   "en": "",
+   "en": "I'm Beppu, the planner and writer. I'm tired and[n]want to go home, but I can't. Noooo!",
    "at": [
     "2C73",
     "2C97",
@@ -1270,7 +1270,7 @@
    "speaker": "スタッフ１５",
    "box": "dialogue",
    "jp": "俺、俺様。[n]様がついてる割にぜんぜんエラくないの。[n]わかってるの。本当はただエロいだけ。",
-   "en": "",
+   "en": "Me, I'm the great Me-sama. For all the 'sama,' I'm[n]no big shot at all. I know, I know. The truth is,[n]I'm just a big perv.",
    "at": [
     "2D70",
     "2D86",
@@ -1300,7 +1300,7 @@
    "speaker": "スタッフ１６",
    "box": "dialogue",
    "jp": "わたし超オタクじゃありません！[n]わたし、マジメな人間なんですってば！[n]なんだかねむいわ。",
-   "en": "",
+   "en": "I am not a mega-otaku! I'm a serious person, I[n]tell you! Somehow I'm sleepy.",
    "at": [
     "2E79",
     "2EA3",
@@ -1330,7 +1330,7 @@
    "speaker": "スタッフ１７",
    "box": "dialogue",
    "jp": "ふ～っ。[n]……やっぱり一日中椅子に立って仕事するのは、[n]疲れるよなぁ。",
-   "en": "",
+   "en": "Phew... Standing on a chair to work all day long[n]really does wear you out.",
    "at": [
     "2F82",
     "2F96",
@@ -1361,7 +1361,7 @@
    "speaker": "スタッフ１７",
    "box": "dialogue",
    "jp": "だけど椅子立ちはこの世界の掟だからな。[n]仕方ないからオレは１時間に１度、[n]たばこを吸いにくるんだ。",
-   "en": "",
+   "en": "But standing on chairs is the law of this world.[n]Can't be helped, so once an hour I come here for[n]a smoke.",
    "at": [
     "3073",
     "30A5",
@@ -1392,7 +1392,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "ここは元ハイラッドテクニクス社の、[n]重機研究開発工場のあった場所、[n]今はそのまま施設をソルフォルスが譲り受け、[n]対帝国用の兵器工場として利用しております。",
-   "en": "",
+   "en": "Here stood the heavy machinery R&D plant of[n]Hailad Technics. The Solfors took over the[n]facilities, and now use them as a factory for[n]weapons against the Empire.",
    "at": [
     "3189",
     "31B7",
@@ -1425,7 +1425,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "私はエミリー、ハイラッド兵器工場で[n]案内係をさせて頂いております。[n]何か御質問がありましたら、[n]お声をかけてください。",
-   "en": "",
+   "en": "I am Emily, and I serve as a guide here at the[n]Hailad weapons factory. If you have any[n]questions, please feel free to ask.",
    "at": [
     "32D4",
     "3302",
@@ -1458,7 +1458,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "ハイラッド兵器工場について、[n]なにか御質問でも？",
-   "en": "",
+   "en": "Do you have a question about the Hailad weapons[n]factory?",
    "at": [
     "3406",
     "342E"
@@ -1473,7 +1473,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "[!0]ハイラッドテクニクス社について",
-   "en": "",
+   "en": "[!0]About Hailad Technics",
    "at": [
     "34A1"
    ],
@@ -1486,7 +1486,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "[!0]ソルフォルス軍事開発部について",
-   "en": "",
+   "en": "[!0]About Solfors weapons R&D",
    "at": [
     "34C4"
    ],
@@ -1499,7 +1499,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "[!0]君のこと",
-   "en": "",
+   "en": "[!0]About you",
    "at": [
     "34E7"
    ],
@@ -1512,7 +1512,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "[!0]何も聞かない",
-   "en": "",
+   "en": "[!0]Nothing",
    "at": [
     "34F4"
    ],
@@ -1539,7 +1539,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "ハイラッドテクニクス社は、[n]機械技術の先駆者であり、銃機器の発明者[n]でもある、ベレト＝チェザーレにより１０年前に[n]創業されました。",
-   "en": "",
+   "en": "Hailad Technics was founded ten years ago by[n]Beretto Cesare, a pioneer of machine[n]technology and the inventor of the gun.",
    "at": [
     "35A9",
     "35CF",
@@ -1572,7 +1572,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "鉄工業を中心に、各種機械産業、[n]そして要の銃火器産業の成功で急成長を遂げた[n]同社は、それによりもたらされる外貨により、[n]国民の生活を大いに潤わせていきます。",
-   "en": "",
+   "en": "Based on ironworking, it grew rapidly through[n]its success in machinery and, above all,[n]firearms. The foreign money it earned greatly[n]enriched the people's lives.",
    "at": [
     "36DC",
     "3706",
@@ -1605,7 +1605,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "プロペラや歯車駆動の発明。[n]蒸気機関による動力の発見。",
-   "en": "",
+   "en": "The invention of propellers and gear drives. The[n]discovery of steam power.",
    "at": [
     "3829",
     "384F"
@@ -1634,7 +1634,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "現在の機械技術のほとんどはここ１０年の間に、[n]ベレトの手によって開発されたものといっても[n]過言ではないでしょう。",
-   "en": "",
+   "en": "It would be no exaggeration to say that nearly[n]all of today's machine technology was developed[n]in these ten years by Beretto's hand.",
    "at": [
     "38FC",
     "3934",
@@ -1665,7 +1665,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "しかし、近年は商売至上主義に走り、[n]挙げ句の果てには軍事帝国にまで金銭で[n]技術を提供、その結果現在の惨事を招いたのは[n]ご承知の通りです。",
-   "en": "",
+   "en": "In recent years, however, it put business first[n]and even sold its technology to a military[n]empire. As you know, that led to the disaster we[n]see today.",
    "at": [
     "3A13",
     "3A41",
@@ -1698,7 +1698,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "ソルフォルスの軍事開発は、[n]元々ハイラッドテクニクス社の所有工場を[n]機材、人員共に譲り受ける形で行われています。",
-   "en": "",
+   "en": "The Solfors develop their weapons in factories[n]once owned by Hailad Technics, taking over both[n]the equipment and the staff.",
    "at": [
     "3B53",
     "3B79",
@@ -1729,7 +1729,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "目的はガルバードの強襲兵器である飛行攻撃挺に[n]対抗できる機械兵器を作り上げること。",
-   "en": "",
+   "en": "The goal is to build war machines that can stand[n]against the gunships Galbard uses for its[n]assaults.",
    "at": [
     "3C6A",
     "3CA2"
@@ -1758,7 +1758,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "そこでメリィーヌ司令官が技術部に出した要請は、[n]地上から飛行艇を迎撃する兵器でした。",
-   "en": "",
+   "en": "And so Commander Merine asked the engineering[n]division for a weapon that could shoot down[n]airships from the ground.",
    "at": [
     "3D59",
     "3D93"
@@ -1787,7 +1787,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "それを受け、組織技術部は自走可能な対空[n]高射砲を同施設にて、約一月で完成させました。[n]そしてこの高射砲が幾度となく空襲から街を[n]救ったのは記憶に新しいところです。",
-   "en": "",
+   "en": "In reply, the division built a self-propelled[n]anti-air cannon here in about a month. How often[n]it has saved the city from air raids is still[n]fresh in our memory.",
    "at": [
     "3E4A",
     "3E7C",
@@ -1820,7 +1820,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "また西の研究開発工場では、ソルフォルス初の[n]攻撃型飛行機械の開発が進められています。",
-   "en": "",
+   "en": "Meanwhile, the R&D plant to the west is[n]developing the first flying machine the Solfors[n]have ever built for attack.",
    "at": [
     "3F9D",
     "3FD3"
@@ -1849,7 +1849,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "こちらの開発を指揮しているのは、同都市の[n]飛行機械研究の第一人者、ベンディ博士。",
-   "en": "",
+   "en": "Development there is led by Dr. Bendy, this[n]city's leading authority on flying machines.",
    "at": [
     "408E",
     "40C2"
@@ -1878,7 +1878,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "ガルバード帝国機と同等のものを造り出すための[n]研究は２年の歳月を費やしていますが、[n]まもなく実践に投入するエントリータイプの[n]機体が完成する模様です。",
-   "en": "",
+   "en": "The research to build a match for the Galbard[n]Empire's craft has taken two years, but it seems[n]the entry-type model we will soon send into[n]battle is nearly complete.",
    "at": [
     "417B",
     "41B3",
@@ -1911,7 +1911,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "我々ハイラッドの民、そしてソルフォルスの[n]戦士達は、皆、未来をこの最新兵器に[n]賭けているのです……。",
-   "en": "",
+   "en": "We people of Hailad and the warriors of the[n]Solfors have all staked our future on this[n]newest weapon...",
    "at": [
     "42C2",
     "42F6",
@@ -1942,7 +1942,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "…えっ、私のことですか……？",
-   "en": "",
+   "en": "Oh! About me...?",
    "at": [
     "43D4"
    ],
@@ -1969,7 +1969,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "すみません…、そういう質問には[n]お答えできませんわ…。",
-   "en": "",
+   "en": "I'm sorry... I'm afraid I can't answer that kind of[n]question...",
    "at": [
     "4483",
     "44AD"
@@ -1998,7 +1998,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "そうですか。[n]では何かご用がありましたらいらしてください。",
-   "en": "",
+   "en": "I see. Please come again if there is anything[n]you need.",
    "at": [
     "455D",
     "4575"
@@ -2026,7 +2026,7 @@
    "speaker": "バディアル",
    "box": "dialogue",
    "jp": "学者というのは本当に罪な人種だよ。[n]己の好奇心を満たすためなら、[n]平気で世界を滅ぼすようなものを作ってしまう。",
-   "en": "",
+   "en": "Scholars are a truly sinful breed. To satisfy[n]their own curiosity, they'll calmly make things[n]that could destroy the world.",
    "at": [
     "463C",
     "466A",
@@ -2057,7 +2057,7 @@
    "speaker": "バディアル",
    "box": "dialogue",
    "jp": "そういう私も若い頃は向こう見ずでな。[n]それがどういう使われ方をするのかも考えず、[n]火薬などという恐ろしいものを作ってしまった。",
-   "en": "",
+   "en": "I was reckless in my youth myself. Without a[n]thought for how it would be used, I made that[n]dreadful stuff called gunpowder.",
    "at": [
     "4753",
     "4783",
@@ -2088,7 +2088,7 @@
    "speaker": "バディアル",
    "box": "dialogue",
    "jp": "…もしかしたら、世の中を滅ぼすのは、[n]軍人でも政治家でもなく、我々学者なのかも[n]しれんな。",
-   "en": "",
+   "en": "Perhaps it won't be soldiers or politicians who[n]destroy the world, but we scholars.",
    "at": [
     "487A",
     "48AA",
@@ -2118,7 +2118,7 @@
    "speaker": "ウーヘン",
    "box": "dialogue",
    "jp": "社長ってのはいいよな。[n]こんな大きな椅子でふんぞり返って、[n]適当なこと言ってりゃ、死ぬほど金が[n]貰えるんだから。",
-   "en": "",
+   "en": "Must be nice, being a company president. Lean[n]back in a great big chair like this, say[n]whatever comes to mind, and they pay you a ton[n]of money.",
    "at": [
     "4981",
     "49A3",
@@ -2151,7 +2151,7 @@
    "speaker": "ウーヘン",
    "box": "dialogue",
    "jp": "オレもこの戦いが終わった後、無事生きてたら[n]会社作って、社長になろうかな。",
-   "en": "",
+   "en": "If I'm still alive when this war's over, maybe I'll[n]start a company and be president myself.",
    "at": [
     "4AA2",
     "4AD8"
@@ -2179,7 +2179,7 @@
    "speaker": "ジェイズ",
    "box": "dialogue",
    "jp": "朝から晩まで整備、整備で、[n]ホント、いやになっちゃうよ。",
-   "en": "",
+   "en": "Maintenance, maintenance, from morning till[n]night. Man, I'm really sick of it.",
    "at": [
     "4B8F",
     "4BB5"
@@ -2208,7 +2208,7 @@
    "speaker": "ジェイズ",
    "box": "dialogue",
    "jp": "……でも、オレ達がここでくじけちゃ、[n]街のみんなに申し訳ないもんな。[n]いやな仕事でも頑張らなくちゃ。",
-   "en": "",
+   "en": "But if we give up here, we couldn't face the[n]people of the city. Even if it's a lousy job, I've[n]got to stick with it.",
    "at": [
     "4C64",
     "4C94",
@@ -2238,7 +2238,7 @@
    "speaker": "バディック",
    "box": "dialogue",
    "jp": "あれが完成すれば、確かにガルバード軍と[n]対等に渡り合えるかもしれん。",
-   "en": "",
+   "en": "Once that is finished, we may indeed be able to[n]fight the Galbard army as equals.",
    "at": [
     "4D77",
     "4DA9"
@@ -2267,7 +2267,7 @@
    "speaker": "バディック",
    "box": "dialogue",
    "jp": "しかし同時にその時が、最終戦争の合図…。[n]総力戦は免れまい……。",
-   "en": "",
+   "en": "But that will also be the signal for the final[n]war... There will be no avoiding an all-out[n]battle...",
    "at": [
     "4E5A",
     "4E8E"
@@ -2296,7 +2296,7 @@
    "speaker": "バディック",
    "box": "dialogue",
    "jp": "そしてどちらかが滅ぶ……。[n]どちらかがな……。",
-   "en": "",
+   "en": "And then one side will perish... One or the[n]other...",
    "at": [
     "4F39",
     "4F5F"
@@ -2324,7 +2324,7 @@
    "speaker": "技術者ゼド",
    "box": "dialogue",
    "jp": "我々が小型の飛行機械にこだわったのは、[n]その機動性を期待するからです。",
-   "en": "",
+   "en": "We insisted on a small flying machine because we[n]are counting on its mobility.",
    "at": [
     "500C",
     "503E"
@@ -2353,7 +2353,7 @@
    "speaker": "技術者ゼド",
    "box": "dialogue",
    "jp": "残念ながら我々にはガルバードのような、[n]巨大な飛行戦艦を作る力はありません。",
-   "en": "",
+   "en": "Unfortunately, we don't have the means to build[n]giant flying battleships like Galbard's.",
    "at": [
     "50F1",
     "5123"
@@ -2382,7 +2382,7 @@
    "speaker": "技術者ゼド",
    "box": "dialogue",
    "jp": "それならばとことん機動性を重視し、[n]一撃離脱で相手を翻弄できる機体のほうが、[n]なにかと都合がいい。",
-   "en": "",
+   "en": "In that case, it suits us better to go all out[n]for mobility, with a craft that can hit, run,[n]and keep the enemy off balance.",
    "at": [
     "51DC",
     "520A",
@@ -2413,7 +2413,7 @@
    "speaker": "技術者ゼド",
    "box": "dialogue",
    "jp": "窮鼠猫をかむ。[n]私たちはあの飛行機械に、[n]それを期待したいのです。",
-   "en": "",
+   "en": "A cornered rat will bite a cat. That is what we[n]hope for from that flying machine.",
    "at": [
     "52E7",
     "5301",
@@ -2443,7 +2443,7 @@
    "speaker": "技術者バディル",
    "box": "dialogue",
    "jp": "ベンディ博士の飛行理論はなんて[n]素晴らしいんだろう。[n]あの翼であれだけの揚力が得られる技術なんて、[n]僕たちではとうてい想像つかないよ。",
-   "en": "",
+   "en": "How brilliant Dr. Bendy's theory of flight is! To[n]get that much lift from those wings... We could[n]never have imagined such technology.",
    "at": [
     "53DC",
     "5406",
@@ -2476,7 +2476,7 @@
    "speaker": "技術者バディル",
    "box": "dialogue",
    "jp": "この研究がわずか２年で完成したのは、[n]みんなベンディ博士のおかげだよ。",
-   "en": "",
+   "en": "It's all thanks to Dr. Bendy that this research[n]was finished in just two years.",
    "at": [
     "5519",
     "5549"
@@ -2491,7 +2491,7 @@
    "speaker": "技術者バディル",
    "box": "dialogue",
    "jp": "[!0][#50]どうやら受け付けにはだれもいないようだ！",
-   "en": "",
+   "en": "[!0][#50]There's nobody at the reception desk!",
    "at": [
     "5FC0"
    ],

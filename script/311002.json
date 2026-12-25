@@ -19,7 +19,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "よし、なんとか[n]勝てたぞっ！",
-   "en": "",
+   "en": "All right, we managed to win[n]somehow!",
    "at": [
     "0814",
     "082E"
@@ -78,7 +78,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…僕たち、死んじゃうの！？[n]こ、こんなところで…！！",
-   "en": "",
+   "en": "Are we going to die!? H-here,[n]in a place like this...!!",
    "at": [
     "09AE",
     "09D4"
@@ -107,7 +107,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…俺達はこんなところで[n]死んでしまうのか…！？",
-   "en": "",
+   "en": "Is this where we die...!? In a[n]place like this...!?",
    "at": [
     "0A77",
     "0A99"

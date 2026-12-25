@@ -18,7 +18,7 @@
    "speaker": "衛兵ジャリス",
    "box": "dialogue",
    "jp": "…いかなる理由であろうと、[n]許可なきものを宮廷内に入れるわけにはいかん。[n]さっさと帰りなさい！",
-   "en": "",
+   "en": "Whatever your reasons, we can't let anyone into[n]the palace without permission. Now go on home!",
    "at": [
     "0178",
     "019E",
@@ -48,7 +48,7 @@
    "speaker": "衛兵バスタン",
    "box": "dialogue",
    "jp": "…君たちのことは女王陛下に伝えておくから、[n]また明日来てごらん。",
-   "en": "",
+   "en": "I'll let Her Majesty the queen know about you,[n]so try coming back tomorrow.",
    "at": [
     "028E",
     "02C4"
@@ -77,7 +77,7 @@
    "speaker": "衛兵ジャリス",
    "box": "dialogue",
    "jp": "…ん？[n]なんか用か、おまえら？",
-   "en": "",
+   "en": "...Hm? You lot want something?",
    "at": [
     "037A",
     "038C"
@@ -106,7 +106,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "すみません、[n]僕たち、女王様に会いたい[n]んだけど…。",
-   "en": "",
+   "en": "Excuse me, sir. We'd like to see[n]the queen...",
    "at": [
     "0411",
     "0429",
@@ -137,7 +137,7 @@
    "speaker": "衛兵バスタン",
    "box": "dialogue",
    "jp": "女王陛下の許可はもらってるのかい？",
-   "en": "",
+   "en": "Do you have Her Majesty's permission?",
    "at": [
     "04EA"
    ],
@@ -164,7 +164,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…この国は王と会うのに[n]許可が必要なのか！？",
-   "en": "",
+   "en": "You need permission just to[n]see the ruler in this[n]country!?",
    "at": [
     "057B",
     "059D"
@@ -193,7 +193,7 @@
    "speaker": "衛兵ジャリス",
    "box": "dialogue",
    "jp": "…普通は必要だろうが！",
-   "en": "",
+   "en": "...Normally, yeah, you do!",
    "at": [
     "0642"
    ],
@@ -220,7 +220,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…知らなかった…。[n]それじゃ、うちの国が[n]特別だったのか…。",
-   "en": "",
+   "en": "I had no idea... So it was my[n]country that was the odd[n]one, huh...",
    "at": [
     "06C7",
     "06E5",
@@ -251,7 +251,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "お願い、兵隊さん、[n]僕たちを女王様に会わせてよ！",
-   "en": "",
+   "en": "Please, mister soldier! Let us[n]see the queen!",
    "at": [
     "0786",
     "07A4"
@@ -280,7 +280,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "僕たち、女王様に[n]お願いしたいことがあるんだ。",
-   "en": "",
+   "en": "There's something we want to[n]ask her.",
    "at": [
     "07FD",
     "0819"
@@ -309,7 +309,7 @@
    "speaker": "衛兵バスタン",
    "box": "dialogue",
    "jp": "……う～ん、そうは言われても、[n]我々もここを警備するのが仕事なんでな。",
-   "en": "",
+   "en": "Hmmm... Be that as it may, guarding this place is[n]our job, you see.",
    "at": [
     "08C6",
     "08F0"
@@ -338,7 +338,7 @@
    "speaker": "衛兵バスタン",
    "box": "dialogue",
    "jp": "いくら子供とはいっても[n]そう簡単に通すことはできないなぁ。",
-   "en": "",
+   "en": "You may be kids, but we can't let you through as[n]easily as that.",
    "at": [
     "09A7",
     "09C9"
@@ -367,7 +367,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…どうしてもダメ？",
-   "en": "",
+   "en": "...Not even if we beg?",
    "at": [
     "0A28"
    ],
@@ -394,7 +394,7 @@
    "speaker": "衛兵バスタン",
    "box": "dialogue",
    "jp": "…今すぐというわけにはいかないな。",
-   "en": "",
+   "en": "Right this minute, no, I'm afraid not.",
    "at": [
     "0ACB"
    ],
@@ -421,7 +421,7 @@
    "speaker": "衛兵バスタン",
    "box": "dialogue",
    "jp": "それじゃこうしよう、[n]君たちのことは女王様に伝えておいてあげよう。",
-   "en": "",
+   "en": "Tell you what. I'll let the queen know about you.",
    "at": [
     "0B7E",
     "0B9E"
@@ -450,7 +450,7 @@
    "speaker": "衛兵バスタン",
    "box": "dialogue",
    "jp": "だから明日もう一度来てごらん。[n]もし女王様の許可がおりたなら[n]君たちは客人だ。[n]その時は誰にも遠慮せずこの門をくぐれるぜ。",
-   "en": "",
+   "en": "So come back again tomorrow. If the queen gives[n]her permission, you'll be our guests. Then you[n]can walk right through this gate, and never mind[n]what anybody says.",
    "at": [
     "0C5B",
     "0C85",
@@ -483,7 +483,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ホント！！？",
-   "en": "",
+   "en": "...Really!!?",
    "at": [
     "0D30"
    ],
@@ -510,7 +510,7 @@
    "speaker": "衛兵バスタン",
    "box": "dialogue",
    "jp": "ああ、本当だ。[n]ただ、何度も言うが許可がおりたら…[n]…だけどな。",
-   "en": "",
+   "en": "Sure, really. But like I keep saying, that's only[n]if you get permission... all right?",
    "at": [
     "0DCF",
     "0DE9",
@@ -541,7 +541,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…うん、じゃあ[n]明日また来るよ！",
-   "en": "",
+   "en": "Okay, then we'll come back[n]tomorrow!",
    "at": [
     "0E60",
     "0E7A"
@@ -569,7 +569,7 @@
    "speaker": "召使いジーン",
    "box": "dialogue",
    "jp": "エストリアの北部と南部をつなぐ、[n]ガーナの大釣り橋が大破していたんですって。",
-   "en": "",
+   "en": "They say the Great Bridge of Garna, which links[n]the north and south of Estoria, was found all[n]smashed to pieces.",
    "at": [
     "0F3B",
     "0F67"
@@ -598,7 +598,7 @@
    "speaker": "召使いジーン",
    "box": "dialogue",
    "jp": "…城の兵士たちの多くは今朝、血相を変えて[n]大地の裂け目の方に向かいましたわ。",
-   "en": "",
+   "en": "Most of the castle's soldiers turned pale and[n]rushed off toward the great rift this morning.",
    "at": [
     "1028",
     "105C"
@@ -626,7 +626,7 @@
    "speaker": "衛兵ジル",
    "box": "dialogue",
    "jp": "先日壊された北の橋の修復すら終わってないのに[n]今度はガーナの大釣り橋まで壊されるなんて！",
-   "en": "",
+   "en": "We haven't even finished fixing the northern[n]bridge that got wrecked the other day, and[n]now they've gone and wrecked the Great[n]Bridge of Garna!",
    "at": [
     "1117",
     "114F"
@@ -655,7 +655,7 @@
    "speaker": "衛兵ジル",
    "box": "dialogue",
    "jp": "…俺の仕事を増やしやがるふてえ野郎め！[n]見つけたら絶対に許さないからなっ！！",
-   "en": "",
+   "en": "Some nerve, piling more work on me like this![n]When I find the bastards, they'll never hear[n]the end of it!!",
    "at": [
     "120C",
     "123E"
@@ -683,7 +683,7 @@
    "speaker": "衛兵バドワルド",
    "box": "dialogue",
    "jp": "…まさかあのガーナの大釣り橋が[n]一晩で壊されるとは…。",
-   "en": "",
+   "en": "To think that the Great Bridge of Garna, of all[n]things, could be destroyed in a single night...",
    "at": [
     "1301",
     "132B"
@@ -712,7 +712,7 @@
    "speaker": "衛兵バドワルド",
    "box": "dialogue",
    "jp": "…あれを完成させるのに１０年もの歳月を[n]費やしているんだぞ…。[n]修理だけでも何年かかることやら…。",
-   "en": "",
+   "en": "It took ten long years to complete that[n]bridge... Who knows how many years the repairs[n]alone will take...",
    "at": [
     "13DA",
     "140C",
@@ -743,7 +743,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…あれ、門番の兵士が[n]いないぞ…？",
-   "en": "",
+   "en": "Huh? The gate guards[n]ain't here...",
    "at": [
     "14C9",
     "14E9"

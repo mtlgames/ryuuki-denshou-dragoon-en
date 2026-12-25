@@ -18,7 +18,7 @@
    "speaker": "大魔導ドゥフト",
    "box": "dialogue",
    "jp": "…この私が、私が、[n]地の民ごときに負けるなんて！",
-   "en": "",
+   "en": "I... I, of all people... losing to[n]mere people of the earth!",
    "at": [
     "06A3",
     "06C1"
@@ -47,7 +47,7 @@
    "speaker": "大魔導ドゥフト",
    "box": "dialogue",
    "jp": "…ホ～ッホッホッ！[n]少しくらい強いったって[n]所詮は人間…。",
-   "en": "",
+   "en": "Ohohohoho! You may be a little[n]strong, but in the end, you're[n]only human...",
    "at": [
     "078F",
     "07AD",
@@ -78,7 +78,7 @@
    "speaker": "大魔導ドゥフト",
    "box": "dialogue",
    "jp": "星の力を得る、この私に[n]勝てるはずなどありませんわ！",
-   "en": "",
+   "en": "You never had a chance of[n]beating me, when the power of[n]the stars is mine!",
    "at": [
     "0854",
     "0876"
@@ -107,7 +107,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…わ、私たちの力じゃ[n]こいつに勝てない…！",
-   "en": "",
+   "en": "W-we're just not strong[n]enough to beat her...!",
    "at": [
     "0901",
     "0921"
@@ -136,7 +136,7 @@
    "speaker": "ドゥフト",
    "box": "dialogue",
    "jp": "くっくっくっ！！[n]アンタ達はこのドゥフト様が[n]皆殺しにしてあげるわ！",
-   "en": "",
+   "en": "Heh heh heh!! Duft-sama is[n]going to slaughter every last[n]one of you!",
    "at": [
     "09D5",
     "09F1",

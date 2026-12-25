@@ -32,7 +32,7 @@
    "speaker": "カプル",
    "box": "dialogue",
    "jp": "またよそモンが村に入って来たのか…。[n]狩人の女といい、連れのガキといい、[n]まったくいい加減にして欲しいよ…。",
-   "en": "",
+   "en": "More outsiders in the village...? First that[n]huntress, then the brat she's got with her. I've[n]had just about enough of this...",
    "at": [
     "0276",
     "02A6",
@@ -62,7 +62,7 @@
    "speaker": "ラリィ",
    "box": "dialogue",
    "jp": "山脈の裂け目にあるこの村は、[n]かつてはつねに深い霧に被われ、[n]その姿は誰の目にもとまることは[n]ありませんでした。",
-   "en": "",
+   "en": "This village lies in a cleft in the mountains.[n]Once it was always wrapped in deep fog, and no[n]one ever laid eyes on it.",
    "at": [
     "0394",
     "03BC",
@@ -95,7 +95,7 @@
    "speaker": "ラリィ",
    "box": "dialogue",
    "jp": "しかし数年前からその霧が徐々に薄れていき、[n]今ではその姿は村の外からでもはっきりと[n]見えてしまう。",
-   "en": "",
+   "en": "But some years ago that fog began to thin,[n]little by little, and now the village can be seen[n]clearly even from outside.",
    "at": [
     "04B3",
     "04E9",
@@ -126,7 +126,7 @@
    "speaker": "ラリィ",
    "box": "dialogue",
    "jp": "…それからというもの、[n]山賊にその存在を知られたこの村は[n]彼らの横暴な行為によって苦しめられています。",
-   "en": "",
+   "en": "...Ever since then, the bandits have known of[n]this village, and we have suffered from their[n]cruel deeds.",
    "at": [
     "05BA",
     "05DC",
@@ -157,7 +157,7 @@
    "speaker": "ラリィ",
    "box": "dialogue",
    "jp": "…しかし私たちにはそれをどうすることも[n]出来ません。[n]戦うことを知らない私たちには……。",
-   "en": "",
+   "en": "...But there is nothing we can do about it. We[n]know nothing of fighting...",
    "at": [
     "06C5",
     "06F7",
@@ -188,7 +188,7 @@
    "speaker": "ラリィ",
    "box": "dialogue",
    "jp": "あの深い霧に村が再び被われれば……[n]そしてこの村が再び人々の記憶から忘れられれば[n]どんなにいいことか……。",
-   "en": "",
+   "en": "If only that deep fog would cover the village[n]once more... If only this village could fade[n]from people's memories again, how good that[n]would be...",
    "at": [
     "07CD",
     "07FB",
@@ -218,7 +218,7 @@
    "speaker": "デディル爺さん",
    "box": "dialogue",
    "jp": "…山賊といい、北の国の兵といい、[n]わしらをどれだけ苦しめれば気がすむんじゃ…。",
-   "en": "",
+   "en": "...First bandits, now soldiers from that country[n]up north. How much must they torment us before[n]they're satisfied, eh...?",
    "at": [
     "08EA",
     "0916"
@@ -246,7 +246,7 @@
    "speaker": "リーナ",
    "box": "dialogue",
    "jp": "山賊たちの要求は日増しにひどくなってくる。[n]このままでは私たちの食べるものも着るものも[n]みんななくなってしまうわ……。",
-   "en": "",
+   "en": "The bandits' demands get worse by the day. At[n]this rate, all our food and all our clothes will[n]be gone...",
    "at": [
     "09D9",
     "0A0F",
@@ -276,7 +276,7 @@
    "speaker": "ジニー",
    "box": "dialogue",
    "jp": "…シルバさんって女性なのに、[n]なんであんなに戦えるんだろ…。",
-   "en": "",
+   "en": "...Silva-san's a woman, so how come she can fight[n]like that...?",
    "at": [
     "0AFA",
     "0B22"
@@ -305,7 +305,7 @@
    "speaker": "ジニー",
    "box": "dialogue",
    "jp": "ボクなんか刃物を握っただけで、[n]震えちゃうのに…、[n]ホントすごいよ、シルバさんは……。",
-   "en": "",
+   "en": "Me, I start shaking if I so much as hold a[n]blade... Silva-san really is amazing...",
    "at": [
     "0BD1",
     "0BFB",
@@ -335,7 +335,7 @@
    "speaker": "イリア",
    "box": "dialogue",
    "jp": "ここはベスティーン、[n]人々の記憶から忘れ去られた村……。",
-   "en": "",
+   "en": "This is Bestine, the village forgotten by the[n]memory of man...",
    "at": [
     "0CD9",
     "0CF9"
@@ -364,7 +364,7 @@
    "speaker": "イリア",
    "box": "dialogue",
    "jp": "遥か伝承の時代からこの地に存在し、[n]誰の目にもとまることなくいくつもの時代を[n]通り過ぎていったと云われる……。[n]ここはそんな村です。",
-   "en": "",
+   "en": "It is said to have stood in this land since the[n]distant age of legend, passing through era[n]after era, never seen by anyone... Such is this[n]village.",
    "at": [
     "0DAC",
     "0DDA",
@@ -397,7 +397,7 @@
    "speaker": "イリア",
    "box": "dialogue",
    "jp": "……しかし、それだけに村の者達は戦うことを[n]知りません。[n]たとえその命を奪われようとしても決して他人に[n]刃を向けることはないでしょう。",
-   "en": "",
+   "en": "...But for that very reason, its people know[n]nothing of fighting. Even if someone meant to[n]take their lives, they would never turn a blade[n]on another.",
    "at": [
     "0EDF",
     "0F15",
@@ -430,7 +430,7 @@
    "speaker": "イリア",
    "box": "dialogue",
    "jp": "なぜなら戦いというものを知らない者達ばかり[n]ですから……。",
-   "en": "",
+   "en": "For there is no one here who knows what[n]fighting is...",
    "at": [
     "1014",
     "104A"
@@ -459,7 +459,7 @@
    "speaker": "イリア",
    "box": "dialogue",
    "jp": "ここはベスティーンの村。[n]人々の記憶から忘れ去られた村……。",
-   "en": "",
+   "en": "This is the village of Bestine. The village[n]forgotten by the memory of man...",
    "at": [
     "10F4",
     "1118"
@@ -487,7 +487,7 @@
    "speaker": "ナナ",
    "box": "dialogue",
    "jp": "シャンゾクなんて、きっとしるばしゃんと[n]ばぶくんがやっちゅけてくれるじょぉ。",
-   "en": "",
+   "en": "Shilva-shan an' Bubb-kun are gonna beat up all[n]them bad ol' banditsh, I jusht know it!",
    "at": [
     "11CF",
     "1201"
@@ -515,7 +515,7 @@
    "speaker": "頭にナイフをつけた少年",
    "box": "dialogue",
    "jp": "……やっぱりオイラ達が、[n]山賊をどうにかしないと……。",
-   "en": "",
+   "en": "...Guess we really do gotta do[n]somethin' 'bout them bandits...",
    "at": [
     "12AA",
     "12CE"
@@ -544,7 +544,7 @@
    "speaker": "頭にナイフをつけた少年",
    "box": "dialogue",
    "jp": "でも村長のジイさんがな……。",
-   "en": "",
+   "en": "But that old geezer of a[n]chief, he'd...",
    "at": [
     "1337"
    ],
@@ -570,7 +570,7 @@
    "speaker": "リバ",
    "box": "dialogue",
    "jp": "……嫌だ、嫌だ！[n]ボクは兵隊になんてなりたくないよぉ。",
-   "en": "",
+   "en": "...No, no! I don't want to be a soldier!",
    "at": [
     "13E8",
     "1404"

@@ -19,7 +19,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…んんんっ…。",
-   "en": "",
+   "en": "Nnngh...",
    "at": [
     "02ED"
    ],
@@ -46,7 +46,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…こ、ここは…！？",
-   "en": "",
+   "en": "Wh-where are we...!?",
    "at": [
     "0495"
    ],
@@ -73,7 +73,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…んんんっ…。",
-   "en": "",
+   "en": "Mmmnn...",
    "at": [
     "0542"
    ],
@@ -100,7 +100,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ミュウ！！？",
-   "en": "",
+   "en": "...May!!?",
    "at": [
     "0625"
    ],
@@ -127,7 +127,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…リリスッ！！",
-   "en": "",
+   "en": "...Lilith!!",
    "at": [
     "06FE"
    ],
@@ -154,7 +154,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "シルバッ！！",
-   "en": "",
+   "en": "Silva!!",
    "at": [
     "074E"
    ],
@@ -181,7 +181,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "みんな大丈夫か…！！",
-   "en": "",
+   "en": "Is everybody okay...!!",
    "at": [
     "07D3"
    ],
@@ -208,7 +208,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…んん…セディ…？",
-   "en": "",
+   "en": "Mmnn... Sedon...?",
    "at": [
     "097C"
    ],
@@ -235,7 +235,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…ああ、[n]なんとか大丈夫だ…。",
-   "en": "",
+   "en": "Yeah... I'm all right. Just[n]about...",
    "at": [
     "0BB8",
     "0BCC"
@@ -264,7 +264,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…私たち、[n]生きてるんだ…。",
-   "en": "",
+   "en": "We're... We're alive...",
    "at": [
     "0DBD",
     "0DD3"
@@ -293,7 +293,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…みんな無事でよかった！",
-   "en": "",
+   "en": "I'm so glad you're all safe!",
    "at": [
     "1022"
    ],
@@ -320,7 +320,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "どうやら[n]助かったみたいだな。",
-   "en": "",
+   "en": "Looks like we made it, huh.",
    "at": [
     "10AE",
     "10C2"
@@ -349,7 +349,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "あの激流にのまれて[n]生きてるなんて奇跡だな…。",
-   "en": "",
+   "en": "We got swallowed by that[n]torrent and lived. It's a[n]miracle...",
    "at": [
     "114A",
     "1168"
@@ -378,7 +378,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…ねえ、セディ、[n]キュイ君やプティルは…？",
-   "en": "",
+   "en": "Sedon, where are Kyui-kun and[n]Petil...?",
    "at": [
     "11FB",
     "1217"
@@ -407,7 +407,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "そういやバブやレインの姿も[n]見えないんだけど…。",
-   "en": "",
+   "en": "Come to think of it, I don't see[n]Bubb or Layne, either...",
    "at": [
     "12A3",
     "12C9"
@@ -436,7 +436,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…それがわからないんだ…。",
-   "en": "",
+   "en": "I don't know...",
    "at": [
     "1351"
    ],
@@ -463,7 +463,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ここに流れ着いていたのは[n]僕たちだけで…。",
-   "en": "",
+   "en": "We were the only ones who[n]washed up here...",
    "at": [
     "13AD",
     "13D1"
@@ -492,7 +492,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…それじゃあみんなは…！",
-   "en": "",
+   "en": "...Then the others are...!",
    "at": [
     "1455"
    ],
@@ -519,7 +519,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ミュウ、決めつけるのは[n]まだ早いぜ。",
-   "en": "",
+   "en": "Too early to jump to that[n]conclusion, May.",
    "at": [
     "14E1",
     "1505"
@@ -548,7 +548,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…私たちがこうして助かって[n]るんだ、他のみんなだって[n]どこか他の海岸に流れ着いて[n]いるかもしれない。",
-   "en": "",
+   "en": "We made it out like this, didn't[n]we? The others might've washed[n]up on some other shore[n]somewhere.",
    "at": [
     "1553",
     "1579",
@@ -581,7 +581,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…そうですね……。",
-   "en": "",
+   "en": "...Yes, you are right...",
    "at": [
     "1649"
    ],
@@ -608,7 +608,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そうだよ、きっとみんな、[n]どこかで生きているよ！[n]僕たちみたいに！！",
-   "en": "",
+   "en": "Yeah, I'm sure they're all alive[n]somewhere! Just like us!!",
    "at": [
     "16CF",
     "16F5",
@@ -639,7 +639,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…だいたい、私たち[n]女の子がこうして[n]ピンピンしてんだ。",
-   "en": "",
+   "en": "Besides, look at us girls. We're[n]alive and kicking, aren't we?",
    "at": [
     "179D",
     "17BB",
@@ -670,7 +670,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "あいつらがそう簡単に[n]くたばるわけないよ。",
-   "en": "",
+   "en": "No way those guys would kick[n]the bucket that easily.",
    "at": [
     "182B",
     "184B"
@@ -699,7 +699,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "ええ…。",
-   "en": "",
+   "en": "Yes...",
    "at": [
     "18A1"
    ],
@@ -726,7 +726,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…そういや、[n]今ここにいるのって[n]セディ以外みんな女だな。",
-   "en": "",
+   "en": "That reminds me. Right now,[n]everyone here but Sedon is[n]a woman.",
    "at": [
     "191D",
     "1935",
@@ -757,7 +757,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…へっ…？",
-   "en": "",
+   "en": "...Huh...?",
    "at": [
     "19DF"
    ],
@@ -784,7 +784,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "おやおや、ほんとうだ。",
-   "en": "",
+   "en": "Well, well, so we are.",
    "at": [
     "1A5D"
    ],
@@ -811,7 +811,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "よかったな、セディ、[n]この海岸に流れ着いて。",
-   "en": "",
+   "en": "Lucky you, Sedon, washing up[n]on this shore.",
    "at": [
     "1AB5",
     "1AD5"
@@ -840,7 +840,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…べ、べ、別にそんなこと…！",
-   "en": "",
+   "en": "...I-I-It's not like that...!",
    "at": [
     "1B5F"
    ],
@@ -867,7 +867,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そ、そんなことより[n]早くみんなを探しに行こうよ！",
-   "en": "",
+   "en": "A-anyway, let's hurry up and[n]go look for everybody!",
    "at": [
     "1BEF",
     "1C0D"
@@ -896,7 +896,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…ええ、[n]そうしましょう。",
-   "en": "",
+   "en": "...Yes, let us do that.",
    "at": [
     "1C9D",
     "1CB1"
@@ -925,7 +925,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "これからは唯一男の[n]セディがリーダーだね。",
-   "en": "",
+   "en": "From now on Sedon's our[n]leader, being the only[n]man here.",
    "at": [
     "1D35",
     "1D53"
@@ -954,7 +954,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "賛成！！",
-   "en": "",
+   "en": "Agreed!!",
    "at": [
     "1DDD"
    ],
@@ -981,7 +981,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…はぁ。",
-   "en": "",
+   "en": "...*Sigh*",
    "at": [
     "1E59"
    ],
@@ -1008,7 +1008,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…さあ行こうか、[n]みんな…！",
-   "en": "",
+   "en": "Well, everybody, shall we go...?",
    "at": [
     "23E6",
     "2402"
@@ -1037,7 +1037,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "よっ、リーダー！！[n]かっこいいョ！！",
-   "en": "",
+   "en": "Yo, leader!! Lookin' good!!",
    "at": [
     "2480",
     "249E"

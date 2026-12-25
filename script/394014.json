@@ -33,7 +33,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "はやくベンディ博士の[n]研究室に行こう！",
-   "en": "",
+   "en": "Let's hurry to Dr. Bendy's[n]laboratory!",
    "at": [
     "0329",
     "0349"
@@ -61,7 +61,7 @@
    "speaker": "眼鏡の男",
    "box": "dialogue",
    "jp": "…ああ、[n]困った、困った…。",
-   "en": "",
+   "en": "Oh, what do I do, what[n]do I do...",
    "at": [
     "03DD",
     "03F1"
@@ -90,7 +90,7 @@
    "speaker": "眼鏡の男",
    "box": "dialogue",
    "jp": "ベンディ博士は簡単に言うけど[n]あんなもの、そう簡単には[n]手に入らないよ…。",
-   "en": "",
+   "en": "Dr. Bendy makes it sound[n]so simple, but you can't[n]just go out and get a[n]thing like that...",
    "at": [
     "0442",
     "046A",
@@ -121,7 +121,7 @@
    "speaker": "眼鏡の男",
    "box": "dialogue",
    "jp": "…は～ぁ、いったい[n]どうすればいいんだ…。",
-   "en": "",
+   "en": "*Sigh*... What on earth am I[n]supposed to do...?",
    "at": [
     "04DF",
     "04FD"
@@ -163,7 +163,7 @@
    "speaker": "眼鏡の男",
    "box": "dialogue",
    "jp": "・・・はぁ～っ、ベンディ博士も無茶を言うよな。[n]魔法石を探してこいだなんてさ・・・。",
-   "en": "",
+   "en": "*Sigh*... Dr. Bendy asks the impossible. Go and[n]find a magic stone, he says...",
    "at": [
     "05DD",
     "0617"
@@ -192,7 +192,7 @@
    "speaker": "眼鏡の男",
    "box": "dialogue",
    "jp": "・・・魔法石といえば、魔法使い・・・[n]それも熟練者だけが持つと言われる、幻の石。[n]それがこんな町で手に入るわけないのにさ・・・。",
-   "en": "",
+   "en": "Magic stones belong to wizards... and only the[n]masters, they say. They're the stuff of legend.[n]As if I'd find one in a town like this...",
    "at": [
     "0677",
     "06A7",
@@ -223,7 +223,7 @@
    "speaker": "眼鏡の男",
    "box": "dialogue",
    "jp": "でも魔法石がないとボクと博士でやっと完成させた、[n]あの飛行機械を飛ばすことができないし・・・。",
-   "en": "",
+   "en": "But without a magic stone, we can't fly the[n]flying machine the doctor and I just finished...",
    "at": [
     "0747",
     "0783"
@@ -252,7 +252,7 @@
    "speaker": "眼鏡の男",
    "box": "dialogue",
    "jp": "は～ぁ、ボクはいったいどうすればいいんだ・・・。",
-   "en": "",
+   "en": "*Sigh*... What on earth am I supposed to do...",
    "at": [
     "07EB"
    ],
@@ -279,7 +279,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "どうしたのさ、お兄さん、[n]こんなに天気がいいのにそんなに浮かない顔して？",
-   "en": "",
+   "en": "What's up, mister? Why the long face on such a[n]beautiful day?",
    "at": [
     "085A",
     "087E"
@@ -308,7 +308,7 @@
    "speaker": "眼鏡の男",
    "box": "dialogue",
    "jp": "・・・ん？[n]だれだい、君たちは？",
-   "en": "",
+   "en": "...Hm? Who are you people?",
    "at": [
     "08E8",
     "08FE"
@@ -350,7 +350,7 @@
    "speaker": "眼鏡の男",
    "box": "dialogue",
    "jp": "だれだい、君たちは。[n]ボクになにか用かい？",
-   "en": "",
+   "en": "Who are you people? Do you[n]want something from me?",
    "at": [
     "0A4B",
     "0A6B"
@@ -379,7 +379,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "用がなきゃ人に話しかけちゃ[n]ダメなのか？",
-   "en": "",
+   "en": "What, I can't talk to somebody[n]unless I want something?",
    "at": [
     "0AEE",
     "0B14"
@@ -408,7 +408,7 @@
    "speaker": "眼鏡の男",
    "box": "dialogue",
    "jp": "…ボクは忙しいんだ。[n]用がないのなら[n]あっちに行ってくれ。",
-   "en": "",
+   "en": "I-I'm busy. If you don't need[n]anything, please go away.",
    "at": [
     "0B91",
     "0BB1",
@@ -439,7 +439,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…別に忙しいようには[n]見えないけど…？",
-   "en": "",
+   "en": "You don't look all that busy[n]to me...",
    "at": [
     "0C4E",
     "0C6E"
@@ -468,7 +468,7 @@
    "speaker": "眼鏡の男",
    "box": "dialogue",
    "jp": "…うるさいなぁ！[n]君たちはボクになにか[n]恨みでもあるのかい？",
-   "en": "",
+   "en": "Oh, be quiet! Have you people[n]got some kind of grudge[n]against me?",
    "at": [
     "0CBD",
     "0CD9",
@@ -499,7 +499,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そうじゃないよ、[n]ただちょっと聞きたい[n]ことが…",
-   "en": "",
+   "en": "It's not that. There's just[n]something we wanted to ask...",
    "at": [
     "0D7C",
     "0D9A",
@@ -516,7 +516,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0]　　[#50]セディ[#70]は今までのいきさつを話し　　　[n][!0]　　　　[#50]レイン達[#70]について訊ねた…　　　　",
-   "en": "",
+   "en": "[!0]　　[#50]Sedon[#70] explained what had happened[n][!0]　　and asked about [#50]Layne's group[#70]...",
    "at": [
     "0E58",
     "0E94"
@@ -545,7 +545,7 @@
    "speaker": "眼鏡の男",
    "box": "dialogue",
    "jp": "…ボクは毎日地下の研究室で[n]昼夜なく研究してるんだ。",
-   "en": "",
+   "en": "I do research in a cellar lab[n]every day, day and night.",
    "at": [
     "0F47",
     "0F6D"
@@ -574,7 +574,7 @@
    "speaker": "眼鏡の男",
    "box": "dialogue",
    "jp": "この町の人間の顔ですら、[n]よく知らないのに旅人の顔[n]なんてわかるわけないだろ。",
-   "en": "",
+   "en": "I hardly know the faces of the[n]people in this town, so how[n]would I know a traveler's?",
    "at": [
     "0FC4",
     "0FE8",
@@ -605,7 +605,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そうなの。",
-   "en": "",
+   "en": "Oh, I see...",
    "at": [
     "1095"
    ],
@@ -632,7 +632,7 @@
    "speaker": "眼鏡の男",
    "box": "dialogue",
    "jp": "さっ、用事が済んだなら、[n]さっさとあっちに行ってくれ。",
-   "en": "",
+   "en": "Well, if that's all you wanted,[n]hurry up and go away.",
    "at": [
     "10E0",
     "1104"
@@ -661,7 +661,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…そういやあんた、[n]魔法石がどうとか言ってたね。",
-   "en": "",
+   "en": "Come to think of it, you[n]were saying something[n]about a magic stone.",
    "at": [
     "118F",
     "11AD"
@@ -690,7 +690,7 @@
    "speaker": "眼鏡の男",
    "box": "dialogue",
    "jp": "別に君達には関係ないことさ。[n]どうせそんなもの手に[n]入るはずないんだから。",
-   "en": "",
+   "en": "That's no concern of yours.[n]There's no way I'll ever get[n]hold of one anyway.",
    "at": [
     "1208",
     "1230",
@@ -721,7 +721,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "簡単に手に入るよ。",
-   "en": "",
+   "en": "They're easy to get.",
    "at": [
     "12A3"
    ],
@@ -748,7 +748,7 @@
    "speaker": "眼鏡の男",
    "box": "dialogue",
    "jp": "…ええええっ！[n]それって本当のこと！？",
-   "en": "",
+   "en": "Whaaaat!? I-Is that true!?",
    "at": [
     "13EC",
     "1406"
@@ -777,7 +777,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ああ、本当さ。[n]だって私は[n]魔法使いだもん。",
-   "en": "",
+   "en": "Sure it's true. I'm a sorceress,[n]after all.",
    "at": [
     "14C8",
     "14E2",
@@ -808,7 +808,7 @@
    "speaker": "眼鏡の男",
    "box": "dialogue",
    "jp": "お、お、お願いだ！[n]ボクに魔法石を譲って[n]くれないか？",
-   "en": "",
+   "en": "P-P-Please! Won't you let me[n]have a magic stone?",
    "at": [
     "1579",
     "1597",
@@ -839,7 +839,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ああ、いいよ。[n]ただし交換条件が[n]あるんだけど。",
-   "en": "",
+   "en": "Sure, why not. But I want[n]something in exchange.",
    "at": [
     "1600",
     "161C",
@@ -870,7 +870,7 @@
    "speaker": "眼鏡の男",
    "box": "dialogue",
    "jp": "…交換条件？",
-   "en": "",
+   "en": "In exchange...?",
    "at": [
     "1685"
    ],
@@ -897,7 +897,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "あの地下にあった[n]大きな乗り物、[n]あれって船だろ？",
-   "en": "",
+   "en": "That big vessel down in the[n]cellar. That's a ship, isn't it?",
    "at": [
     "16CE",
     "16EA",
@@ -928,7 +928,7 @@
    "speaker": "眼鏡の男",
    "box": "dialogue",
    "jp": "おまえ達、[n]見たのか、あれを？",
-   "en": "",
+   "en": "You people saw it? You[n]saw that?",
    "at": [
     "1753",
     "1769"
@@ -957,7 +957,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…うん、見たよ、[n]あのへんてこりんな[n]形をした船でしょ？",
-   "en": "",
+   "en": "Yeah, we saw it. That ship[n]with the really goofy[n]shape, right?",
    "at": [
     "17EA",
     "1806",
@@ -988,7 +988,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "でさ、あんたに魔法石を渡す[n]かわりに、あの船で私たちを[n]ラファールまで乗せてって[n]欲しいのよ。",
-   "en": "",
+   "en": "So here's the deal. I give you a[n]magic stone, and you take us[n]to Rafale in that ship.",
    "at": [
     "18A5",
     "18CB",
@@ -1021,7 +1021,7 @@
    "speaker": "眼鏡の男",
    "box": "dialogue",
    "jp": "それならおやすいご用だ！[n]魔法石が手に入るんなら、[n]そのくらい全然構わないよ！",
-   "en": "",
+   "en": "Oh, that's easy! If I can get a[n]magic stone, I don't mind doing[n]that at all!",
    "at": [
     "1960",
     "1984",
@@ -1052,7 +1052,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "そんじゃ、今から魔法石[n]取りに行ってくるわ。",
-   "en": "",
+   "en": "Right, then I'm off to get us a[n]magic stone.",
    "at": [
     "1A04",
     "1A26"
@@ -1081,7 +1081,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "魔法石を取りに行くの？[n]いったいどこに？",
-   "en": "",
+   "en": "You're going to get a magic[n]stone? But where?",
    "at": [
     "1AAE",
     "1AD0"
@@ -1110,7 +1110,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ウェルディーンによ。",
-   "en": "",
+   "en": "In Weldeen.",
    "at": [
     "1B54"
    ],
@@ -1137,7 +1137,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "ウェルディーンでしゅか！[n]あの魔法の町の！？",
-   "en": "",
+   "en": "Weldeen!? The town of magic!?",
    "at": [
     "1BD7",
     "1BFB"
@@ -1166,7 +1166,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "そっ、[n]私の生まれた町、[n]魔法都市ウェルディーンに。",
-   "en": "",
+   "en": "Yep. The town where I[n]was born: Weldeen, the[n]city of magic.",
    "at": [
     "1C4A",
     "1C5C",
@@ -1197,7 +1197,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…でもウェルディーンは[n]バシュアに…。",
-   "en": "",
+   "en": "But Weldeen was... Bashua, he...",
    "at": [
     "1D01",
     "1D23"
@@ -1226,7 +1226,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "大丈夫、ウェルディーンでは[n]魔法石なんてただの石ころ、[n]町の婆さんだって持ってたわ。",
-   "en": "",
+   "en": "Don't worry. In Weldeen, magic[n]stones are just pebbles. Even[n]the old grannies had them.",
    "at": [
     "1D6E",
     "1D94",
@@ -1257,7 +1257,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "だから行けば絶対みつかるよ。[n]私が保証するわ。",
-   "en": "",
+   "en": "So if we go there, we'll[n]find one for sure. You[n]have my word.",
    "at": [
     "1E13",
     "1E3B"
@@ -1286,7 +1286,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "わかった、それじゃ行こう！[n]そのウェルディーンに。",
-   "en": "",
+   "en": "All right, then let's go! To[n]Weldeen!",
    "at": [
     "1EBA",
     "1EE0"
@@ -1315,7 +1315,7 @@
    "speaker": "眼鏡の男",
    "box": "dialogue",
    "jp": "ボクも一緒に行くよ、[n]人にものを頼んで自分だけ[n]待ってるのは悪いしさ。",
-   "en": "",
+   "en": "I'll come too. It wouldn't be[n]right to ask you a favor and[n]just sit here waiting.",
    "at": [
     "1F67",
     "1F87",
@@ -1346,7 +1346,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "ボクはジェノア。ここ、[n]ハイラッドで科学者を志し[n]大学で研究生をしてる。",
-   "en": "",
+   "en": "I'm Genoa. I want to be a[n]scientist, so I'm a research[n]student at the university here[n]in Hailad.",
    "at": [
     "2000",
     "2022",
@@ -1377,7 +1377,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "それじゃ[n]よろしく頼むよ。",
-   "en": "",
+   "en": "W-Well then, I'm in your hands.",
    "at": [
     "210E",
     "2122"
@@ -1406,7 +1406,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "こちらこそよろしく！",
-   "en": "",
+   "en": "Glad to have you with us!",
    "at": [
     "21A1"
    ],
@@ -1433,7 +1433,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…それじゃ、[n]行こうか、魔法都市[n]ウェルディーンに！",
-   "en": "",
+   "en": "All right, let's go! To Weldeen,[n]the city of magic!",
    "at": [
     "2224",
     "223C",
@@ -1464,7 +1464,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "行くでしゅ、[n]行くでしゅ！",
-   "en": "",
+   "en": "Let'sh go, let'sh go!",
    "at": [
     "22DB",
     "22F3"
@@ -1492,7 +1492,7 @@
    "speaker": "ヨネーン",
    "box": "dialogue",
    "jp": "ここが産業都市ハイラッドっす！[n]機械を製造する工場がある町っす！",
-   "en": "",
+   "en": "This here's the industrial city of Hailad,[n]yessir! A town full of factories that make[n]machines, yessir!",
    "at": [
     "240D",
     "2437"
@@ -1520,7 +1520,7 @@
    "speaker": "ジャニアン",
    "box": "dialogue",
    "jp": "わたし、[n]田舎はブルックなんだけど大学に行くために[n]この町でひとり暮らしをしているの。",
-   "en": "",
+   "en": "I'm from Brook out in the country, but I'm living[n]on my own in this town so I can go to the[n]university.",
    "at": [
     "24F2",
     "2506",
@@ -1551,7 +1551,7 @@
    "speaker": "ジャニアン",
    "box": "dialogue",
    "jp": "もちろん大学卒業したらこの町で働くつもり。[n]だってわたし技術者になりたいんですもの。",
-   "en": "",
+   "en": "Of course, I plan to work here once I graduate.[n]I want to be an engineer, you see.",
    "at": [
     "25F1",
     "2627"
@@ -1579,7 +1579,7 @@
    "speaker": "ルーイッド",
    "box": "dialogue",
    "jp": "ベン博士が空飛ぶお船をつくってるんだって！[n]でもそんなお船、本当にできるのかなぁ。",
-   "en": "",
+   "en": "Dr. Ben's making a ship that flies in the sky! But[n]can he really make a ship like that?",
    "at": [
     "26EA",
     "2720"
@@ -1608,7 +1608,7 @@
    "speaker": "ルル",
    "box": "dialogue",
    "jp": "あの眼鏡のお兄ちゃん、[n]もう何時間もう～ん、う～んと[n]うなされてばっかり。",
-   "en": "",
+   "en": "That big boy with the glasses has been going[n]\"hmmm, hmmm\" for hours and hours now, like he's[n]having a bad dream.",
    "at": [
     "27E2",
     "2804",
@@ -1639,7 +1639,7 @@
    "speaker": "ルル",
    "box": "dialogue",
    "jp": "いったいどうしたのかなぁ…。",
-   "en": "",
+   "en": "I wonder what's wrong with him...",
    "at": [
     "28CF"
    ],
@@ -1666,7 +1666,7 @@
    "speaker": "ルル",
    "box": "dialogue",
    "jp": "眼鏡のお兄ちゃんっ、[n]元気になったみたいだねっ！[n]ルル、心配したんだよっ！",
-   "en": "",
+   "en": "Hey, big boy with the glasses, you're all better[n]now! Lulu was worried about you!",
    "at": [
     "2980",
     "29A0",
@@ -1696,7 +1696,7 @@
    "speaker": "ジーコ",
    "box": "dialogue",
    "jp": "この街の遥か北方にある大陸、レムリア。[n]しかし海路を使って行くには大きく西の海域を[n]まわって行かなければならないのだ。",
-   "en": "",
+   "en": "Far to the north of this city lies a[n]continent, Lemuria. But to get there by sea,[n]you have to go the long way round, through[n]the waters to the west.",
    "at": [
     "2A75",
     "2AA7",
@@ -1727,7 +1727,7 @@
    "speaker": "ジーコ",
    "box": "dialogue",
    "jp": "なぜなら北の海域は中央から四方にわたって[n]潮が吹き出し、とても船じゃ進入できないのだ。",
-   "en": "",
+   "en": "That's because in the northern sea the tide[n]gushes out from the center in every direction.[n]No ship can get in there.",
    "at": [
     "2B90",
     "2BC4"
@@ -1756,7 +1756,7 @@
    "speaker": "ジーコ",
    "box": "dialogue",
    "jp": "しかしいったい、[n]あの先には何があるのか…[n]一度見てみたいもんじゃのぉ。",
-   "en": "",
+   "en": "But what in the world lies beyond it, eh...? I'd[n]dearly like to see it, just once.",
    "at": [
     "2C81",
     "2C9D",
@@ -1786,7 +1786,7 @@
    "speaker": "エミリス",
    "box": "dialogue",
    "jp": "もうすぐ、冬の祭典の季節だわっ！[n]さあ、今年はなんの本を作ろうかしら。",
-   "en": "",
+   "en": "It's almost time for the big winter festival! Now[n]then, what kind of book shall I make this year?",
    "at": [
     "2D76",
     "2DA2"
@@ -1814,7 +1814,7 @@
    "speaker": "ジューン",
    "box": "dialogue",
    "jp": "本当にあんなものをつくっていいのだろうか。[n]オレ、なんか不安になってきた…。",
-   "en": "",
+   "en": "Is it really all right for us to build a thing[n]like that? I'm starting to get worried...",
    "at": [
     "2E5F",
     "2E95"
@@ -1842,7 +1842,7 @@
    "speaker": "サナミ",
    "box": "dialogue",
    "jp": "この先は産業区。[n]…といっても今はほとんどの工場が閉鎖中。[n]中に入ることはできないと思うよ。",
-   "en": "",
+   "en": "The industrial district's up ahead. Though most[n]of the factories are closed right now, so I[n]don't think you can go in.",
    "at": [
     "2F53",
     "2F6F",
@@ -1873,7 +1873,7 @@
    "speaker": "サナミ",
    "box": "dialogue",
    "jp": "なんでも、産業区の工場のほとんどが[n]新興の機械開発会社ハイラッドテクニクスに[n]買い取られたって噂。",
-   "en": "",
+   "en": "Rumor has it that most of the factories there[n]were bought up by Hailad Technics, a new company[n]that develops machines.",
    "at": [
     "305F",
     "308D",
@@ -1904,7 +1904,7 @@
    "speaker": "サナミ",
    "box": "dialogue",
    "jp": "…でもハイラッドテクニクスって、[n]“鉄砲”の生産で大きくなった会社じゃない？",
-   "en": "",
+   "en": "But isn't Hailad Technics the company that got[n]big by making \"guns\"?",
    "at": [
     "3166",
     "3192"
@@ -1933,7 +1933,7 @@
    "speaker": "サナミ",
    "box": "dialogue",
    "jp": "兵器産業に手を染める会社が大きくなるのは[n]あまりいい気分がしないわ…。",
-   "en": "",
+   "en": "It doesn't sit very well with me, seeing a company[n]that dabbles in the arms industry get so big...",
    "at": [
     "324D",
     "3281"
@@ -1961,7 +1961,7 @@
    "speaker": "ラビィド",
    "box": "dialogue",
    "jp": "うわ～っ、遅刻しちゃったら、[n]工場の中に入れなくなっちゃったよ～っ！",
-   "en": "",
+   "en": "Aaagh, I was late, and now they won't let me into[n]the factory!",
    "at": [
     "3336",
     "335E"
@@ -1990,7 +1990,7 @@
    "speaker": "ラビィド",
    "box": "dialogue",
    "jp": "こりゃ月給、そうとう削られちゃうなぁ。[n]…トホホホ…",
-   "en": "",
+   "en": "They're going to take a huge chunk out of my pay[n]for this... Boo hoo hoo...",
    "at": [
     "3417",
     "3449"
@@ -2018,7 +2018,7 @@
    "speaker": "カチュア",
    "box": "dialogue",
    "jp": "はるか北の彼方にあるという三日月の形をした[n]島…。そこには天まで届く巨大な塔がそびえ[n]立つという伝承がある。",
-   "en": "",
+   "en": "Far away to the north, they say, is an island[n]shaped like a crescent moon... Legend tells of a[n]gigantic tower there that reaches up to the[n]heavens.",
    "at": [
     "34EE",
     "3524",
@@ -2049,7 +2049,7 @@
    "speaker": "カチュア",
    "box": "dialogue",
    "jp": "その塔は神の国へと続いているというが、[n]それは真の話なのだろうか…。",
-   "en": "",
+   "en": "That tower is said to lead to the land of the[n]gods, but can the tale be true, I wonder...?",
    "at": [
     "3601",
     "3633"
@@ -2077,7 +2077,7 @@
    "speaker": "ファニス",
    "box": "dialogue",
    "jp": "…ここだけの話だがハイラッド[n]テクニクスの社長、最近どこかの国に[n]機械技術を売り込み、大金を手にしたらしい。",
-   "en": "",
+   "en": "Just between you and me, I hear the president[n]of Hailad Technics recently sold machine[n]technology to some country and made a killing.",
    "at": [
     "36EF",
     "3717",
@@ -2108,7 +2108,7 @@
    "speaker": "ファニス",
    "box": "dialogue",
    "jp": "しかしそれでは飽きたらず、閉鎖する工場の中で[n]なにやらよからぬことを企んでいるとか…。",
-   "en": "",
+   "en": "But that wasn't enough for him. Now they say[n]he's plotting something shady inside those[n]closed factories...",
    "at": [
     "3802",
     "383A"
@@ -2137,7 +2137,7 @@
    "speaker": "ファニス",
    "box": "dialogue",
    "jp": "…あっ、君たち、[n]このことは絶対に他言しないでくれ。",
-   "en": "",
+   "en": "Oh, and you kids, don't breathe a word of this[n]to anyone.",
    "at": [
     "38F5",
     "3911"
@@ -2152,7 +2152,7 @@
    "speaker": "ファニス",
    "box": "dialogue",
    "jp": "この話、まだ噂の域をでておらんからね。",
-   "en": "",
+   "en": "It's still no more than a rumor, you see.",
    "at": [
     "3944"
    ],
@@ -2179,7 +2179,7 @@
    "speaker": "ファニス",
    "box": "dialogue",
    "jp": "もしこの話が本当なら久しぶりの特ダネだぜ。[n]なんとしてもハイラッドテクニクスの秘密を[n]暴いてみせる！",
-   "en": "",
+   "en": "If this story's true, it'll be my first scoop in[n]ages. I'm going to expose Hailad Technics'[n]secret, whatever it takes!",
    "at": [
     "3A08",
     "3A3E",
@@ -2209,7 +2209,7 @@
    "speaker": "ケイン",
    "box": "dialogue",
    "jp": "昔は、この辺り一帯が製鉄所での。[n]鉄造りに命をかける男達で賑わっておった。",
-   "en": "",
+   "en": "In the old days, this whole area was ironworks,[n]see. It bustled with men who staked their lives[n]on making iron.",
    "at": [
     "3B1E",
     "3B4A"
@@ -2238,7 +2238,7 @@
    "speaker": "ケイン",
    "box": "dialogue",
    "jp": "しかし近年は鉄の生産を機械で行えるようになり[n]携わる人間も少数でよくなっちまっての…、[n]ここもすっかり静かになってしもうた…。",
-   "en": "",
+   "en": "But these days machines can turn out the iron,[n]so it only takes a handful of men... It's gone[n]awfully quiet around here...",
    "at": [
     "3C03",
     "3C3B",
@@ -2269,7 +2269,7 @@
    "speaker": "ケイン",
    "box": "dialogue",
    "jp": "…合理化とやらもいいが…[n]ワシは産業区が賑やかだった頃のほうが[n]なんだか楽しかったわい…。",
-   "en": "",
+   "en": "This \"streamlining\" may be all well and good...[n]but I had a better time of it back when the[n]district was full of life...",
    "at": [
     "3D31",
     "3D55",
@@ -2299,7 +2299,7 @@
    "speaker": "バーネット",
    "box": "dialogue",
    "jp": "あらあなた、東の砂漠を渡ってきたの？[n]へ～ぇ、見かけによらず根性あるじゃんっ！！",
-   "en": "",
+   "en": "Oh my, did you come across the desert to the[n]east? Wooow, you've got more guts than you'd[n]think to look at you!!",
    "at": [
     "3E3A",
     "3E6A"
@@ -2327,7 +2327,7 @@
    "speaker": "親爺オウエン",
    "box": "dialogue",
    "jp": "もうすぐ王都ラファールで催される、[n]建国１００周年の祭典を見に行きたいのじゃが…",
-   "en": "",
+   "en": "I'd like to go and see the festival for the[n]kingdom's 100th anniversary. They're holding it[n]soon in Rafale, the royal capital...",
    "at": [
     "3F38",
     "3F66"
@@ -2356,7 +2356,7 @@
    "speaker": "親爺オウエン",
    "box": "dialogue",
    "jp": "…東のプルト砂漠を横行している盗賊が怖くて[n]どうにも旅立つことができん。",
-   "en": "",
+   "en": "But I'm so scared of the bandits running wild in[n]the Pluto Desert to the east that I just can't[n]set out.",
    "at": [
     "4029",
     "405F"
@@ -2385,7 +2385,7 @@
    "speaker": "親爺オウエン",
    "box": "dialogue",
    "jp": "…だれかあの盗賊どもを、[n]どうにかしてくれんかのぉ…。",
-   "en": "",
+   "en": "Won't somebody do something about those[n]bandits, eh...?",
    "at": [
     "4112",
     "4136"
@@ -2414,7 +2414,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…砂漠の盗賊なら[n]僕たちが…",
-   "en": "",
+   "en": "If you mean the desert[n]bandits, we already...",
    "at": [
     "41C1",
     "41DD"
@@ -2443,7 +2443,7 @@
    "speaker": "親爺オウエン",
    "box": "dialogue",
    "jp": "…なに！？[n]あんたらがあの盗賊どもを退治したって！？",
-   "en": "",
+   "en": "What!? You're telling me you lot beat those[n]bandits!?",
    "at": [
     "427E",
     "4294"
@@ -2472,7 +2472,7 @@
    "speaker": "親爺オウエン",
    "box": "dialogue",
    "jp": "バカ言っちゃいけねぇ。[n]あんたらみたいなのに退治できるんだったら[n]とっくの昔にワシらがやっつけとるよ。",
-   "en": "",
+   "en": "Don't talk nonsense. If the likes of you could[n]beat them, we'd have licked them ourselves[n]ages ago.",
    "at": [
     "4353",
     "4375",
@@ -2531,7 +2531,7 @@
    "speaker": "親爺オウエン",
    "box": "dialogue",
    "jp": "…ふぅ、誰か砂漠の盗賊ども、[n]退治してくれんかのぉ…。",
-   "en": "",
+   "en": "*Sigh*... Won't somebody get rid of those desert[n]bandits, eh...?",
    "at": [
     "44F1",
     "4519"
@@ -2559,7 +2559,7 @@
    "speaker": "デイビア",
    "box": "dialogue",
    "jp": "この先の道は街の出口だ。[n]街から出るつもりならここを右に進みな。",
-   "en": "",
+   "en": "The road ahead is the way out of the city. If[n]you mean to leave, go right here.",
    "at": [
     "45CA",
     "45EE"
@@ -2588,7 +2588,7 @@
    "speaker": "デイビア",
    "box": "dialogue",
    "jp": "ちなみに出口はここ以外にもいくつかあるが、[n]入り口は街の北にあるひとつだけだ。",
-   "en": "",
+   "en": "There are a few other exits besides this one,[n]mind you, but there's only one way in, and that's[n]at the north end of the city.",
    "at": [
     "46A7",
     "46DD"
@@ -2617,7 +2617,7 @@
    "speaker": "デイビア",
    "box": "dialogue",
    "jp": "一度外に出るとここまで戻るのはひと苦労だ。[n]用がないなら不用意に街から出るのは[n]やめといたほうがいい。",
-   "en": "",
+   "en": "Once you're outside, it's a real slog to get back[n]here. If you've got no business out there,[n]better not go wandering out of the city.",
    "at": [
     "4792",
     "47C8",
@@ -2647,7 +2647,7 @@
    "speaker": "レミング",
    "box": "dialogue",
    "jp": "この街の中心を流れる川は運河と呼ばれる[n]人工の河川なんだ。",
-   "en": "",
+   "en": "The river that runs through the middle of this[n]city is called a canal. It's a man-made[n]waterway.",
    "at": [
     "48A5",
     "48D7"
@@ -2676,7 +2676,7 @@
    "speaker": "レミング",
    "box": "dialogue",
    "jp": "北の工業地区にある工場から他国へ産業部品を[n]送る時などに船を乗り入れるんだ。",
-   "en": "",
+   "en": "Ships come in on it when the factories in the[n]industrial district up north send parts to other[n]countries, for instance.",
    "at": [
     "497C",
     "49B2"
@@ -2705,7 +2705,7 @@
    "speaker": "フェイル",
    "box": "dialogue",
    "jp": "まちの北に大きな建物があるでちょ？[n]あれは、“かいしゃ”っていうものなんだって。",
-   "en": "",
+   "en": "See the big building at the north end of town?[n]That'sh a thing called a \"cumpany\".",
    "at": [
     "4A6B",
     "4A99"
@@ -2734,7 +2734,7 @@
    "speaker": "フェイル",
    "box": "dialogue",
    "jp": "フェイルのパパも、そのかいしゃって[n]所に毎日勤めてるんだよ。",
-   "en": "",
+   "en": "Fayle's papa works at that cumpany place every[n]single day!",
    "at": [
     "4B58",
     "4B86"
@@ -2762,7 +2762,7 @@
    "speaker": "カビン",
    "box": "dialogue",
    "jp": "ドキドキ……、メイムちゃん、[n]あの手紙読んでくれたかなぁ…。",
-   "en": "",
+   "en": "Ba-dump, ba-dump... I wonder if Mame-chan read[n]my letter...",
    "at": [
     "4C35",
     "4C5D"
@@ -2791,7 +2791,7 @@
    "speaker": "カビン",
    "box": "dialogue",
    "jp": "ドキドキドキドキ…！！！",
-   "en": "",
+   "en": "Ba-dump ba-dump ba-dump ba-dump...!!!",
    "at": [
     "4D0C"
    ],
@@ -2817,7 +2817,7 @@
    "speaker": "ジックス",
    "box": "dialogue",
    "jp": "この街は、もともと西の山脈で働く坑夫達が[n]風を凌ぐためのキャンプの集落として[n]使っていた場所だった。",
-   "en": "",
+   "en": "This city was originally a camp, a little[n]settlement where the miners who worked in the[n]western mountains took shelter from the wind.",
    "at": [
     "4DC4",
     "4DF8",
@@ -2848,7 +2848,7 @@
    "speaker": "ジックス",
    "box": "dialogue",
    "jp": "そこにひとり、またひとりと人が集まり、[n]いつしか鉱物加工を中心とした産業都市として[n]栄えてきたのだ。",
-   "en": "",
+   "en": "One by one, people gathered here, until in time[n]it flourished as an industrial city built on[n]processing minerals.",
    "at": [
     "4ECF",
     "4F01",
@@ -2879,7 +2879,7 @@
    "speaker": "ジックス",
    "box": "dialogue",
    "jp": "最近旅人や、傭兵達の間で人気の高い“銃”と[n]呼ばれる小型の武具は街の北側、産業区を牛耳る[n]ハイラッドテクニクスという会社で造られている。",
-   "en": "",
+   "en": "Those small arms called \"guns\", so popular[n]lately with travelers and mercenaries, are made[n]by Hailad Technics, the company that runs the[n]industrial district in the north of the city.",
    "at": [
     "4FE5",
     "501B",
@@ -2910,7 +2910,7 @@
    "speaker": "ジックス",
    "box": "dialogue",
    "jp": "それ自体、価値があるとはいえない鉄を、[n]高価な商品へと作り替え販売するあの商法は、[n]これからのハイラッドを支える大きな原動力に[n]なってくれるはず！",
-   "en": "",
+   "en": "Iron isn't worth much in itself, but they turn it[n]into costly goods and sell it. That way of doing[n]business is sure to be a great driving force for[n]Hailad from now on!",
    "at": [
     "5114",
     "5146",
@@ -2942,7 +2942,7 @@
    "speaker": "警備員ビリー",
    "box": "dialogue",
    "jp": "この先の建物は関係者以外立ち入り禁止だ。[n]用がないならさっさと帰りたまえ。",
-   "en": "",
+   "en": "The building ahead is off limits to[n]unauthorized persons. If you have no[n]business here, leave at once.",
    "at": [
     "5261",
     "5295"
@@ -2970,7 +2970,7 @@
    "speaker": "警備員ランドイッド",
    "box": "dialogue",
    "jp": "ここはハイラッド運河に造られた港。[n]かつては自由貿易港だったが、現在では[n]ハイラッドテクニクスの所有地となっている。",
-   "en": "",
+   "en": "This is the port built on the Hailad Canal. It[n]used to be a free trade port, but now it's the[n]property of Hailad Technics.",
    "at": [
     "5358",
     "5386",
@@ -3001,7 +3001,7 @@
    "speaker": "警備員ランドイッド",
    "box": "dialogue",
    "jp": "我が社で生産された製品の他国への輸送は、[n]この運河に船を乗り入れ直接荷物を運ぶのだ。",
-   "en": "",
+   "en": "When our company ships its products to other[n]countries, the ships come right up this canal[n]and are loaded here.",
    "at": [
     "547D",
     "54B1"
@@ -3029,7 +3029,7 @@
    "speaker": "警備員バイディル",
    "box": "dialogue",
    "jp": "どうも最近、不審なヤツが[n]工場のまわりをうろちょろしているらしい。",
-   "en": "",
+   "en": "It seems some suspicious character has been[n]prowling around the factory lately.",
    "at": [
     "557C",
     "55A0"
@@ -3058,7 +3058,7 @@
    "speaker": "警備員バイディル",
    "box": "dialogue",
    "jp": "きっと我が社の技術を狙う産業スパイに[n]違いない！必ず見つけだして社長の前に[n]突き出してやる！",
-   "en": "",
+   "en": "It's got to be an industrial spy after our[n]company's technology! I'll find him if it's the last[n]thing I do, and drag him before the president!",
    "at": [
     "5663",
     "5693",

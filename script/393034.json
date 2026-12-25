@@ -19,7 +19,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…あ、あれは[n]いったい…！！",
-   "en": "",
+   "en": "Wh-what the hell is that...!?",
    "at": [
     "11AB",
     "11C3"
@@ -48,7 +48,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "し、城が空に浮いている！？",
-   "en": "",
+   "en": "A c-castle... floating in[n]the sky!?",
    "at": [
     "1242"
    ],
@@ -75,7 +75,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "だめだ、ソルフォルスの[n]飛空艇が次々に[n]破壊されていくっ！",
-   "en": "",
+   "en": "It's no good! The Solfors[n]airships are going down one[n]after another!",
    "at": [
     "12CB",
     "12ED",
@@ -106,7 +106,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ダメだ！[n]あんなんが相手じゃ[n]とうてい勝ち目はないよっ！",
-   "en": "",
+   "en": "Damn! Against a thing[n]like that, they don't[n]stand a chance!",
    "at": [
     "1388",
     "139E",
@@ -137,7 +137,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…あれは…！？",
-   "en": "",
+   "en": "What's that...!?",
    "at": [
     "1458"
    ],
@@ -164,7 +164,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…大丈夫か！！",
-   "en": "",
+   "en": "Are you all right!?",
    "at": [
     "18AC"
    ],
@@ -190,7 +190,7 @@
    "speaker": "解放軍パイロット",
    "box": "dialogue",
    "jp": "…た、頼む……！[n]あ、あの空飛ぶ城のことを[n]メリィーヌ様にっ！！",
-   "en": "",
+   "en": "P-please...! That flying castle... tell[n]Merine-sama about it...!!",
    "at": [
     "1A3E",
     "1A5A",
@@ -221,7 +221,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ああ、わかってる。[n]このことは必ず知らせる！",
-   "en": "",
+   "en": "Yeah, I hear you. We'll let her[n]know, I promise!",
    "at": [
     "1B01",
     "1B1F"
@@ -250,7 +250,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "……みんな、[n]早くハイラッドに戻ろう！",
-   "en": "",
+   "en": "Listen up, everyone. We're[n]going back to Hailad, now!",
    "at": [
     "1B74",
     "1B8C"
@@ -279,7 +279,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "でも今からじゃ、あの空飛ぶ船[n]より早くハイラッドに戻るのは[n]無理だわ！！",
-   "en": "",
+   "en": "But if we leave now, we could[n]never reach Hailad before that[n]flying ship does!!",
    "at": [
     "1C13",
     "1C3B",
@@ -310,7 +310,7 @@
    "speaker": "解放軍パイロット",
    "box": "dialogue",
    "jp": "…こ、こいつがまだ飛べる！[n]使ってくれ。",
-   "en": "",
+   "en": "Th-this one can still fly! Take it.",
    "at": [
     "1D0A",
     "1D30"
@@ -339,7 +339,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…いいのか？",
-   "en": "",
+   "en": "Are you sure?",
    "at": [
     "1DAB"
    ],
@@ -366,7 +366,7 @@
    "speaker": "解放軍パイロット",
    "box": "dialogue",
    "jp": "ああ、君達さえ、[n]こいつを動かせれば…。",
-   "en": "",
+   "en": "Yes... if any of you can get it moving...",
    "at": [
     "1E52",
     "1E6E"
@@ -395,7 +395,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "大丈夫、ボクが操縦できる！",
-   "en": "",
+   "en": "Don't worry, I can fly it!",
    "at": [
     "1EF5"
    ],
@@ -422,7 +422,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "さあ、急ごう、[n]みんな！！",
-   "en": "",
+   "en": "Now let's hurry, everyone!!",
    "at": [
     "1F80",
     "1F9A"
@@ -451,7 +451,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "よし、それじゃこいつで[n]ハイラッドに戻ろう！！",
-   "en": "",
+   "en": "All right, then we ride this[n]baby back to Hailad!!",
    "at": [
     "2013",
     "2035"
@@ -480,7 +480,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "一気に横切るぞ！！",
-   "en": "",
+   "en": "I'm cutting straight across!!",
    "at": [
     "2142"
    ],
@@ -507,7 +507,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…おい、空飛ぶ城が[n]撃ってきたぞ！",
-   "en": "",
+   "en": "Hey, that flying castle's[n]shootin' at us!",
    "at": [
     "2337",
     "2355"
@@ -536,7 +536,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…なんとか[n]当たらなかったみたいよ！",
-   "en": "",
+   "en": "I think... I think it missed us!",
    "at": [
     "2AC7",
     "2ADD"
@@ -565,7 +565,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…しまった！[n]後尾翼をやられたっ！！",
-   "en": "",
+   "en": "Oh no! They got the tail wing!!",
    "at": [
     "2B66",
     "2B7E"
@@ -594,7 +594,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…えっ！？",
-   "en": "",
+   "en": "What!?",
    "at": [
     "2BD1"
    ],
@@ -621,7 +621,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "駄目なのか！？",
-   "en": "",
+   "en": "Are we done for!?",
    "at": [
     "2C4A"
    ],
@@ -648,7 +648,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "揚力が保てないっ！",
-   "en": "",
+   "en": "I can't maintain lift!",
    "at": [
     "2CC9"
    ],
@@ -675,7 +675,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…落ちる！！！",
-   "en": "",
+   "en": "We're going down!!!",
    "at": [
     "2D1A"
    ],
@@ -702,7 +702,7 @@
    "speaker": "キュイ",
    "box": "dialogue",
    "jp": "…うわああああっ！！",
-   "en": "",
+   "en": "Waaaaaaah!!",
    "at": [
     "2D9C"
    ],

@@ -137,6 +137,16 @@ class Game(unittest.TestCase):
         old.pop(fid)
         self.assertTrue(old == new)
 
+    def test_packs(self):
+        """A changed file is changed in the 35xxxx packs too: the game reads that copy when a scene has one."""
+        archive = (disc.unpack() / "RYUKI.BIN").read_bytes()
+        files = dict(disc.entries(archive))
+        self.assertEqual([f for f, raw in files.items() if 350000 <= f < 360000 and disc.repack(raw, {}) != raw], [])
+        new = disc.packs(archive, {409995: b"x" * 9999})
+        self.assertEqual(list(new), [352040])
+        self.assertEqual(new[352040].count(b"x" * 9999), 1)
+        self.assertNotIn(files[409995], new[352040])
+
     @unittest.skipUnless(unicorn, "needs unicorn")
     def test_engine(self):
         with tempfile.TemporaryDirectory() as tmp:

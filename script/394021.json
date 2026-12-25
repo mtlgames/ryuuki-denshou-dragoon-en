@@ -32,7 +32,7 @@
    "speaker": "町のひと",
    "box": "dialogue",
    "jp": "どろぼおおーっ！！！[n]誰か捕まえてぇーーーーっ！！",
-   "en": "",
+   "en": "Thieeef!!! Somebody catch theeem!!",
    "at": [
     "048B",
     "04AB"
@@ -60,7 +60,7 @@
    "speaker": "チンピラ１",
    "box": "dialogue",
    "jp": "よしっ、ずらかれっ！！",
-   "en": "",
+   "en": "All right, scram!!",
    "at": [
     "056B"
    ],
@@ -87,7 +87,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…待ちな。",
-   "en": "",
+   "en": "...Hold it.",
    "at": [
     "09BD"
    ],
@@ -114,7 +114,7 @@
    "speaker": "チンピラ１",
    "box": "dialogue",
    "jp": "誰だっ…！？",
-   "en": "",
+   "en": "Who's there...!?",
    "at": [
     "0A5B"
    ],
@@ -141,7 +141,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "容姿端麗、[n]クールでナイスガイ！",
-   "en": "",
+   "en": "Dashing looks, a cool,[n]nice guy!",
    "at": [
     "0BC7",
     "0BDD"
@@ -170,7 +170,7 @@
    "speaker": "チンピラ１",
    "box": "dialogue",
    "jp": "なんだっ、[n]このふざけたヤロウはっ！？",
-   "en": "",
+   "en": "Who the hell's this clown!?",
    "at": [
     "0C85",
     "0C9B"
@@ -198,7 +198,7 @@
    "speaker": "チンピラ２",
    "box": "dialogue",
    "jp": "ア、アニキッ、こいつ！！",
-   "en": "",
+   "en": "B-boss, this guy!!",
    "at": [
     "0D49"
    ],
@@ -225,7 +225,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "容姿端麗、[n]クールでナイスガイと[n]いっているだろう？",
-   "en": "",
+   "en": "I'm tellin' ya, ain't I? Dashing[n]looks, a cool, nice guy.",
    "at": [
     "0DA3",
     "0DB9",
@@ -256,7 +256,7 @@
    "speaker": "チンピラ１",
    "box": "dialogue",
    "jp": "………ぬおっ！？",
-   "en": "",
+   "en": "...Whoa!?",
    "at": [
     "0F63"
    ],
@@ -283,7 +283,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "遅いぜっ！！",
-   "en": "",
+   "en": "Too slow!!",
    "at": [
     "0FE7"
    ],
@@ -310,7 +310,7 @@
    "speaker": "チンピラ２",
    "box": "dialogue",
    "jp": "は、速ええっ…！！",
-   "en": "",
+   "en": "H-he's fast...!!",
    "at": [
     "1483"
    ],
@@ -337,7 +337,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "オレに勝つには４６億年[n]早いようだな。",
-   "en": "",
+   "en": "Looks like you're 4.6 billion[n]years too early to beat me.",
    "at": [
     "1509",
     "152B"
@@ -366,7 +366,7 @@
    "speaker": "チンピラ１",
    "box": "dialogue",
    "jp": "くっ！！",
-   "en": "",
+   "en": "Ngh!!",
    "at": [
     "15CD"
    ],
@@ -393,7 +393,7 @@
    "speaker": "チンピラ２",
    "box": "dialogue",
    "jp": "アニキッ！",
-   "en": "",
+   "en": "Boss!",
    "at": [
     "18D4"
    ],
@@ -420,7 +420,7 @@
    "speaker": "チンピラ１",
    "box": "dialogue",
    "jp": "…ひ、ひとつ聞きたいことがある。",
-   "en": "",
+   "en": "...Th-there's one thing I gotta ask.",
    "at": [
     "1B4A"
    ],
@@ -447,7 +447,7 @@
    "speaker": "チンピラ１",
    "box": "dialogue",
    "jp": "その４６億年って言ったら、[n]まだこの地は誕生して……",
-   "en": "",
+   "en": "4.6 billion years ago, this land would've only[n]just been bo...",
    "at": [
     "1BFE",
     "1C24"
@@ -476,7 +476,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "オレがいれば、[n]絶対無敵だぜっ！",
-   "en": "",
+   "en": "As long as I'm around, we're[n]absolutely unbeatable!",
    "at": [
     "1F50",
     "1F6A"
@@ -491,7 +491,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "[!4]　　　　　　　そしてそれぞれが新たな未来へと、[n][!0]　[n][!4]　　　　　　　　　　　旅だっていく。",
-   "en": "",
+   "en": "[!4]　　　　　　　　And so each of them sets out[n][!0]　[n][!4]　　　　　　　　　　toward a new future.",
    "at": [
     "204C",
     "2088",
@@ -522,7 +522,7 @@
    "speaker": "ヨネーン",
    "box": "dialogue",
    "jp": "ここは城塞都市ハイラッド。[n]かつては産業都市と呼ばれたこの街も、[n]今では解放組織ソルフォルスの本部として、[n]都市一丸となって帝国と戦っているんだ。",
-   "en": "",
+   "en": "This is the fortress city of Hailad. They once[n]called it an industrial city, but now it's the[n]headquarters of the Solfors, and the whole city[n]is fighting the Empire as one.",
    "at": [
     "2185",
     "21AB",
@@ -555,7 +555,7 @@
    "speaker": "ジャニアン",
    "box": "dialogue",
    "jp": "近頃、東の空が赤く燃える時があるの……。[n]３年前のあの日と同じように……。",
-   "en": "",
+   "en": "Lately there are times when the eastern[n]sky burns red... Just like on that day three[n]years ago...",
    "at": [
     "22D0",
     "2304"
@@ -584,7 +584,7 @@
    "speaker": "ジャニアン",
    "box": "dialogue",
    "jp": "……あれってまさか、ガルバードが[n]再び進攻をしようとしている前触れなんじゃ……。",
-   "en": "",
+   "en": "...You don't think it's a sign that Galbard is[n]about to invade again, do you...?",
    "at": [
     "23B9",
     "23E5"
@@ -613,7 +613,7 @@
    "speaker": "ルーイッド",
    "box": "dialogue",
    "jp": "ねえお兄ちゃん、知ってる？[n]ソルフォルスのさいしんへいきを[n]ベンはかせが作ってるんだって！",
-   "en": "",
+   "en": "Hey, mister, did you know? Dr. Ben's making a[n]super-new weapon for the Solfors!",
    "at": [
     "24AE",
     "24D4",
@@ -644,7 +644,7 @@
    "speaker": "ルーイッド",
    "box": "dialogue",
    "jp": "……でもベンはかせの発明品は、[n]失敗作がおおいからなぁ。[n]こんどはちゃんとうまくいくといいんだけど。",
-   "en": "",
+   "en": "...But a lot of Dr. Ben's inventions are flops. I[n]hope it works right this time.",
    "at": [
     "25B1",
     "25DB",
@@ -675,7 +675,7 @@
    "speaker": "ルル",
    "box": "dialogue",
    "jp": "ていこくなんてこわくないよ！！[n]だってルルの街はソルフォルスの[n]お兄ちゃんたちが守ってくれるんだもの！！",
-   "en": "",
+   "en": "I'm not scared of the Empire!! 'Cause the big[n]brothers in the Solfors are protecting[n]Lulu's city!!",
    "at": [
     "26BE",
     "26E8",
@@ -706,7 +706,7 @@
    "speaker": "ジーコ",
    "box": "dialogue",
    "jp": "３年前にガルバードの空襲によって[n]跡形もなく焼かれたラファール領土。",
-   "en": "",
+   "en": "The lands of Rafale, burned away without a trace[n]in Galbard's air raid three years ago.",
    "at": [
     "27D1",
     "27FD"
@@ -735,7 +735,7 @@
    "speaker": "ジーコ",
    "box": "dialogue",
    "jp": "ガルバード軍はその焼け跡に自軍の城塞を[n]建造していると聞く。",
-   "en": "",
+   "en": "I hear the Galbard army is building a fortress[n]of its own on those ashes.",
    "at": [
     "28B0",
     "28E2"
@@ -764,7 +764,7 @@
    "speaker": "ジーコ",
    "box": "dialogue",
    "jp": "帝国の新城塞がどの程度のものか一般市民の[n]我々に知る余地はない。",
-   "en": "",
+   "en": "We ordinary citizens have no way of knowing[n]what this new Imperial fortress is like.",
    "at": [
     "2987",
     "29BB"
@@ -793,7 +793,7 @@
    "speaker": "ジーコ",
    "box": "dialogue",
    "jp": "しかしそんなものが完成したら、[n]我々のハイラッドはひとたまりも[n]ないんじゃないだろうか……。",
-   "en": "",
+   "en": "But if they ever finish such a thing, I fear our[n]Hailad won't last a moment...",
    "at": [
     "2A62",
     "2A8C",
@@ -824,7 +824,7 @@
    "speaker": "ジーコ",
    "box": "dialogue",
    "jp": "私はそれだけが心配で夜も寝られんのだ。",
-   "en": "",
+   "en": "That worry alone is enough to keep me up[n]at night.",
    "at": [
     "2B63"
    ],
@@ -851,7 +851,7 @@
    "speaker": "エミリス",
    "box": "dialogue",
    "jp": "……こんなご時世ですけど、[n]私は本を作るのは絶対にやめません。",
-   "en": "",
+   "en": "...I know what times we're living in, but I will[n]never, ever stop making books.",
    "at": [
     "2C22",
     "2C48"
@@ -880,7 +880,7 @@
    "speaker": "エミリス",
    "box": "dialogue",
    "jp": "だって、本は私の命！[n]青春のすべてなんですものっ！！",
-   "en": "",
+   "en": "I mean, books are my life! They're my[n]entire youth!!",
    "at": [
     "2CFD",
     "2D1D"
@@ -909,7 +909,7 @@
    "speaker": "エミリス",
    "box": "dialogue",
    "jp": "せっかく印刷機械が発明されたのに、[n]本を作らないなんて人生の半分を棄てるような[n]ものだわ！",
-   "en": "",
+   "en": "They went and invented the printing press! Not[n]making books now would be like throwing away[n]half your life!",
    "at": [
     "2DCE",
     "2DFC",
@@ -940,7 +940,7 @@
    "speaker": "ジューン",
    "box": "dialogue",
    "jp": "３年前に僕たちが研究し、そして開発したもの。[n]あれはやはりこの地上に争いをもたらす、[n]呪われた代物だった。",
-   "en": "",
+   "en": "The thing we researched and developed three[n]years ago... It was a cursed thing after all, one[n]that brings war to this earth.",
    "at": [
     "2ED5",
     "2F0D",
@@ -971,7 +971,7 @@
    "speaker": "ジューン",
    "box": "dialogue",
    "jp": "ああ、なんで僕たちはあんなものを[n]この世に生み出してしまったんだ……！！",
-   "en": "",
+   "en": "Ohh, why did we ever bring something like that[n]into the world...!!",
    "at": [
     "2FE6",
     "3012"
@@ -1000,7 +1000,7 @@
    "speaker": "ジューン",
    "box": "dialogue",
    "jp": "あれさえなければ、[n]地上に戦火がもたらされることはなかったのに！",
-   "en": "",
+   "en": "If not for that, the flames of war would never[n]have come to this earth!",
    "at": [
     "30CB",
     "30E9"
@@ -1029,7 +1029,7 @@
    "speaker": "サナミ",
    "box": "dialogue",
    "jp": "この先の地域には昔、ハイラッド[n]テクニクスっていう、機械製品を開発する会社の[n]工場があったんだけど、今は会社組織は解体され[n]ソルフォルスの兵器工場として使われているわ。",
-   "en": "",
+   "en": "The area up ahead used to have a factory owned[n]by Hailad Technics, a company that developed[n]machinery. The company's been broken up now, and[n]the Solfors use it as a weapons factory.",
    "at": [
     "31AC",
     "31D6",
@@ -1062,7 +1062,7 @@
    "speaker": "サナミ",
    "box": "dialogue",
    "jp": "機械の製造設備やスタッフはそのまま[n]残っているからね。[n]おかげでソルフォルスも、帝国と同様の[n]飛行機械を造り出すことができるのよ。",
-   "en": "",
+   "en": "The production equipment and the staff are all[n]still there, you see. That's how the Solfors can[n]build flying machines just like the Empire's.",
    "at": [
     "3303",
     "3331",
@@ -1095,7 +1095,7 @@
    "speaker": "ラビィド",
    "box": "dialogue",
    "jp": "オレ達の作った兵器が帝国の攻撃からこの街を[n]守っている、そう考えながら仕事をしていると、[n]だんだん自分もソルフォルスの一員として[n]戦っている気になってきます。",
-   "en": "",
+   "en": "The weapons we made are protecting this city[n]from the Empire's attacks. When I think of that[n]as I work, I start to feel like I'm fighting as[n]one of the Solfors too.",
    "at": [
     "343C",
     "3472",
@@ -1128,7 +1128,7 @@
    "speaker": "ラビィド",
    "box": "dialogue",
    "jp": "やはり仕事は自分が納得してできるかどうかが[n]大切です。[n]そういう意味では、オレ、この仕事に誇りを[n]持っています！",
-   "en": "",
+   "en": "What matters in a job is whether you can[n]believe in what you do. And in that sense, I'm[n]proud of this one!",
    "at": [
     "358B",
     "35C1",
@@ -1161,7 +1161,7 @@
    "speaker": "カチュア",
    "box": "dialogue",
    "jp": "北の海域にそびえ立つ塔の先には、[n]この地をお造りになられた星の神、[n]フィルソレイナ様が住んでおられると[n]云われている。",
-   "en": "",
+   "en": "They say that atop the tower rising from the[n]northern sea lives Filsoreina-sama, goddess of[n]the stars, who created this land.",
    "at": [
     "36B2",
     "36DE",
@@ -1194,7 +1194,7 @@
    "speaker": "カチュア",
    "box": "dialogue",
    "jp": "もしそれが真の話なら、街の者のだれかが、[n]この惨状を星の神に伝え、神の力で助けて[n]もらうことはできないのだろうか…？",
-   "en": "",
+   "en": "If that is true, couldn't someone from the city[n]tell the goddess of our misery, and have her[n]save us with her divine power...?",
    "at": [
     "37D9",
     "380D",
@@ -1225,7 +1225,7 @@
    "speaker": "ファニス",
    "box": "dialogue",
    "jp": "やはり、ハイラッドテクニクスのプレジデントは、[n]ガルバード帝国と癒着しておった。",
-   "en": "",
+   "en": "Just as I thought, the president of Hailad[n]Technics was in bed with the Galbard Empire.",
    "at": [
     "38FA",
     "3934"
@@ -1254,7 +1254,7 @@
    "speaker": "ファニス",
    "box": "dialogue",
    "jp": "この事実を私がもう少しはやく暴き、[n]世論に問うていれば、このような事態は[n]避けられたかもしれん。",
-   "en": "",
+   "en": "If I had exposed the truth a little sooner and[n]put it before the public, all this might have[n]been avoided.",
    "at": [
     "39E7",
     "3A15",
@@ -1285,7 +1285,7 @@
    "speaker": "ファニス",
    "box": "dialogue",
    "jp": "そうすればスキャンダル専門ライターのオレも[n]もう少し有名になれたのに……。[n]まったく、残念なことをしたよ。",
-   "en": "",
+   "en": "And then I, the scandal specialist, might have[n]been a little more famous too... Damn, what a[n]chance to miss.",
    "at": [
     "3AEE",
     "3B24",
@@ -1316,7 +1316,7 @@
    "speaker": "ケイン",
    "box": "dialogue",
    "jp": "解体されたハイラッドテクニクス社が[n]残した跡地では、ソルフォルスの技術者達が日夜、[n]新しい兵器を作るべく、研究を続けていると聞く。",
-   "en": "",
+   "en": "I hear that on the site the old Hailad Technics[n]company left behind, the Solfors' engineers[n]carry on their research day and night to build[n]new weapons.",
    "at": [
     "3C03",
     "3C31",
@@ -1347,7 +1347,7 @@
    "speaker": "ケイン",
    "box": "dialogue",
    "jp": "それが本当なら、いよいよ我々の兵器でも、[n]帝国の機甲部隊と五分五分の戦いが[n]できるやもしれん。",
-   "en": "",
+   "en": "If that's true, then at long last our own[n]weapons might be able to fight the Empire's[n]armored forces on even terms.",
    "at": [
     "3D2A",
     "3D5E",
@@ -1378,7 +1378,7 @@
    "speaker": "バーネット",
    "box": "dialogue",
    "jp": "ブルックの街に住む人達は、[n]みんなこのハイラッドに避難しているわ。",
-   "en": "",
+   "en": "The people who lived in the town of Brook have[n]all taken refuge here in Hailad.",
    "at": [
     "3E37",
     "3E5D"
@@ -1407,7 +1407,7 @@
    "speaker": "バーネット",
    "box": "dialogue",
    "jp": "あのような小さな街じゃ、ガルバードの攻撃を[n]受けたらひとたまりもないからね。",
-   "en": "",
+   "en": "If Galbard attacked a little town like that, it[n]wouldn't stand a chance, you know.",
    "at": [
     "3F18",
     "3F4E"
@@ -1435,7 +1435,7 @@
    "speaker": "オウエン",
    "box": "dialogue",
    "jp": "……悲劇は起こった。[n]ラファール国家、建国１００周年記念祭の日に…。",
-   "en": "",
+   "en": "...Tragedy struck. On the very day of the[n]festival for the 100th anniversary of Rafale's[n]founding...",
    "at": [
     "4007",
     "4027"
@@ -1464,7 +1464,7 @@
    "speaker": "オウエン",
    "box": "dialogue",
    "jp": "突如飛来した多数の飛行機械から投下される[n]無数の爆弾によってたくさんの人が死んでいった。",
-   "en": "",
+   "en": "Swarms of flying machines came out of nowhere[n]and dropped bombs beyond counting, and so many[n]people died.",
    "at": [
     "40E8",
     "411C"
@@ -1493,7 +1493,7 @@
    "speaker": "オウエン",
    "box": "dialogue",
    "jp": "…こんなことが……！！[n]こんなことが許されていいのか！？…なあっ！！[n]若者よ、ワシに教えてはくれぬかっ！！",
-   "en": "",
+   "en": "...How can this...!! How can this be allowed to[n]happen!? ...Well!? You're young, won't you tell an[n]old man that!!",
    "at": [
     "41DD",
     "41FF",
@@ -1524,7 +1524,7 @@
    "speaker": "デイビア",
    "box": "dialogue",
    "jp": "街の外へはここから出ることができるが、[n]命を賭けなければならないほどの理由がないなら、[n]むやみに外に出ないほうがいい。",
-   "en": "",
+   "en": "You can leave the city through here. But unless[n]you've got a reason worth risking your life for,[n]you'd better not go out there lightly.",
    "at": [
     "42F4",
     "4326",
@@ -1555,7 +1555,7 @@
    "speaker": "デイビア",
    "box": "dialogue",
    "jp": "街の外では、我が都市の落城を狙う[n]帝国の犬どもがつねに目を光らしている。",
-   "en": "",
+   "en": "Outside, the Empire's dogs are always on the[n]lookout, waiting for the day our city falls.",
    "at": [
     "4411",
     "443D"
@@ -1584,7 +1584,7 @@
    "speaker": "デイビア",
    "box": "dialogue",
    "jp": "あいつらに狙われたくなければ、悪いことは[n]いわないからソルフォルス達が守ってくれる[n]この街にいな。",
-   "en": "",
+   "en": "If you don't want them coming after you, take my[n]advice: stay in the city, where the Solfors can[n]protect you.",
    "at": [
     "44F6",
     "452A",
@@ -1615,7 +1615,7 @@
    "speaker": "レミング",
    "box": "dialogue",
    "jp": "最近波の低い日に、海面にうっすらと[n]茶色い膜が浮いていることがあるんだ。",
-   "en": "",
+   "en": "Lately, on days when the waves are low,[n]there's sometimes a thin brown film floating[n]on the water.",
    "at": [
     "4605",
     "4633"
@@ -1644,7 +1644,7 @@
    "speaker": "レミング",
    "box": "dialogue",
    "jp": "この季節は運河に北エストリアからの海流が[n]流れ込む。[n]…ということはあの奇妙な色の海水は[n]ラファールから入ってきたということになるが。",
-   "en": "",
+   "en": "This time of year, the current from northern[n]Estoria flows into the canal. ...Which would[n]mean that strangely colored seawater came in[n]from Rafale.",
    "at": [
     "46EA",
     "471E",
@@ -1677,7 +1677,7 @@
    "speaker": "レミング",
    "box": "dialogue",
    "jp": "…ま、まさか？",
-   "en": "",
+   "en": "...I-it couldn't be...?",
    "at": [
     "4821"
    ],
@@ -1704,7 +1704,7 @@
    "speaker": "フェイル",
    "box": "dialogue",
    "jp": "フェイルのパパね、[n]ソルフォルスっていう人たちのためにいまでも[n]工場に働きにいってるの。",
-   "en": "",
+   "en": "Fayle's Daddy still goes to work at the factory,[n]for the people called the Solfors.",
    "at": [
     "48C8",
     "48E6",
@@ -1735,7 +1735,7 @@
    "speaker": "フェイル",
    "box": "dialogue",
    "jp": "「世界の平和のためにがんばるんだっ」[n]って毎日張り切ってるよ！",
-   "en": "",
+   "en": "He's all fired up every day! He says, \"I'll do my[n]best for world peace!\"",
    "at": [
     "49C7",
     "49F7"
@@ -1764,7 +1764,7 @@
    "speaker": "ジックス",
    "box": "dialogue",
    "jp": "私たちは一時の幸福を得るために、[n]機械部品やその技術をガルバードに売り金を[n]稼いだ。",
-   "en": "",
+   "en": "For a moment's happiness, we sold machine parts[n]and the technology behind them to Galbard, and[n]made our money.",
    "at": [
     "4AA8",
     "4AD4",
@@ -1795,7 +1795,7 @@
    "speaker": "ジックス",
    "box": "dialogue",
    "jp": "しかし、そのせいで世界はこんな風に……。",
-   "en": "",
+   "en": "But because of that, the world has ended up[n]like this...",
    "at": [
     "4BA3"
    ],
@@ -1822,7 +1822,7 @@
    "speaker": "ジックス",
    "box": "dialogue",
    "jp": "……世界がこうなってしまったのはみんな我々の[n]せいだ。[n]本当に償いようのない過ちを犯してしまった……。",
-   "en": "",
+   "en": "...It's all our fault that the world has come to[n]this. We made a mistake that we can truly never[n]make up for...",
    "at": [
     "4C5E",
     "4C96",
@@ -1852,7 +1852,7 @@
    "speaker": "解放軍兵士ラピオン",
    "box": "dialogue",
    "jp": "ここはソルフォルス統合本部。[n]自由と平和を取り戻す為の最後の砦です。",
-   "en": "",
+   "en": "This is the joint headquarters of the Solfors,[n]the last stronghold in the fight to win back[n]freedom and peace.",
    "at": [
     "4D7B",
     "4DA3"
@@ -1880,7 +1880,7 @@
    "speaker": "解放軍兵士ディビッド",
    "box": "dialogue",
    "jp": "統合本部内では、様々な機密事項が[n]話し合われているため、ソルフォルスの[n]メンバーでも自由に出入りすることはできません。",
-   "en": "",
+   "en": "All sorts of classified matters are discussed[n]inside joint headquarters, so not even members[n]of the Solfors can come and go as they please.",
    "at": [
     "4E6E",
     "4E9A",
@@ -1911,7 +1911,7 @@
    "speaker": "解放軍兵士ディビッド",
    "box": "dialogue",
    "jp": "ただしみなさんに限りメリィーヌ様より、[n]制限なく出入りさせるよう言われているので、[n]どうぞご自由にお入りください。",
-   "en": "",
+   "en": "But Merine-sama has told us that you, and only[n]you, are to come and go without restriction. So[n]please, go right in.",
    "at": [
     "4F97",
     "4FC9",
@@ -1941,7 +1941,7 @@
    "speaker": "解放軍兵士ガディアス",
    "box": "dialogue",
    "jp": "長く不安な情勢が続いているせいか、[n]最近一般市民の犯罪が増えてきている。",
-   "en": "",
+   "en": "Maybe it's because these uneasy times have[n]dragged on so long, but crime among ordinary[n]citizens has been on the rise lately.",
    "at": [
     "50C2",
     "50F0"
@@ -1970,7 +1970,7 @@
    "speaker": "解放軍兵士ガディアス",
    "box": "dialogue",
    "jp": "獅子身中の虫というわけではないが、[n]まず我々の心がひとつにならねば、[n]とうてい帝国に勝てなどしない。",
-   "en": "",
+   "en": "I won't go so far as to say we're nursing vipers[n]in our bosom, but unless our hearts are one[n]first, we can never hope to beat the Empire.",
    "at": [
     "51B3",
     "51E1",
@@ -2001,7 +2001,7 @@
    "speaker": "解放軍兵士ガディアス",
    "box": "dialogue",
    "jp": "辛い戦いが続くが、それを乗り越えてくれるよう、[n]今一度市民に呼びかけねばな。",
-   "en": "",
+   "en": "The bitter fighting goes on. We'll have to call on[n]the citizens once more to pull through it.",
    "at": [
     "52CA",
     "5304"
@@ -2029,7 +2029,7 @@
    "speaker": "解放軍兵士エディン",
    "box": "dialogue",
    "jp": "かつてこの工場で働いていた技術者達の多くが、[n]間接的ながらも帝国の手助けをしていたことを[n]今だに深い心の傷としている。",
-   "en": "",
+   "en": "Many of the engineers who once worked in this[n]factory helped the Empire, if only indirectly,[n]and it still weighs on them as a deep wound in[n]their hearts.",
    "at": [
     "53C3",
     "53FB",
@@ -2060,7 +2060,7 @@
    "speaker": "解放軍兵士エディン",
    "box": "dialogue",
    "jp": "しかし、それは彼らが望んでしたことではない。[n]すべて己の私腹をこやすために国をも売った、[n]元ハイラッドテクニクス社長、ベレト個人の[n]責任なのだ。",
-   "en": "",
+   "en": "But it was never what they wanted. The blame is[n]Beretto's alone, the former president of Hailad[n]Technics, who sold out even his country to line[n]his own pockets.",
    "at": [
     "54EA",
     "5522",
@@ -2093,7 +2093,7 @@
    "speaker": "解放軍兵士エディン",
    "box": "dialogue",
    "jp": "だから我々は彼らを責めることはできない。[n]それよりもみんな、早く立ち直って欲しいものだ。",
-   "en": "",
+   "en": "So we can't hold it against them. I only hope they[n]can all get back on their feet soon.",
    "at": [
     "5635",
     "5669"
@@ -2121,7 +2121,7 @@
    "speaker": "ラビオン",
    "box": "dialogue",
    "jp": "ベンディ博士のおかげで思ったよりも早く、[n]本格的な飛行動力システムの開発が終わりそうだ。",
-   "en": "",
+   "en": "Thanks to Dr. Bendy, it looks like we'll finish[n]developing a full-scale flight power system[n]sooner than we thought.",
    "at": [
     "5730",
     "5764"
@@ -2150,7 +2150,7 @@
    "speaker": "ラビオン",
    "box": "dialogue",
    "jp": "見てろよガルバード！！[n]この最新鋭のシステムで一気に形勢逆転だぜ！！",
-   "en": "",
+   "en": "Just you watch, Galbard!! With this[n]state-of-the-art system, we'll turn the tables[n]on you in one go!!",
    "at": [
     "5825",
     "5847"
@@ -2178,7 +2178,7 @@
    "speaker": "解放軍兵士ディーバ",
    "box": "dialogue",
    "jp": "ここは飛行機械研究開発工場。[n]かつて民間の工場だった場所をソルフォルスが[n]預かり、帝国に対抗するための最新兵器開発に[n]取り組んでいる。",
-   "en": "",
+   "en": "This is the flying machine research and[n]development factory. Once privately owned, it's[n]now run by the Solfors, who are developing the[n]latest weapons here to counter the Empire.",
    "at": [
     "5916",
     "593E",
@@ -2210,7 +2210,7 @@
    "speaker": "解放軍兵士ジド",
    "box": "dialogue",
    "jp": "ガルバード帝国の飛行機械がなぜあんなに[n]高速に移動できるか知ってるか？",
-   "en": "",
+   "en": "Do you know why the Galbard Empire's flying[n]machines can move so fast?",
    "at": [
     "5A59",
     "5A8B"
@@ -2225,7 +2225,7 @@
    "speaker": "解放軍兵士ジド",
    "box": "dialogue",
    "jp": "[!0][#70]　はい[@]　いいえ",
-   "en": "",
+   "en": "[!0][#70]　Yes[@]　No",
    "at": [
     "5B0A"
    ],
@@ -2252,7 +2252,7 @@
    "speaker": "解放軍兵士ジド",
    "box": "dialogue",
    "jp": "我々が彼らと同じ技術を開発するのに、[n]研究を始めてから２年もかかった。",
-   "en": "",
+   "en": "It took us two years from the start of our[n]research to develop the same technology[n]they have.",
    "at": [
     "5C18",
     "5C48"
@@ -2281,7 +2281,7 @@
    "speaker": "解放軍兵士ジド",
    "box": "dialogue",
    "jp": "しかしこれで我々の戦力も、ガルバードに[n]追いついた。[n]これからは守りだけじゃなく攻めることも[n]考えなければな。",
-   "en": "",
+   "en": "But now our forces have caught up with[n]Galbard's. From here on, we have to think about[n]attacking, not just defending.",
    "at": [
     "5D01",
     "5D33",
@@ -2314,7 +2314,7 @@
    "speaker": "解放軍兵士ジド",
    "box": "dialogue",
    "jp": "オレもそんなに詳しくは知らないんだが、[n]知り合いの技術者から聞いた話では[n]奴らの飛行機械は空気を圧縮、噴射することで[n]飛んでいるんだそうだ。",
-   "en": "",
+   "en": "I don't know all that much about it either. But an[n]engineer I know told me their flying machines[n]fly by compressing air and blasting it out.",
    "at": [
     "5E2D",
     "5E5F",
@@ -2347,7 +2347,7 @@
    "speaker": "解放軍兵士ジド",
    "box": "dialogue",
    "jp": "つまり膨らませた風船を離すと飛んでいく、[n]アレと同じだ。",
-   "en": "",
+   "en": "In other words, it's like when you blow up a[n]balloon and let go, and it flies off. Same thing.",
    "at": [
     "5F70",
     "5FA4"
@@ -2376,7 +2376,7 @@
    "speaker": "解放軍兵士ジド",
    "box": "dialogue",
    "jp": "しかしそれをいとも簡単に兵器に応用して[n]しまうとは、やはりガルバードは我々よりも[n]遥かに高い技術力を持っているようだ…。",
-   "en": "",
+   "en": "And yet they turned it into a weapon with such[n]ease. It seems Galbard's technology really is[n]far more advanced than ours...",
    "at": [
     "604B",
     "607D",
@@ -2406,7 +2406,7 @@
    "speaker": "解放軍兵士ハイメル",
    "box": "dialogue",
    "jp": "この先の建物は、一般市民の立ち入りは[n]禁止されている。[n]ソルフォルス軍部関係者だけが中に立ち入る[n]ことができるのだ。",
-   "en": "",
+   "en": "Ordinary citizens may not enter the building[n]ahead. Only Solfors military personnel are[n]allowed inside.",
    "at": [
     "617A",
     "61AA",
@@ -2439,7 +2439,7 @@
    "speaker": "ミーナ",
    "box": "dialogue",
    "jp": "……ここの建物から出てくる人達って、[n]なんだか変なの……。",
-   "en": "",
+   "en": "The people who come out of this building are[n]kind of strange...",
    "at": [
     "62A3",
     "62D3"
@@ -2468,7 +2468,7 @@
    "speaker": "ミーナ",
    "box": "dialogue",
    "jp": "みんな朝から無精ひげぼーぼーだし、同じ服を[n]何日も着ている人はいるし、夜中や休日でも[n]なんだかいっぱい人がいるみたいだし……。",
-   "en": "",
+   "en": "They're all covered in stubble from the morning[n]on, some wear the same clothes for days, and[n]there always seem to be lots of them in there,[n]even at midnight and on days off...",
    "at": [
     "6378",
     "63AE",
@@ -2499,7 +2499,7 @@
    "speaker": "ミーナ",
    "box": "dialogue",
    "jp": "いったい、この中でなにをしてるのかしら……？",
-   "en": "",
+   "en": "What in the world are they doing in there...?",
    "at": [
     "649B"
    ],
@@ -2526,7 +2526,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…おっ、来た来た。[n]ブーイッドからの[n]精鋭部隊のご到着だ。",
-   "en": "",
+   "en": "Oh, here they come. The elite[n]squad from Booid has arrived.",
    "at": [
     "66DC",
     "66FA",
@@ -2571,7 +2571,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "・・・ディン、[n]それにシルバじゃないか！",
-   "en": "",
+   "en": "Din, it's you! And Silva too!",
    "at": [
     "6D74",
     "6D8E"
@@ -2600,7 +2600,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "おお、リリス、[n]それにジェノアにレイン！",
-   "en": "",
+   "en": "Well, if it ain't Lilith! And Genoa and Layne!",
    "at": [
     "6DE0",
     "6DFA"
@@ -2629,7 +2629,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "・・・いったいどうしたんだ、[n]知った顔がこんなに大勢で！",
-   "en": "",
+   "en": "What's goin' on here? So many faces I know in[n]one place!",
    "at": [
     "6E4C",
     "6E74"
@@ -2658,7 +2658,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "・・・待ってたのさ、[n]今日ここにブーイッドから[n]助っ人が来るって言うから・・・。",
-   "en": "",
+   "en": "We were waiting for you. We heard some help was[n]coming in from Booid today, so...",
    "at": [
     "6EC8",
     "6EE8",
@@ -2702,7 +2702,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…なるほど、[n]お前たちもソルフォルスの[n]誇り高い戦士ってことか。",
-   "en": "",
+   "en": "I get it. So you're all[n]proud warriors of the[n]Solfors too, huh.",
    "at": [
     "70A2",
     "70BA",
@@ -2733,7 +2733,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…まぁ、そういうことかな。",
-   "en": "",
+   "en": "Well, yes, I suppose you could[n]say that.",
    "at": [
     "716C"
    ],
@@ -2760,7 +2760,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…知った顔といえば、[n]こっちも負けてはないよ。",
-   "en": "",
+   "en": "Speaking of familiar faces, we[n]have our share too.",
    "at": [
     "71FA",
     "721A"
@@ -2789,7 +2789,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…そうかい？[n]他に知ってる顔は[n]見当たらないけど…。",
-   "en": "",
+   "en": "Yeah? I don't see anybody else[n]I know...",
    "at": [
     "72A6",
     "72BE",
@@ -2820,7 +2820,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "酷いな、リリス[n]オイラを忘れたのかい？",
-   "en": "",
+   "en": "That's mean, Lilith. Ya forgot[n]all about me?",
    "at": [
     "7366",
     "7380"
@@ -2849,7 +2849,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…あんた、もしかして[n]バブ！？",
-   "en": "",
+   "en": "Wait, you... Don't tell me[n]you're Bubb!?",
    "at": [
     "73D8",
     "73F8"
@@ -2878,7 +2878,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…みんな、久しぶりだな。",
-   "en": "",
+   "en": "It's been a while, everyone.",
    "at": [
     "7474"
    ],
@@ -2905,7 +2905,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…久しぶり？[n]ボク、君に前に会ったこと[n]あったっけ？",
-   "en": "",
+   "en": "A while? H-have I met[n]you before?",
    "at": [
     "7502",
     "751A",
@@ -2936,7 +2936,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…何言ってるの、[n]俺だよ、セディだよ！",
-   "en": "",
+   "en": "What are you talking about?[n]It's me, Sedon!",
    "at": [
     "758C",
     "75A8"
@@ -2965,7 +2965,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "ええっ！[n]君がセディ！？",
-   "en": "",
+   "en": "Whaaat!? You're Sedon!?",
    "at": [
     "7600",
     "7614"
@@ -2994,7 +2994,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…レインさん、[n]私が誰だかわかる？",
-   "en": "",
+   "en": "Layne-san, do you know[n]who I am?",
    "at": [
     "7696",
     "76B0"
@@ -3023,7 +3023,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…えっ？[n]…い、いや……。",
-   "en": "",
+   "en": "Huh? Uh, n-no...",
    "at": [
     "7736",
     "774A"
@@ -3052,7 +3052,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "私よ、ミリィ。[n]セディ兄さんの妹の[n]ミリィ＝キャリバー。",
-   "en": "",
+   "en": "It's me, Millie. Millie Caliber,[n]Sedon's little sister.",
    "at": [
     "779C",
     "77B6",
@@ -3083,7 +3083,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…き、き、[n]君がミリィ！？",
-   "en": "",
+   "en": "Y-y-you're Millie!?",
    "at": [
     "782A",
     "7840"
@@ -3112,7 +3112,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…レインさん[n]お元気そうで……。",
-   "en": "",
+   "en": "You look well, Layne-san...",
    "at": [
     "7890",
     "78A8"
@@ -3141,7 +3141,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…ま、ま、まあね……。",
-   "en": "",
+   "en": "W-w-well, you know...",
    "at": [
     "78FC"
    ],
@@ -3168,7 +3168,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "それにしてもみんな、[n]元気でよかったよ。",
-   "en": "",
+   "en": "Anyway, I'm glad you're all[n]alive and kickin'.",
    "at": [
     "798B",
     "79AB"
@@ -3197,7 +3197,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ああ、私たちにとって[n]こうして生きて再会[n]できたことが最高の[n]幸せだな。",
-   "en": "",
+   "en": "Yeah. For us, being alive to[n]meet again like this is the[n]greatest happiness there is.",
    "at": [
     "7A31",
     "7A53",
@@ -3230,7 +3230,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…それよりみんな、[n]そろそろメリィーヌさんと[n]会う時間だ。",
-   "en": "",
+   "en": "M-more to the point, everyone,[n]it's about time we met with[n]Merine-san.",
    "at": [
     "7B14",
     "7B32",
@@ -3261,7 +3261,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…メリィーヌさん……？",
-   "en": "",
+   "en": "Merine-san...?",
    "at": [
     "7BD6"
    ],
@@ -3288,7 +3288,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "会えばわかるよ、セディ、[n]さあ行こう！",
-   "en": "",
+   "en": "You'll see when you meet her,[n]Sedon. Come on, let's go!",
    "at": [
     "7C60",
     "7C84"
@@ -3317,7 +3317,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "メリィーヌさんはこの町の[n]一番奥の建物のなかにいる。",
-   "en": "",
+   "en": "Merine-san is in the building[n]at the very back of town.",
    "at": [
     "7D8D",
     "7DB1"
@@ -3346,7 +3346,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…さあ急ごう、セディ！",
-   "en": "",
+   "en": "Come on, let's hurry, Sedon!",
    "at": [
     "7E0D"
    ],
@@ -3373,7 +3373,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "[!0][#50]隊員募集！！",
-   "en": "",
+   "en": "[!0][#50]Recruits Wanted!!",
    "at": [
     "8806"
    ],
@@ -3386,7 +3386,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "[!0]対帝国組織ソルフォルスでは、共に[n][!0]共にガルバード帝国の手から我々の大地を[n][!0]取り戻すために戦う同志を募集中！！",
-   "en": "",
+   "en": "[!0]The Solfors, the resistance to the Empire, seek[n][!0]comrades to fight beside us and take back our[n][!0]land from the hands of the Galbard Empire!!",
    "at": [
     "8831",
     "885F",
@@ -3403,7 +3403,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "[!0]性別、年齢は問いません。",
-   "en": "",
+   "en": "[!0]Open to all, regardless of age or sex.",
    "at": [
     "8923"
    ],
@@ -3416,7 +3416,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "[!0]心からこの世界を愛している君！！[n][!0]ぜひ、我々ソルフォルスに力添えを！！",
-   "en": "",
+   "en": "[!0]You there, who love this world with all[n]your heart![n][!0]Come and lend the Solfors your strength!!",
    "at": [
     "8957",
     "8985"
@@ -3444,7 +3444,7 @@
    "speaker": "ハイラッドタイムズ　",
    "box": "dialogue",
    "jp": "[!0][#60]ベレト社長自殺！汚職事件の責任は誰に！？",
-   "en": "",
+   "en": "[!0][#60]President Beretto Kills Himself! Who Will Answer[n]for the Bribery Scandal!?",
    "at": [
     "8A51"
    ],
@@ -3457,7 +3457,7 @@
    "speaker": "ハイラッドタイムズ　",
    "box": "dialogue",
    "jp": "[!0]ハイラッドテクニクスの元社長であり、",
-   "en": "",
+   "en": "[!0]The former president of Hailad Technics and",
    "at": [
     "8AEA"
    ],
@@ -3470,7 +3470,7 @@
    "speaker": "ハイラッドタイムズ　",
    "box": "dialogue",
    "jp": "[!0]銃器開発の第一人者でもあるベレト社長が[n][!0]先日服役中の地下牢の中で自殺しました。",
-   "en": "",
+   "en": "[!0]foremost pioneer of firearms, Beretto,[n]took his own[n][!0]life the other day in the dungeon where he[n]was held.",
    "at": [
     "8B2A",
     "8B5E"
@@ -3485,7 +3485,7 @@
    "speaker": "ハイラッドタイムズ　",
    "box": "dialogue",
    "jp": "[!0]ソルフォルス警察部の調べによると、",
-   "en": "",
+   "en": "[!0]According to the Solfors police department,",
    "at": [
     "8BF2"
    ],
@@ -3498,7 +3498,7 @@
    "speaker": "ハイラッドタイムズ　",
    "box": "dialogue",
    "jp": "[!0]服役中のベレト社長は巡回する警備兵から銃を[n][!0]奪い取り、それで自らの心臓を貫き命を絶った[n][!0]ということです。",
-   "en": "",
+   "en": "[!0]Beretto, while serving his term, seized a[n][!0]gun from a guard on patrol and shot himself[n][!0]through the heart with it, taking his own life.",
    "at": [
     "8C30",
     "8C68",
@@ -3515,7 +3515,7 @@
    "speaker": "ハイラッドタイムズ　",
    "box": "dialogue",
    "jp": "[!0]動機については現在調査中ですが、警察当局は、",
-   "en": "",
+   "en": "[!0]His motive is still being investigated, but police",
    "at": [
     "8D1E"
    ],
@@ -3528,7 +3528,7 @@
    "speaker": "ハイラッドタイムズ　",
    "box": "dialogue",
    "jp": "[!0]無期懲役の実刑に耐えきれず、自殺したのでは[n][!0]という見方をしています。",
-   "en": "",
+   "en": "[!0]believe that he could not bear his life[n]sentence,[n][!0]and so chose to end his own life.",
    "at": [
     "8D66",
     "8D9E"
@@ -3556,7 +3556,7 @@
    "speaker": "ハイラッドスキャンダル　",
    "box": "dialogue",
    "jp": "[!0][#60]極秘レポート！[n][!0][#60]ハイラッドテクニクス新型兵器は欠陥品？",
-   "en": "",
+   "en": "[!0][#60]Top Secret Report![n][!0][#60]Is Hailad Technics' New Weapon Defective?",
    "at": [
     "8E62",
     "8E81"
@@ -3571,7 +3571,7 @@
    "speaker": "ハイラッドスキャンダル　",
    "box": "dialogue",
    "jp": "[!0]今回入手した、ソルフォルス製飛行艇の設計図面。",
-   "en": "",
+   "en": "[!0]We have obtained the plans of a Solfors airship.",
    "at": [
     "8F18"
    ],
@@ -3584,7 +3584,7 @@
    "speaker": "ハイラッドスキャンダル　",
    "box": "dialogue",
    "jp": "[!0]この資料によりソルフォルスが次期主力兵器[n][!0]として開発を進めている[#60]飛行挺エポラール[#70]は、[n][!0]実は帝国の主力戦闘挺の[#60]３分の２の出力しか持た[n][!0]ない[#60]欠陥品[#70]であることが発覚した。",
-   "en": "",
+   "en": "[!0]They reveal that the [#60]airship Epaulard[#70], meant[n][!0]to be the next main weapon of the Solfors, is[n][!0]in fact [#60]defective[#60], with just two-thirds of[n][!0]the output[#70] of the Empire's main fighters.",
    "at": [
     "8F62",
     "8F98",
@@ -3603,7 +3603,7 @@
    "speaker": "ハイラッドスキャンダル　",
    "box": "dialogue",
    "jp": "[!0]数の上では既に優位に立つのが難しくなっている",
-   "en": "",
+   "en": "[!0]It is already hard for us to win by numbers.",
    "at": [
     "90A7"
    ],
@@ -3616,7 +3616,7 @@
    "speaker": "ハイラッドスキャンダル　",
    "box": "dialogue",
    "jp": "[!0]我が軍は、質を重視し、一機体あたりの[n][!0]パフォーマンスで勝らなければとうてい帝国を[n][!0]打ち負かすことなどできないのに、[n][!0]これはいったいどういうことなのであろうか？",
-   "en": "",
+   "en": "[!0]Unless our army stresses quality and wins on[n][!0]the performance of every single craft, it can[n][!0]never hope to beat the Empire. So what in the[n][!0]world is going on here?",
    "at": [
     "90EF",
     "9121",
@@ -3635,7 +3635,7 @@
    "speaker": "ハイラッドスキャンダル　",
    "box": "dialogue",
    "jp": "[!0]取材を通しての意見を述べさせてもらえば、",
-   "en": "",
+   "en": "[!0]If I may give my own view after this inquiry,",
    "at": [
     "921F"
    ],
@@ -3648,7 +3648,7 @@
    "speaker": "ハイラッドスキャンダル　",
    "box": "dialogue",
    "jp": "[!0]ソルフォルス技術開発部と帝国との技術格差は[#60][n][!0]まだまだ大きな隔たりがあり[#70]、それらは今後の[n][!0]戦いをより一層厳しいものにしていく予感を[n][!0]感じた。　　[#40]レポーター　ファニス＝ランバドル",
-   "en": "",
+   "en": "[!0]the technology gap between Solfors R&D and[n][!0]the Empire is [#60]still very wide[#70], and I sense it[n][!0]will make the battles ahead harder still.[n][!0]　　[#40]Reporter: Fanis Rambadol",
    "at": [
     "9263",
     "929E",
@@ -3667,7 +3667,7 @@
    "speaker": "ハイラッドスキャンダル　",
    "box": "dialogue",
    "jp": "[!0]　[@][#50]明るく楽しい会社、社員募集！！",
-   "en": "",
+   "en": "[!0]　[@][#50]Bright, Fun Company Seeks New Staff!!",
    "at": [
     "93B2"
    ],
@@ -3693,7 +3693,7 @@
    "speaker": "ハイラッドスキャンダル　",
    "box": "dialogue",
    "jp": "[!0]数々の人気ゲームを手掛けてきた、明るく",
-   "en": "",
+   "en": "[!0]Our bright, fun company, maker of many",
    "at": [
     "9462"
    ],
@@ -3706,7 +3706,7 @@
    "speaker": "ハイラッドスキャンダル　",
    "box": "dialogue",
    "jp": "[!0]楽しい会社では、現在社員を募集しています。[n][!0]募集要項は以下の通り。年齢は２５歳くらいまで。[n][!0]経験者優遇。女性大歓迎。",
-   "en": "",
+   "en": "[!0]hit games, is now looking for new staff.[n][!0]Requirements are as follows. Age: up to[n]about 25.[n][!0]Experience preferred. Women most welcome.",
    "at": [
     "94A4",
     "94DC",

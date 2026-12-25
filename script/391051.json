@@ -19,7 +19,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…大丈夫か、みんな！",
-   "en": "",
+   "en": "Is everyone all right!?",
    "at": [
     "03CE"
    ],
@@ -46,7 +46,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…直撃は避けられた[n]みたいだな。",
-   "en": "",
+   "en": "Looks like we ducked a[n]direct hit.",
    "at": [
     "04FB",
     "0519"
@@ -75,7 +75,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "橋が落ちちゃったでしゅ！",
-   "en": "",
+   "en": "The bridge collapshed!",
    "at": [
     "063E"
    ],
@@ -102,7 +102,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "おいセディ、あっちの船が[n]あちこちから火を[n]吹き出してるぞ！",
-   "en": "",
+   "en": "Hey, Sedon! That ship over[n]there's got fire shooting out[n]all over!",
    "at": [
     "080E",
     "0832",
@@ -133,7 +133,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "急いで脱出しないと！",
-   "en": "",
+   "en": "We've gotta get out of[n]here, quick!",
    "at": [
     "08A0"
    ],
@@ -160,7 +160,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "この飛空船はまだ使えそうだ！[n]急ごう、みんな！",
-   "en": "",
+   "en": "I think this airship can still[n]fly! Hurry, everyone!",
    "at": [
     "09CF",
     "09F7"
@@ -189,7 +189,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…ねえセディ、[n]ミュウの姿が見えないよ！",
-   "en": "",
+   "en": "Sedon, I can't see May[n]anywhere!",
    "at": [
     "0D9D",
     "0DB7"
@@ -246,7 +246,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "あっ、セディしゃん、[n]あそこっ！！",
-   "en": "",
+   "en": "Ah, Shedon-shan, over there!!",
    "at": [
     "10C4",
     "10E4"
@@ -275,7 +275,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ミュウ！",
-   "en": "",
+   "en": "May!",
    "at": [
     "1745"
    ],
@@ -302,7 +302,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…セディ！",
-   "en": "",
+   "en": "Sedon!",
    "at": [
     "17CD"
    ],
@@ -343,7 +343,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミュウ、今助けにいくからなっ！",
-   "en": "",
+   "en": "May, hold on, I'm coming to save you!",
    "at": [
     "18AC"
    ],
@@ -370,7 +370,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ジェノア、船をミュウに近づけて！！",
-   "en": "",
+   "en": "Genoa, get the ship closer to May!!",
    "at": [
     "1904"
    ],
@@ -397,7 +397,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "・・・やってるよ！",
-   "en": "",
+   "en": "I'm trying!",
    "at": [
     "1962"
    ],
@@ -424,7 +424,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "・・・セディ！！",
-   "en": "",
+   "en": "Sedon!!",
    "at": [
     "19B3"
    ],
@@ -465,7 +465,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・ミュウ、落ちるぞ！[n]早く掴まれっ！！",
-   "en": "",
+   "en": "May, you're going to fall! Grab on, quick!!",
    "at": [
     "1A7D",
     "1AA1"
@@ -494,7 +494,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "ダメでしゅ、遠すぎて届かないでしゅ！",
-   "en": "",
+   "en": "It'sh no good, she'sh too far to reach!",
    "at": [
     "1AEB"
    ],
@@ -521,7 +521,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・ジェノアっ、もっと下にいって！！",
-   "en": "",
+   "en": "Genoa, go lower!!",
    "at": [
     "1B49"
    ],
@@ -548,7 +548,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "ダメだ、これ以上、下降できない！！",
-   "en": "",
+   "en": "It's no use, I can't take her down any lower!!",
    "at": [
     "1BAB"
    ],
@@ -575,7 +575,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "お願いだよっ、[n]じゃないとミュウが、ミュウがっ！！",
-   "en": "",
+   "en": "Please! If you don't, May will... May will...!!",
    "at": [
     "1C07",
     "1C21"
@@ -604,7 +604,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "・・・もう、いいの・・・",
-   "en": "",
+   "en": "It is all right now...",
    "at": [
     "1C82"
    ],
@@ -645,7 +645,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "・・・ありがとう、セディ。[n]こんな私の為に色々助けてくれて・・・。",
-   "en": "",
+   "en": "Thank you, Sedon. You did so much to help[n]someone like me...",
    "at": [
     "1DE4",
     "1E0A"
@@ -674,7 +674,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "・・・どこの誰かも[n]知らない私に優しくしてくれて・・・。",
-   "en": "",
+   "en": "You did not even know who I was, and still you[n]were so kind to me...",
    "at": [
     "1E6A",
     "1E88"
@@ -703,7 +703,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "・・・私ね・・・",
-   "en": "",
+   "en": "You know...",
    "at": [
     "1EE6"
    ],
@@ -730,7 +730,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "・・・セディに会えて本当によかった・・・。",
-   "en": "",
+   "en": "I am so very glad that I met you, Sedon...",
    "at": [
     "1F30"
    ],
@@ -757,7 +757,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミュウ、そんな弱気なこと言うなよ！！",
-   "en": "",
+   "en": "May, don't talk like you're giving up!!",
    "at": [
     "1F99"
    ],
@@ -784,7 +784,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "僕たちはまだ、やらなきゃいけないことが[n]いっぱいあるじゃないかっ！！",
-   "en": "",
+   "en": "There's still so much we have to do, you and me!!",
    "at": [
     "1FF7",
     "2029"
@@ -813,7 +813,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "ありがとう・・・。[n]セディはいつも優しくしてくれるのね。",
-   "en": "",
+   "en": "Thank you... You are always so kind to me, Sedon.",
    "at": [
     "2084",
     "20A2"
@@ -842,7 +842,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "でも、セディには生きて欲しいの・・・。",
-   "en": "",
+   "en": "But I want you to live, Sedon...",
    "at": [
     "2100"
    ],
@@ -869,7 +869,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "・・・もうこの船はだめ・・・。[n]近づいたらセディ達まで巻き添えにするわ。",
-   "en": "",
+   "en": "This ship is finished... If you come closer, Sedon,[n]it will take all of you with it.",
    "at": [
     "2160",
     "218A"
@@ -898,7 +898,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "だから私のことは・・・[n]・・・もう、いいの・・・。",
-   "en": "",
+   "en": "So, as for me... It is all right now...",
    "at": [
     "21EC",
     "220E"
@@ -927,7 +927,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "もう、セディ達に迷惑はかけられない・・・。",
-   "en": "",
+   "en": "I cannot burden you all any longer, Sedon...",
    "at": [
     "2262"
    ],
@@ -954,7 +954,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・ミュウ・・・。",
-   "en": "",
+   "en": "May...",
    "at": [
     "22CB"
    ],
@@ -981,7 +981,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "セディ、最後に一言だけ言わせて・・・",
-   "en": "",
+   "en": "Sedon, let me say just one last thing...",
    "at": [
     "2319"
    ],
@@ -1008,7 +1008,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "・・・セディ、私セディのこと、ずっと・・・",
-   "en": "",
+   "en": "Sedon... all this time, Sedon, I...",
    "at": [
     "237C"
    ],
@@ -1035,7 +1035,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "最初に出会ったあの時からずっと好きだった。",
-   "en": "",
+   "en": "I have loved you since the day we first met.",
    "at": [
     "23E5"
    ],
@@ -1062,7 +1062,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "えっ！？",
-   "en": "",
+   "en": "Huh!?",
    "at": [
     "244E"
    ],
@@ -1089,7 +1089,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "・・・本当にありがとう。",
-   "en": "",
+   "en": "Thank you, for everything.",
    "at": [
     "2495"
    ],
@@ -1102,7 +1102,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "そしてさようなら、セディッ！",
-   "en": "",
+   "en": "And goodbye, Sedon!",
    "at": [
     "24BE"
    ],
@@ -1129,7 +1129,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・ミュウーッ！！！",
-   "en": "",
+   "en": "MAAAY!!!",
    "at": [
     "2514"
    ],
@@ -1156,7 +1156,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミュウウウウーッ！！！",
-   "en": "",
+   "en": "MAAAAAAAY!!!",
    "at": [
     "2569"
    ],
@@ -1197,7 +1197,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ねえレイン！！[n]ミュウを助けてよっ！！",
-   "en": "",
+   "en": "Layne!! Please, save May!!",
    "at": [
     "2903",
     "291F"
@@ -1226,7 +1226,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…だめだ…、[n]俺の力じゃどうする[n]こともできない…",
-   "en": "",
+   "en": "It's no use... There's nothing I[n]can do...",
    "at": [
     "29A9",
     "29C1",
@@ -1257,7 +1257,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そんな……",
-   "en": "",
+   "en": "No...",
    "at": [
     "2A63"
    ],
@@ -1284,7 +1284,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "それじゃあミュウは…",
-   "en": "",
+   "en": "Then May is...",
    "at": [
     "2AB1"
    ],
@@ -1311,7 +1311,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…奴ら、[n]また撃ってきた！？",
-   "en": "",
+   "en": "They're firing on us again!?",
    "at": [
     "2EE7",
     "2EFB"
@@ -1340,7 +1340,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…気をつけろ、[n]直撃するぞっ！",
-   "en": "",
+   "en": "Look out! It's gonna hit us!",
    "at": [
     "2F81",
     "2F9B"
@@ -1369,7 +1369,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…しまった、[n]まともに喰らった！",
-   "en": "",
+   "en": "Oh no, we took that one[n]head-on!",
    "at": [
     "347E",
     "3496"
@@ -1398,7 +1398,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "みんな、なにかに[n]掴まれっ！",
-   "en": "",
+   "en": "Everyone, grab on to[n]something!",
    "at": [
     "35C3",
     "35DF"
@@ -1427,7 +1427,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "落ちるぞ～っ！",
-   "en": "",
+   "en": "We're going dooown!",
    "at": [
     "379A"
    ],
@@ -1454,7 +1454,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ミュウウーッ！",
-   "en": "",
+   "en": "MAAAAY!",
    "at": [
     "3B65"
    ],
@@ -1467,7 +1467,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・んんんっ・・・。",
-   "en": "",
+   "en": "...Nnngh...",
    "at": [
     "4179"
    ],
@@ -1480,7 +1480,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・ここは、どこ・・・？",
-   "en": "",
+   "en": "Where... am I...?",
    "at": [
     "4307"
    ],
@@ -1493,7 +1493,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・辺り一面真っ暗だ・・・。",
-   "en": "",
+   "en": "It's pitch-dark, everywhere I look...",
    "at": [
     "4370"
    ],
@@ -1506,7 +1506,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・それになにも聞こえない・・・。",
-   "en": "",
+   "en": "And I can't hear a thing...",
    "at": [
     "43DD"
    ],
@@ -1532,7 +1532,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・だれか、[@]だれかいませんかっ！！",
-   "en": "",
+   "en": "Is anybody...[@]Is anybody there!?",
    "at": [
     "44B3"
    ],
@@ -1572,7 +1572,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミュウ！？",
-   "en": "",
+   "en": "May!?",
    "at": [
     "46A8"
    ],
@@ -1585,7 +1585,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・ねえミュウ、[n]どうしたの、ねえミュウったらっ！！",
-   "en": "",
+   "en": "Hey, May, what's wrong? May, come on, answer me!!",
    "at": [
     "47B4",
     "47D2"
@@ -1614,7 +1614,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミュウッ！！！",
-   "en": "",
+   "en": "May!!!",
    "at": [
     "491E"
    ],
@@ -1627,7 +1627,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・えっ・・？",
-   "en": "",
+   "en": "...Huh?",
    "at": [
     "497B"
    ],
@@ -1640,7 +1640,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "無事だったんだね、ミュウッ！！",
-   "en": "",
+   "en": "You're safe, May!!",
    "at": [
     "4AC6"
    ],
@@ -1666,7 +1666,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・どうしたの、ミュウ！？",
-   "en": "",
+   "en": "What's wrong, May!?",
    "at": [
     "4BA0"
    ],
@@ -1679,7 +1679,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "俺だよ、セディだよっ！！",
-   "en": "",
+   "en": "It's me, Sedon!!",
    "at": [
     "4BCD"
    ],
@@ -1705,7 +1705,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・ねえ、ミュウったらっ！！",
-   "en": "",
+   "en": "Come on, May!!",
    "at": [
     "4C9F"
    ],
@@ -1718,7 +1718,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "俺のこと、わからないのかいっ！？",
-   "en": "",
+   "en": "Don't you know who I am!?",
    "at": [
     "4CCE"
    ],
@@ -1745,7 +1745,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・ミュウ！！",
-   "en": "",
+   "en": "May!!",
    "at": [
     "4F3D"
    ],
@@ -1758,7 +1758,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・ごめんなさい、セディ・・・。",
-   "en": "",
+   "en": "I am sorry, Sedon...",
    "at": [
     "4F9C"
    ],
@@ -1771,7 +1771,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "やっぱり私はこのまま消えます・・・・。",
-   "en": "",
+   "en": "I will disappear after all, just like this...",
    "at": [
     "4FCF"
    ],
@@ -1784,7 +1784,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・どうしたんだよ、ミュウ！！",
-   "en": "",
+   "en": "What are you saying, May!?",
    "at": [
     "5044"
    ],
@@ -1797,7 +1797,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "せっかくこうしてまた会えたのにどうして消えちゃうんだよ！！",
-   "en": "",
+   "en": "We finally found each other again! Why would you[n]disappear!?",
    "at": [
     "5075"
    ],
@@ -1810,7 +1810,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・だって私は、[@]決してあなたと生きていけない身体・・・。",
-   "en": "",
+   "en": "Because this body of mine...[@]can never live its life with you...",
    "at": [
     "50FE"
    ],
@@ -1823,7 +1823,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・どんなにあなたを好きになっても・・・",
-   "en": "",
+   "en": "No matter how fond of you I grow...",
    "at": [
     "5188"
    ],
@@ -1836,7 +1836,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "胸がはりさけそうになるくらい愛したって・・・",
-   "en": "",
+   "en": "Even if I love you so much that my heart could[n]burst...",
    "at": [
     "51C3"
    ],
@@ -1849,7 +1849,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・私はあなたとは一緒になれないもの・・・。",
-   "en": "",
+   "en": "I can never be with you...",
    "at": [
     "523E"
    ],
@@ -1862,7 +1862,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・それならばいっそのこと、[n]消えてしまったほうがいい・・・。",
-   "en": "",
+   "en": "If that is how it must be, then I would rather[n]disappear...",
    "at": [
     "52BB",
     "52E5"
@@ -1877,7 +1877,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・そ、そんなことないよっ！",
-   "en": "",
+   "en": "N-no, that's not true!",
    "at": [
     "5354"
    ],
@@ -1890,7 +1890,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・ううん。[n]だって・・・。[n]だってあなたは、私の・・・",
-   "en": "",
+   "en": "No, it is true. Because... Because now you know...",
    "at": [
     "53C1",
     "53DB",
@@ -1907,7 +1907,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・私のすべてを知ってしまったから！！",
-   "en": "",
+   "en": "You know everything about me!!",
    "at": [
     "545E"
    ],
@@ -1934,7 +1934,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・さよなら、セディ。[n]私、あなたが私にしてくれたことは絶対に・・・",
-   "en": "",
+   "en": "Goodbye, Sedon. All that you did for me, I will[n]never...",
    "at": [
     "55C5",
     "55E9"
@@ -1949,7 +1949,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・絶対に忘れない！",
-   "en": "",
+   "en": "I will never forget it!",
    "at": [
     "5664"
    ],
@@ -1975,7 +1975,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・ミュウウウウウウウッ！！",
-   "en": "",
+   "en": "MAAAAAAAY!!",
    "at": [
     "578B"
    ],
@@ -2002,7 +2002,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "セディ、まだ迷ってるのか？",
-   "en": "",
+   "en": "Still can't make up your mind, Sedon?",
    "at": [
     "5865"
    ],
@@ -2028,7 +2028,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・レインッ！！",
-   "en": "",
+   "en": "Layne!!",
    "at": [
     "5A07"
    ],
@@ -2041,7 +2041,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・セディ、男だろっ！[n]言いたいことがあるならスカッと言っちまいな！",
-   "en": "",
+   "en": "You're a man, aren't you, Sedon!? If you've got[n]something to say, come right out and say it!",
    "at": [
     "5A68",
     "5A8C"
@@ -2056,7 +2056,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・そうよ、お兄ちゃんっ！！",
-   "en": "",
+   "en": "That's right, Big Brother!!",
    "at": [
     "5B07"
    ],
@@ -2069,7 +2069,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・リリスッ、それにミリィまで！！",
-   "en": "",
+   "en": "Lilith! And even Millie!!",
    "at": [
     "5C03"
    ],
@@ -2082,7 +2082,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "セディ、君がついていてあげなきゃ、[n]誰がミュウを守ってやるんだよっ！！",
-   "en": "",
+   "en": "Sedon, if you're not there for her, then who's[n]going to protect May!?",
    "at": [
     "5C76",
     "5CA4"
@@ -2097,7 +2097,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そうだぜ、セディ！[n]そんな気弱なセディはおいらの知ってるセディじゃねえな。",
-   "en": "",
+   "en": "Yeah, Sedon! A Sedon this chicken-hearted ain't[n]the Sedon I know.",
    "at": [
     "5D15",
     "5D33"
@@ -2112,7 +2112,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "セディ、君だけなんだぜ。",
-   "en": "",
+   "en": "Sedon, it can only be you.",
    "at": [
     "5DB8"
    ],
@@ -2125,7 +2125,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "もう答えは出てるんじゃねえのか、セディ？",
-   "en": "",
+   "en": "Ain't ya already got your answer, Sedon?",
    "at": [
     "5E1F"
    ],
@@ -2138,7 +2138,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "セディしゃん！[n]ミュウしゃんを守ってあげるでしゅ！！",
-   "en": "",
+   "en": "Shedon-shan! You musht protect May-shan!!",
    "at": [
     "5E96",
     "5EB0"
@@ -2153,7 +2153,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・シルバにバブッ、それにみんなっ！！",
-   "en": "",
+   "en": "Silva, and Bubb... and everyone!!",
    "at": [
     "6005"
    ],
@@ -2166,7 +2166,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "彼女をしっかり捕まえていてやれよ！",
-   "en": "",
+   "en": "You hold on to her, and don't you let go!",
    "at": [
     "607A"
    ],
@@ -2179,7 +2179,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "彼女を気持ちを・・・",
-   "en": "",
+   "en": "Her feelings...",
    "at": [
     "60E6"
    ],
@@ -2192,7 +2192,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そして、彼女の言葉を受け止められるのは、[n]おまえしかいないんだぞっ！！",
-   "en": "",
+   "en": "And her words, too. There's nobody but you who can[n]take them to heart!!",
    "at": [
     "610B",
     "613F"
@@ -2221,7 +2221,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・そうか・・・。",
-   "en": "",
+   "en": "I see...",
    "at": [
     "6215"
    ],
@@ -2234,7 +2234,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・俺のこの想いは、また彼女の想いでも[@]あるんだ・・・。",
-   "en": "",
+   "en": "What I feel for her...[@]is what she feels, too...",
    "at": [
     "623A"
    ],
@@ -2247,7 +2247,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・ずっと待っていた気がする・・・。[n]あの日からずっと・・・。",
-   "en": "",
+   "en": "It's like I've been waiting all this time... Ever[n]since that day...",
    "at": [
     "62C2",
     "62F4"
@@ -2262,7 +2262,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・この胸が張り裂けそうな想い、",
-   "en": "",
+   "en": "This feeling, so strong my heart could burst...",
    "at": [
     "635B"
    ],
@@ -2275,7 +2275,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そのすべて・・・。",
-   "en": "",
+   "en": "All of it...",
    "at": [
     "638E"
    ],
@@ -2288,7 +2288,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・言える！",
-   "en": "",
+   "en": "I can say it!",
    "at": [
     "63EF"
    ],
@@ -2301,7 +2301,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "きっと今なら、心の底からこの気持ちを！！",
-   "en": "",
+   "en": "Now I can say it, from the bottom of my heart!!",
    "at": [
     "640E"
    ],
@@ -2314,7 +2314,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・ありがとう、レイン！[n]それにみんなっ！！",
-   "en": "",
+   "en": "Thank you, Layne! Thank you, everyone!!",
    "at": [
     "6485",
     "64AB"
@@ -2329,7 +2329,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "がんばれよ、セディ！！",
-   "en": "",
+   "en": "Go for it, Sedon!!",
    "at": [
     "650C"
    ],
@@ -2342,7 +2342,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミュウッ！！",
-   "en": "",
+   "en": "May!!",
    "at": [
     "696E"
    ],
@@ -2355,7 +2355,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "えっ・・・？",
-   "en": "",
+   "en": "What...?",
    "at": [
     "69C9"
    ],
@@ -2368,7 +2368,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・セディ・・・！！！",
-   "en": "",
+   "en": "Sedon...!!!",
    "at": [
     "6B10"
    ],
@@ -2381,7 +2381,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・ミュウ！！[n]君は誰がなんと言おうとミュウだよっ！！",
-   "en": "",
+   "en": "May!! I don't care what anybody says, you're May!!",
    "at": [
     "6B77",
     "6B93"
@@ -2396,7 +2396,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・俺が知っている[n]ミュウ以外の誰でもないんだっ！！",
-   "en": "",
+   "en": "You're the May I know, and nobody else!!",
    "at": [
     "6C20",
     "6C40"
@@ -2411,7 +2411,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]好きなんだ、ミュウ！！[n]君のことがっ！！！[<]",
-   "en": "",
+   "en": "[>]I love you, May!![n]I love you!!![<]",
    "at": [
     "6CAF",
     "6CD2"
@@ -2426,7 +2426,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "セディ・・・！",
-   "en": "",
+   "en": "Sedon...!",
    "at": [
     "6D34"
    ],

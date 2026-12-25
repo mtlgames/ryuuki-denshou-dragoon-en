@@ -19,7 +19,7 @@
    "speaker": "賭場店員ルレット",
    "box": "dialogue",
    "jp": "いらっしゃいませ、ここはコロシアム！！",
-   "en": "",
+   "en": "Welcome, welcome! This is the Coliseum!!",
    "at": [
     "0098"
    ],
@@ -46,7 +46,7 @@
    "speaker": "賭場店員ルレット",
    "box": "dialogue",
    "jp": "力と技に自信のある[n]戦士と戦士がぶつかりあい、勝者には[n]賞金がプレゼントされる魅惑の遊技場です。",
-   "en": "",
+   "en": "Here, warriors sure of their strength and skill[n]clash, and the winner is presented with prize[n]money. It's a most enchanting place to play!",
    "at": [
     "0159",
     "0177",
@@ -77,7 +77,7 @@
    "speaker": "賭場店員ルレット",
    "box": "dialogue",
    "jp": "お客様は闘技会に参加されますか？",
-   "en": "",
+   "en": "Will you be taking part in the tournament, sir?",
    "at": [
     "0268"
    ],
@@ -90,7 +90,7 @@
    "speaker": "賭場店員ルレット",
    "box": "dialogue",
    "jp": "[!0][#70]　参加する",
-   "en": "",
+   "en": "[!0][#70]　Enter",
    "at": [
     "02E9"
    ],
@@ -103,7 +103,7 @@
    "speaker": "賭場店員ルレット",
    "box": "dialogue",
    "jp": "[!0][#70]　参加しない",
-   "en": "",
+   "en": "[!0][#70]　Pass",
    "at": [
     "02FB"
    ],
@@ -130,7 +130,7 @@
    "speaker": "賭場店員ルレット",
    "box": "dialogue",
    "jp": "闘技会参加者は、中央の闘技場にお進みください。[n]ご健闘をお祈りしています。",
-   "en": "",
+   "en": "Contestants, please proceed to the arena in[n]the center. We wish you the best of luck.",
    "at": [
     "0407",
     "0441"
@@ -159,7 +159,7 @@
    "speaker": "賭場店員ルレット",
    "box": "dialogue",
    "jp": "闘技会に参加なさるのですね？",
-   "en": "",
+   "en": "So you'll be taking part in the tournament?",
    "at": [
     "04FD"
    ],
@@ -186,7 +186,7 @@
    "speaker": "賭場店員ルレット",
    "box": "dialogue",
    "jp": "それでは闘技会についての説明を聞きますか？",
-   "en": "",
+   "en": "Then would you like to hear how the[n]tournament works?",
    "at": [
     "05B4"
    ],
@@ -199,7 +199,7 @@
    "speaker": "賭場店員ルレット",
    "box": "dialogue",
    "jp": "[!0][#70]　聞く",
-   "en": "",
+   "en": "[!0][#70]　Listen",
    "at": [
     "063F"
    ],
@@ -212,7 +212,7 @@
    "speaker": "賭場店員ルレット",
    "box": "dialogue",
    "jp": "[!0][#70]　聞かない",
-   "en": "",
+   "en": "[!0][#70]　Skip",
    "at": [
     "064D"
    ],
@@ -239,7 +239,7 @@
    "speaker": "賭場店員ルレット",
    "box": "dialogue",
    "jp": "それでは、闘技会について説明させて頂きます。",
-   "en": "",
+   "en": "Then please allow me to explain the[n]tournament to you.",
    "at": [
     "0758"
    ],
@@ -266,7 +266,7 @@
    "speaker": "賭場店員ルレット",
    "box": "dialogue",
    "jp": "まず、賭け金を決めていただきます。[n]勝負に勝利しますと、ここで賭けて頂いた額を[n]賞金としてお支払いさせて頂きます。",
-   "en": "",
+   "en": "First, you decide on your stake. If you win your[n]match, we pay you the amount you bet here as[n]your prize money.",
    "at": [
     "081F",
     "084D",
@@ -297,7 +297,7 @@
    "speaker": "賭場店員ルレット",
    "box": "dialogue",
    "jp": "この時、[n]賭け金を先に支払って頂く必要はありません。",
-   "en": "",
+   "en": "You do not need to pay your stake in advance.",
    "at": [
     "0940",
     "0954"
@@ -326,7 +326,7 @@
    "speaker": "賭場店員ルレット",
    "box": "dialogue",
    "jp": "勝利した時には、最初に賭けた額が[n]そのまま自分のものとなります。",
-   "en": "",
+   "en": "If you win, the amount you bet at the start is[n]yours, just like that.",
    "at": [
     "0A19",
     "0A45"
@@ -355,7 +355,7 @@
    "speaker": "賭場店員ルレット",
    "box": "dialogue",
    "jp": "ただし負けた時には、[n]お客様の賭けられた金額を負け分として[n]没収させて頂きますので注意してください。",
-   "en": "",
+   "en": "But if you lose, please note that we will collect[n]the amount you bet as your loss.",
    "at": [
     "0AFE",
     "0B1E",
@@ -386,7 +386,7 @@
    "speaker": "賭場店員ルレット",
    "box": "dialogue",
    "jp": "次にパーティーの中からおひとりだけ、[n]闘技大会に参加なさる方を選択してください。",
-   "en": "",
+   "en": "Next, please choose just one member of your[n]party to take part in the tournament.",
    "at": [
     "0C11",
     "0C41"
@@ -415,7 +415,7 @@
    "speaker": "賭場店員ルレット",
    "box": "dialogue",
    "jp": "参加者登録の手続きが終われば、[n]後はホール中央の闘技場にて、対戦者と戦うのみ。[n]勝てば巨額の富があなたのもの！[n]ねっ、簡単でしょ？",
-   "en": "",
+   "en": "Once your contestant is registered, all that's[n]left is to fight your opponent in the arena in[n]the middle of the hall. Win, and a huge fortune[n]is yours! See? Easy, isn't it?",
    "at": [
     "0D06",
     "0D30",
@@ -448,7 +448,7 @@
    "speaker": "賭場店員ルレット",
    "box": "dialogue",
    "jp": "賭け金にするお金が足りませんね。[n]それではお金ができましたらまた来てくださいね。",
-   "en": "",
+   "en": "You don't have enough money for the stake.[n]Please come again when you've got some.",
    "at": [
     "0E4D",
     "0E79"
@@ -477,7 +477,7 @@
    "speaker": "賭場店員ルレット",
    "box": "dialogue",
    "jp": "いくらお賭けになりますか？",
-   "en": "",
+   "en": "How much would you like to bet?",
    "at": [
     "0F57"
    ],
@@ -490,7 +490,7 @@
    "speaker": "賭場店員ルレット",
    "box": "dialogue",
    "jp": "[!0][#70]所持金　　[%-5H024]　[#40]ジェル",
-   "en": "",
+   "en": "[!0][#70]Money　　[%-5H024]　[#40]gel",
    "at": [
     "0FE2"
    ],
@@ -503,7 +503,7 @@
    "speaker": "賭場店員ルレット",
    "box": "dialogue",
    "jp": "[!0][#70]　５０　　　[#40]ジェル[@][#70]　１００　　[#40]ジェル[@][#70]　５００　　[#40]ジェル[@][#70]　１０００　[#40]ジェル",
-   "en": "",
+   "en": "[!0][#70]　50　　　　[#40]gel[@][#70]　100 　　　[#40]gel[@][#70]　500 　　　[#40]gel[@][#70]　1000　　　[#40]gel",
    "at": [
     "106C"
    ],
@@ -530,7 +530,7 @@
    "speaker": "賭場店員ルレット",
    "box": "dialogue",
    "jp": "それでは、出場者を選択してください。",
-   "en": "",
+   "en": "Now then, please choose your contestant.",
    "at": [
     "1245"
    ],
@@ -543,7 +543,7 @@
    "speaker": "賭場店員ルレット",
    "box": "dialogue",
    "jp": "[!0][#70]　　だれが出場しますか？　　",
-   "en": "",
+   "en": "[!0][#70]　　　　Who will enter?",
    "at": [
     "12BE"
    ],
@@ -570,7 +570,7 @@
    "speaker": "賭場店員ルレット",
    "box": "dialogue",
    "jp": "あなたじゃ強すぎて賭けが成立しませんわ。[n]別の方にしてね。",
-   "en": "",
+   "en": "You're far too strong. Nobody would bet against[n]you! Do pick someone else, please.",
    "at": [
     "13B5",
     "13E9"
@@ -599,7 +599,7 @@
    "speaker": "賭場店員ルレット",
    "box": "dialogue",
    "jp": "それでは、闘技場の中へお進みください。[n]既に対戦者がお待ちかねです。",
-   "en": "",
+   "en": "Now then, please proceed into the arena. Your[n]opponent is already waiting for you.",
    "at": [
     "149D",
     "14CF"
@@ -628,7 +628,7 @@
    "speaker": "賭場店員ルレット",
    "box": "dialogue",
    "jp": "そうですか。[n]それでは挑戦したくなったらまた来てくださいね。",
-   "en": "",
+   "en": "I see. Well, do come again when you feel like a[n]challenge.",
    "at": [
     "159B",
     "15B3"

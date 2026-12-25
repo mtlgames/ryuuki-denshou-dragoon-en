@@ -19,7 +19,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…いったい何が[n]見えるんだろ？",
-   "en": "",
+   "en": "What am I going to see in[n]here...?",
    "at": [
     "00B8",
     "00D2"
@@ -34,7 +34,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0]　[n][!0]　　　　　　　　　セディは鏡をのぞき込んだ　　　　　　　　　",
-   "en": "",
+   "en": "[!0]　[n][!0]　　　　　　　　　Sedon looked into the mirror.",
    "at": [
     "0170",
     "0180"
@@ -63,7 +63,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…星が絨毯のように、[n]大空に連なっている…。",
-   "en": "",
+   "en": "Stars... stretching across the[n]sky like a carpet...",
    "at": [
     "023F",
     "025F"
@@ -91,7 +91,7 @@
    "speaker": "リィーナ",
    "box": "dialogue",
    "jp": "あっフィルソレイナ様！[n]お帰りになられたのですね！？",
-   "en": "",
+   "en": "Oh, Filsoreina-sama! You've come home!?",
    "at": [
     "030E",
     "0330"
@@ -120,7 +120,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "大地に命ある星達を[n]落とすのが、私たち星の民の[n]生まれついての運命。",
-   "en": "",
+   "en": "To let living stars fall upon[n]the earth is the destiny we[n]Star Folk are born to.",
    "at": [
     "0568",
     "0586",
@@ -151,7 +151,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…しかし私は、その運命を[n]背負うが為に自分が創造主[n]などといわれるのが嫌でした。",
-   "en": "",
+   "en": "But I hated to be called the[n]Creator, simply because I bear[n]that destiny.",
    "at": [
     "05FB",
     "061F",
@@ -182,7 +182,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…人は私を星の神、[n]フィルソレイナと呼びます。",
-   "en": "",
+   "en": "People call me the goddess of[n]the stars, Filsoreina.",
    "at": [
     "069A",
     "06B8"
@@ -211,7 +211,7 @@
    "speaker": "ゲイト",
    "box": "dialogue",
    "jp": "やはりあなたが[n]フィルソレイナ様…！！",
-   "en": "",
+   "en": "Then you truly are[n]Filsoreina-sama...!!",
    "at": [
     "0741",
     "075B"
@@ -240,7 +240,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…しかし私は皆が思うほど[n]万能の存在ではありません。",
-   "en": "",
+   "en": "But I am not the all-powerful[n]being that everyone believes[n]me to be.",
    "at": [
     "07AC",
     "07D0"
@@ -269,7 +269,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…所詮非力な人間の一人に[n]すぎないのです。",
-   "en": "",
+   "en": "In the end, I am only one more[n]powerless human.",
    "at": [
     "0825",
     "0849"
@@ -298,7 +298,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "前代のフィルソレイナ…。",
-   "en": "",
+   "en": "The Filsoreina before me...",
    "at": [
     "0894"
    ],
@@ -325,7 +325,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…私の母は、地の民が愚かな[n]戦いにその身を委ねた時…。",
-   "en": "",
+   "en": "...my mother. When the people of[n]the earth gave themselves up[n]to foolish war...",
    "at": [
     "08E7",
     "090D"
@@ -354,7 +354,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "一際大きく輝く恒星を巨大な[n]竜とし、地の民を滅ぼそうと[n]しました…。",
-   "en": "",
+   "en": "...she made the brightest star[n]a giant dragon, to destroy the[n]people of the earth...",
    "at": [
     "0962",
     "0988",
@@ -385,7 +385,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…しかし私にはそれが正しい[n]方法だとは思えなかった。",
-   "en": "",
+   "en": "But I could not believe that[n]this was the right way.",
    "at": [
     "09F5",
     "0A1B"
@@ -414,7 +414,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "私たちが森羅万象を司る時代は[n]もう終わったのです。",
-   "en": "",
+   "en": "The age in which we[n]governed all of creation[n]is already over.",
    "at": [
     "0A6E",
     "0A96"
@@ -443,7 +443,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "これからは地の民自身が、[n]自らの意志で考え、行動し、[n]そして生きていく時代。",
-   "en": "",
+   "en": "From now on, the people of the[n]earth shall think, act and[n]live by their own will.",
    "at": [
     "0AE5",
     "0B09",
@@ -474,7 +474,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…それがたとえ[n]滅びの道であっても…。",
-   "en": "",
+   "en": "Even if theirs is the road[n]to ruin...",
    "at": [
     "0B80",
     "0B9A"
@@ -503,7 +503,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "滅びの……道……。",
-   "en": "",
+   "en": "The road... to ruin...",
    "at": [
     "0C1F"
    ],
@@ -530,7 +530,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…セディ、あなたに真に[n]この大地を救いたいと[n]いう気持ち…、",
-   "en": "",
+   "en": "Sedon, if you truly have the[n]wish to save this land...",
    "at": [
     "0CAD",
     "0CCF",
@@ -561,7 +561,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…そして決して悲しみに[n]取り込まれない強い心が[n]あるのなら、私はあなたに[n]最後の機会を与えましょう。",
-   "en": "",
+   "en": "...and a strong heart that[n]will never be swallowed by[n]sorrow, then I shall give you[n]one last chance.",
    "at": [
     "0D38",
     "0D5A",
@@ -594,7 +594,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…地の民達を救う、[n]最後の機会を！！",
-   "en": "",
+   "en": "The last chance to save the[n]people of the earth!!",
    "at": [
     "0DF5",
     "0E13"
@@ -623,7 +623,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "俺たちは俺達の大地を守る[n]ためにここまで戦ってきた！",
-   "en": "",
+   "en": "We've fought this whole way to[n]protect our own land!",
    "at": [
     "0E97",
     "0EBB"
@@ -652,7 +652,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そしてこれからも！！[n]最後まであきらめたりは[n]しない！！",
-   "en": "",
+   "en": "And we'll keep on fighting!! We[n]won't give up, not until the[n]very end!!",
    "at": [
     "0F12",
     "0F32",
@@ -683,7 +683,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…わかりました。[n]では私について来て[n]ください。",
-   "en": "",
+   "en": "I understand. Then please come[n]with me.",
    "at": [
     "0F99",
     "0FB5",
@@ -714,7 +714,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…キュイ、[n]本来なら、地の民でない[n]あなたには関係のないこと…。",
-   "en": "",
+   "en": "Kyui, you are not one of the[n]people of the earth. By[n]rights, none of this[n]concerns you...",
    "at": [
     "1059",
     "106F",
@@ -745,7 +745,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "でも今、あなたの力が[n]必要なのです…",
-   "en": "",
+   "en": "But now, we need your power...",
    "at": [
     "10E8",
     "1108"
@@ -760,7 +760,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "一緒に来てくれますね？",
-   "en": "",
+   "en": "You will come with us,[n]won't you?",
    "at": [
     "1127"
    ],
@@ -787,7 +787,7 @@
    "speaker": "キュイ",
    "box": "dialogue",
    "jp": "うん、もちろんっ！！",
-   "en": "",
+   "en": "Yeah, 'course I will!!",
    "at": [
     "11AC"
    ],
@@ -814,7 +814,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…それではみなさん、[n]参りましょう。",
-   "en": "",
+   "en": "Then let us be on our way,[n]everyone.",
    "at": [
     "11FB",
     "121B"
