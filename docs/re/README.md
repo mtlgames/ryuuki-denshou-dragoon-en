@@ -12,4 +12,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| disc.md | files, `RYUKI.BIN` table, LZ format, free space | verified; EXE free space guessed |
+| text.md | encoding, script strings, pointers, text ranges | strings verified; VM and control codes partly guessed |
+| font.md | glyph tables and lookup in the EXE | verified |
+| graphics.md | text drawn as graphics | surveyed from TIMs; movies and marker tour open |
