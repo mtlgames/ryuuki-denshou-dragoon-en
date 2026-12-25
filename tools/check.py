@@ -6,7 +6,7 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "tools"))
+sys.path[:0] = [str(ROOT / "tools"), str(ROOT)]  # ROOT for build.py
 
 if __name__ == "__main__":
     suite = unittest.defaultTestLoader.discover(str(ROOT / "tests"), pattern="test_*.py")

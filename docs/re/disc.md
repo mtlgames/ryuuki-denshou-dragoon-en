@@ -19,6 +19,7 @@ about the original's size, not byte-identical). Keep untouched blocks as their o
 
 ## Free space
 - `RYUKI.BIN`: files can grow; repack the archive and rewrite the table (verified format; rebuild not yet tried).
-- Disc: mkpsxiso can grow files. Whether the game finds files by name or by fixed LBA is not checked (phase 3).
+- Disc: mkpsxiso can grow files. Files may move: with 100 dummy sectors before `RYUKI.BIN` the opening movie and
+  a warp to `m1001_0` both worked (phase 3; CD audio and other movies not checked on a shifted disc).
 - EXE: zero runs at 0x80088E08 (6,720 B), 0x800A0314 (4,200 B), 0x80079894 (3,600 B) are **candidates only**
   (they may be live buffers or font tables' neighbours). Trap-fill and tour before use.
