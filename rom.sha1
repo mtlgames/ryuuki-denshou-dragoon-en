@@ -1,2 +1,3 @@
 # SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). One line per file for discs.
-<sha1>  rom/<file>
+3a7364d7705776baf6eefc578e612bde9ea3c717  rom/Ryuuki Denshou - Dragoon (Japan) (Track 1).bin
+ddccace23a059d05fc81da76749f7e02b4493f07  rom/Ryuuki Denshou - Dragoon (Japan) (Track 2).bin

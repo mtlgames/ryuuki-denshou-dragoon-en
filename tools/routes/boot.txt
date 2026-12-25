@@ -1,0 +1,6 @@
+# cold boot to the title menu: start skips the opening movie, a second start is harmless
+2100 -
+6 start
+300 -
+6 start
+300 -
