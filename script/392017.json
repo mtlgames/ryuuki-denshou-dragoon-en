@@ -4006,7 +4006,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……！！！？",
-   "en": "...!!!?",
+   "en": "...!!?",
    "at": [
     "7D07"
    ],
@@ -4033,7 +4033,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "なんだ、今の声は…！！",
-   "en": "What was that voice just now...!?",
+   "en": "What was that voice[n]just now...!?",
    "at": [
     "7DD4"
    ],

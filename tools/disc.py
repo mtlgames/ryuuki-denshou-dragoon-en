@@ -33,15 +33,22 @@ def entries(archive=None):
     return [(i, b[s * 2048:s * 2048 + n]) for i, s, n in records(b)]
 
 
-def repack(pack, changed):
-    """A 35xxxx file (one scene's files, preloaded: u32 0, u32 files + 1, (id, offset) pairs, the files) with new ones."""
+def parts(pack):
+    """[(file id, its bytes with padding)] of a 35xxxx file (one scene's files, preloaded: u32 0, u32 files + 1,
+    (id, offset) pairs, the files)."""
     count = struct.unpack_from("<I", pack, 4)[0] - 1
     heads = [struct.unpack_from("<II", pack, 8 + 8 * k) for k in range(count)]
     ends = [at for _, at in heads[1:]] + [len(pack)]
-    out = bytearray(pack[:heads[0][1]])
-    for k, ((fid, at), end) in enumerate(zip(heads, ends)):
+    return [(fid, pack[at:end]) for (fid, at), end in zip(heads, ends)]
+
+
+def repack(pack, changed):
+    """The pack with new files."""
+    files = parts(pack)
+    out = bytearray(pack[:struct.unpack_from("<I", pack, 12)[0]])
+    for k, (fid, old) in enumerate(files):
         struct.pack_into("<II", out, 8 + 8 * k, fid, len(out))
-        data = changed.get(fid, pack[at:end])
+        data = changed.get(fid, old)
         out += data.ljust(-(-len(data) // 4) * 4, b"\0") if fid in changed else data
     return bytes(out)
 

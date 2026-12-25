@@ -4524,7 +4524,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "おーい、ミュウ、ミリィ、[n]ランドールさんの所に行くよ！",
-   "en": "Hey, May, Millie, we're going to see Randall-san!",
+   "en": "Hey, May, Millie,[n]we're going to Randall-san's!",
    "at": [
     "B2AB",
     "B2CF"

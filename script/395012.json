@@ -349,7 +349,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…あの後奇跡的に、[n]生きてこの大陸に[n]打ち上げられてさ…",
-   "en": "After all that, by some[n]miracle, we washed up on this[n]continent alive...",
+   "en": "After all that, by some[n]kinda miracle we washed[n]up alive on this here[n]continent...",
    "at": [
     "107D",
     "109B",
@@ -2084,7 +2084,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…よし、その魔法石があれば[n]ジェノアの機械でラファール[n]まで飛べる。",
-   "en": "All right! With that magic stone, Genoa's[n]machine can fly us all the way to Rafale.",
+   "en": "All right! With that[n]magic stone, Genoa's[n]machine can fly us[n]all the way to Rafale.",
    "at": [
     "68FB",
     "6921",
@@ -2128,7 +2128,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "早くラファールの人たちに[n]このことを知らせないとっ！",
-   "en": "We must let the people of Rafale know[n]about this at once!",
+   "en": "We have to tell the[n]people of Rafale[n]about this at once!",
    "at": [
     "69EE",
     "6A12"

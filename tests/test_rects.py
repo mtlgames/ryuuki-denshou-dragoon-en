@@ -21,11 +21,14 @@ class Rects(unittest.TestCase):
         rects = {}
         for r in gfx.rows(gfx.ROOT / "gfx/text.tsv", gfx.COLUMNS):
             rects.setdefault(int(r["image"]), []).append(r["rect"])
+        english = gfx.pictures()
         with tempfile.TemporaryDirectory() as tmp:
             for fid in sorted(rects.keys() - WAIVED - WRAPS):
-                png = Path(tmp) / f"{fid}.png"
+                png, new = Path(tmp) / f"{fid}.png", Path(tmp) / f"{fid}_en.png"
                 gfx.Picture(raw[fid]).image().save(png)
-                run = subprocess.run([sys.executable, str(Path(SKILL) / "scripts/rectcover.py"), str(png), *rects[fid]],
+                english[fid].image().save(new)  # --new: nothing outside the rects changed
+                run = subprocess.run([sys.executable, str(Path(SKILL) / "scripts/rectcover.py"), str(png), *rects[fid],
+                                      "--new", str(new)],
                                      capture_output=True, encoding="utf-8", stdin=subprocess.DEVNULL)
                 self.assertEqual(run.returncode, 0, f"{fid}: {run.stdout}{run.stderr}")
 

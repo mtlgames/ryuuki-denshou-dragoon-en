@@ -14,6 +14,7 @@ SET = {0x7C: lambda old, new: new, 0x7D: lambda old, new: old + new, 0x7E: lambd
        0x7F: lambda old, new: old * new}
 CAPTION = 0x6D  # C3 6D <lines>: a caption over a 640 px picture, its text at double width
 CALL, CALL_FAR, RETURN, SWITCH_CALL = 0x66, 0x65, 0x68, 0xB4
+CLOSE = 0x94
 STATES = 80 # per instruction; more means the box depends on the caller
 
 
@@ -46,6 +47,8 @@ def _step(d, ins, state):
         wins = tuple(sorted({**dict(wins), cur: size}.items(), key=str))
     elif ins.op == 0x93:
         cur = _arg(d, p, var)
+    elif ins.op == CLOSE:  # a closed window holds no later text
+        cur = None
     return cur, wins, var
 
 

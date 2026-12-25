@@ -6,9 +6,24 @@ import disc
 import font
 
 KANJI_FREE = (0x80071D74, 0x800757E4)  # level-2 glyphs 2000-2679: where text.asm puts its payload
-# the EXE ranges asm/text.asm may change: hooks, number formatter, shadow fix, shop item line, payload
-ALLOWED = ((0x800235F4, 0x800235F8), (0x8001C1D0, 0x8001C1D8), (0x8001DF04, 0x8001E224), (0x80025B60, 0x80025DF8),
-           (0x80020AD4, 0x80020F6C), KANJI_FREE)
+# every place asm/text.asm may change outside its payload: {address: the original bytes there}
+HOOKS = {a: bytes.fromhex(h) for a, h in {
+    0x800235F4: "5296000c",  # glyph lookup
+    0x8001C1D0: "0c00632418006200",  # advance
+    # number formatter: 6 px digits and pads
+    0x8001DF04: "824fb124", 0x8001DF60: "824f7124", 0x8001DFE4: "824f7124", 0x8001E068: "824f7124",
+    0x8001E0D8: "824f9124", 0x8001E114: "8100043440000334", 0x8001E1AC: "81400434", 0x8001E220: "824f0434",
+    # shadow fix
+    0x80025B60: "003b070021680000", 0x80025C3C: "00006294000000002510a201000062a4",
+    0x80025CCC: "0000a294000000002510a2010000a2a4", 0x80025D5C: "00000295000000002510a201000002a5",
+    0x80025DF4: "2510a201",
+    # shop item line
+    0x80020AD4: "02000734", 0x80020B48: "03000734", 0x80020B64: "02000734", 0x80020B80: "02000734",
+    0x80020BE4: "02000734", 0x80020C14: "03000734", 0x80020C20: "ffffe230403802002138e20080380700",
+    0x80020D18: "18000734", 0x80020D68: "68000534", 0x80020E44: "74000534", 0x80020EB4: "54000734",
+    0x80020F10: "48000734", 0x80020F68: "6c000734",
+}.items()}
+ALLOWED = (*((a, a + len(b)) for a, b in HOOKS.items()), KANJI_FREE)
 BASE = 0x8000F800
 
 

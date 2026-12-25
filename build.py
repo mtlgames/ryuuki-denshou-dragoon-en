@@ -95,8 +95,8 @@ def write_exe(path, texts):
     path.write_bytes(data)
 
 
-def english_layout(texts, tree):
-    """Write the changed files to tree; returns a layout.xml that packs them instead of the originals."""
+def write_tree(texts, tree):
+    """Write the changed files to tree."""
     disc.unpack()
     tree.mkdir(parents=True, exist_ok=True)
     slps = tree / "SLPS_010.35"
@@ -110,6 +110,11 @@ def english_layout(texts, tree):
         changed = dict(pool.map(packed_script, jobs, chunksize=4))
         changed |= zip(pictures := gfx.pictures(), pool.map(gfx.Picture.raw, pictures.values()))
     (tree / "RYUKI.BIN").write_bytes(disc.replace(archive, changed))
+
+
+def english_layout(texts, tree):
+    """write_tree, plus a layout.xml that packs those files instead of the originals."""
+    write_tree(texts, tree)
     layout = (disc.WORK / "layout.xml").read_text(encoding="utf-8")
     for name in ("SLPS_010.35", "RYUKI.BIN"):
         assert f'<file name="{name}"' in layout

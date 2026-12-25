@@ -3,7 +3,9 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 8. QA in the emulator: not started. Phase 7 is done (`docs/polish.md` ticked, 82+ rejections noted
-  there; `tools/romcheck.py`; 200-scene tour of the English build, report by `boxreport.py --english`). Phase 6 is done: whole script (21,628 entries) and all surveyed
+  there; `tools/romcheck.py`; 200-scene tour of the English build, report by `boxreport.py --english`). The phase 7
+  review's findings are fixed; `tools/check.py` now runs lint, the width gate and the ROM check too (~1.5 min), and
+  all 15 chapters are `ok` again (that round's Minor findings, not applied: `docs/story-minors.md`). Phase 6 is done: whole script (21,628 entries) and all surveyed
   pictures in English; 71 batches and 15 story chapters reviewed, Critical/Important findings settled
   (`docs/decisions.md` D14, D16); after a failed phase review its findings were fixed and every chapter was reviewed
   again (all `ok`; a chapter whose text changes needs `review.py --story --again NAME` and a new verdict). The build carries all of it and boots.

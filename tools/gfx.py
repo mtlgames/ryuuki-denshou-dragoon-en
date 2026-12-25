@@ -112,6 +112,8 @@ class Picture:
             assert wide <= w, f"{text!r}: {wide} px wide, {w} there"
             at = x + (edge and not shadow) + {"l": 0, "c": (w - wide) // 2, "r": w - wide}[align]
             base = y + k * step + (step - (foot - top)) // 2 - top
+            if edge and not shadow and len(lines) == 1:  # keep a row above the capitals for the outline
+                base = max(base, y + 1 - top)
             for c in line:
                 rows, above, advance = font(name)[c]
                 dots |= {(at + i, base + above + j) for j, r in enumerate(rows) for i, on in enumerate(r) if on}
@@ -130,7 +132,8 @@ class Picture:
         """Lettering in a TrueType font (`file:size`), its edges in the palette's steps from the background to ink."""
         x, y, w, h = rect
         face, size = name.split(":")
-        face, lines, bg = ImageFont.truetype(str(ROOT / "fonts" / f"{face}.ttf"), int(size)), text.split("|"), self.get(x, y)
+        face = ImageFont.truetype(str(ROOT / "fonts" / f"{face}.ttf"), int(size), layout_engine=ImageFont.Layout.BASIC)
+        lines, bg = text.split("|"), self.get(x, y)
         mask = Image.new("L", (w, h))
         for k, line in enumerate(lines):
             wide = face.getlength(line)
