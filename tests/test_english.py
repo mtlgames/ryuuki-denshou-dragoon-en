@@ -82,9 +82,10 @@ def shape(d, table):
     out = [[number(vm.u16(d, r)) for r in table]]
     for i in kept:
         raw = bytearray(d[i.at:i.end])
-        for r in i.refs:
+        for r in i.refs + i.data:
             raw[r - i.at:r - i.at + 2] = b"\0\0"
-        out.append((bytes(raw), [number(vm.u16(d, r)) for r in i.refs]))
+        out.append((bytes(raw), [number(vm.u16(d, r)) for r in i.refs],
+                    [d[vm.u16(d, r):vm.u16(d, r) + 16] for r in i.data]))
     return out
 
 
@@ -151,6 +152,8 @@ class Game(unittest.TestCase):
                 call(0x8001C19C, int.from_bytes(raw[k:k + 2], "big"))
             return struct.unpack("<H", read(0x80131558, 2))[0] - 22
 
+        for text in ("Hello, world", "Lv　5　quiz　　x", "日 a　b"):
+            self.assertEqual(cursor(text), font.layout(codec.encode(text, english=True))[-1])
         self.assertEqual(cursor("Hello, world"), font.width("Hello, world"))
         self.assertEqual(cursor("Hello", 2), 2 * font.width("Hello"))
         self.assertEqual(cursor("セディ"), 36)

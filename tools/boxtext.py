@@ -17,7 +17,7 @@ import windows
 
 CELL = 12
 PICTURE = 552  # windows this wide are on 640 px screens, where the text is drawn at double width
-FIELDS = {"title": (144, 1), "save-title": (0, 1)}  # EXE names: 20 bytes, so 120 px at most
+FIELDS = {"title": (144, 1)}  # 24 bytes, so 144 px at most
 DIALOGUE = ((168, 60), (264, 60))
 
 
@@ -47,7 +47,7 @@ def box(entry, sizes):
         return (entry["box"], *FIELDS[entry["box"]])
     lines = entry["jp"].split("[n]")
     need = max(jp_width(t.rstrip("　")) for t in lines)
-    known = sorted((s for s in sizes if s), key=usable)
+    known = sorted((s for s in sizes if s and (entry["box"] != "plate" or s[0] >= DIALOGUE[0][0])), key=usable)
     fits = [s for s in known if usable(s)[0] >= need] or [s for s in DIALOGUE if s[0] >= need] or known[-1:] or [DIALOGUE[1]]
     size = fits[0]
     return (f"w{size[0]}", *usable(size))  # one group per width: only the width wraps a line, the height just scrolls
@@ -55,8 +55,8 @@ def box(entry, sizes):
 
 def fits(line, px):
     """The game wraps when the next letter pair would start past px - 12."""
-    text = plain(line)
-    return font.width(text) <= px and font.width(text[:-2]) <= px - CELL
+    xs = font.layout(codec.encode(plain(line), english=True))
+    return xs[-1] <= px and all(x <= px - CELL for x in xs[:-1])
 
 
 def boxes(entries_by_file):
@@ -68,8 +68,8 @@ def boxes(entries_by_file):
     for name, entries in entries_by_file.items():
         sizes = found.get(name, {})
         for e in entries:
-            if e["box"] == "debug":
-                continue  # developer menus stay Japanese
+            if e["box"] in ("debug", "save-title"):
+                continue  # developer menus stay Japanese; the console draws the save title, not the game (exe.field)
             if name == "exe":
                 out[e["id"]] = (f"exe-{e['box']}", CELL * e["max"] // 2, 1)
             else:

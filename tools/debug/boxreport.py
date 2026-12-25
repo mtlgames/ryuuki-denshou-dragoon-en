@@ -43,7 +43,9 @@ def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--out", default="work/qa/boxes")
     a = p.parse_args()
-    logs = {f.parent.name: f.read_text(encoding="utf-8", errors="replace") for f in (ROOT / a.out).glob("*/log.txt")}
+    built = (ROOT / "build/marker.json").stat().st_mtime  # older logs and shots are of another disc
+    logs = {f.parent.name: f.read_text(encoding="utf-8", errors="replace") for f in (ROOT / a.out).glob("*/log.txt")
+            if f.stat().st_mtime > built}
     rows = [(scene, *map(int, (m[1],)), int(m[2], 16), *(int(m[k]) for k in range(3, 10)))
             for scene, log in logs.items() for m in TEXT.finditer(log)]
     fids = {file_id(r[1]) for r in rows}
@@ -65,7 +67,7 @@ def main():
         old = back[off]
         seen[w, h] += 1
         shot = ROOT / a.out / scene / f"b{script}_{off:04X}.png"
-        if shot.is_file():
+        if shot.is_file() and shot.stat().st_mtime > built:
             shots.setdefault((w, h), []).append(shot.relative_to(ROOT).as_posix())
             entry = owner.get((str(file_id(script)), old))
             if entry in where:

@@ -88,6 +88,21 @@ def encode(text):
     return bytes(out)
 
 
+def layout(raw):
+    """x of every 2-byte code of a line, then the line's end: the engine's own steps (asm/text.asm)."""
+    xs, short = [0], 0
+    for a, b in zip(raw[::2], raw[1::2]):
+        if 0xA0 <= a <= 0xDF:
+            step = GLYPHS[ORDER[a - 0xA0]][1] + GLYPHS[ORDER[b - 0x80]][1]
+            short += 12 - step
+        else:
+            step = 12
+            if (a, b) == (0x81, 0x40):  # full-width space: next column of the 12 px grid
+                step, short = 12 + short, 0
+        xs.append(xs[-1] + step)
+    return xs
+
+
 def width(text):
     """Pixels a run of text takes; anything outside the font is a 12 px Japanese cell."""
     return sum(GLYPHS[c][1] if c in GLYPHS else 12 for c in text.translate(SAME))

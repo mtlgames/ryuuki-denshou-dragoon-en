@@ -8,19 +8,18 @@ window/column marks, `%-5H024` formatted number, `H223` value, `I214` name, `C04
 ## Script VM (groups 311, 390-396, 398; decompressed; `tools/vm.py`)
 Bytecode run at 0x80014300: handler table 0x80054050 for ops 0x64-0xF7; op 0xC3 has a sub-opcode (0x80014380).
 Script RAM 0x801129A8, PC in `gp+0x190`.
-- **Arguments:** `E` 4 bytes (u16 value, u16 flags 0/1/3/0xFFFF: literal, variable, indirect, -1), `h` u16, `A` u16
-  absolute script offset. Forms per opcode: the tables in `vm.py` (verified: all 224 scripts walk, 99.4% of bytes
-  decode, no overlap, no Japanese outside the strings).
+- **Arguments:** `E` 4 bytes (u16 value, u16 flags 0/1/3/0xFFFF: literal, variable, indirect, -1), `A` u16 absolute
+  script offset, `D` u16 offset of a halfword table (F7). Forms per opcode: the tables in `vm.py` (verified: all 224
+  scripts walk, every byte is an instruction or a table some F7 names, no overlap, no Japanese outside the strings).
 - **Entry table:** u16 offsets from byte 0 up to the first instruction.
-- **Data in code:** colour tables after 0x96 and 0xD8, record lists (0x98, 0x9D), jump tables (0xB3, 0xB4), tables
-  after `return` (0x68). Code is found by following control flow.
+- **Data in code:** colour tables after 0x96, record lists (0x98, 0x9D), jump tables (0xB3, 0xB4, choices 0xD8),
+  F7's number tables after `return` (0x68). Code is found by following control flow.
 - **Strings:** `95 <u16 end> <text>` and `A1 <E> <u16 end> <text>` (titles).
-- **Offsets fixed when a string grows** (`tools/insert.py`): every `A` operand, each string's `end`, the entry table.
+- **Offsets fixed when a string grows** (`tools/insert.py`): every `A` and `D` operand, each string's `end`, the entry table.
   A script caps at 64 KiB: its RAM buffer is 0x801129A8-0x801229A8 (verified: the EXE's next variables start there).
   Tightest: 394015 (4,549 B free), 393551, 393051, 392016. The build fails when one is over.
 - **Box layout (verified in game):** a line is `[95 codes] 95 text`, `0x8B` ends it; the speaker's name plate is its own
-  line starting `!0#50`. A plain box may get more or fewer lines than the Japanese; one with other ops between its
-  lines needs the same count (`insert.py` says so).
+  line starting `!0#50`. A box may get more or fewer lines than the Japanese.
 - **Titles** (`A1`): place and chapter names, copied to one of 8 slots at 0x8012ABB8 (28 bytes: u16 id, text, FF), so
   24 bytes at most; `[C042]` and the like draw them.
 

@@ -22,21 +22,17 @@ def plan(d, code, texts):
         ins = [by_text[int(a, 16)] for a in entry["at"]]
         lines = english.split("[n]")
         between = [code[at] for at in order[pos[ins[0].at] + 1:pos[ins[-1].at]]]
-        if all(i.op in (SAY, extract.NEWLINE_OP) for i in between):  # a plain block: any number of lines
-            items = []
-            for k, line in enumerate(lines):
-                style = entry.get("styles", [""])[min(k, len(ins) - 1)] if k else ""
-                if k:
-                    items.append((NEWLINE, None))
-                if style:
-                    items.append((bytes([SAY]), codec.encode(style)))
-                head = d[ins[k].at:ins[k].text[0] - 2] if k < len(ins) else bytes([SAY])
-                items.append((head, codec.encode(line, english=True)))
-            out.append((ins[0].at, ins[-1].end, items))
-        elif len(lines) != len(ins):
-            raise ValueError(f"{entry['id']}: {len(lines)} lines, this box needs exactly {len(ins)}")
-        else:
-            out += [(i.at, i.end, [(d[i.at:i.text[0] - 2], codec.encode(t, english=True))]) for i, t in zip(ins, lines)]
+        assert all(i.op in (SAY, extract.NEWLINE_OP) for i in between), entry["id"]  # extract.py joins no other lines
+        items = []
+        for k, line in enumerate(lines):
+            style = entry.get("styles", [""])[min(k, len(ins) - 1)] if k else ""
+            if k:
+                items.append((NEWLINE, None))
+            if style:
+                items.append((bytes([SAY]), codec.encode(style)))
+            head = d[ins[k].at:ins[k].text[0] - 2] if k < len(ins) else bytes([SAY])
+            items.append((head, codec.encode(line, english=True)))
+        out.append((ins[0].at, ins[-1].end, items))
     return sorted(out)
 
 
@@ -72,7 +68,7 @@ def rebuild(d, texts):
                 out += struct.pack("<H", len(out) + 2 + len(text)) + text
         at = b
     out += d[at:]
-    refs = vm.entries(d) + [r for i in code.values() for r in i.refs]
+    refs = vm.entries(d) + [r for i in code.values() for r in i.refs + i.data]
     for r in refs:
         if replaced(r, True):
             continue  # a replaced string's own end

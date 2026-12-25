@@ -66,6 +66,18 @@ class Extract(unittest.TestCase):
                 if recon_check.is_jp(text):
                     self.assertTrue(any(a <= at + 3 < b for a, b in strings.items()), f"{fid} at {at:#x}: {text}")
 
+    def test_no_unexplained_bytes(self):
+        """After the entry table, every byte is an instruction or a table an F7 names: an unknown jump table would keep
+        its old offsets when the text grows (the choice menus and the battle menu broke that way)."""
+        for fid, d in self.scripts.items():
+            code = vm.walk(d)
+            tables = {vm.u16(d, r) for i in code.values() for r in i.data}
+            at = min(code)
+            for i in (code[a] for a in sorted(code)):
+                self.assertTrue(i.at <= at or any(at <= t < i.at for t in tables), f"{fid}: {at:04X}-{i.at:04X}")
+                at = max(at, i.end)
+            self.assertTrue(at == len(d) or any(at <= t for t in tables), f"{fid}: {at:04X}-end")
+
     def test_exe_is_covered(self):
         spans = [(int(e["at"][0], 16), int(e["at"][0], 16) + len(codec.encode(e["jp"]))) for e in self.script["exe.json"]]
         missed = []

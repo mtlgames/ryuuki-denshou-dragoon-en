@@ -26,12 +26,12 @@ EXE_RECORDS = (
 )
 # EXE areas where every NUL-terminated string with Japanese in it is text
 EXE_AREAS = (
-    ("system", 0x800, 0x91C),
-    ("system", 0x1488, 0x1510),
+    ("debug", 0x800, 0x91C),  # the engine's assert messages ("invalid TALK command")
+    ("debug", 0x1488, 0x1510),
     ("save-title", 0x69E98, 0x69EC0),
     ("class-item", 0x74210, 0x77CF8),
     ("spell", 0x77CF8, 0x78D88),
-    ("system", 0x92750, 0x92810),
+    ("debug", 0x92750, 0x92810),
 )
 SJIS_RUN = re.compile(rb"(?:[\x20-\x7e\n]|[\x81-\x9f\xe0-\xea][\x40-\x7e\x80-\xfc])+\x00")
 JAPANESE = re.compile(r"[぀-ヿ一-鿿！-～]")
@@ -44,8 +44,8 @@ def scripts():
 
 
 def lines(d):
-    """[(text offset, bytes, joins)]: every string in file order; joins = only a line break since the previous
-    string, and nothing jumps in between."""
+    """[(text offset, bytes, breaks)]: every string in file order; breaks = line breaks since the previous string, None
+    when anything else (a window, a wait, a jump) is in between."""
     code = vm.walk(d)
     targets = {vm.u16(d, r) for i in code.values() if not i.text for r in i.refs}
     targets |= {vm.u16(d, r) for r in vm.entries(d)}
@@ -57,7 +57,7 @@ def lines(d):
         prev_end = ins.end
         if ins.text:
             a, b = ins.text
-            out.append((a, bytes(d[a:b]), between == [NEWLINE_OP]))
+            out.append((a, bytes(d[a:b]), len(between) if between is not None and set(between) <= {NEWLINE_OP} else None))
             between = []
         elif between is not None:
             between.append(ins.op)
@@ -71,13 +71,12 @@ def is_codes(text):
 def script_entries(fid, d):
     """A box of dialogue is one entry: its lines joined by [n]. `at` and `styles` (the code-only string drawn before
     each line, or "") are per line."""
-    entries, style, style_joins, speaker = [], "", False, ""
+    entries, style, joins, speaker = [], "", False, ""
     titles = {i.text[0] for i in vm.walk(d).values() if i.op == TITLE_OP}
-    for off, raw, joins in lines(d):
+    for off, raw, breaks in lines(d):
         text = codec.decode(raw)
+        joins = joins and breaks is not None if style else breaks == 1  # one break before the line's first string
         if is_codes(text):
-            if not style:
-                style_joins = joins
             style += text
             continue
         if off in titles:
@@ -87,7 +86,7 @@ def script_entries(fid, d):
         plate = bool(PLATE.match(text))
         if plate:
             speaker = codec.TOKEN.sub("", text)
-        if (style_joins if style else joins) and not plate and entries and entries[-1]["box"] == "dialogue":
+        if joins and not plate and entries and entries[-1]["box"] == "dialogue":
             e = entries[-1]
             e["jp"] += "[n]" + text
             e["at"].append(f"{off:04X}")
@@ -101,10 +100,10 @@ def script_entries(fid, d):
 
 
 def exe_entry(exe, box, off):
-    """The NUL-terminated name at off; max = bytes it can use. Name readers take 20 bytes; a system message only has
+    """The NUL-terminated name at off; max = bytes it can use. Name readers take 20 bytes; a debug message only has
     its own 4-byte slot: the zeros after 0x92750 are live variables (gp+0), and filling them hung the boot."""
     end = exe.index(0, off)
-    room = {"system": (end | 3) - off, "save-title": 63}.get(box, NAME_FIELD)
+    room = {"debug":(end | 3) - off, "save-title": 63}.get(box, NAME_FIELD)
     return {"id": f"exe:{off:06X}", "speaker": "", "box": box, "jp": codec.decode(exe[off:end]), "en": "",
             "max": room, "at": [f"{off:06X}"]}
 

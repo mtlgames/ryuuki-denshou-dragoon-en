@@ -59,7 +59,7 @@ def pick():
         code, sizes = cache[fid]
         texts = reach(code, d, vm.u16(d, 2 * int(event or 0)))
         options.append((scene, {(fid, s) for t in texts for s in sizes[t]}))
-    left, out = set().union(*(c for _, c in options)), []
+    left, out = set().union(*(c for _, c in options)), [s for s in scene_list() if "+" in s]  # menu routes: always
     while left:
         scene, got = max(options, key=lambda o: len(o[1] & left))
         if not got & left:
@@ -92,7 +92,9 @@ def main():
         d.mkdir(parents=True, exist_ok=True)
         cmd = [sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts" / "emu.py"), a.rom, "--out", str(d),
                "--debugger", "--script", "tools/debug/warp.lua", "--script", "tools/debug/boxlog.lua",
-               "--var", f"SCENE='{scene}'", "--var", "ADVANCE=100", "--frames", str(a.frames)]
+               "--var", f"SCENE='{scene}'", "--frames", str(a.frames)]
+        if "+" not in scene:  # a menu route presses its own keys
+            cmd += ["--var", "ADVANCE=100"]
         return run_cmd(cmd, d / "run.log", timeout=180)
 
     key = hashlib.sha1((disc_hash + str(a.frames) + (ROOT / "tools/debug/boxlog.lua").read_text(encoding="utf-8")

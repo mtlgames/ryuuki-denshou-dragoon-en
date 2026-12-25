@@ -70,7 +70,7 @@ def write_exe(path, texts):
     exe.patch(path)
     data = bytearray(path.read_bytes())
     for e, english in texts:
-        at, raw = int(e["at"][0], 16), codec.encode(english, english=True)
+        at, raw = int(e["at"][0], 16), exe.field(e, english)
         if len(raw) > e["max"]:
             raise ValueError(f"{e['id']}: {len(raw)} bytes, the field takes {e['max']}: {english}")
         size = max(len(raw), len(codec.encode(e["jp"])))

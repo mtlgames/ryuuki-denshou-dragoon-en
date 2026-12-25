@@ -1,6 +1,7 @@
 """Patch the EXE: half-width text engine (asm/text.asm) and the font (docs/re/font.md)."""
 import subprocess
 
+import codec
 import disc
 import font
 
@@ -27,6 +28,13 @@ def patch(path):
     stray = [i for i, (a, b) in enumerate(zip(before, after))
              if a != b and not any(lo <= i + BASE < hi for lo, hi in ALLOWED)]
     assert not stray, f"text.asm wrote outside its ranges at {stray[0] + BASE:#x}"
+
+
+def field(e, english):
+    """Bytes of an EXE name. The console's memory card screen draws the save title: full-width Shift-JIS there."""
+    if e["box"] == "save-title":
+        return "".join("　" if c == " " else chr(ord(c) + 0xFEE0) if "!" <= c <= "~" else c for c in english).encode("cp932")
+    return codec.encode(english, english=True)
 
 
 def lost_kanji(text):

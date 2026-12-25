@@ -3,7 +3,7 @@
   {
    "id": "exe:000800",
    "speaker": "",
-   "box": "system",
+   "box": "debug",
    "jp": "ＴＡＬＫ命令が不正です",
    "en": "",
    "max": 23,
@@ -14,7 +14,7 @@
   {
    "id": "exe:000818",
    "speaker": "",
-   "box": "system",
+   "box": "debug",
    "jp": "この命令は現在使われておりません",
    "en": "",
    "max": 35,
@@ -25,7 +25,7 @@
   {
    "id": "exe:00083C",
    "speaker": "",
-   "box": "system",
+   "box": "debug",
    "jp": "ＣＡＬＬさせすぎ",
    "en": "",
    "max": 19,
@@ -36,7 +36,7 @@
   {
    "id": "exe:000850",
    "speaker": "",
-   "box": "system",
+   "box": "debug",
    "jp": "ＣＡＬＬＦさせすぎ",
    "en": "",
    "max": 19,
@@ -47,7 +47,7 @@
   {
    "id": "exe:000864",
    "speaker": "",
-   "box": "system",
+   "box": "debug",
    "jp": "ＲＥＴさせすぎ",
    "en": "",
    "max": 15,
@@ -58,7 +58,7 @@
   {
    "id": "exe:000874",
    "speaker": "",
-   "box": "system",
+   "box": "debug",
    "jp": "文字変数が不正です",
    "en": "",
    "max": 19,
@@ -69,7 +69,7 @@
   {
    "id": "exe:000888",
    "speaker": "",
-   "box": "system",
+   "box": "debug",
    "jp": "文字変数が長すぎます",
    "en": "",
    "max": 23,
@@ -80,7 +80,7 @@
   {
    "id": "exe:0008A0",
    "speaker": "",
-   "box": "system",
+   "box": "debug",
    "jp": "ＢＴＡＬＫ番号が無効です！",
    "en": "",
    "max": 27,
@@ -91,7 +91,7 @@
   {
    "id": "exe:0008BC",
    "speaker": "",
-   "box": "system",
+   "box": "debug",
    "jp": "第一パラは変数です",
    "en": "",
    "max": 19,
@@ -102,7 +102,7 @@
   {
    "id": "exe:0008D0",
    "speaker": "",
-   "box": "system",
+   "box": "debug",
    "jp": "文字列をスタックに積めません",
    "en": "",
    "max": 31,
@@ -113,7 +113,7 @@
   {
    "id": "exe:0008F0",
    "speaker": "",
-   "box": "system",
+   "box": "debug",
    "jp": "文字変数領域不足",
    "en": "",
    "max": 19,
@@ -124,7 +124,7 @@
   {
    "id": "exe:000904",
    "speaker": "",
-   "box": "system",
+   "box": "debug",
    "jp": "ＣＡＬＬＴＢＬさせすぎ",
    "en": "",
    "max": 23,
@@ -135,7 +135,7 @@
   {
    "id": "exe:001488",
    "speaker": "",
-   "box": "system",
+   "box": "debug",
    "jp": "ＣＤが変",
    "en": "",
    "max": 11,
@@ -146,7 +146,7 @@
   {
    "id": "exe:0014A4",
    "speaker": "",
-   "box": "system",
+   "box": "debug",
    "jp": "漢字ｃｏｄｅが不適",
    "en": "",
    "max": 19,
@@ -157,7 +157,7 @@
   {
    "id": "exe:0014B8",
    "speaker": "",
-   "box": "system",
+   "box": "debug",
    "jp": "文字が多すぎ",
    "en": "",
    "max": 15,
@@ -168,7 +168,7 @@
   {
    "id": "exe:0014D4",
    "speaker": "",
-   "box": "system",
+   "box": "debug",
    "jp": "セーブエリアがでかい",
    "en": "",
    "max": 23,
@@ -179,7 +179,7 @@
   {
    "id": "exe:0014FC",
    "speaker": "",
-   "box": "system",
+   "box": "debug",
    "jp": "キャラ登録エラー",
    "en": "",
    "max": 19,
@@ -10047,7 +10047,7 @@
   {
    "id": "exe:092750",
    "speaker": "",
-   "box": "system",
+   "box": "debug",
    "jp": "ダメ",
    "en": "",
    "max": 7,
@@ -10058,7 +10058,7 @@
   {
    "id": "exe:0927A0",
    "speaker": "",
-   "box": "system",
+   "box": "debug",
    "jp": "数が変",
    "en": "",
    "max": 7,
@@ -10069,7 +10069,7 @@
   {
    "id": "exe:092808",
    "speaker": "",
-   "box": "system",
+   "box": "debug",
    "jp": "数が変",
    "en": "",
    "max": 7,

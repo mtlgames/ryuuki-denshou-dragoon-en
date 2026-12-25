@@ -2,14 +2,14 @@
 
 Operand forms, read off the EXE's handlers (table 0x80054050, ops 0x64..0xF7):
   E  4 bytes  an evaluated argument (literal or variable), via 0x8001B6E8
-  h  2 bytes  a raw halfword value
+  D  2 bytes  an absolute u16 offset of a halfword table in the script (F7: variable = table[index], 0x8001AF88)
   A  2 bytes  an absolute u16 offset into the script
 A script is a table of u16 entry offsets (it runs up to the lowest one; past-the-end values are unused slots), then
 code and data mixed (colour tables follow `return` and some ops), so code is found by following control flow.
 """
 import struct
 
-SIZE = {"E": 4, "h": 2, "A": 2}
+SIZE = {"E": 4, "D": 2, "A": 2}
 E_FLAGS = {0, 1, 3, 0xFFFF}  # an E argument's high half: literal, variable, indirect, -1. Anything else is not code
 
 # operand forms of the fixed-length opcodes
@@ -19,7 +19,7 @@ FIXED = {
     0x92: "", 0x93: "E", 0x94: "", 0x97: "E", 0x99: "", 0x9A: "", 0x9B: "EE", 0x9C: "E", 0x9E: "E", 0x9F: "E",
     0xA6: "", 0xA8: "", 0xA9: "E", 0xAA: "E", 0xAB: "", 0xAC: "", 0xAD: "", 0xAE: "EEE", 0xB2: "", 0xB6: "E",
     0xB8: "", 0xB9: "", 0xBA: "", 0xBB: "", 0xBD: "EEE", 0xC1: "EA", 0xC6: "", 0xC7: "E",
-    0xDB: "E", 0xDC: "E", 0xDD: "E", 0xF0: "", 0xF1: "", 0xF2: "", 0xF3: "", 0xF4: "", 0xF7: "EhE",
+    0xDB: "E", 0xDC: "E", 0xDD: "E", 0xF0: "", 0xF1: "", 0xF2: "", 0xF3: "", 0xF4: "", 0xF7: "EDE",
 }
 for _ops, _form in (
     (range(0x6D, 0x73), "EEA"), (range(0x75, 0x79), "EE"), (range(0x7E, 0x89), "EE"), ((0x8D, 0x8E, 0x8F), "EE"),
@@ -35,14 +35,15 @@ for _ops, _form in (
 EXTENDED = {0x64: 1, 0x65: 1, 0x66: 2, 0x67: 1, 0x68: 9, 0x69: 0, 0x6A: 6, 0x6B: 1, 0x6C: 3, 0x6D: 1, 0x6E: 0,
             0x6F: 1, 0x70: 2, 0x71: 2, 0x72: 2, 0x73: 3, 0x74: 2, 0x75: 2, 0x76: 2, 0x77: 1, 0x78: 3, 0x79: 3,
             0x7A: 0, 0x7B: 0, 0x7C: 22, 0x7D: 3, 0x7E: 2, 0x7F: 0}
-NO_FALL = {0x64, 0x68, 0xB3, 0xD8}  # jump, return, switch, jump over a data blob
+NO_FALL = {0x64, 0x68, 0xB3, 0xD8}  # jump, return, switch, choice
 NO_FALL |= {0x65, 0xBC, 0xC8, 0xF5}  # jumps to an entry, after loading a map
 
 
 class Ins:
-    """One instruction: op at `at`, next byte at `end`; `refs` = positions of u16 script offsets; `text` = (start, end)."""
+    """One instruction: op at `at`, next byte at `end`; `refs` = positions of u16 script offsets, `data` = those of
+    data tables; `text` = (start, end)."""
     def __init__(self, at, op):
-        self.at, self.op, self.end, self.refs, self.text = at, op, at + 1, [], None
+        self.at, self.op, self.end, self.refs, self.data, self.text = at, op, at + 1, [], [], None
 
 
 def u16(d, p):
@@ -60,7 +61,9 @@ def decode(d, at, targets=()):
         for c in form:
             if c == "A":
                 ins.refs.append(p)
-            elif c == "E" and u16(d, p + 2) not in E_FLAGS:
+            elif c == "D":
+                ins.data.append(p)
+            elif u16(d, p + 2) not in E_FLAGS:
                 raise ValueError(f"bad argument flags at {at:#x}")
             p += SIZE[c]
 
@@ -76,8 +79,12 @@ def decode(d, at, targets=()):
     elif op == 0x96:  # 8 args, then a colour table of arg7 x arg8 halfwords
         args("E" * 8)
         p += 2 * u16(d, p - 8) * u16(d, p - 4)
-    elif op == 0xD8:  # 4 args, u16 end of a data blob (execution continues there)
-        args("EEEEA")
+    elif op == 0xD8:  # choice: 4 args, then a table of jump targets up to the u16 end
+        args("EEEE")
+        end = u16(d, p)
+        args("A" + "A" * ((end - p - 2) // 2))
+        if p != end:
+            raise ValueError(f"bad choice table at {at:#x}")
     elif op == 0x98:  # 6 args, then a byte list ended by FF
         args("E" * 6)
         p = d.index(0xFF, p) + 1
