@@ -5986,7 +5986,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "・・・だって、わ、私、[n]・・・ち、小さいんですもの・・・。",
-   "en": "It's just that... I-I am... s-so flat...",
+   "en": "It is just that... I-I am... s-so embarrassed...",
    "at": [
     "A57D",
     "A59F"
@@ -6015,7 +6015,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "・・・何が？",
-   "en": "What is?",
+   "en": "About what?",
    "at": [
     "A5FB"
    ],
@@ -6098,7 +6098,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "・・・かあああああああああっ！！",
-   "en": "Ohhhhhhhhh!!",
+   "en": "Eeeeeeeeek!!",
    "at": [
     "A702"
    ],
@@ -6295,7 +6295,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "かあああああああああああああぁっ！！！",
-   "en": "Ohhhhhhhhhhhhhhhhh!!!",
+   "en": "Eeeeeeeeeeeeeeeek!!!",
    "at": [
     "AA2C"
    ],

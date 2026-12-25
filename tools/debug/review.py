@@ -39,6 +39,7 @@ def prompt(source, brief):
     synopsis = read("docs/synopsis.md") if "story" in brief else read("docs/synopsis.md").split("\n## ")[0]
     parts = [("Brief", read(brief)), ("Voices: docs/style-reference.md", read("docs/style-reference.md")),
              ("glossary.md", read("glossary.md")), ("docs/synopsis.md", synopsis),
+             ("docs/decisions.md: settled, not findings", read("docs/decisions.md")),
              ("Reader notes that name these files (docs/story)", notes(files)), ("The lines to review", pairs)]
     head = ("Everything you need is in this message: open no files and run no commands. Read all of it, then answer with "
             "the report only, in the brief's format.\n\n")

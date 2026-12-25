@@ -186,12 +186,18 @@ _plates = None
 
 
 def speaker(entry):
-    """The speaker's name plate in English once it is translated."""
+    """The speaker's name plate in English once it is translated; its own file's first: two people share a name."""
     global _plates
     if _plates is None:
-        _plates = {TOKEN.sub("", e["jp"]).strip(BLANK): TOKEN.sub("", e["en"]).strip(BLANK)
-                   for e in index().values() if e["box"] == "plate" and e.get("en")}
-    return _plates.get(entry.get("speaker"), entry.get("speaker", ""))
+        _plates, entries = {}, index()
+        for e in entries.values():
+            en = e.get("en") or entries.get(e.get("same"), {}).get("en")
+            if e["box"] == "plate" and en:
+                jp, en = (TOKEN.sub("", t).strip(BLANK) for t in (e["jp"], en))
+                _plates[e["id"].split(":")[0], jp] = en
+                _plates.setdefault(jp, en)
+    name = entry.get("speaker", "").strip(BLANK)
+    return _plates.get((entry["id"].split(":")[0], name)) or _plates.get(name, name)
 
 
 def group_of(entry):
@@ -327,7 +333,8 @@ def glossary():
 
 NAME = re.compile(r"[ァ-ヺ][ァ-ヺー]+")
 COMMON = {"ボール", "ベル", "ベット", "マッチ", "ダック", "エル", "グラス", "パープル", "ティーン", "アーミィ", "スターム", "バーン", "ダディ", "パン",
-          "キャロット", "マリン", "パーム", "カプル", "クック", "モニュメント", "メリー", "ビースト", "アイス", "ダミー", "スタッフ", "ランボー"}
+          "キャロット", "マリン", "パーム", "カプル", "クック", "モニュメント", "メリー", "ビースト", "アイス", "ダミー", "スタッフ", "ランボー",
+          "ニワトリ"}
 # also ordinary words: the terms file shows no name for them
 
 
@@ -633,7 +640,8 @@ def chapters(synopsis, out):
         path = out / f"{n:02d}_{slug}.txt"
         rows = []
         for e in entries:
-            source = first.get(e.get("same"), e)  # a repeated text shows the English it takes, so scenes read whole
+            # a repeated text shows the English it takes, so scenes read whole; its own comes first, as in build.py
+            source = e if e.get("en") else first.get(e.get("same"), e)
             if source.get("en") and e["box"] not in ("plate", "debug"):
                 rows.append(f">> {entry_key(source)} | {speaker(e)} | {e['jp'].replace('[n]', '')}\n   {unwrapped(source, source['en'])}\n")
         path.write_text("".join(rows) + f"## END - {len(rows)} entries\n", encoding="utf-8", newline="\n")

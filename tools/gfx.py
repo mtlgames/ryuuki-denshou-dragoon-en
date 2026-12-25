@@ -187,13 +187,15 @@ def item_names():
 def shop(picture, ids, names):
     prices = [[picture.get(x, y) for x in range(*PRICE)] for y in range(12 * len(ids))]
     picture.clear(0, 0, picture.w, picture.h)  # some lists end with a test item nobody can reach
-    for y, line in enumerate(prices):
+    assert not any(prices[0])
+    for y, line in enumerate(prices[1:]):  # a row higher: the foot of a g must stay in the 12 rows the game shows
         for x, c in enumerate(line):
             picture.put(PRICE[0] + SHIFT + x, y, c)
     for row, i in enumerate(ids):
         assert any(map(any, prices[12 * row:12 * row + 12])), f"row {row} has no price"
-        picture.text(names[i], (12, 12 * row + 3, PRICE[0] + SHIFT - 14, 12), "l", "6x12", 15)  # on the prices' base line
-        picture.text("G", (PRICE[1] + SHIFT + 5,12 * row + 3, 6, 12), "l", "6x12", 11)
+        picture.text(names[i], (12, 12 * row + 2, PRICE[0] + SHIFT - 14, 12), "l", "6x12", 15)  # as high as the prices
+        picture.text("G", (PRICE[1] + SHIFT + 5, 12 * row + 2, 6, 12), "l", "6x12", 11)
+    assert not any(picture.get(x, 12 * len(ids)) for x in range(picture.w))
 
 
 def pictures():

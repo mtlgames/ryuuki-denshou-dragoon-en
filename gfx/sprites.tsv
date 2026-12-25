@@ -3,3 +3,14 @@ at	operand	old	new	why
 390094:07C3	3	264	360	the same list when it scrolls
 390094:1261	6	252	316	the "G" after the total is cut out of the price list's first row, which moved
 390094:1292	6	252	316	the "G" after the player's money, the same
+390094:1261	2	244	248	2 px lower: the foot of the English "G" is higher than the Japanese letter's
+390094:1292	2	20	24	the same
+390098:111D	3	192	204	settings window: Normal needs 12 px more than its Japanese
+390098:1571	1	72	96	message speed: arrow steps 48 px instead of 36
+390098:157A	1	296	272	and starts 12 px further left
+390098:1583	1	144	192	animation: the same two columns, 96 px apart
+390098:158C	1	296	272	animation
+390098:1595	1	144	192	voices
+390098:159E	1	296	272	voices
+390098:15A7	1	168	192	wallpaper
+390098:15B0	1	296	272	wallpaper

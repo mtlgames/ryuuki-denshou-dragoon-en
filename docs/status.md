@@ -4,7 +4,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 7. Insert, fit, check: not started. Phase 6 is done: whole script (21,628 entries) and all surveyed
   pictures in English; 71 batches and 15 story chapters reviewed, Critical/Important findings settled
-  (`docs/decisions.md` D14, D16). The build carries all of it and boots.
+  (`docs/decisions.md` D14, D16); after a failed phase review its findings were fixed and every chapter was reviewed
+  again (all `ok`; a chapter whose text changes needs `review.py --story --again NAME` and a new verdict). The build carries all of it and boots.
 - **Done:** repo wiring (0). Recon (1): `docs/re/`. Debug tool (2): `tools/debug/` (warp, scene list, string
   viewer), described in `docs/re/scenes.md`; 723/723 scenes, its check takes about 35 min; states fill
   `work/states` (18 GB, safe to delete). Identity build (3): `tests/test_identity.py`. Extract (4): `tools/vm.py`
@@ -15,9 +16,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `tools/debug/find.py` (search script lines), `review.py` (review agent over batches or chapters), `findings.py`
   (reports -> fix file or `docs/polish.md`), `readscript.py` (a scene in play order). Reader notes: `docs/story/`.
 - **Picture tools (6):** `tools/gfx.py` + `gfx/*.tsv` (`docs/re/graphics.md`), `tools/debug/gfxdump.py`, `sprites.py`.
-- **Next:** phase 7: work through `docs/polish.md` (801 minor review findings with suggested English; apply through
-  `batches.py fix`, reject anything against D14/D16 or the glossary; some touch lines changed since; also:
-  396013:0FBA plate Larry -> Lahry as 396014:1897, settings menu "Mid" is an abbreviation), then the marker-style re-tour of the English build
+- **Next:** phase 7: work through `docs/polish.md` (917 minor review findings with suggested English; apply through
+  `batches.py fix`, reject anything against D14/D16 or the glossary; some touch lines changed since), then the
+  marker-style re-tour of the English build
   (`boxtour.py --rom build/dragoon_en.cue`), reading its WRAP lines: rows drawn in pieces (`[;]`) are only checked
   piece by piece. `tools/boxtext.py` and `batches.py lint` are clean.
 - **Byte budget:** a script may not pass 64 KiB (394015, 393551, 393051, 392016 are the tight ones); the build stops
@@ -29,7 +30,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   393020:0AED, 392043, 391030); padded bet amounts (393053:106C); the plate slips of the original (391010:4EB2 Lilith
   under Layne's plate, 393015:6B12 Sedon under Layne's).
 - **Later:** movies other than the opening are unchecked for text and speech.
-- **Not checked:** keyboard input in the PCSX-Redux window (headless input is verified); ten rare window widths (105
+- **Not checked:** keyboard input in the PCSX-Redux window (headless input is verified); nine rare window widths (about 100
   texts) seen in no scene, budgeted as the next smaller measured one; the save title on the console's card screen;
   readings of staff names in the credits (Hepburn guesses).
 - **Harness:** runs checks with an invalid stdin handle. A `subprocess` call that redirects any stream must also

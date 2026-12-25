@@ -6,7 +6,8 @@ w96	px	96	docs/re/boxes/w96.png	menu titles
 w108	px	108	docs/re/boxes/w108.png	menu titles; also the texts of the 120 and 132 px windows
 w144	px	144	docs/re/boxes/w144.png	status column, side windows; also the texts of the 156 px windows
 w168	px	168	docs/re/boxes/w168.png	dialogue beside a portrait, item lists; also the 180 px windows
-w192	px	192	docs/re/boxes/w192.png	menu titles, notices; also the 204 px windows
+w192	px	192	docs/re/boxes/w192.png	menu titles, notices
+w204	px	204	docs/re/boxes/w204.png	settings (gfx/sprites.tsv widens it from 192); shot of the English build
 w216	px	216	docs/re/boxes/w216.png	notices; also the 228 px windows
 w240	px	240	docs/re/boxes/w240.png	one-line notices (party, item got); also the 252 px windows
 w264	px	264	docs/re/boxes/w264.png	dialogue without a portrait

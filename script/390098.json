@@ -465,7 +465,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　メッセージ：　速い　普通　遅い[@]　戦闘アニメ：　アニメあり　なし[@]　ボ　イ　ス：　ボイスあり　なし[@]　壁　　　紙：　壁紙タイプＡ　Ｂ",
-   "en": "[!0][#70]　Messages:　　Fast　Mid　Slow[@]　Animation:　　On　　　　　Off[@]　Voices:　　　On　　　　　Off[@]　Wallpaper:　　Type A　　　　B",
+   "en": "[!0][#70]　Messages:　Fast　　Normal　Slow[@]　Animation:　On　　　　　　　Off[@]　Voices:　　On　　　　　　　Off[@]　Wallpaper:　Type A　　　　　B",
    "at": [
     "1135"
    ],

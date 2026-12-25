@@ -64,6 +64,9 @@ def main():
                 rows.append(f"{source['id']}\t{head}{good}{tail}")
                 jp, en = (s.replace("[n]", " ").replace("\n", " ") for s in (e["jp"], source["en"]))
                 print(f"{level[0]} {source['id']} {e.get('speaker') or ''}: {jp}\n  NOW {en}\n  NEW {good}")
+                for other in dict.fromkeys(re.findall(r"(?:\d{6}|exe):[0-9A-Fa-f]{4,6}", body)):
+                    if other in now and other != i:  # a finding on two lines gives one suggestion: judge the rest by hand
+                        print(f"  ALSO {other} {now[other]['en'].replace('[n]', ' ')}")
                 if a.why:
                     print(f"  WHY {body[:600]}")
     if a.polish:

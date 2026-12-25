@@ -1603,7 +1603,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "あなたのことを……",
-   "en": "I...",
+   "en": "...truly...",
    "at": [
     "2819"
    ],
@@ -1657,7 +1657,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミレムさん、そんなことを[n]言っちゃダメだっ！！",
-   "en": "Mirem-san, don't! You mustn't[n]say that!!",
+   "en": "Mirem-san, stop! Don't[n]say that!!",
    "at": [
     "290B",
     "292F"
@@ -1740,7 +1740,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミレムさん、好きでもない奴の[n]ことを愛してるなんて[n]言っちゃいけないっ！",
-   "en": "Mirem-san, you mustn't tell[n]someone you love him when you[n]don't even like him!",
+   "en": "Mirem-san, you can't tell[n]someone you love him when you[n]don't even like him!",
    "at": [
     "2C31",
     "2C59",
@@ -2775,7 +2775,7 @@
    "speaker": "執事ガモン",
    "box": "dialogue",
    "jp": "君たちを地獄に送るのは、[n]そこで苦しんでいるデクの[n]役目デ～ス！！",
-   "en": "Sending you to hell is the job[n]of that blockhead suffering[n]over there, YEEES!!",
+   "en": "Sending you to hell is the job[n]of that puppet suffering[n]over there, YEEES!!",
    "at": [
     "41DE",
     "4202",

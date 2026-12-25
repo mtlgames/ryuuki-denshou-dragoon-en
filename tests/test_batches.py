@@ -59,5 +59,13 @@ class Check(unittest.TestCase):
         self.assertEqual(batches.arrange(e, "m" * 24), "m" * 24)
 
 
+class Speaker(unittest.TestCase):
+    def test_reviewers_see_the_name_the_game_shows(self):
+        entries = batches.index()
+        for i, name in (("393018:19A0", "Gene"), ("393021:17C4", "Jean"),  # two people called ジーン
+                        ("396013:0FDF", "Lahry"), ("394021:8A51", "Hailad Times")):  # its speaker ends in a blank
+            self.assertEqual(batches.speaker(entries[i]), name, i)
+
+
 if __name__ == "__main__":
     unittest.main()

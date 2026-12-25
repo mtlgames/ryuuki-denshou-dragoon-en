@@ -78,7 +78,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "よし、それじゃあ[n]一気に駆け抜けるぞ！",
-   "en": "Let's dash[n]through!",
+   "en": "Let's push[n]through!",
    "at": [
     "28EF",
     "290B"
@@ -107,7 +107,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…わかった、[n]無駄な戦いは避けよう。",
-   "en": "OK. No point[n]fighting.",
+   "en": "Right. We'll[n]avoid it.",
    "at": [
     "2DB5",
     "2DCD"

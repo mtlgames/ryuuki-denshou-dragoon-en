@@ -458,7 +458,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]ラリィ",
-   "en": "",
+   "en": "[!0][#50]Lahry",
    "at": [
     "0FBA"
    ],
@@ -500,7 +500,7 @@
    "speaker": "パティ",
    "box": "dialogue",
    "jp": "あなた達にはあれが柵の中に閉じこめられた[n]ニワトリさんに見えるでしょう？[n]でも見方によっては自宅の食卓で夕食をとる[n]夫婦というふうにも考えられるわよね？",
-   "en": "To you, those look like Chicken-sans shut up[n]in a pen, right? But seen another way,[n]couldn't they be a married couple having[n]supper at home?",
+   "en": "To you, those look like chickens shut up in a[n]pen, right? But seen another way, couldn't they[n]be a married couple having supper at home?",
    "at": [
     "10C3",
     "10F7",

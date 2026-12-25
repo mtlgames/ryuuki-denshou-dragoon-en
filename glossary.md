@@ -98,6 +98,7 @@ translated entries in `script/` (`minor_names`), puts the ones a batch needs in 
 | マナ | Mana | | village | |
 | アインホルン | Einhorn | | lake, forest, mountains | |
 | ガーナ | Garna | | the great suspension bridge | Ghana |
+| ガーナの大釣り橋 | Great Bridge of Garna | | | |
 | プルト | Pluto | | desert; プルト砂漠 -> Pluto Desert | |
 | バレンシア | Valencia | | mountains | |
 | ガルキメア | Galkimea | | mountains | |

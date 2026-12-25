@@ -1,4 +1,4 @@
-# Graphics brief - <Game title> (<platform>)
+# Graphics brief - Ryuuki Denshou: Dragoon (PS1)
 
 You redraw Japanese text drawn as graphics (banners, plates, menu sheets, credits) in English for a fan patch.
 Work only on the groups named in your dispatch, one at a time in the order given, each one finished before the next.
