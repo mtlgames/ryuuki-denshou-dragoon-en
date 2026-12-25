@@ -168,7 +168,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "……なって見せる？",
-   "en": "...Make 'em think I am?",
+   "en": "...Make 'em think we are?",
    "at": [
     "0632"
    ],
@@ -947,7 +947,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "それじゃ行くか、[n]フェアルードの城へ！",
-   "en": "Well then, shall we go? To[n]Fairoud Castle!",
+   "en": "All right, let's go—to[n]Fairoud Castle!",
    "at": [
     "2004",
     "2020"

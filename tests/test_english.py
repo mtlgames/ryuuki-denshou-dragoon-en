@@ -13,7 +13,9 @@ import disc
 import exe
 import extract
 import font
+import gfx
 import insert
+import lzik
 import marker
 import vm
 
@@ -146,6 +148,19 @@ class Game(unittest.TestCase):
         self.assertEqual(list(new), [352040])
         self.assertEqual(new[352040].count(b"x" * 9999), 1)
         self.assertNotIn(files[409995], new[352040])
+
+    def test_pictures(self):
+        """Redrawn pictures keep the original's header, palette and size; script operands still are what we patch."""
+        files, scripts = dict(disc.entries((disc.unpack() / "RYUKI.BIN").read_bytes())), extract.scripts()
+        pictures = gfx.pictures()
+        self.assertEqual(set(pictures) & {400000, 407500, 409855, 409971, 409995}, {400000, 407500, 409855, 409971, 409995})
+        for fid in (400000, 409855, 409995):
+            old, new = lzik.decompress(files[fid]), lzik.decompress(pictures[fid].raw())
+            self.assertEqual(len(old), len(new), fid)
+            self.assertEqual(old[:pictures[fid].t["data"]], new[:pictures[fid].t["data"]], fid)
+            self.assertNotEqual(old, new, fid)
+        for fid in gfx.patches():
+            self.assertNotEqual(gfx.patch(fid, scripts[fid]), bytes(scripts[fid]))
 
     @unittest.skipUnless(unicorn, "needs unicorn")
     def test_engine(self):

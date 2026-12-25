@@ -7,6 +7,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Marker:   `python -X utf8 build.py --marker` -> build/marker.cue (every text shows its id at full width); tour it with `tools/debug/boxtour.py` (about 200 scenes, 12+ min), read it with `tools/debug/boxreport.py`
 - Widths:   `python -X utf8 tools/boxtext.py` (width gate: every English row against its window, `docs/boxes.tsv`)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
+- Text:     `python -X utf8 tools/batches.py lint` (every line in English, rules, glossary, widths); change lines with `batches.py fix FILE`, find them with `tools/debug/find.py`
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/dragoon_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Warp:     `emu.py build/dragoon_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='m1001_0'" --frames 5000` (names: `docs/re/scenes.md`; list: `tools/debug/scenes.tsv`, made by `tools/debug/scenes.py`). Never ask the user to play to a scene.
 - Any string: `python -X utf8 tools/debug/view.py <file id>:<hex offset>..` (or `--text "..."`) shows it in the game's dialogue box.

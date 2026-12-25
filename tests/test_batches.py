@@ -48,6 +48,11 @@ class Check(unittest.TestCase):
             with self.subTest(en=en):
                 self.assertIn(want, " / ".join(self.bad(jp, en)))
 
+    def test_honorific_and_lisp(self):
+        self.assertEqual(self.bad("セディ殿下、ご無事で", "Your Highness Sedon, you're safe"), [])
+        self.assertIn("-dono", " / ".join(self.bad("セディ殿、ご無事で", "Sedon, you're safe")))
+        self.assertEqual(self.bad("セディしゃん！", "Shedon-shan!"), [])
+
     def test_title_is_centred_within_its_bytes(self):
         e = {"id": "t", "jp": "　森　", "box": "title", "max": 24}
         self.assertRegex(batches.arrange(e, "Mana Village"), r"^ +Mana Village$")
