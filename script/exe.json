@@ -1,0 +1,10093 @@
+{
+ "entries": [
+  {
+   "id": "exe:000800",
+   "speaker": "",
+   "box": "system",
+   "jp": "ＴＡＬＫ命令が不正です",
+   "en": "",
+   "max": 23,
+   "at": [
+    "000800"
+   ]
+  },
+  {
+   "id": "exe:000818",
+   "speaker": "",
+   "box": "system",
+   "jp": "この命令は現在使われておりません",
+   "en": "",
+   "max": 35,
+   "at": [
+    "000818"
+   ]
+  },
+  {
+   "id": "exe:00083C",
+   "speaker": "",
+   "box": "system",
+   "jp": "ＣＡＬＬさせすぎ",
+   "en": "",
+   "max": 19,
+   "at": [
+    "00083C"
+   ]
+  },
+  {
+   "id": "exe:000850",
+   "speaker": "",
+   "box": "system",
+   "jp": "ＣＡＬＬＦさせすぎ",
+   "en": "",
+   "max": 19,
+   "at": [
+    "000850"
+   ]
+  },
+  {
+   "id": "exe:000864",
+   "speaker": "",
+   "box": "system",
+   "jp": "ＲＥＴさせすぎ",
+   "en": "",
+   "max": 15,
+   "at": [
+    "000864"
+   ]
+  },
+  {
+   "id": "exe:000874",
+   "speaker": "",
+   "box": "system",
+   "jp": "文字変数が不正です",
+   "en": "",
+   "max": 19,
+   "at": [
+    "000874"
+   ]
+  },
+  {
+   "id": "exe:000888",
+   "speaker": "",
+   "box": "system",
+   "jp": "文字変数が長すぎます",
+   "en": "",
+   "max": 23,
+   "at": [
+    "000888"
+   ]
+  },
+  {
+   "id": "exe:0008A0",
+   "speaker": "",
+   "box": "system",
+   "jp": "ＢＴＡＬＫ番号が無効です！",
+   "en": "",
+   "max": 27,
+   "at": [
+    "0008A0"
+   ]
+  },
+  {
+   "id": "exe:0008BC",
+   "speaker": "",
+   "box": "system",
+   "jp": "第一パラは変数です",
+   "en": "",
+   "max": 19,
+   "at": [
+    "0008BC"
+   ]
+  },
+  {
+   "id": "exe:0008D0",
+   "speaker": "",
+   "box": "system",
+   "jp": "文字列をスタックに積めません",
+   "en": "",
+   "max": 31,
+   "at": [
+    "0008D0"
+   ]
+  },
+  {
+   "id": "exe:0008F0",
+   "speaker": "",
+   "box": "system",
+   "jp": "文字変数領域不足",
+   "en": "",
+   "max": 19,
+   "at": [
+    "0008F0"
+   ]
+  },
+  {
+   "id": "exe:000904",
+   "speaker": "",
+   "box": "system",
+   "jp": "ＣＡＬＬＴＢＬさせすぎ",
+   "en": "",
+   "max": 24,
+   "at": [
+    "000904"
+   ]
+  },
+  {
+   "id": "exe:001488",
+   "speaker": "",
+   "box": "system",
+   "jp": "ＣＤが変",
+   "en": "",
+   "max": 11,
+   "at": [
+    "001488"
+   ]
+  },
+  {
+   "id": "exe:0014A4",
+   "speaker": "",
+   "box": "system",
+   "jp": "漢字ｃｏｄｅが不適",
+   "en": "",
+   "max": 19,
+   "at": [
+    "0014A4"
+   ]
+  },
+  {
+   "id": "exe:0014B8",
+   "speaker": "",
+   "box": "system",
+   "jp": "文字が多すぎ",
+   "en": "",
+   "max": 15,
+   "at": [
+    "0014B8"
+   ]
+  },
+  {
+   "id": "exe:0014D4",
+   "speaker": "",
+   "box": "system",
+   "jp": "セーブエリアがでかい",
+   "en": "",
+   "max": 23,
+   "at": [
+    "0014D4"
+   ]
+  },
+  {
+   "id": "exe:0014FC",
+   "speaker": "",
+   "box": "system",
+   "jp": "キャラ登録エラー",
+   "en": "",
+   "max": 19,
+   "at": [
+    "0014FC"
+   ]
+  },
+  {
+   "id": "exe:069E98",
+   "speaker": "",
+   "box": "save-title",
+   "jp": "竜機伝承　ＤＲＡＧＯＯＮ　　　　　　",
+   "en": "",
+   "max": 63,
+   "at": [
+    "069E98"
+   ]
+  },
+  {
+   "id": "exe:06AF3D",
+   "speaker": "",
+   "box": "party",
+   "jp": "セディ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06AF3D"
+   ]
+  },
+  {
+   "id": "exe:06AF89",
+   "speaker": "",
+   "box": "party",
+   "jp": "ミュウ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06AF89"
+   ]
+  },
+  {
+   "id": "exe:06AFD5",
+   "speaker": "",
+   "box": "party",
+   "jp": "ミリィ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06AFD5"
+   ]
+  },
+  {
+   "id": "exe:06B021",
+   "speaker": "",
+   "box": "party",
+   "jp": "レイン",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06B021"
+   ]
+  },
+  {
+   "id": "exe:06B06D",
+   "speaker": "",
+   "box": "party",
+   "jp": "ゲイト",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06B06D"
+   ]
+  },
+  {
+   "id": "exe:06B0B9",
+   "speaker": "",
+   "box": "party",
+   "jp": "リリス",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06B0B9"
+   ]
+  },
+  {
+   "id": "exe:06B105",
+   "speaker": "",
+   "box": "party",
+   "jp": "バブレート",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06B105"
+   ]
+  },
+  {
+   "id": "exe:06B151",
+   "speaker": "",
+   "box": "party",
+   "jp": "シルバ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06B151"
+   ]
+  },
+  {
+   "id": "exe:06B19D",
+   "speaker": "",
+   "box": "party",
+   "jp": "キュイ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06B19D"
+   ]
+  },
+  {
+   "id": "exe:06B1E9",
+   "speaker": "",
+   "box": "party",
+   "jp": "キュイ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06B1E9"
+   ],
+   "same": "exe:06B19D"
+  },
+  {
+   "id": "exe:06B235",
+   "speaker": "",
+   "box": "party",
+   "jp": "ジェノア",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06B235"
+   ]
+  },
+  {
+   "id": "exe:06B281",
+   "speaker": "",
+   "box": "party",
+   "jp": "ディン",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06B281"
+   ]
+  },
+  {
+   "id": "exe:06B2CD",
+   "speaker": "",
+   "box": "party",
+   "jp": "メル",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06B2CD"
+   ]
+  },
+  {
+   "id": "exe:06B319",
+   "speaker": "",
+   "box": "party",
+   "jp": "バシュア",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06B319"
+   ]
+  },
+  {
+   "id": "exe:06B365",
+   "speaker": "",
+   "box": "party",
+   "jp": "マール",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06B365"
+   ]
+  },
+  {
+   "id": "exe:06B3B1",
+   "speaker": "",
+   "box": "party",
+   "jp": "プティル",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06B3B1"
+   ]
+  },
+  {
+   "id": "exe:06B3FD",
+   "speaker": "",
+   "box": "party",
+   "jp": "ダミー",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06B3FD"
+   ]
+  },
+  {
+   "id": "exe:06B449",
+   "speaker": "",
+   "box": "party",
+   "jp": "ダミー",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06B449"
+   ],
+   "same": "exe:06B3FD"
+  },
+  {
+   "id": "exe:06B495",
+   "speaker": "",
+   "box": "party",
+   "jp": "ダミー",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06B495"
+   ],
+   "same": "exe:06B3FD"
+  },
+  {
+   "id": "exe:06B4E1",
+   "speaker": "",
+   "box": "party",
+   "jp": "プティル",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06B4E1"
+   ],
+   "same": "exe:06B3B1"
+  },
+  {
+   "id": "exe:06BC4D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "謎の兵士１",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06BC4D"
+   ]
+  },
+  {
+   "id": "exe:06BC99",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "謎の兵士２",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06BC99"
+   ]
+  },
+  {
+   "id": "exe:06BD31",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "雪オオカミ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06BD31"
+   ]
+  },
+  {
+   "id": "exe:06BD7D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "雪オオカミ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06BD7D"
+   ],
+   "same": "exe:06BD31"
+  },
+  {
+   "id": "exe:06BDC9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "雪オオカミ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06BDC9"
+   ],
+   "same": "exe:06BD31"
+  },
+  {
+   "id": "exe:06BE15",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "群れのボス",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06BE15"
+   ]
+  },
+  {
+   "id": "exe:06BE61",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "雪オオカミ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06BE61"
+   ],
+   "same": "exe:06BD31"
+  },
+  {
+   "id": "exe:06BEF9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "雪オオカミ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06BEF9"
+   ],
+   "same": "exe:06BD31"
+  },
+  {
+   "id": "exe:06BF45",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "雪オオカミ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06BF45"
+   ],
+   "same": "exe:06BD31"
+  },
+  {
+   "id": "exe:06BF91",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "雪オオカミ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06BF91"
+   ],
+   "same": "exe:06BD31"
+  },
+  {
+   "id": "exe:06BFDD",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "雪オオカミ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06BFDD"
+   ],
+   "same": "exe:06BD31"
+  },
+  {
+   "id": "exe:06C029",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "魔獣",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06C029"
+   ]
+  },
+  {
+   "id": "exe:06C075",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "魔獣",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06C075"
+   ],
+   "same": "exe:06C029"
+  },
+  {
+   "id": "exe:06C0C1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "雪オオカミ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06C0C1"
+   ],
+   "same": "exe:06BD31"
+  },
+  {
+   "id": "exe:06C10D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "雪オオカミ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06C10D"
+   ],
+   "same": "exe:06BD31"
+  },
+  {
+   "id": "exe:06C159",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "雪オオカミ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06C159"
+   ],
+   "same": "exe:06BD31"
+  },
+  {
+   "id": "exe:06C1A5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "雪オオカミ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06C1A5"
+   ],
+   "same": "exe:06BD31"
+  },
+  {
+   "id": "exe:06C23D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "剣士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06C23D"
+   ]
+  },
+  {
+   "id": "exe:06C289",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "剣士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06C289"
+   ],
+   "same": "exe:06C23D"
+  },
+  {
+   "id": "exe:06C2D5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06C2D5"
+   ]
+  },
+  {
+   "id": "exe:06C321",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "剣士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06C321"
+   ],
+   "same": "exe:06C23D"
+  },
+  {
+   "id": "exe:06C36D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "僧侶",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06C36D"
+   ]
+  },
+  {
+   "id": "exe:06C3B9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06C3B9"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:06C405",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "剣士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06C405"
+   ],
+   "same": "exe:06C23D"
+  },
+  {
+   "id": "exe:06C451",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "剣士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06C451"
+   ],
+   "same": "exe:06C23D"
+  },
+  {
+   "id": "exe:06C49D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "剣士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06C49D"
+   ],
+   "same": "exe:06C23D"
+  },
+  {
+   "id": "exe:06C4E9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "魔法使い",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06C4E9"
+   ]
+  },
+  {
+   "id": "exe:06C535",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "魔法使い",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06C535"
+   ],
+   "same": "exe:06C4E9"
+  },
+  {
+   "id": "exe:06C581",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "弓兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06C581"
+   ]
+  },
+  {
+   "id": "exe:06C5CD",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "剣士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06C5CD"
+   ],
+   "same": "exe:06C23D"
+  },
+  {
+   "id": "exe:06C619",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06C619"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:06C665",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06C665"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:06C6B1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06C6B1"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:06C6FD",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "弓兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06C6FD"
+   ],
+   "same": "exe:06C581"
+  },
+  {
+   "id": "exe:06C749",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "剣士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06C749"
+   ],
+   "same": "exe:06C23D"
+  },
+  {
+   "id": "exe:06C795",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06C795"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:06C7E1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06C7E1"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:06C82D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06C82D"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:06C879",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "弓兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06C879"
+   ],
+   "same": "exe:06C581"
+  },
+  {
+   "id": "exe:06C8C5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "弓兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06C8C5"
+   ],
+   "same": "exe:06C581"
+  },
+  {
+   "id": "exe:06C95D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "アークランド",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06C95D"
+   ]
+  },
+  {
+   "id": "exe:06C9F5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "暗殺者",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06C9F5"
+   ]
+  },
+  {
+   "id": "exe:06CA41",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "暗殺者",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06CA41"
+   ],
+   "same": "exe:06C9F5"
+  },
+  {
+   "id": "exe:06CA8D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "暗殺者",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06CA8D"
+   ],
+   "same": "exe:06C9F5"
+  },
+  {
+   "id": "exe:06CAD9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "暗殺者",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06CAD9"
+   ],
+   "same": "exe:06C9F5"
+  },
+  {
+   "id": "exe:06CB25",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "暗殺者",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06CB25"
+   ],
+   "same": "exe:06C9F5"
+  },
+  {
+   "id": "exe:06CB71",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "暗殺者",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06CB71"
+   ],
+   "same": "exe:06C9F5"
+  },
+  {
+   "id": "exe:06CBBD",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "暗殺者",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06CBBD"
+   ],
+   "same": "exe:06C9F5"
+  },
+  {
+   "id": "exe:06CC55",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "暗殺者",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06CC55"
+   ],
+   "same": "exe:06C9F5"
+  },
+  {
+   "id": "exe:06CCA1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "弓兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06CCA1"
+   ],
+   "same": "exe:06C581"
+  },
+  {
+   "id": "exe:06CCED",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "暗殺者",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06CCED"
+   ],
+   "same": "exe:06C9F5"
+  },
+  {
+   "id": "exe:06CD39",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "投石兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06CD39"
+   ]
+  },
+  {
+   "id": "exe:06CD85",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "僧侶",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06CD85"
+   ],
+   "same": "exe:06C36D"
+  },
+  {
+   "id": "exe:06CDD1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "剣士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06CDD1"
+   ],
+   "same": "exe:06C23D"
+  },
+  {
+   "id": "exe:06CE1D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "僧侶",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06CE1D"
+   ],
+   "same": "exe:06C36D"
+  },
+  {
+   "id": "exe:06CE69",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "剣士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06CE69"
+   ],
+   "same": "exe:06C23D"
+  },
+  {
+   "id": "exe:06CEB5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "司祭",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06CEB5"
+   ]
+  },
+  {
+   "id": "exe:06CF01",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "司祭",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06CF01"
+   ],
+   "same": "exe:06CEB5"
+  },
+  {
+   "id": "exe:06CF99",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "魔導師",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06CF99"
+   ]
+  },
+  {
+   "id": "exe:06CFE5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06CFE5"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:06D031",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06D031"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:06D07D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "魔導師",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06D07D"
+   ],
+   "same": "exe:06CF99"
+  },
+  {
+   "id": "exe:06D0C9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "魔導師",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06D0C9"
+   ],
+   "same": "exe:06CF99"
+  },
+  {
+   "id": "exe:06D115",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "魔導師",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06D115"
+   ],
+   "same": "exe:06CF99"
+  },
+  {
+   "id": "exe:06D161",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "僧侶",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06D161"
+   ],
+   "same": "exe:06C36D"
+  },
+  {
+   "id": "exe:06D1AD",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "暗殺者",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06D1AD"
+   ],
+   "same": "exe:06C9F5"
+  },
+  {
+   "id": "exe:06D1F9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06D1F9"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:06D245",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ランドール",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06D245"
+   ]
+  },
+  {
+   "id": "exe:06D291",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06D291"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:06D2DD",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06D2DD"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:06D329",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "魔導師",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06D329"
+   ],
+   "same": "exe:06CF99"
+  },
+  {
+   "id": "exe:06D375",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "魔導師",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06D375"
+   ],
+   "same": "exe:06CF99"
+  },
+  {
+   "id": "exe:06D3C1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "僧侶",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06D3C1"
+   ],
+   "same": "exe:06C36D"
+  },
+  {
+   "id": "exe:06D40D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "暗殺者",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06D40D"
+   ],
+   "same": "exe:06C9F5"
+  },
+  {
+   "id": "exe:06D4A5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "盗賊",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06D4A5"
+   ]
+  },
+  {
+   "id": "exe:06D4F1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "盗賊",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06D4F1"
+   ],
+   "same": "exe:06D4A5"
+  },
+  {
+   "id": "exe:06D53D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "盗賊",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06D53D"
+   ],
+   "same": "exe:06D4A5"
+  },
+  {
+   "id": "exe:06D589",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "盗賊",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06D589"
+   ],
+   "same": "exe:06D4A5"
+  },
+  {
+   "id": "exe:06D5D5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "盗賊",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06D5D5"
+   ],
+   "same": "exe:06D4A5"
+  },
+  {
+   "id": "exe:06D621",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "盗賊",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06D621"
+   ],
+   "same": "exe:06D4A5"
+  },
+  {
+   "id": "exe:06D66D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "盗賊",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06D66D"
+   ],
+   "same": "exe:06D4A5"
+  },
+  {
+   "id": "exe:06D6B9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "盗賊",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06D6B9"
+   ],
+   "same": "exe:06D4A5"
+  },
+  {
+   "id": "exe:06D705",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "盗賊",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06D705"
+   ],
+   "same": "exe:06D4A5"
+  },
+  {
+   "id": "exe:06D751",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "盗賊",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06D751"
+   ],
+   "same": "exe:06D4A5"
+  },
+  {
+   "id": "exe:06D79D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "盗賊",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06D79D"
+   ],
+   "same": "exe:06D4A5"
+  },
+  {
+   "id": "exe:06D7E9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "盗賊団首領",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06D7E9"
+   ]
+  },
+  {
+   "id": "exe:06D881",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "投石兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06D881"
+   ],
+   "same": "exe:06CD39"
+  },
+  {
+   "id": "exe:06D8CD",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "投石兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06D8CD"
+   ],
+   "same": "exe:06CD39"
+  },
+  {
+   "id": "exe:06D919",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "暗殺者",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06D919"
+   ],
+   "same": "exe:06C9F5"
+  },
+  {
+   "id": "exe:06D965",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "投石兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06D965"
+   ],
+   "same": "exe:06CD39"
+  },
+  {
+   "id": "exe:06D9B1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "投石兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06D9B1"
+   ],
+   "same": "exe:06CD39"
+  },
+  {
+   "id": "exe:06D9FD",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "剣士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06D9FD"
+   ],
+   "same": "exe:06C23D"
+  },
+  {
+   "id": "exe:06DA49",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "剣士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06DA49"
+   ],
+   "same": "exe:06C23D"
+  },
+  {
+   "id": "exe:06DA95",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "投石兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06DA95"
+   ],
+   "same": "exe:06CD39"
+  },
+  {
+   "id": "exe:06DAE1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "投石兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06DAE1"
+   ],
+   "same": "exe:06CD39"
+  },
+  {
+   "id": "exe:06DB2D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06DB2D"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:06DB79",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06DB79"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:06DBC5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "隊長",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06DBC5"
+   ]
+  },
+  {
+   "id": "exe:06DC5D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06DC5D"
+   ]
+  },
+  {
+   "id": "exe:06DCA9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06DCA9"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06DCF5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06DCF5"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06DD41",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06DD41"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06DD8D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06DD8D"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06DDD9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06DDD9"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06DE25",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06DE25"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06DE71",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06DE71"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06DEBD",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06DEBD"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06DF09",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06DF09"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06DF55",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06DF55"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06DFA1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06DFA1"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06DFED",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06DFED"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06E039",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06E039"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06E085",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06E085"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06E0D1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06E0D1"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06E169",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06E169"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06E1B5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06E1B5"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06E201",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06E201"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06E24D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06E24D"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06E299",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06E299"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06E2E5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06E2E5"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06E331",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06E331"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06E37D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06E37D"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06E3C9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06E3C9"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06E415",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06E415"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06E461",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーガウルフ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06E461"
+   ]
+  },
+  {
+   "id": "exe:06E4AD",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "デスクロー",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06E4AD"
+   ]
+  },
+  {
+   "id": "exe:06E4F9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "デスクロー",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06E4F9"
+   ],
+   "same": "exe:06E4AD"
+  },
+  {
+   "id": "exe:06E545",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーガウルフ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06E545"
+   ],
+   "same": "exe:06E461"
+  },
+  {
+   "id": "exe:06E591",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ゾンビ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06E591"
+   ]
+  },
+  {
+   "id": "exe:06E5DD",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ゾンビ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06E5DD"
+   ],
+   "same": "exe:06E591"
+  },
+  {
+   "id": "exe:06E629",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ゾンビ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06E629"
+   ],
+   "same": "exe:06E591"
+  },
+  {
+   "id": "exe:06E675",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "グール",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06E675"
+   ]
+  },
+  {
+   "id": "exe:06E6C1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "グール",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06E6C1"
+   ],
+   "same": "exe:06E675"
+  },
+  {
+   "id": "exe:06E70D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "グール",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06E70D"
+   ],
+   "same": "exe:06E675"
+  },
+  {
+   "id": "exe:06E759",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "グール",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06E759"
+   ],
+   "same": "exe:06E675"
+  },
+  {
+   "id": "exe:06E7A5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ゴースト",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06E7A5"
+   ]
+  },
+  {
+   "id": "exe:06E7F1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ポルターガイスト",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06E7F1"
+   ]
+  },
+  {
+   "id": "exe:06E83D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ゴースト",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06E83D"
+   ],
+   "same": "exe:06E7A5"
+  },
+  {
+   "id": "exe:06E8D5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06E8D5"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06E921",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06E921"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06E96D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06E96D"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06E9B9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06E9B9"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06EA05",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06EA05"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06EA51",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "キラーバット",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06EA51"
+   ]
+  },
+  {
+   "id": "exe:06EA9D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ブラックバット",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06EA9D"
+   ]
+  },
+  {
+   "id": "exe:06EAE9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "キラーバット",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06EAE9"
+   ],
+   "same": "exe:06EA51"
+  },
+  {
+   "id": "exe:06EB35",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06EB35"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06EB81",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06EB81"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06EC19",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "コウモリ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06EC19"
+   ]
+  },
+  {
+   "id": "exe:06EC65",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ブラックバット",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06EC65"
+   ],
+   "same": "exe:06EA9D"
+  },
+  {
+   "id": "exe:06ECB1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "コウモリ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06ECB1"
+   ],
+   "same": "exe:06EC19"
+  },
+  {
+   "id": "exe:06ECFD",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ブラックバット",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06ECFD"
+   ],
+   "same": "exe:06EA9D"
+  },
+  {
+   "id": "exe:06ED49",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06ED49"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06ED95",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "キラーバット",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06ED95"
+   ],
+   "same": "exe:06EA51"
+  },
+  {
+   "id": "exe:06EDE1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "キラーバット",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06EDE1"
+   ],
+   "same": "exe:06EA51"
+  },
+  {
+   "id": "exe:06EE2D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06EE2D"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06EEC5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "キュイ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06EEC5"
+   ]
+  },
+  {
+   "id": "exe:06EF5D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ドルイド",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06EF5D"
+   ]
+  },
+  {
+   "id": "exe:06EFA9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06EFA9"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:06EFF5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "僧侶",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06EFF5"
+   ],
+   "same": "exe:06C36D"
+  },
+  {
+   "id": "exe:06F041",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "暗殺者",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06F041"
+   ],
+   "same": "exe:06C9F5"
+  },
+  {
+   "id": "exe:06F08D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "弓兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06F08D"
+   ],
+   "same": "exe:06C581"
+  },
+  {
+   "id": "exe:06F0D9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "傭兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06F0D9"
+   ]
+  },
+  {
+   "id": "exe:06F125",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "暗殺者",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06F125"
+   ],
+   "same": "exe:06C9F5"
+  },
+  {
+   "id": "exe:06F171",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "弓兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06F171"
+   ],
+   "same": "exe:06C581"
+  },
+  {
+   "id": "exe:06F1BD",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "傭兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06F1BD"
+   ],
+   "same": "exe:06F0D9"
+  },
+  {
+   "id": "exe:06F209",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ドルイド",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06F209"
+   ],
+   "same": "exe:06EF5D"
+  },
+  {
+   "id": "exe:06F255",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06F255"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:06F2A1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06F2A1"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:06F2ED",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "魔導師",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06F2ED"
+   ],
+   "same": "exe:06CF99"
+  },
+  {
+   "id": "exe:06F339",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "魔導師",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06F339"
+   ],
+   "same": "exe:06CF99"
+  },
+  {
+   "id": "exe:06F385",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06F385"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:06F3D1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06F3D1"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:06F41D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "司祭",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06F41D"
+   ],
+   "same": "exe:06CEB5"
+  },
+  {
+   "id": "exe:06F469",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "僧侶",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06F469"
+   ],
+   "same": "exe:06C36D"
+  },
+  {
+   "id": "exe:06F4B5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "僧侶",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06F4B5"
+   ],
+   "same": "exe:06C36D"
+  },
+  {
+   "id": "exe:06F501",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "司祭",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06F501"
+   ],
+   "same": "exe:06CEB5"
+  },
+  {
+   "id": "exe:06F54D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06F54D"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:06F599",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06F599"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:06F5E5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "魔導師",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06F5E5"
+   ],
+   "same": "exe:06CF99"
+  },
+  {
+   "id": "exe:06F631",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "バシュア",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06F631"
+   ]
+  },
+  {
+   "id": "exe:06F6C9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "傭兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06F6C9"
+   ],
+   "same": "exe:06F0D9"
+  },
+  {
+   "id": "exe:06F715",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "傭兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06F715"
+   ],
+   "same": "exe:06F0D9"
+  },
+  {
+   "id": "exe:06F761",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "傭兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06F761"
+   ],
+   "same": "exe:06F0D9"
+  },
+  {
+   "id": "exe:06F7AD",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06F7AD"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:06F7F9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "弓兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06F7F9"
+   ],
+   "same": "exe:06C581"
+  },
+  {
+   "id": "exe:06F845",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "司祭",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06F845"
+   ],
+   "same": "exe:06CEB5"
+  },
+  {
+   "id": "exe:06F891",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06F891"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:06F8DD",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "剣士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06F8DD"
+   ],
+   "same": "exe:06C23D"
+  },
+  {
+   "id": "exe:06F929",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "弓兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06F929"
+   ],
+   "same": "exe:06C581"
+  },
+  {
+   "id": "exe:06F975",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "剣士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06F975"
+   ],
+   "same": "exe:06C23D"
+  },
+  {
+   "id": "exe:06F9C1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "司祭",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06F9C1"
+   ],
+   "same": "exe:06CEB5"
+  },
+  {
+   "id": "exe:06FA0D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06FA0D"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:06FA59",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06FA59"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:06FAA5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06FAA5"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:06FAF1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06FAF1"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:06FB3D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ジークハルト",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06FB3D"
+   ]
+  },
+  {
+   "id": "exe:06FBD5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "盗賊",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06FBD5"
+   ],
+   "same": "exe:06D4A5"
+  },
+  {
+   "id": "exe:06FC21",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "盗賊",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06FC21"
+   ],
+   "same": "exe:06D4A5"
+  },
+  {
+   "id": "exe:06FC6D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "盗賊",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06FC6D"
+   ],
+   "same": "exe:06D4A5"
+  },
+  {
+   "id": "exe:06FCB9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "盗賊",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06FCB9"
+   ],
+   "same": "exe:06D4A5"
+  },
+  {
+   "id": "exe:06FD05",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "暗殺者",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06FD05"
+   ],
+   "same": "exe:06C9F5"
+  },
+  {
+   "id": "exe:06FD51",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "盗賊",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06FD51"
+   ],
+   "same": "exe:06D4A5"
+  },
+  {
+   "id": "exe:06FD9D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "暗殺者",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06FD9D"
+   ],
+   "same": "exe:06C9F5"
+  },
+  {
+   "id": "exe:06FDE9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "暗殺者",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06FDE9"
+   ],
+   "same": "exe:06C9F5"
+  },
+  {
+   "id": "exe:06FE35",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "暗殺者",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06FE35"
+   ],
+   "same": "exe:06C9F5"
+  },
+  {
+   "id": "exe:06FE81",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "暗殺者",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06FE81"
+   ],
+   "same": "exe:06C9F5"
+  },
+  {
+   "id": "exe:06FECD",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "暗殺者",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06FECD"
+   ],
+   "same": "exe:06C9F5"
+  },
+  {
+   "id": "exe:06FF19",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06FF19"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06FF65",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06FF65"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06FFB1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06FFB1"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:06FFFD",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "デスクロー",
+   "en": "",
+   "max": 20,
+   "at": [
+    "06FFFD"
+   ],
+   "same": "exe:06E4AD"
+  },
+  {
+   "id": "exe:070049",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "デスクロー",
+   "en": "",
+   "max": 20,
+   "at": [
+    "070049"
+   ],
+   "same": "exe:06E4AD"
+  },
+  {
+   "id": "exe:070095",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "デスクロー",
+   "en": "",
+   "max": 20,
+   "at": [
+    "070095"
+   ],
+   "same": "exe:06E4AD"
+  },
+  {
+   "id": "exe:0700E1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "傭兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0700E1"
+   ],
+   "same": "exe:06F0D9"
+  },
+  {
+   "id": "exe:07012D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "傭兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07012D"
+   ],
+   "same": "exe:06F0D9"
+  },
+  {
+   "id": "exe:070179",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "070179"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:0701C5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0701C5"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:070211",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ガモン",
+   "en": "",
+   "max": 20,
+   "at": [
+    "070211"
+   ]
+  },
+  {
+   "id": "exe:0702A9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "コウモリ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0702A9"
+   ],
+   "same": "exe:06EC19"
+  },
+  {
+   "id": "exe:0702F5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "コウモリ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0702F5"
+   ],
+   "same": "exe:06EC19"
+  },
+  {
+   "id": "exe:070341",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "雪オオカミ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "070341"
+   ],
+   "same": "exe:06BD31"
+  },
+  {
+   "id": "exe:07038D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "雪オオカミ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07038D"
+   ],
+   "same": "exe:06BD31"
+  },
+  {
+   "id": "exe:0703D9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "コウモリ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0703D9"
+   ],
+   "same": "exe:06EC19"
+  },
+  {
+   "id": "exe:070425",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "コウモリ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "070425"
+   ],
+   "same": "exe:06EC19"
+  },
+  {
+   "id": "exe:070471",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "雪オオカミ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "070471"
+   ],
+   "same": "exe:06BD31"
+  },
+  {
+   "id": "exe:0704BD",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "雪オオカミ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0704BD"
+   ],
+   "same": "exe:06BD31"
+  },
+  {
+   "id": "exe:070509",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "雪オオカミ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "070509"
+   ],
+   "same": "exe:06BD31"
+  },
+  {
+   "id": "exe:070555",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "070555"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:0705A1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0705A1"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:0705ED",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0705ED"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:070685",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "雪オオカミ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "070685"
+   ],
+   "same": "exe:06BD31"
+  },
+  {
+   "id": "exe:0706D1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "雪オオカミ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0706D1"
+   ],
+   "same": "exe:06BD31"
+  },
+  {
+   "id": "exe:07071D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "雪オオカミ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07071D"
+   ],
+   "same": "exe:06BD31"
+  },
+  {
+   "id": "exe:070769",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "雪オオカミ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "070769"
+   ],
+   "same": "exe:06BD31"
+  },
+  {
+   "id": "exe:0707B5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "雪オオカミ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0707B5"
+   ],
+   "same": "exe:06BD31"
+  },
+  {
+   "id": "exe:070801",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "雪オオカミ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "070801"
+   ],
+   "same": "exe:06BD31"
+  },
+  {
+   "id": "exe:07084D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "雪オオカミ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07084D"
+   ],
+   "same": "exe:06BD31"
+  },
+  {
+   "id": "exe:070899",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "雪オオカミ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "070899"
+   ],
+   "same": "exe:06BD31"
+  },
+  {
+   "id": "exe:0708E5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "雪オオカミ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0708E5"
+   ],
+   "same": "exe:06BD31"
+  },
+  {
+   "id": "exe:070931",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "070931"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:07097D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07097D"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:0709C9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0709C9"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:070A61",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ゾンビ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "070A61"
+   ],
+   "same": "exe:06E591"
+  },
+  {
+   "id": "exe:070AAD",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ゾンビ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "070AAD"
+   ],
+   "same": "exe:06E591"
+  },
+  {
+   "id": "exe:070AF9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ゾンビ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "070AF9"
+   ],
+   "same": "exe:06E591"
+  },
+  {
+   "id": "exe:070B45",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "グール",
+   "en": "",
+   "max": 20,
+   "at": [
+    "070B45"
+   ],
+   "same": "exe:06E675"
+  },
+  {
+   "id": "exe:070B91",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "グール",
+   "en": "",
+   "max": 20,
+   "at": [
+    "070B91"
+   ],
+   "same": "exe:06E675"
+  },
+  {
+   "id": "exe:070BDD",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ゴースト",
+   "en": "",
+   "max": 20,
+   "at": [
+    "070BDD"
+   ],
+   "same": "exe:06E7A5"
+  },
+  {
+   "id": "exe:070C29",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ゴースト",
+   "en": "",
+   "max": 20,
+   "at": [
+    "070C29"
+   ],
+   "same": "exe:06E7A5"
+  },
+  {
+   "id": "exe:070C75",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ゴースト",
+   "en": "",
+   "max": 20,
+   "at": [
+    "070C75"
+   ],
+   "same": "exe:06E7A5"
+  },
+  {
+   "id": "exe:070CC1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ゴースト",
+   "en": "",
+   "max": 20,
+   "at": [
+    "070CC1"
+   ],
+   "same": "exe:06E7A5"
+  },
+  {
+   "id": "exe:070D0D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ゴースト",
+   "en": "",
+   "max": 20,
+   "at": [
+    "070D0D"
+   ],
+   "same": "exe:06E7A5"
+  },
+  {
+   "id": "exe:070D59",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ゴースト",
+   "en": "",
+   "max": 20,
+   "at": [
+    "070D59"
+   ],
+   "same": "exe:06E7A5"
+  },
+  {
+   "id": "exe:070DA5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ゴースト",
+   "en": "",
+   "max": 20,
+   "at": [
+    "070DA5"
+   ],
+   "same": "exe:06E7A5"
+  },
+  {
+   "id": "exe:070E3D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ドルイド",
+   "en": "",
+   "max": 20,
+   "at": [
+    "070E3D"
+   ],
+   "same": "exe:06EF5D"
+  },
+  {
+   "id": "exe:070E89",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ドルイド",
+   "en": "",
+   "max": 20,
+   "at": [
+    "070E89"
+   ],
+   "same": "exe:06EF5D"
+  },
+  {
+   "id": "exe:070ED5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "戦士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "070ED5"
+   ]
+  },
+  {
+   "id": "exe:070F21",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "戦士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "070F21"
+   ],
+   "same": "exe:070ED5"
+  },
+  {
+   "id": "exe:070F6D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "070F6D"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:070FB9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "070FB9"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:071005",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "剣士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "071005"
+   ],
+   "same": "exe:06C23D"
+  },
+  {
+   "id": "exe:071051",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "剣士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "071051"
+   ],
+   "same": "exe:06C23D"
+  },
+  {
+   "id": "exe:07109D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "魔導師",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07109D"
+   ],
+   "same": "exe:06CF99"
+  },
+  {
+   "id": "exe:0710E9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "僧侶",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0710E9"
+   ],
+   "same": "exe:06C36D"
+  },
+  {
+   "id": "exe:071135",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "魔導師",
+   "en": "",
+   "max": 20,
+   "at": [
+    "071135"
+   ],
+   "same": "exe:06CF99"
+  },
+  {
+   "id": "exe:071181",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "僧侶",
+   "en": "",
+   "max": 20,
+   "at": [
+    "071181"
+   ],
+   "same": "exe:06C36D"
+  },
+  {
+   "id": "exe:0711CD",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0711CD"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:071219",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "071219"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:0712B1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ゾンビ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0712B1"
+   ],
+   "same": "exe:06E591"
+  },
+  {
+   "id": "exe:0712FD",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ゾンビ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0712FD"
+   ],
+   "same": "exe:06E591"
+  },
+  {
+   "id": "exe:071349",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ゾンビ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "071349"
+   ],
+   "same": "exe:06E591"
+  },
+  {
+   "id": "exe:071395",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "グール",
+   "en": "",
+   "max": 20,
+   "at": [
+    "071395"
+   ],
+   "same": "exe:06E675"
+  },
+  {
+   "id": "exe:0713E1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "グール",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0713E1"
+   ],
+   "same": "exe:06E675"
+  },
+  {
+   "id": "exe:07142D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "グール",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07142D"
+   ],
+   "same": "exe:06E675"
+  },
+  {
+   "id": "exe:071479",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "グール",
+   "en": "",
+   "max": 20,
+   "at": [
+    "071479"
+   ],
+   "same": "exe:06E675"
+  },
+  {
+   "id": "exe:0714C5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "グール",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0714C5"
+   ],
+   "same": "exe:06E675"
+  },
+  {
+   "id": "exe:071511",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "グール",
+   "en": "",
+   "max": 20,
+   "at": [
+    "071511"
+   ],
+   "same": "exe:06E675"
+  },
+  {
+   "id": "exe:07155D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "グール",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07155D"
+   ],
+   "same": "exe:06E675"
+  },
+  {
+   "id": "exe:0715A9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "雪オオカミ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0715A9"
+   ],
+   "same": "exe:06BD31"
+  },
+  {
+   "id": "exe:0715F5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "雪オオカミ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0715F5"
+   ],
+   "same": "exe:06BD31"
+  },
+  {
+   "id": "exe:071641",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "雪オオカミ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "071641"
+   ],
+   "same": "exe:06BD31"
+  },
+  {
+   "id": "exe:07168D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "雪オオカミ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07168D"
+   ],
+   "same": "exe:06BD31"
+  },
+  {
+   "id": "exe:0716D9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "雪オオカミ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0716D9"
+   ],
+   "same": "exe:06BD31"
+  },
+  {
+   "id": "exe:071725",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "雪オオカミ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "071725"
+   ],
+   "same": "exe:06BD31"
+  },
+  {
+   "id": "exe:071771",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "雪オオカミ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "071771"
+   ],
+   "same": "exe:06BD31"
+  },
+  {
+   "id": "exe:0717BD",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "雪オオカミ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0717BD"
+   ],
+   "same": "exe:06BD31"
+  },
+  {
+   "id": "exe:071809",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "071809"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:071855",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "オーク",
+   "en": "",
+   "max": 20,
+   "at": [
+    "071855"
+   ],
+   "same": "exe:06DC5D"
+  },
+  {
+   "id": "exe:0718ED",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0718ED"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:071939",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "071939"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:071985",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "071985"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:0719D1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0719D1"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:071A1D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "アルファ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "071A1D"
+   ]
+  },
+  {
+   "id": "exe:071AB5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ガンナー",
+   "en": "",
+   "max": 20,
+   "at": [
+    "071AB5"
+   ]
+  },
+  {
+   "id": "exe:071B01",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "砲兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "071B01"
+   ]
+  },
+  {
+   "id": "exe:071B4D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "砲兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "071B4D"
+   ],
+   "same": "exe:071B01"
+  },
+  {
+   "id": "exe:071B99",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ガンナー",
+   "en": "",
+   "max": 20,
+   "at": [
+    "071B99"
+   ],
+   "same": "exe:071AB5"
+  },
+  {
+   "id": "exe:071BE5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "砲兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "071BE5"
+   ],
+   "same": "exe:071B01"
+  },
+  {
+   "id": "exe:071C31",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ガンナー",
+   "en": "",
+   "max": 20,
+   "at": [
+    "071C31"
+   ],
+   "same": "exe:071AB5"
+  },
+  {
+   "id": "exe:071C7D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ガンナー",
+   "en": "",
+   "max": 20,
+   "at": [
+    "071C7D"
+   ],
+   "same": "exe:071AB5"
+  },
+  {
+   "id": "exe:071CC9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "砲兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "071CC9"
+   ],
+   "same": "exe:071B01"
+  },
+  {
+   "id": "exe:071D15",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ガンナー",
+   "en": "",
+   "max": 20,
+   "at": [
+    "071D15"
+   ],
+   "same": "exe:071AB5"
+  },
+  {
+   "id": "exe:071D61",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ガンナー",
+   "en": "",
+   "max": 20,
+   "at": [
+    "071D61"
+   ],
+   "same": "exe:071AB5"
+  },
+  {
+   "id": "exe:071DAD",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ガンナー",
+   "en": "",
+   "max": 20,
+   "at": [
+    "071DAD"
+   ],
+   "same": "exe:071AB5"
+  },
+  {
+   "id": "exe:071DF9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "砲兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "071DF9"
+   ],
+   "same": "exe:071B01"
+  },
+  {
+   "id": "exe:071E45",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ガンナー",
+   "en": "",
+   "max": 20,
+   "at": [
+    "071E45"
+   ],
+   "same": "exe:071AB5"
+  },
+  {
+   "id": "exe:071E91",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ガンナー",
+   "en": "",
+   "max": 20,
+   "at": [
+    "071E91"
+   ],
+   "same": "exe:071AB5"
+  },
+  {
+   "id": "exe:071EDD",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "砲兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "071EDD"
+   ],
+   "same": "exe:071B01"
+  },
+  {
+   "id": "exe:071F29",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ガンナー",
+   "en": "",
+   "max": 20,
+   "at": [
+    "071F29"
+   ],
+   "same": "exe:071AB5"
+  },
+  {
+   "id": "exe:071F75",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ガンナー",
+   "en": "",
+   "max": 20,
+   "at": [
+    "071F75"
+   ],
+   "same": "exe:071AB5"
+  },
+  {
+   "id": "exe:071FC1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "砲兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "071FC1"
+   ],
+   "same": "exe:071B01"
+  },
+  {
+   "id": "exe:072059",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "072059"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:0720A5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0720A5"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:0720F1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0720F1"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:07213D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "召喚師",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07213D"
+   ]
+  },
+  {
+   "id": "exe:072189",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "僧侶",
+   "en": "",
+   "max": 20,
+   "at": [
+    "072189"
+   ],
+   "same": "exe:06C36D"
+  },
+  {
+   "id": "exe:0721D5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "僧侶",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0721D5"
+   ],
+   "same": "exe:06C36D"
+  },
+  {
+   "id": "exe:072221",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "召喚師",
+   "en": "",
+   "max": 20,
+   "at": [
+    "072221"
+   ],
+   "same": "exe:07213D"
+  },
+  {
+   "id": "exe:07226D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "魔導師",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07226D"
+   ],
+   "same": "exe:06CF99"
+  },
+  {
+   "id": "exe:0722B9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ドゥフト",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0722B9"
+   ]
+  },
+  {
+   "id": "exe:072305",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "魔導師",
+   "en": "",
+   "max": 20,
+   "at": [
+    "072305"
+   ],
+   "same": "exe:06CF99"
+  },
+  {
+   "id": "exe:07239D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "アルシュ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07239D"
+   ]
+  },
+  {
+   "id": "exe:0723E9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "アルシュ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0723E9"
+   ],
+   "same": "exe:07239D"
+  },
+  {
+   "id": "exe:072435",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "アルシュ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "072435"
+   ],
+   "same": "exe:07239D"
+  },
+  {
+   "id": "exe:072481",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "アルシュ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "072481"
+   ],
+   "same": "exe:07239D"
+  },
+  {
+   "id": "exe:0724CD",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "アルシュ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0724CD"
+   ],
+   "same": "exe:07239D"
+  },
+  {
+   "id": "exe:072519",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "アルシュ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "072519"
+   ],
+   "same": "exe:07239D"
+  },
+  {
+   "id": "exe:072565",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "アルシュγ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "072565"
+   ]
+  },
+  {
+   "id": "exe:0725B1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "アルシュβ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0725B1"
+   ]
+  },
+  {
+   "id": "exe:0725FD",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "アルシュβ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0725FD"
+   ],
+   "same": "exe:0725B1"
+  },
+  {
+   "id": "exe:072649",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "アルシュγ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "072649"
+   ],
+   "same": "exe:072565"
+  },
+  {
+   "id": "exe:072695",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "アポステル",
+   "en": "",
+   "max": 20,
+   "at": [
+    "072695"
+   ]
+  },
+  {
+   "id": "exe:0726E1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ゴスペル",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0726E1"
+   ]
+  },
+  {
+   "id": "exe:07272D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "アポステル",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07272D"
+   ],
+   "same": "exe:072695"
+  },
+  {
+   "id": "exe:072779",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ムッターゴッテス",
+   "en": "",
+   "max": 20,
+   "at": [
+    "072779"
+   ]
+  },
+  {
+   "id": "exe:0727C5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "飛行艇エスパーダ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0727C5"
+   ]
+  },
+  {
+   "id": "exe:072811",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "飛行艇トリュイト",
+   "en": "",
+   "max": 20,
+   "at": [
+    "072811"
+   ]
+  },
+  {
+   "id": "exe:07285D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "飛行艇トリュイト",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07285D"
+   ],
+   "same": "exe:072811"
+  },
+  {
+   "id": "exe:0728A9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "飛行艇トリュイト",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0728A9"
+   ],
+   "same": "exe:072811"
+  },
+  {
+   "id": "exe:0728F5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "飛行艇トリュイト",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0728F5"
+   ],
+   "same": "exe:072811"
+  },
+  {
+   "id": "exe:072941",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "飛行艇エスパーダ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "072941"
+   ],
+   "same": "exe:0727C5"
+  },
+  {
+   "id": "exe:07298D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "巡洋艦エグゾセ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07298D"
+   ]
+  },
+  {
+   "id": "exe:0729D9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "巡洋艦ガレオス",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0729D9"
+   ]
+  },
+  {
+   "id": "exe:072A25",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "巡洋艦エグゾセ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "072A25"
+   ],
+   "same": "exe:07298D"
+  },
+  {
+   "id": "exe:072A71",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "巡洋艦ガレオス",
+   "en": "",
+   "max": 20,
+   "at": [
+    "072A71"
+   ],
+   "same": "exe:0729D9"
+  },
+  {
+   "id": "exe:072B09",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "072B09"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:072B55",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "072B55"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:072BA1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "072BA1"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:072BED",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "魔導師",
+   "en": "",
+   "max": 20,
+   "at": [
+    "072BED"
+   ],
+   "same": "exe:06CF99"
+  },
+  {
+   "id": "exe:072C39",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "司祭",
+   "en": "",
+   "max": 20,
+   "at": [
+    "072C39"
+   ],
+   "same": "exe:06CEB5"
+  },
+  {
+   "id": "exe:072C85",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "弓兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "072C85"
+   ],
+   "same": "exe:06C581"
+  },
+  {
+   "id": "exe:072CD1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "弓兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "072CD1"
+   ],
+   "same": "exe:06C581"
+  },
+  {
+   "id": "exe:072D1D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "魔導師",
+   "en": "",
+   "max": 20,
+   "at": [
+    "072D1D"
+   ],
+   "same": "exe:06CF99"
+  },
+  {
+   "id": "exe:072D69",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "司祭",
+   "en": "",
+   "max": 20,
+   "at": [
+    "072D69"
+   ],
+   "same": "exe:06CEB5"
+  },
+  {
+   "id": "exe:072DB5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "暗殺者",
+   "en": "",
+   "max": 20,
+   "at": [
+    "072DB5"
+   ],
+   "same": "exe:06C9F5"
+  },
+  {
+   "id": "exe:072E01",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "召喚師",
+   "en": "",
+   "max": 20,
+   "at": [
+    "072E01"
+   ],
+   "same": "exe:07213D"
+  },
+  {
+   "id": "exe:072E4D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ドゥフト",
+   "en": "",
+   "max": 20,
+   "at": [
+    "072E4D"
+   ],
+   "same": "exe:0722B9"
+  },
+  {
+   "id": "exe:072E99",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "召喚師",
+   "en": "",
+   "max": 20,
+   "at": [
+    "072E99"
+   ],
+   "same": "exe:07213D"
+  },
+  {
+   "id": "exe:072EE5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "召喚師",
+   "en": "",
+   "max": 20,
+   "at": [
+    "072EE5"
+   ],
+   "same": "exe:07213D"
+  },
+  {
+   "id": "exe:072F7D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "072F7D"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:072FC9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "072FC9"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:073015",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "司祭",
+   "en": "",
+   "max": 20,
+   "at": [
+    "073015"
+   ],
+   "same": "exe:06CEB5"
+  },
+  {
+   "id": "exe:073061",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "弓兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "073061"
+   ],
+   "same": "exe:06C581"
+  },
+  {
+   "id": "exe:0730AD",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0730AD"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:0730F9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0730F9"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:073145",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "司祭",
+   "en": "",
+   "max": 20,
+   "at": [
+    "073145"
+   ],
+   "same": "exe:06CEB5"
+  },
+  {
+   "id": "exe:073191",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "弓兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "073191"
+   ],
+   "same": "exe:06C581"
+  },
+  {
+   "id": "exe:0731DD",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ジークハルト",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0731DD"
+   ],
+   "same": "exe:06FB3D"
+  },
+  {
+   "id": "exe:073229",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "073229"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:073275",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "073275"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:0732C1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0732C1"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:073359",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "アルファ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "073359"
+   ],
+   "same": "exe:071A1D"
+  },
+  {
+   "id": "exe:0733A5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "マーシュ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0733A5"
+   ]
+  },
+  {
+   "id": "exe:07343D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ジュダイ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07343D"
+   ]
+  },
+  {
+   "id": "exe:0734D5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ドルイド",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0734D5"
+   ],
+   "same": "exe:06EF5D"
+  },
+  {
+   "id": "exe:073521",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "073521"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:07356D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "僧侶",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07356D"
+   ],
+   "same": "exe:06C36D"
+  },
+  {
+   "id": "exe:0735B9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "暗殺者",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0735B9"
+   ],
+   "same": "exe:06C9F5"
+  },
+  {
+   "id": "exe:073605",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "弓兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "073605"
+   ],
+   "same": "exe:06C581"
+  },
+  {
+   "id": "exe:073651",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "傭兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "073651"
+   ],
+   "same": "exe:06F0D9"
+  },
+  {
+   "id": "exe:07369D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "暗殺者",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07369D"
+   ],
+   "same": "exe:06C9F5"
+  },
+  {
+   "id": "exe:0736E9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "弓兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0736E9"
+   ],
+   "same": "exe:06C581"
+  },
+  {
+   "id": "exe:073735",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "傭兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "073735"
+   ],
+   "same": "exe:06F0D9"
+  },
+  {
+   "id": "exe:073781",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ドルイド",
+   "en": "",
+   "max": 20,
+   "at": [
+    "073781"
+   ],
+   "same": "exe:06EF5D"
+  },
+  {
+   "id": "exe:0737CD",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0737CD"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:073819",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "073819"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:073865",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "召喚師",
+   "en": "",
+   "max": 20,
+   "at": [
+    "073865"
+   ],
+   "same": "exe:07213D"
+  },
+  {
+   "id": "exe:0738B1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "魔導師",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0738B1"
+   ],
+   "same": "exe:06CF99"
+  },
+  {
+   "id": "exe:0738FD",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0738FD"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:073949",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "073949"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:073995",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "司祭",
+   "en": "",
+   "max": 20,
+   "at": [
+    "073995"
+   ],
+   "same": "exe:06CEB5"
+  },
+  {
+   "id": "exe:0739E1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "僧侶",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0739E1"
+   ],
+   "same": "exe:06C36D"
+  },
+  {
+   "id": "exe:073A2D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "僧侶",
+   "en": "",
+   "max": 20,
+   "at": [
+    "073A2D"
+   ],
+   "same": "exe:06C36D"
+  },
+  {
+   "id": "exe:073A79",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "司祭",
+   "en": "",
+   "max": 20,
+   "at": [
+    "073A79"
+   ],
+   "same": "exe:06CEB5"
+  },
+  {
+   "id": "exe:073AC5",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "073AC5"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:073B11",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "073B11"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:073B5D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "召喚師",
+   "en": "",
+   "max": 20,
+   "at": [
+    "073B5D"
+   ],
+   "same": "exe:07213D"
+  },
+  {
+   "id": "exe:073BA9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "バシュア",
+   "en": "",
+   "max": 20,
+   "at": [
+    "073BA9"
+   ],
+   "same": "exe:06F631"
+  },
+  {
+   "id": "exe:073C41",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "狂戦士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "073C41"
+   ]
+  },
+  {
+   "id": "exe:073C8D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "073C8D"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:073CD9",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "073CD9"
+   ],
+   "same": "exe:06C2D5"
+  },
+  {
+   "id": "exe:073D25",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "剣士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "073D25"
+   ],
+   "same": "exe:06C23D"
+  },
+  {
+   "id": "exe:073D71",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "弓兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "073D71"
+   ],
+   "same": "exe:06C581"
+  },
+  {
+   "id": "exe:073DBD",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "暗殺者",
+   "en": "",
+   "max": 20,
+   "at": [
+    "073DBD"
+   ],
+   "same": "exe:06C9F5"
+  },
+  {
+   "id": "exe:073E09",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "魔導師",
+   "en": "",
+   "max": 20,
+   "at": [
+    "073E09"
+   ],
+   "same": "exe:06CF99"
+  },
+  {
+   "id": "exe:073E55",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "司祭",
+   "en": "",
+   "max": 20,
+   "at": [
+    "073E55"
+   ],
+   "same": "exe:06CEB5"
+  },
+  {
+   "id": "exe:073EA1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "司祭",
+   "en": "",
+   "max": 20,
+   "at": [
+    "073EA1"
+   ],
+   "same": "exe:06CEB5"
+  },
+  {
+   "id": "exe:073EED",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "投石兵",
+   "en": "",
+   "max": 20,
+   "at": [
+    "073EED"
+   ],
+   "same": "exe:06CD39"
+  },
+  {
+   "id": "exe:073F39",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "魔獣",
+   "en": "",
+   "max": 20,
+   "at": [
+    "073F39"
+   ],
+   "same": "exe:06C029"
+  },
+  {
+   "id": "exe:073F85",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "魔獣",
+   "en": "",
+   "max": 20,
+   "at": [
+    "073F85"
+   ],
+   "same": "exe:06C029"
+  },
+  {
+   "id": "exe:073FD1",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "魔獣",
+   "en": "",
+   "max": 20,
+   "at": [
+    "073FD1"
+   ],
+   "same": "exe:06C029"
+  },
+  {
+   "id": "exe:07401D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "魔獣",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07401D"
+   ],
+   "same": "exe:06C029"
+  },
+  {
+   "id": "exe:074069",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "グール",
+   "en": "",
+   "max": 20,
+   "at": [
+    "074069"
+   ],
+   "same": "exe:06E675"
+  },
+  {
+   "id": "exe:07414D",
+   "speaker": "",
+   "box": "enemy",
+   "jp": "ﾐ\u0007[$F403]",
+   "en": "",
+   "max": 6,
+   "at": [
+    "07414D"
+   ]
+  },
+  {
+   "id": "exe:074210",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "剣士",
+   "en": "",
+   "max": 22,
+   "at": [
+    "074210"
+   ]
+  },
+  {
+   "id": "exe:074242",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "魔剣士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "074242"
+   ]
+  },
+  {
+   "id": "exe:074274",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "魔法剣士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "074274"
+   ]
+  },
+  {
+   "id": "exe:0742A6",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "聖剣士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0742A6"
+   ]
+  },
+  {
+   "id": "exe:0742D8",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ソードマスター",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0742D8"
+   ]
+  },
+  {
+   "id": "exe:07430A",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "謎の少女",
+   "en": "",
+   "max": 22,
+   "at": [
+    "07430A"
+   ]
+  },
+  {
+   "id": "exe:07433C",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "フォースユーザー",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07433C"
+   ]
+  },
+  {
+   "id": "exe:07436E",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "サイコマスター",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07436E"
+   ]
+  },
+  {
+   "id": "exe:0743A0",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "騎士",
+   "en": "",
+   "max": 22,
+   "at": [
+    "0743A0"
+   ]
+  },
+  {
+   "id": "exe:0743D2",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "聖騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0743D2"
+   ]
+  },
+  {
+   "id": "exe:074404",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "魔法騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "074404"
+   ]
+  },
+  {
+   "id": "exe:074436",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ユニコーンナイト",
+   "en": "",
+   "max": 20,
+   "at": [
+    "074436"
+   ]
+  },
+  {
+   "id": "exe:074468",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ペガサスナイト",
+   "en": "",
+   "max": 20,
+   "at": [
+    "074468"
+   ]
+  },
+  {
+   "id": "exe:07449A",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "白魔導師",
+   "en": "",
+   "max": 22,
+   "at": [
+    "07449A"
+   ]
+  },
+  {
+   "id": "exe:0744CC",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "白魔導戦士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0744CC"
+   ]
+  },
+  {
+   "id": "exe:0744FE",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ホワイトマスター",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0744FE"
+   ]
+  },
+  {
+   "id": "exe:074530",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "黒魔導師",
+   "en": "",
+   "max": 22,
+   "at": [
+    "074530"
+   ]
+  },
+  {
+   "id": "exe:074562",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "黒魔導戦士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "074562"
+   ]
+  },
+  {
+   "id": "exe:074594",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ブラックマスター",
+   "en": "",
+   "max": 20,
+   "at": [
+    "074594"
+   ]
+  },
+  {
+   "id": "exe:0745C6",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "黒魔導師",
+   "en": "",
+   "max": 22,
+   "at": [
+    "0745C6"
+   ],
+   "same": "exe:074530"
+  },
+  {
+   "id": "exe:0745F8",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "黒魔導騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0745F8"
+   ]
+  },
+  {
+   "id": "exe:07462A",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ブラックウィザード",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07462A"
+   ]
+  },
+  {
+   "id": "exe:07465C",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "盗賊",
+   "en": "",
+   "max": 22,
+   "at": [
+    "07465C"
+   ]
+  },
+  {
+   "id": "exe:07468E",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "アサシン",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07468E"
+   ]
+  },
+  {
+   "id": "exe:0746C0",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "マジックアサシン",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0746C0"
+   ]
+  },
+  {
+   "id": "exe:0746F2",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "狩人",
+   "en": "",
+   "max": 22,
+   "at": [
+    "0746F2"
+   ]
+  },
+  {
+   "id": "exe:074724",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "アーチャー",
+   "en": "",
+   "max": 20,
+   "at": [
+    "074724"
+   ]
+  },
+  {
+   "id": "exe:074756",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "スナイパー",
+   "en": "",
+   "max": 20,
+   "at": [
+    "074756"
+   ]
+  },
+  {
+   "id": "exe:074788",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "研究生",
+   "en": "",
+   "max": 22,
+   "at": [
+    "074788"
+   ]
+  },
+  {
+   "id": "exe:0747BA",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "技師",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0747BA"
+   ]
+  },
+  {
+   "id": "exe:0747EC",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "スコラー",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0747EC"
+   ]
+  },
+  {
+   "id": "exe:07481E",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "傭兵",
+   "en": "",
+   "max": 22,
+   "at": [
+    "07481E"
+   ]
+  },
+  {
+   "id": "exe:074850",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ハンター",
+   "en": "",
+   "max": 20,
+   "at": [
+    "074850"
+   ]
+  },
+  {
+   "id": "exe:074882",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "マシーナリィー",
+   "en": "",
+   "max": 20,
+   "at": [
+    "074882"
+   ]
+  },
+  {
+   "id": "exe:0748B4",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "竜の子供",
+   "en": "",
+   "max": 22,
+   "at": [
+    "0748B4"
+   ]
+  },
+  {
+   "id": "exe:0748E6",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ウォータードラゴン",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0748E6"
+   ]
+  },
+  {
+   "id": "exe:074918",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "アースドラゴン",
+   "en": "",
+   "max": 20,
+   "at": [
+    "074918"
+   ]
+  },
+  {
+   "id": "exe:07494A",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "マスタードラゴン",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07494A"
+   ]
+  },
+  {
+   "id": "exe:07497C",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "星使い",
+   "en": "",
+   "max": 22,
+   "at": [
+    "07497C"
+   ]
+  },
+  {
+   "id": "exe:0749AE",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "スターマスター",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0749AE"
+   ]
+  },
+  {
+   "id": "exe:0749E0",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "コスモマスター",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0749E0"
+   ]
+  },
+  {
+   "id": "exe:074A12",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "運び屋",
+   "en": "",
+   "max": 22,
+   "at": [
+    "074A12"
+   ]
+  },
+  {
+   "id": "exe:074A44",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "キャリアー",
+   "en": "",
+   "max": 20,
+   "at": [
+    "074A44"
+   ]
+  },
+  {
+   "id": "exe:074A76",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "アイテムマスター",
+   "en": "",
+   "max": 20,
+   "at": [
+    "074A76"
+   ]
+  },
+  {
+   "id": "exe:074AA8",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "幼獣",
+   "en": "",
+   "max": 22,
+   "at": [
+    "074AA8"
+   ]
+  },
+  {
+   "id": "exe:074ADA",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ユニコーン",
+   "en": "",
+   "max": 20,
+   "at": [
+    "074ADA"
+   ]
+  },
+  {
+   "id": "exe:074B0C",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ペガサス",
+   "en": "",
+   "max": 20,
+   "at": [
+    "074B0C"
+   ]
+  },
+  {
+   "id": "exe:074B3E",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ヒポグリフ",
+   "en": "",
+   "max": 33,
+   "at": [
+    "074B3E"
+   ]
+  },
+  {
+   "id": "exe:074B70",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "グリフォン",
+   "en": "",
+   "max": 33,
+   "at": [
+    "074B70"
+   ]
+  },
+  {
+   "id": "exe:074BA2",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "暗殺者首領",
+   "en": "",
+   "max": 22,
+   "at": [
+    "074BA2"
+   ]
+  },
+  {
+   "id": "exe:074BD4",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "暗黒剣士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "074BD4"
+   ]
+  },
+  {
+   "id": "exe:074C06",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "暗黒騎士",
+   "en": "",
+   "max": 20,
+   "at": [
+    "074C06"
+   ]
+  },
+  {
+   "id": "exe:074C38",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "飛行艇トリュイト",
+   "en": "",
+   "max": 33,
+   "at": [
+    "074C38"
+   ]
+  },
+  {
+   "id": "exe:074C6A",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "飛行艇エスパーダ",
+   "en": "",
+   "max": 33,
+   "at": [
+    "074C6A"
+   ]
+  },
+  {
+   "id": "exe:074C9C",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "飛行艇エポラール",
+   "en": "",
+   "max": 33,
+   "at": [
+    "074C9C"
+   ]
+  },
+  {
+   "id": "exe:074CCE",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "巡洋艦ガレオス",
+   "en": "",
+   "max": 33,
+   "at": [
+    "074CCE"
+   ]
+  },
+  {
+   "id": "exe:074D00",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "巡洋艦エグゾセ",
+   "en": "",
+   "max": 33,
+   "at": [
+    "074D00"
+   ]
+  },
+  {
+   "id": "exe:074D32",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ガンナー",
+   "en": "",
+   "max": 33,
+   "at": [
+    "074D32"
+   ]
+  },
+  {
+   "id": "exe:074D64",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "サイコマスター",
+   "en": "",
+   "max": 22,
+   "at": [
+    "074D64"
+   ],
+   "same": "exe:07436E"
+  },
+  {
+   "id": "exe:074D96",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "帝王",
+   "en": "",
+   "max": 22,
+   "at": [
+    "074D96"
+   ]
+  },
+  {
+   "id": "exe:074DC8",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ポリティシャン",
+   "en": "",
+   "max": 22,
+   "at": [
+    "074DC8"
+   ]
+  },
+  {
+   "id": "exe:074DFA",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ダークソーサラー",
+   "en": "",
+   "max": 22,
+   "at": [
+    "074DFA"
+   ]
+  },
+  {
+   "id": "exe:074E2C",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "剣闘士",
+   "en": "",
+   "max": 22,
+   "at": [
+    "074E2C"
+   ]
+  },
+  {
+   "id": "exe:074E5E",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ウィッチ",
+   "en": "",
+   "max": 22,
+   "at": [
+    "074E5E"
+   ]
+  },
+  {
+   "id": "exe:074E90",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "獣操士",
+   "en": "",
+   "max": 30,
+   "at": [
+    "074E90"
+   ]
+  },
+  {
+   "id": "exe:074EC2",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ゲートマスター",
+   "en": "",
+   "max": 33,
+   "at": [
+    "074EC2"
+   ]
+  },
+  {
+   "id": "exe:074EF4",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ビースト",
+   "en": "",
+   "max": 33,
+   "at": [
+    "074EF4"
+   ]
+  },
+  {
+   "id": "exe:074F26",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "コマンドー",
+   "en": "",
+   "max": 33,
+   "at": [
+    "074F26"
+   ]
+  },
+  {
+   "id": "exe:074F58",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "傭兵",
+   "en": "",
+   "max": 30,
+   "at": [
+    "074F58"
+   ],
+   "same": "exe:07481E"
+  },
+  {
+   "id": "exe:074F8A",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "戦士",
+   "en": "",
+   "max": 30,
+   "at": [
+    "074F8A"
+   ]
+  },
+  {
+   "id": "exe:074FBC",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "狂戦士",
+   "en": "",
+   "max": 22,
+   "at": [
+    "074FBC"
+   ]
+  },
+  {
+   "id": "exe:074FEE",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "暗黒戦士",
+   "en": "",
+   "max": 22,
+   "at": [
+    "074FEE"
+   ]
+  },
+  {
+   "id": "exe:075020",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "騎士",
+   "en": "",
+   "max": 30,
+   "at": [
+    "075020"
+   ],
+   "same": "exe:0743A0"
+  },
+  {
+   "id": "exe:075052",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "暗黒騎士",
+   "en": "",
+   "max": 22,
+   "at": [
+    "075052"
+   ],
+   "same": "exe:074C06"
+  },
+  {
+   "id": "exe:075084",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "魔法騎士",
+   "en": "",
+   "max": 22,
+   "at": [
+    "075084"
+   ],
+   "same": "exe:074404"
+  },
+  {
+   "id": "exe:0750B6",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ヒポグリフナイト",
+   "en": "",
+   "max": 22,
+   "at": [
+    "0750B6"
+   ]
+  },
+  {
+   "id": "exe:0750E8",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "グリフォンナイト",
+   "en": "",
+   "max": 22,
+   "at": [
+    "0750E8"
+   ]
+  },
+  {
+   "id": "exe:07511A",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "剣士",
+   "en": "",
+   "max": 30,
+   "at": [
+    "07511A"
+   ],
+   "same": "exe:074210"
+  },
+  {
+   "id": "exe:07514C",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "はぐれ剣士",
+   "en": "",
+   "max": 30,
+   "at": [
+    "07514C"
+   ]
+  },
+  {
+   "id": "exe:07517E",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "魔法剣士",
+   "en": "",
+   "max": 22,
+   "at": [
+    "07517E"
+   ],
+   "same": "exe:074274"
+  },
+  {
+   "id": "exe:0751B0",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "アーチャー",
+   "en": "",
+   "max": 30,
+   "at": [
+    "0751B0"
+   ],
+   "same": "exe:074724"
+  },
+  {
+   "id": "exe:0751E2",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ダークスナイパー",
+   "en": "",
+   "max": 22,
+   "at": [
+    "0751E2"
+   ]
+  },
+  {
+   "id": "exe:075214",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "スナイプマスター",
+   "en": "",
+   "max": 22,
+   "at": [
+    "075214"
+   ]
+  },
+  {
+   "id": "exe:075246",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "盗賊",
+   "en": "",
+   "max": 30,
+   "at": [
+    "075246"
+   ],
+   "same": "exe:07465C"
+  },
+  {
+   "id": "exe:075278",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ローグ",
+   "en": "",
+   "max": 22,
+   "at": [
+    "075278"
+   ]
+  },
+  {
+   "id": "exe:0752AA",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "アサシン",
+   "en": "",
+   "max": 22,
+   "at": [
+    "0752AA"
+   ],
+   "same": "exe:07468E"
+  },
+  {
+   "id": "exe:0752DC",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "マスターアサシン",
+   "en": "",
+   "max": 22,
+   "at": [
+    "0752DC"
+   ]
+  },
+  {
+   "id": "exe:07530E",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "サマナーライト",
+   "en": "",
+   "max": 22,
+   "at": [
+    "07530E"
+   ]
+  },
+  {
+   "id": "exe:075340",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "サマナーレフト",
+   "en": "",
+   "max": 22,
+   "at": [
+    "075340"
+   ]
+  },
+  {
+   "id": "exe:075372",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ソーサラー",
+   "en": "",
+   "max": 22,
+   "at": [
+    "075372"
+   ]
+  },
+  {
+   "id": "exe:0753A4",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ドルイド",
+   "en": "",
+   "max": 22,
+   "at": [
+    "0753A4"
+   ]
+  },
+  {
+   "id": "exe:0753D6",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ウィザード",
+   "en": "",
+   "max": 22,
+   "at": [
+    "0753D6"
+   ]
+  },
+  {
+   "id": "exe:075408",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ネクロマンサー",
+   "en": "",
+   "max": 22,
+   "at": [
+    "075408"
+   ]
+  },
+  {
+   "id": "exe:07543A",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "クレリック",
+   "en": "",
+   "max": 22,
+   "at": [
+    "07543A"
+   ]
+  },
+  {
+   "id": "exe:07546C",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ダークプリースト",
+   "en": "",
+   "max": 22,
+   "at": [
+    "07546C"
+   ]
+  },
+  {
+   "id": "exe:07549E",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "プリーストマスター",
+   "en": "",
+   "max": 22,
+   "at": [
+    "07549E"
+   ]
+  },
+  {
+   "id": "exe:0754D0",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "パラディン",
+   "en": "",
+   "max": 22,
+   "at": [
+    "0754D0"
+   ]
+  },
+  {
+   "id": "exe:075502",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ビショップ",
+   "en": "",
+   "max": 22,
+   "at": [
+    "075502"
+   ]
+  },
+  {
+   "id": "exe:075534",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ビショップガイスト",
+   "en": "",
+   "max": 22,
+   "at": [
+    "075534"
+   ]
+  },
+  {
+   "id": "exe:075566",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "スリンガー",
+   "en": "",
+   "max": 30,
+   "at": [
+    "075566"
+   ]
+  },
+  {
+   "id": "exe:075598",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ボーラー",
+   "en": "",
+   "max": 30,
+   "at": [
+    "075598"
+   ]
+  },
+  {
+   "id": "exe:0755CA",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "スナッパー",
+   "en": "",
+   "max": 33,
+   "at": [
+    "0755CA"
+   ]
+  },
+  {
+   "id": "exe:0755FC",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "雪オオカミ",
+   "en": "",
+   "max": 30,
+   "at": [
+    "0755FC"
+   ]
+  },
+  {
+   "id": "exe:07562E",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ウルフファング",
+   "en": "",
+   "max": 30,
+   "at": [
+    "07562E"
+   ]
+  },
+  {
+   "id": "exe:075660",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "オーガウルフ",
+   "en": "",
+   "max": 22,
+   "at": [
+    "075660"
+   ]
+  },
+  {
+   "id": "exe:075692",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "シロクマ",
+   "en": "",
+   "max": 30,
+   "at": [
+    "075692"
+   ]
+  },
+  {
+   "id": "exe:0756C4",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "アイアンクロー",
+   "en": "",
+   "max": 30,
+   "at": [
+    "0756C4"
+   ]
+  },
+  {
+   "id": "exe:0756F6",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "デスクロー",
+   "en": "",
+   "max": 22,
+   "at": [
+    "0756F6"
+   ]
+  },
+  {
+   "id": "exe:075728",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "コウモリ",
+   "en": "",
+   "max": 30,
+   "at": [
+    "075728"
+   ]
+  },
+  {
+   "id": "exe:07575A",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ブラックバット",
+   "en": "",
+   "max": 30,
+   "at": [
+    "07575A"
+   ]
+  },
+  {
+   "id": "exe:07578C",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "キラーバット",
+   "en": "",
+   "max": 22,
+   "at": [
+    "07578C"
+   ]
+  },
+  {
+   "id": "exe:0757BE",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "オーク",
+   "en": "",
+   "max": 30,
+   "at": [
+    "0757BE"
+   ]
+  },
+  {
+   "id": "exe:0757F0",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ボスオーク",
+   "en": "",
+   "max": 22,
+   "at": [
+    "0757F0"
+   ]
+  },
+  {
+   "id": "exe:075822",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "グレイトオーク",
+   "en": "",
+   "max": 22,
+   "at": [
+    "075822"
+   ]
+  },
+  {
+   "id": "exe:075854",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ゾンビ",
+   "en": "",
+   "max": 22,
+   "at": [
+    "075854"
+   ]
+  },
+  {
+   "id": "exe:075886",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "グール",
+   "en": "",
+   "max": 22,
+   "at": [
+    "075886"
+   ]
+  },
+  {
+   "id": "exe:0758B8",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ゴースト",
+   "en": "",
+   "max": 22,
+   "at": [
+    "0758B8"
+   ]
+  },
+  {
+   "id": "exe:0758EA",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ポルターガイスト",
+   "en": "",
+   "max": 22,
+   "at": [
+    "0758EA"
+   ]
+  },
+  {
+   "id": "exe:07591C",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "攻撃艇アルシュ",
+   "en": "",
+   "max": 30,
+   "at": [
+    "07591C"
+   ]
+  },
+  {
+   "id": "exe:07594E",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "攻撃艇アルシュβ",
+   "en": "",
+   "max": 30,
+   "at": [
+    "07594E"
+   ]
+  },
+  {
+   "id": "exe:075980",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "攻撃艇アルシュγ",
+   "en": "",
+   "max": 33,
+   "at": [
+    "075980"
+   ]
+  },
+  {
+   "id": "exe:0759B2",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "巡洋艦アポステル",
+   "en": "",
+   "max": 30,
+   "at": [
+    "0759B2"
+   ]
+  },
+  {
+   "id": "exe:0759E4",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "巡洋艦ゴスペル",
+   "en": "",
+   "max": 33,
+   "at": [
+    "0759E4"
+   ]
+  },
+  {
+   "id": "exe:075A16",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "空母ムッターゴッテス",
+   "en": "",
+   "max": 33,
+   "at": [
+    "075A16"
+   ]
+  },
+  {
+   "id": "exe:075A48",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ランボー",
+   "en": "",
+   "max": 33,
+   "at": [
+    "075A48"
+   ]
+  },
+  {
+   "id": "exe:075A7A",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "砲兵",
+   "en": "",
+   "max": 33,
+   "at": [
+    "075A7A"
+   ]
+  },
+  {
+   "id": "exe:075AAC",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "炸裂弾砲兵",
+   "en": "",
+   "max": 33,
+   "at": [
+    "075AAC"
+   ]
+  },
+  {
+   "id": "exe:075ADE",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ミサイル砲兵",
+   "en": "",
+   "max": 33,
+   "at": [
+    "075ADE"
+   ]
+  },
+  {
+   "id": "exe:075B10",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "銅の剣",
+   "en": "",
+   "max": 21,
+   "at": [
+    "075B10"
+   ]
+  },
+  {
+   "id": "exe:075B4E",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "銀の剣",
+   "en": "",
+   "max": 21,
+   "at": [
+    "075B4E"
+   ]
+  },
+  {
+   "id": "exe:075B8C",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ソードブレイカー",
+   "en": "",
+   "max": 21,
+   "at": [
+    "075B8C"
+   ]
+  },
+  {
+   "id": "exe:075BCA",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "レッドファランクス",
+   "en": "",
+   "max": 21,
+   "at": [
+    "075BCA"
+   ]
+  },
+  {
+   "id": "exe:075C08",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "無双雷",
+   "en": "",
+   "max": 21,
+   "at": [
+    "075C08"
+   ]
+  },
+  {
+   "id": "exe:075C46",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "機械の剣",
+   "en": "",
+   "max": 21,
+   "at": [
+    "075C46"
+   ]
+  },
+  {
+   "id": "exe:075C84",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ホーリーソード",
+   "en": "",
+   "max": 21,
+   "at": [
+    "075C84"
+   ]
+  },
+  {
+   "id": "exe:075CC2",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "エクスカリバー",
+   "en": "",
+   "max": 21,
+   "at": [
+    "075CC2"
+   ]
+  },
+  {
+   "id": "exe:075D00",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ブラッディソード",
+   "en": "",
+   "max": 21,
+   "at": [
+    "075D00"
+   ]
+  },
+  {
+   "id": "exe:075D3E",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ウラヌスソード",
+   "en": "",
+   "max": 21,
+   "at": [
+    "075D3E"
+   ]
+  },
+  {
+   "id": "exe:075D7C",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ナイフ",
+   "en": "",
+   "max": 21,
+   "at": [
+    "075D7C"
+   ]
+  },
+  {
+   "id": "exe:075DBA",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "銀のナイフ",
+   "en": "",
+   "max": 21,
+   "at": [
+    "075DBA"
+   ]
+  },
+  {
+   "id": "exe:075DF8",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "アサシンダガー",
+   "en": "",
+   "max": 21,
+   "at": [
+    "075DF8"
+   ]
+  },
+  {
+   "id": "exe:075E36",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "機械のナイフ",
+   "en": "",
+   "max": 21,
+   "at": [
+    "075E36"
+   ]
+  },
+  {
+   "id": "exe:075E74",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ジャックザリパー",
+   "en": "",
+   "max": 21,
+   "at": [
+    "075E74"
+   ]
+  },
+  {
+   "id": "exe:075EB2",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "竹の槍",
+   "en": "",
+   "max": 21,
+   "at": [
+    "075EB2"
+   ]
+  },
+  {
+   "id": "exe:075EF0",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "グローランス",
+   "en": "",
+   "max": 21,
+   "at": [
+    "075EF0"
+   ]
+  },
+  {
+   "id": "exe:075F2E",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "アーマーランス",
+   "en": "",
+   "max": 21,
+   "at": [
+    "075F2E"
+   ]
+  },
+  {
+   "id": "exe:075F6C",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ファイアスピア",
+   "en": "",
+   "max": 21,
+   "at": [
+    "075F6C"
+   ]
+  },
+  {
+   "id": "exe:075FAA",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "クリスタルスピア",
+   "en": "",
+   "max": 21,
+   "at": [
+    "075FAA"
+   ]
+  },
+  {
+   "id": "exe:075FE8",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "沙悟浄の槍",
+   "en": "",
+   "max": 21,
+   "at": [
+    "075FE8"
+   ]
+  },
+  {
+   "id": "exe:076026",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ホーリーランス",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076026"
+   ]
+  },
+  {
+   "id": "exe:076064",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "モーニングスター",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076064"
+   ]
+  },
+  {
+   "id": "exe:0760A2",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "プラチナメイス",
+   "en": "",
+   "max": 21,
+   "at": [
+    "0760A2"
+   ]
+  },
+  {
+   "id": "exe:0760E0",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "鉄のツメ",
+   "en": "",
+   "max": 21,
+   "at": [
+    "0760E0"
+   ]
+  },
+  {
+   "id": "exe:07611E",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ドラゴンのツメ",
+   "en": "",
+   "max": 21,
+   "at": [
+    "07611E"
+   ]
+  },
+  {
+   "id": "exe:07615C",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "木のロッド",
+   "en": "",
+   "max": 21,
+   "at": [
+    "07615C"
+   ]
+  },
+  {
+   "id": "exe:07619A",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "青銅のロッド",
+   "en": "",
+   "max": 21,
+   "at": [
+    "07619A"
+   ]
+  },
+  {
+   "id": "exe:0761D8",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "鉄のロッド",
+   "en": "",
+   "max": 21,
+   "at": [
+    "0761D8"
+   ]
+  },
+  {
+   "id": "exe:076216",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ドルイドの杖",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076216"
+   ]
+  },
+  {
+   "id": "exe:076254",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ソーサラーの杖",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076254"
+   ]
+  },
+  {
+   "id": "exe:076292",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ウィザードの杖",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076292"
+   ]
+  },
+  {
+   "id": "exe:0762D0",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "機械のロッド",
+   "en": "",
+   "max": 21,
+   "at": [
+    "0762D0"
+   ]
+  },
+  {
+   "id": "exe:07630E",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ホーリーロッド",
+   "en": "",
+   "max": 21,
+   "at": [
+    "07630E"
+   ]
+  },
+  {
+   "id": "exe:07634C",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ロングボウ",
+   "en": "",
+   "max": 21,
+   "at": [
+    "07634C"
+   ]
+  },
+  {
+   "id": "exe:07638A",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ボウガン",
+   "en": "",
+   "max": 21,
+   "at": [
+    "07638A"
+   ]
+  },
+  {
+   "id": "exe:0763C8",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "灼熱の弓",
+   "en": "",
+   "max": 21,
+   "at": [
+    "0763C8"
+   ]
+  },
+  {
+   "id": "exe:076406",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "凍えの弓",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076406"
+   ]
+  },
+  {
+   "id": "exe:076444",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "機械の弓",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076444"
+   ]
+  },
+  {
+   "id": "exe:076482",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "光速の弓",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076482"
+   ]
+  },
+  {
+   "id": "exe:0764C0",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ハンドガン",
+   "en": "",
+   "max": 21,
+   "at": [
+    "0764C0"
+   ]
+  },
+  {
+   "id": "exe:0764FE",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ショットガン",
+   "en": "",
+   "max": 21,
+   "at": [
+    "0764FE"
+   ]
+  },
+  {
+   "id": "exe:07653C",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "スナイパーショット",
+   "en": "",
+   "max": 21,
+   "at": [
+    "07653C"
+   ]
+  },
+  {
+   "id": "exe:07657A",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "マグナム２０２５",
+   "en": "",
+   "max": 21,
+   "at": [
+    "07657A"
+   ]
+  },
+  {
+   "id": "exe:0765B8",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ガトリングガン",
+   "en": "",
+   "max": 21,
+   "at": [
+    "0765B8"
+   ]
+  },
+  {
+   "id": "exe:0765F6",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ナパームガン",
+   "en": "",
+   "max": 21,
+   "at": [
+    "0765F6"
+   ]
+  },
+  {
+   "id": "exe:076634",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "布の袋",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076634"
+   ]
+  },
+  {
+   "id": "exe:076672",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "革の袋",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076672"
+   ]
+  },
+  {
+   "id": "exe:0766B0",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "魔法の袋",
+   "en": "",
+   "max": 21,
+   "at": [
+    "0766B0"
+   ]
+  },
+  {
+   "id": "exe:0766EE",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "召喚の水晶玉",
+   "en": "",
+   "max": 21,
+   "at": [
+    "0766EE"
+   ]
+  },
+  {
+   "id": "exe:07672C",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "精霊の水晶玉",
+   "en": "",
+   "max": 21,
+   "at": [
+    "07672C"
+   ]
+  },
+  {
+   "id": "exe:07676A",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "知識の書",
+   "en": "",
+   "max": 21,
+   "at": [
+    "07676A"
+   ]
+  },
+  {
+   "id": "exe:0767A8",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "賢者の辞典",
+   "en": "",
+   "max": 21,
+   "at": [
+    "0767A8"
+   ]
+  },
+  {
+   "id": "exe:0767E6",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ホーリーバイブル",
+   "en": "",
+   "max": 21,
+   "at": [
+    "0767E6"
+   ]
+  },
+  {
+   "id": "exe:076824",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "革の鎧",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076824"
+   ]
+  },
+  {
+   "id": "exe:076862",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "青銅の鎧",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076862"
+   ]
+  },
+  {
+   "id": "exe:0768A0",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "鉄の鎧",
+   "en": "",
+   "max": 21,
+   "at": [
+    "0768A0"
+   ]
+  },
+  {
+   "id": "exe:0768DE",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ファイアアーマー",
+   "en": "",
+   "max": 21,
+   "at": [
+    "0768DE"
+   ]
+  },
+  {
+   "id": "exe:07691C",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "クリスタルアーマー",
+   "en": "",
+   "max": 21,
+   "at": [
+    "07691C"
+   ]
+  },
+  {
+   "id": "exe:07695A",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ライトニングアーマー",
+   "en": "",
+   "max": 21,
+   "at": [
+    "07695A"
+   ]
+  },
+  {
+   "id": "exe:076998",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "機械の鎧",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076998"
+   ]
+  },
+  {
+   "id": "exe:0769D6",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ガイアの鎧",
+   "en": "",
+   "max": 21,
+   "at": [
+    "0769D6"
+   ]
+  },
+  {
+   "id": "exe:076A14",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "漆黒の鎧",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076A14"
+   ]
+  },
+  {
+   "id": "exe:076A52",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "冥王の鎧",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076A52"
+   ]
+  },
+  {
+   "id": "exe:076A90",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "革の胸あて",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076A90"
+   ]
+  },
+  {
+   "id": "exe:076ACE",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "銀の胸あて",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076ACE"
+   ]
+  },
+  {
+   "id": "exe:076B0C",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "紅の胸あて",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076B0C"
+   ]
+  },
+  {
+   "id": "exe:076B4A",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "アイアンベスト",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076B4A"
+   ]
+  },
+  {
+   "id": "exe:076B88",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "メタルプロテクター",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076B88"
+   ]
+  },
+  {
+   "id": "exe:076BC6",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "フルメタルジャケット",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076BC6"
+   ]
+  },
+  {
+   "id": "exe:076C04",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "うろこのスーツ",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076C04"
+   ]
+  },
+  {
+   "id": "exe:076C42",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ドラゴンスーツ",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076C42"
+   ]
+  },
+  {
+   "id": "exe:076C80",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ボロのローブ",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076C80"
+   ]
+  },
+  {
+   "id": "exe:076CBE",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "僧侶の服",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076CBE"
+   ]
+  },
+  {
+   "id": "exe:076CFC",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "布のローブ",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076CFC"
+   ]
+  },
+  {
+   "id": "exe:076D3A",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "絹のローブ",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076D3A"
+   ]
+  },
+  {
+   "id": "exe:076D78",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "風水師の道着",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076D78"
+   ]
+  },
+  {
+   "id": "exe:076DB6",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "魔導師の道着",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076DB6"
+   ]
+  },
+  {
+   "id": "exe:076DF4",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "陰陽の道着",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076DF4"
+   ]
+  },
+  {
+   "id": "exe:076E32",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "火炎魔神のローブ",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076E32"
+   ]
+  },
+  {
+   "id": "exe:076E70",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "氷魔神のローブ",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076E70"
+   ]
+  },
+  {
+   "id": "exe:076EAE",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "雷神のローブ",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076EAE"
+   ]
+  },
+  {
+   "id": "exe:076EEC",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "風神のローブ",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076EEC"
+   ]
+  },
+  {
+   "id": "exe:076F2A",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "冥王のローブ",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076F2A"
+   ]
+  },
+  {
+   "id": "exe:076F68",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "妖精王のローブ",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076F68"
+   ]
+  },
+  {
+   "id": "exe:076FA6",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "星使いのはごろも",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076FA6"
+   ]
+  },
+  {
+   "id": "exe:076FE4",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "彗星のはごろも",
+   "en": "",
+   "max": 21,
+   "at": [
+    "076FE4"
+   ]
+  },
+  {
+   "id": "exe:077022",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "白衣",
+   "en": "",
+   "max": 21,
+   "at": [
+    "077022"
+   ]
+  },
+  {
+   "id": "exe:077060",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "研究用防護服",
+   "en": "",
+   "max": 21,
+   "at": [
+    "077060"
+   ]
+  },
+  {
+   "id": "exe:07709E",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ポーション",
+   "en": "",
+   "max": 21,
+   "at": [
+    "07709E"
+   ]
+  },
+  {
+   "id": "exe:0770DC",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ハイポーション",
+   "en": "",
+   "max": 21,
+   "at": [
+    "0770DC"
+   ]
+  },
+  {
+   "id": "exe:07711A",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ポーションドルイド",
+   "en": "",
+   "max": 21,
+   "at": [
+    "07711A"
+   ]
+  },
+  {
+   "id": "exe:077158",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ポーションウィザード",
+   "en": "",
+   "max": 21,
+   "at": [
+    "077158"
+   ]
+  },
+  {
+   "id": "exe:077196",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "フェニックスストーン",
+   "en": "",
+   "max": 21,
+   "at": [
+    "077196"
+   ]
+  },
+  {
+   "id": "exe:0771D4",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "アンティドーテ",
+   "en": "",
+   "max": 21,
+   "at": [
+    "0771D4"
+   ]
+  },
+  {
+   "id": "exe:077212",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "プチキュアン",
+   "en": "",
+   "max": 21,
+   "at": [
+    "077212"
+   ]
+  },
+  {
+   "id": "exe:077250",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "手榴弾",
+   "en": "",
+   "max": 21,
+   "at": [
+    "077250"
+   ]
+  },
+  {
+   "id": "exe:07728E",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "シェルボマー",
+   "en": "",
+   "max": 21,
+   "at": [
+    "07728E"
+   ]
+  },
+  {
+   "id": "exe:0772CC",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "スーパーボマー",
+   "en": "",
+   "max": 21,
+   "at": [
+    "0772CC"
+   ]
+  },
+  {
+   "id": "exe:07730A",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "スリープクレイモア",
+   "en": "",
+   "max": 21,
+   "at": [
+    "07730A"
+   ]
+  },
+  {
+   "id": "exe:077348",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "フリーズクレイモア",
+   "en": "",
+   "max": 21,
+   "at": [
+    "077348"
+   ]
+  },
+  {
+   "id": "exe:077386",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ポイズンクレイモア",
+   "en": "",
+   "max": 21,
+   "at": [
+    "077386"
+   ]
+  },
+  {
+   "id": "exe:0773C4",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ナックラーボマー",
+   "en": "",
+   "max": 21,
+   "at": [
+    "0773C4"
+   ]
+  },
+  {
+   "id": "exe:077402",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "イダテンストーン",
+   "en": "",
+   "max": 21,
+   "at": [
+    "077402"
+   ]
+  },
+  {
+   "id": "exe:077440",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "イダテンリング",
+   "en": "",
+   "max": 21,
+   "at": [
+    "077440"
+   ]
+  },
+  {
+   "id": "exe:07747E",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ブラックオーブ",
+   "en": "",
+   "max": 21,
+   "at": [
+    "07747E"
+   ]
+  },
+  {
+   "id": "exe:0774BC",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ホワイトオーブ",
+   "en": "",
+   "max": 21,
+   "at": [
+    "0774BC"
+   ]
+  },
+  {
+   "id": "exe:0774FA",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "アシュラストーン",
+   "en": "",
+   "max": 21,
+   "at": [
+    "0774FA"
+   ]
+  },
+  {
+   "id": "exe:077538",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "アシュラリング",
+   "en": "",
+   "max": 21,
+   "at": [
+    "077538"
+   ]
+  },
+  {
+   "id": "exe:077576",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "フライシード",
+   "en": "",
+   "max": 21,
+   "at": [
+    "077576"
+   ]
+  },
+  {
+   "id": "exe:0775B4",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "火のアミュレット",
+   "en": "",
+   "max": 21,
+   "at": [
+    "0775B4"
+   ]
+  },
+  {
+   "id": "exe:0775F2",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "氷のアミュレット",
+   "en": "",
+   "max": 21,
+   "at": [
+    "0775F2"
+   ]
+  },
+  {
+   "id": "exe:077630",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "雷のアミュレット",
+   "en": "",
+   "max": 21,
+   "at": [
+    "077630"
+   ]
+  },
+  {
+   "id": "exe:07766E",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "風のアミュレット",
+   "en": "",
+   "max": 21,
+   "at": [
+    "07766E"
+   ]
+  },
+  {
+   "id": "exe:0776AC",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "腐のアミュレット",
+   "en": "",
+   "max": 21,
+   "at": [
+    "0776AC"
+   ]
+  },
+  {
+   "id": "exe:0776EA",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "冥のアミュレット",
+   "en": "",
+   "max": 21,
+   "at": [
+    "0776EA"
+   ]
+  },
+  {
+   "id": "exe:077728",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "機銃",
+   "en": "",
+   "max": 33,
+   "at": [
+    "077728"
+   ]
+  },
+  {
+   "id": "exe:077766",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "焼夷弾",
+   "en": "",
+   "max": 33,
+   "at": [
+    "077766"
+   ]
+  },
+  {
+   "id": "exe:0777A4",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "主砲",
+   "en": "",
+   "max": 33,
+   "at": [
+    "0777A4"
+   ]
+  },
+  {
+   "id": "exe:0777E2",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "砲弾",
+   "en": "",
+   "max": 33,
+   "at": [
+    "0777E2"
+   ]
+  },
+  {
+   "id": "exe:077820",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "炸裂弾",
+   "en": "",
+   "max": 33,
+   "at": [
+    "077820"
+   ]
+  },
+  {
+   "id": "exe:07785E",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ミサイル",
+   "en": "",
+   "max": 33,
+   "at": [
+    "07785E"
+   ]
+  },
+  {
+   "id": "exe:07789C",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "投石機",
+   "en": "",
+   "max": 33,
+   "at": [
+    "07789C"
+   ]
+  },
+  {
+   "id": "exe:0778DA",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "銃",
+   "en": "",
+   "max": 33,
+   "at": [
+    "0778DA"
+   ]
+  },
+  {
+   "id": "exe:077918",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "香り杉の煎じ茶",
+   "en": "",
+   "max": 21,
+   "at": [
+    "077918"
+   ]
+  },
+  {
+   "id": "exe:077956",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "青りんご",
+   "en": "",
+   "max": 21,
+   "at": [
+    "077956"
+   ]
+  },
+  {
+   "id": "exe:077994",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "枇杷",
+   "en": "",
+   "max": 21,
+   "at": [
+    "077994"
+   ]
+  },
+  {
+   "id": "exe:0779D2",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "洋ナシ",
+   "en": "",
+   "max": 21,
+   "at": [
+    "0779D2"
+   ]
+  },
+  {
+   "id": "exe:077A10",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "白ドングリ",
+   "en": "",
+   "max": 21,
+   "at": [
+    "077A10"
+   ]
+  },
+  {
+   "id": "exe:077A4E",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "ヒスイの指輪",
+   "en": "",
+   "max": 21,
+   "at": [
+    "077A4E"
+   ]
+  },
+  {
+   "id": "exe:077A8C",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "サファイアの指輪",
+   "en": "",
+   "max": 21,
+   "at": [
+    "077A8C"
+   ]
+  },
+  {
+   "id": "exe:077ACA",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "潮風健康法",
+   "en": "",
+   "max": 21,
+   "at": [
+    "077ACA"
+   ]
+  },
+  {
+   "id": "exe:077B08",
+   "speaker": "",
+   "box": "class-item",
+   "jp": "思い出のペンダント",
+   "en": "",
+   "max": 21,
+   "at": [
+    "077B08"
+   ]
+  },
+  {
+   "id": "exe:077CF8",
+   "speaker": "",
+   "box": "spell",
+   "jp": "ファイアーボール",
+   "en": "",
+   "max": 20,
+   "at": [
+    "077CF8"
+   ]
+  },
+  {
+   "id": "exe:077D0D",
+   "speaker": "",
+   "box": "spell",
+   "jp": "フレイム系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "077D0D"
+   ]
+  },
+  {
+   "id": "exe:077D2D",
+   "speaker": "",
+   "box": "spell",
+   "jp": "フレイムエレメント",
+   "en": "",
+   "max": 20,
+   "at": [
+    "077D2D"
+   ]
+  },
+  {
+   "id": "exe:077D42",
+   "speaker": "",
+   "box": "spell",
+   "jp": "フレイム系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "077D42"
+   ],
+   "same": "exe:077D0D"
+  },
+  {
+   "id": "exe:077D62",
+   "speaker": "",
+   "box": "spell",
+   "jp": "バーニングブラスト",
+   "en": "",
+   "max": 20,
+   "at": [
+    "077D62"
+   ]
+  },
+  {
+   "id": "exe:077D77",
+   "speaker": "",
+   "box": "spell",
+   "jp": "フレイム系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "077D77"
+   ],
+   "same": "exe:077D0D"
+  },
+  {
+   "id": "exe:077D97",
+   "speaker": "",
+   "box": "spell",
+   "jp": "アイス",
+   "en": "",
+   "max": 20,
+   "at": [
+    "077D97"
+   ]
+  },
+  {
+   "id": "exe:077DAC",
+   "speaker": "",
+   "box": "spell",
+   "jp": "フリーズ系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "077DAC"
+   ]
+  },
+  {
+   "id": "exe:077DCC",
+   "speaker": "",
+   "box": "spell",
+   "jp": "フリーズ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "077DCC"
+   ]
+  },
+  {
+   "id": "exe:077DE1",
+   "speaker": "",
+   "box": "spell",
+   "jp": "フリーズ系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "077DE1"
+   ],
+   "same": "exe:077DAC"
+  },
+  {
+   "id": "exe:077E01",
+   "speaker": "",
+   "box": "spell",
+   "jp": "ブリザード",
+   "en": "",
+   "max": 20,
+   "at": [
+    "077E01"
+   ]
+  },
+  {
+   "id": "exe:077E16",
+   "speaker": "",
+   "box": "spell",
+   "jp": "フリーズ系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "077E16"
+   ],
+   "same": "exe:077DAC"
+  },
+  {
+   "id": "exe:077E36",
+   "speaker": "",
+   "box": "spell",
+   "jp": "コメット",
+   "en": "",
+   "max": 20,
+   "at": [
+    "077E36"
+   ]
+  },
+  {
+   "id": "exe:077E4B",
+   "speaker": "",
+   "box": "spell",
+   "jp": "コメット系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "077E4B"
+   ]
+  },
+  {
+   "id": "exe:077E6B",
+   "speaker": "",
+   "box": "spell",
+   "jp": "スターダストアロー",
+   "en": "",
+   "max": 20,
+   "at": [
+    "077E6B"
+   ]
+  },
+  {
+   "id": "exe:077E80",
+   "speaker": "",
+   "box": "spell",
+   "jp": "コメット系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "077E80"
+   ],
+   "same": "exe:077E4B"
+  },
+  {
+   "id": "exe:077EA0",
+   "speaker": "",
+   "box": "spell",
+   "jp": "メテオフォール",
+   "en": "",
+   "max": 20,
+   "at": [
+    "077EA0"
+   ]
+  },
+  {
+   "id": "exe:077EB5",
+   "speaker": "",
+   "box": "spell",
+   "jp": "コメット系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "077EB5"
+   ],
+   "same": "exe:077E4B"
+  },
+  {
+   "id": "exe:077ED5",
+   "speaker": "",
+   "box": "spell",
+   "jp": "ゲイルカッター",
+   "en": "",
+   "max": 20,
+   "at": [
+    "077ED5"
+   ]
+  },
+  {
+   "id": "exe:077EEA",
+   "speaker": "",
+   "box": "spell",
+   "jp": "ウインド系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "077EEA"
+   ]
+  },
+  {
+   "id": "exe:077F0A",
+   "speaker": "",
+   "box": "spell",
+   "jp": "トルネイドストール",
+   "en": "",
+   "max": 20,
+   "at": [
+    "077F0A"
+   ]
+  },
+  {
+   "id": "exe:077F1F",
+   "speaker": "",
+   "box": "spell",
+   "jp": "ウインド系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "077F1F"
+   ],
+   "same": "exe:077EEA"
+  },
+  {
+   "id": "exe:077F3F",
+   "speaker": "",
+   "box": "spell",
+   "jp": "サンダーアロー",
+   "en": "",
+   "max": 20,
+   "at": [
+    "077F3F"
+   ]
+  },
+  {
+   "id": "exe:077F54",
+   "speaker": "",
+   "box": "spell",
+   "jp": "ライトニング系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "077F54"
+   ]
+  },
+  {
+   "id": "exe:077F74",
+   "speaker": "",
+   "box": "spell",
+   "jp": "ライトニングボム",
+   "en": "",
+   "max": 20,
+   "at": [
+    "077F74"
+   ]
+  },
+  {
+   "id": "exe:077F89",
+   "speaker": "",
+   "box": "spell",
+   "jp": "ライトニング系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "077F89"
+   ],
+   "same": "exe:077F54"
+  },
+  {
+   "id": "exe:077FA9",
+   "speaker": "",
+   "box": "spell",
+   "jp": "シャイニングバースト",
+   "en": "",
+   "max": 20,
+   "at": [
+    "077FA9"
+   ]
+  },
+  {
+   "id": "exe:077FBE",
+   "speaker": "",
+   "box": "spell",
+   "jp": "ライトニング系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "077FBE"
+   ],
+   "same": "exe:077F54"
+  },
+  {
+   "id": "exe:077FDE",
+   "speaker": "",
+   "box": "spell",
+   "jp": "ホーリーエレメント",
+   "en": "",
+   "max": 20,
+   "at": [
+    "077FDE"
+   ]
+  },
+  {
+   "id": "exe:077FF3",
+   "speaker": "",
+   "box": "spell",
+   "jp": "ホーリー系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "077FF3"
+   ]
+  },
+  {
+   "id": "exe:078013",
+   "speaker": "",
+   "box": "spell",
+   "jp": "ポイズン",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078013"
+   ]
+  },
+  {
+   "id": "exe:078028",
+   "speaker": "",
+   "box": "spell",
+   "jp": "ポイズン系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078028"
+   ]
+  },
+  {
+   "id": "exe:078048",
+   "speaker": "",
+   "box": "spell",
+   "jp": "サブリメイション",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078048"
+   ]
+  },
+  {
+   "id": "exe:07805D",
+   "speaker": "",
+   "box": "spell",
+   "jp": "サブリメイション系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07805D"
+   ]
+  },
+  {
+   "id": "exe:07807D",
+   "speaker": "",
+   "box": "spell",
+   "jp": "デストラクション",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07807D"
+   ]
+  },
+  {
+   "id": "exe:078092",
+   "speaker": "",
+   "box": "spell",
+   "jp": "デストラクション系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078092"
+   ]
+  },
+  {
+   "id": "exe:0780B2",
+   "speaker": "",
+   "box": "spell",
+   "jp": "レストア・アン",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0780B2"
+   ]
+  },
+  {
+   "id": "exe:0780C7",
+   "speaker": "",
+   "box": "spell",
+   "jp": "回復系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0780C7"
+   ]
+  },
+  {
+   "id": "exe:0780E7",
+   "speaker": "",
+   "box": "spell",
+   "jp": "レストア・ドゥ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0780E7"
+   ]
+  },
+  {
+   "id": "exe:0780FC",
+   "speaker": "",
+   "box": "spell",
+   "jp": "回復系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0780FC"
+   ],
+   "same": "exe:0780C7"
+  },
+  {
+   "id": "exe:07811C",
+   "speaker": "",
+   "box": "spell",
+   "jp": "レストア・トロア",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07811C"
+   ]
+  },
+  {
+   "id": "exe:078131",
+   "speaker": "",
+   "box": "spell",
+   "jp": "回復系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078131"
+   ],
+   "same": "exe:0780C7"
+  },
+  {
+   "id": "exe:078151",
+   "speaker": "",
+   "box": "spell",
+   "jp": "ディポイズン",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078151"
+   ]
+  },
+  {
+   "id": "exe:078166",
+   "speaker": "",
+   "box": "spell",
+   "jp": "回復系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078166"
+   ],
+   "same": "exe:0780C7"
+  },
+  {
+   "id": "exe:078186",
+   "speaker": "",
+   "box": "spell",
+   "jp": "キュアー",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078186"
+   ]
+  },
+  {
+   "id": "exe:07819B",
+   "speaker": "",
+   "box": "spell",
+   "jp": "回復系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07819B"
+   ],
+   "same": "exe:0780C7"
+  },
+  {
+   "id": "exe:0781BB",
+   "speaker": "",
+   "box": "spell",
+   "jp": "エレクトロバーン",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0781BB"
+   ]
+  },
+  {
+   "id": "exe:0781D0",
+   "speaker": "",
+   "box": "spell",
+   "jp": "フォース系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0781D0"
+   ]
+  },
+  {
+   "id": "exe:0781F0",
+   "speaker": "",
+   "box": "spell",
+   "jp": "パーティクルミサイル",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0781F0"
+   ]
+  },
+  {
+   "id": "exe:078205",
+   "speaker": "",
+   "box": "spell",
+   "jp": "フォース系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078205"
+   ],
+   "same": "exe:0781D0"
+  },
+  {
+   "id": "exe:078225",
+   "speaker": "",
+   "box": "spell",
+   "jp": "アトムボミング",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078225"
+   ]
+  },
+  {
+   "id": "exe:07823A",
+   "speaker": "",
+   "box": "spell",
+   "jp": "フォース系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07823A"
+   ],
+   "same": "exe:0781D0"
+  },
+  {
+   "id": "exe:07825A",
+   "speaker": "",
+   "box": "spell",
+   "jp": "リアクション",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07825A"
+   ]
+  },
+  {
+   "id": "exe:07826F",
+   "speaker": "",
+   "box": "spell",
+   "jp": "攻撃補助系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07826F"
+   ]
+  },
+  {
+   "id": "exe:07828F",
+   "speaker": "",
+   "box": "spell",
+   "jp": "ＡＰドレイン",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07828F"
+   ]
+  },
+  {
+   "id": "exe:0782A4",
+   "speaker": "",
+   "box": "spell",
+   "jp": "攻撃補助系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0782A4"
+   ],
+   "same": "exe:07826F"
+  },
+  {
+   "id": "exe:0782C4",
+   "speaker": "",
+   "box": "spell",
+   "jp": "パワーアップ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0782C4"
+   ]
+  },
+  {
+   "id": "exe:0782D9",
+   "speaker": "",
+   "box": "spell",
+   "jp": "攻撃補助系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0782D9"
+   ],
+   "same": "exe:07826F"
+  },
+  {
+   "id": "exe:0782F9",
+   "speaker": "",
+   "box": "spell",
+   "jp": "プロテクト",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0782F9"
+   ]
+  },
+  {
+   "id": "exe:07830E",
+   "speaker": "",
+   "box": "spell",
+   "jp": "攻撃補助系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07830E"
+   ],
+   "same": "exe:07826F"
+  },
+  {
+   "id": "exe:07832E",
+   "speaker": "",
+   "box": "spell",
+   "jp": "エレメントバリアー",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07832E"
+   ]
+  },
+  {
+   "id": "exe:078343",
+   "speaker": "",
+   "box": "spell",
+   "jp": "攻撃補助系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078343"
+   ],
+   "same": "exe:07826F"
+  },
+  {
+   "id": "exe:078363",
+   "speaker": "",
+   "box": "spell",
+   "jp": "マジックバリアー",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078363"
+   ]
+  },
+  {
+   "id": "exe:078378",
+   "speaker": "",
+   "box": "spell",
+   "jp": "攻撃補助系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078378"
+   ],
+   "same": "exe:07826F"
+  },
+  {
+   "id": "exe:078398",
+   "speaker": "",
+   "box": "spell",
+   "jp": "フライアー",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078398"
+   ]
+  },
+  {
+   "id": "exe:0783AD",
+   "speaker": "",
+   "box": "spell",
+   "jp": "攻撃補助系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0783AD"
+   ],
+   "same": "exe:07826F"
+  },
+  {
+   "id": "exe:0783CD",
+   "speaker": "",
+   "box": "spell",
+   "jp": "スキルダウン",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0783CD"
+   ]
+  },
+  {
+   "id": "exe:0783E2",
+   "speaker": "",
+   "box": "spell",
+   "jp": "攻撃補助系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0783E2"
+   ],
+   "same": "exe:07826F"
+  },
+  {
+   "id": "exe:078402",
+   "speaker": "",
+   "box": "spell",
+   "jp": "トーラス",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078402"
+   ]
+  },
+  {
+   "id": "exe:078417",
+   "speaker": "",
+   "box": "spell",
+   "jp": "召喚魔法系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078417"
+   ]
+  },
+  {
+   "id": "exe:078437",
+   "speaker": "",
+   "box": "spell",
+   "jp": "サジタリウス",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078437"
+   ]
+  },
+  {
+   "id": "exe:07844C",
+   "speaker": "",
+   "box": "spell",
+   "jp": "召喚魔法系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07844C"
+   ],
+   "same": "exe:078417"
+  },
+  {
+   "id": "exe:07846C",
+   "speaker": "",
+   "box": "spell",
+   "jp": "アクエリアス",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07846C"
+   ]
+  },
+  {
+   "id": "exe:078481",
+   "speaker": "",
+   "box": "spell",
+   "jp": "召喚魔法系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078481"
+   ],
+   "same": "exe:078417"
+  },
+  {
+   "id": "exe:0784A1",
+   "speaker": "",
+   "box": "spell",
+   "jp": "リーオゥ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0784A1"
+   ]
+  },
+  {
+   "id": "exe:0784B6",
+   "speaker": "",
+   "box": "spell",
+   "jp": "召喚魔法系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0784B6"
+   ],
+   "same": "exe:078417"
+  },
+  {
+   "id": "exe:07850B",
+   "speaker": "",
+   "box": "spell",
+   "jp": "ソニックブーム",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07850B"
+   ]
+  },
+  {
+   "id": "exe:078520",
+   "speaker": "",
+   "box": "spell",
+   "jp": "剣士系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078520"
+   ]
+  },
+  {
+   "id": "exe:078540",
+   "speaker": "",
+   "box": "spell",
+   "jp": "ゲイルスラッシャー",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078540"
+   ]
+  },
+  {
+   "id": "exe:078555",
+   "speaker": "",
+   "box": "spell",
+   "jp": "剣士系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078555"
+   ],
+   "same": "exe:078520"
+  },
+  {
+   "id": "exe:078575",
+   "speaker": "",
+   "box": "spell",
+   "jp": "ハリケーンサプライズ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078575"
+   ]
+  },
+  {
+   "id": "exe:07858A",
+   "speaker": "",
+   "box": "spell",
+   "jp": "剣士系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07858A"
+   ],
+   "same": "exe:078520"
+  },
+  {
+   "id": "exe:0785AA",
+   "speaker": "",
+   "box": "spell",
+   "jp": "風渦斬",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0785AA"
+   ]
+  },
+  {
+   "id": "exe:0785BF",
+   "speaker": "",
+   "box": "spell",
+   "jp": "アサシン系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0785BF"
+   ]
+  },
+  {
+   "id": "exe:0785DF",
+   "speaker": "",
+   "box": "spell",
+   "jp": "火竜円月輪",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0785DF"
+   ]
+  },
+  {
+   "id": "exe:0785F4",
+   "speaker": "",
+   "box": "spell",
+   "jp": "アサシン系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0785F4"
+   ],
+   "same": "exe:0785BF"
+  },
+  {
+   "id": "exe:078614",
+   "speaker": "",
+   "box": "spell",
+   "jp": "我王幻滅陣",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078614"
+   ]
+  },
+  {
+   "id": "exe:078629",
+   "speaker": "",
+   "box": "spell",
+   "jp": "アサシン系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078629"
+   ],
+   "same": "exe:0785BF"
+  },
+  {
+   "id": "exe:078649",
+   "speaker": "",
+   "box": "spell",
+   "jp": "ライジングサン",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078649"
+   ]
+  },
+  {
+   "id": "exe:07865E",
+   "speaker": "",
+   "box": "spell",
+   "jp": "騎士系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07865E"
+   ]
+  },
+  {
+   "id": "exe:07867E",
+   "speaker": "",
+   "box": "spell",
+   "jp": "クレセントフォーム",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07867E"
+   ]
+  },
+  {
+   "id": "exe:078693",
+   "speaker": "",
+   "box": "spell",
+   "jp": "騎士系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078693"
+   ],
+   "same": "exe:07865E"
+  },
+  {
+   "id": "exe:0786B3",
+   "speaker": "",
+   "box": "spell",
+   "jp": "グランドバスター",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0786B3"
+   ]
+  },
+  {
+   "id": "exe:0786C8",
+   "speaker": "",
+   "box": "spell",
+   "jp": "騎士系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0786C8"
+   ],
+   "same": "exe:07865E"
+  },
+  {
+   "id": "exe:0786E8",
+   "speaker": "",
+   "box": "spell",
+   "jp": "スワローウィンド",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0786E8"
+   ]
+  },
+  {
+   "id": "exe:0786FD",
+   "speaker": "",
+   "box": "spell",
+   "jp": "射手系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0786FD"
+   ]
+  },
+  {
+   "id": "exe:07871D",
+   "speaker": "",
+   "box": "spell",
+   "jp": "イーグルスラッシャー",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07871D"
+   ]
+  },
+  {
+   "id": "exe:078732",
+   "speaker": "",
+   "box": "spell",
+   "jp": "射手系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078732"
+   ],
+   "same": "exe:0786FD"
+  },
+  {
+   "id": "exe:078752",
+   "speaker": "",
+   "box": "spell",
+   "jp": "ゲイルペレグリン",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078752"
+   ]
+  },
+  {
+   "id": "exe:078767",
+   "speaker": "",
+   "box": "spell",
+   "jp": "射手系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078767"
+   ],
+   "same": "exe:0786FD"
+  },
+  {
+   "id": "exe:078787",
+   "speaker": "",
+   "box": "spell",
+   "jp": "早撃ち",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078787"
+   ]
+  },
+  {
+   "id": "exe:07879C",
+   "speaker": "",
+   "box": "spell",
+   "jp": "銃器系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07879C"
+   ]
+  },
+  {
+   "id": "exe:0787BC",
+   "speaker": "",
+   "box": "spell",
+   "jp": "乱れ撃ち",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0787BC"
+   ]
+  },
+  {
+   "id": "exe:0787D1",
+   "speaker": "",
+   "box": "spell",
+   "jp": "銃器系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0787D1"
+   ],
+   "same": "exe:07879C"
+  },
+  {
+   "id": "exe:0787F1",
+   "speaker": "",
+   "box": "spell",
+   "jp": "絨毯爆撃",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0787F1"
+   ]
+  },
+  {
+   "id": "exe:078806",
+   "speaker": "",
+   "box": "spell",
+   "jp": "銃器系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078806"
+   ],
+   "same": "exe:07879C"
+  },
+  {
+   "id": "exe:078826",
+   "speaker": "",
+   "box": "spell",
+   "jp": "ドラゴン変化",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078826"
+   ]
+  },
+  {
+   "id": "exe:07883B",
+   "speaker": "",
+   "box": "spell",
+   "jp": "竜族系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07883B"
+   ]
+  },
+  {
+   "id": "exe:07885B",
+   "speaker": "",
+   "box": "spell",
+   "jp": "氷のブレス",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07885B"
+   ]
+  },
+  {
+   "id": "exe:078870",
+   "speaker": "",
+   "box": "spell",
+   "jp": "竜族系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078870"
+   ],
+   "same": "exe:07883B"
+  },
+  {
+   "id": "exe:078890",
+   "speaker": "",
+   "box": "spell",
+   "jp": "炎のブレス",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078890"
+   ]
+  },
+  {
+   "id": "exe:0788A5",
+   "speaker": "",
+   "box": "spell",
+   "jp": "竜族系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0788A5"
+   ],
+   "same": "exe:07883B"
+  },
+  {
+   "id": "exe:0788C5",
+   "speaker": "",
+   "box": "spell",
+   "jp": "ミサイル",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0788C5"
+   ]
+  },
+  {
+   "id": "exe:0788DA",
+   "speaker": "",
+   "box": "spell",
+   "jp": "マシン系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0788DA"
+   ]
+  },
+  {
+   "id": "exe:0788FA",
+   "speaker": "",
+   "box": "spell",
+   "jp": "ビーム",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0788FA"
+   ]
+  },
+  {
+   "id": "exe:07890F",
+   "speaker": "",
+   "box": "spell",
+   "jp": "マシン系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07890F"
+   ],
+   "same": "exe:0788DA"
+  },
+  {
+   "id": "exe:07892F",
+   "speaker": "",
+   "box": "spell",
+   "jp": "アトミックボム",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07892F"
+   ]
+  },
+  {
+   "id": "exe:078944",
+   "speaker": "",
+   "box": "spell",
+   "jp": "マシン系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078944"
+   ],
+   "same": "exe:0788DA"
+  },
+  {
+   "id": "exe:078964",
+   "speaker": "",
+   "box": "spell",
+   "jp": "観察",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078964"
+   ]
+  },
+  {
+   "id": "exe:078979",
+   "speaker": "",
+   "box": "spell",
+   "jp": "銃器系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078979"
+   ],
+   "same": "exe:07879C"
+  },
+  {
+   "id": "exe:078999",
+   "speaker": "",
+   "box": "spell",
+   "jp": "研究",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078999"
+   ]
+  },
+  {
+   "id": "exe:0789AE",
+   "speaker": "",
+   "box": "spell",
+   "jp": "銃器系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0789AE"
+   ],
+   "same": "exe:07879C"
+  },
+  {
+   "id": "exe:0789CE",
+   "speaker": "",
+   "box": "spell",
+   "jp": "実験",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0789CE"
+   ]
+  },
+  {
+   "id": "exe:0789E3",
+   "speaker": "",
+   "box": "spell",
+   "jp": "銃器系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0789E3"
+   ],
+   "same": "exe:07879C"
+  },
+  {
+   "id": "exe:078A03",
+   "speaker": "",
+   "box": "spell",
+   "jp": "キバ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078A03"
+   ]
+  },
+  {
+   "id": "exe:078A18",
+   "speaker": "",
+   "box": "spell",
+   "jp": "モンスター系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078A18"
+   ]
+  },
+  {
+   "id": "exe:078A38",
+   "speaker": "",
+   "box": "spell",
+   "jp": "吸血",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078A38"
+   ]
+  },
+  {
+   "id": "exe:078A4D",
+   "speaker": "",
+   "box": "spell",
+   "jp": "モンスター系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078A4D"
+   ],
+   "same": "exe:078A18"
+  },
+  {
+   "id": "exe:078A6D",
+   "speaker": "",
+   "box": "spell",
+   "jp": "毒霧",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078A6D"
+   ]
+  },
+  {
+   "id": "exe:078A82",
+   "speaker": "",
+   "box": "spell",
+   "jp": "モンスター系",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078A82"
+   ],
+   "same": "exe:078A18"
+  },
+  {
+   "id": "exe:078D88",
+   "speaker": "",
+   "box": "terrain",
+   "jp": "平地",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078D88"
+   ]
+  },
+  {
+   "id": "exe:078DAE",
+   "speaker": "",
+   "box": "terrain",
+   "jp": "草原",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078DAE"
+   ]
+  },
+  {
+   "id": "exe:078DD4",
+   "speaker": "",
+   "box": "terrain",
+   "jp": "荒れ地",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078DD4"
+   ]
+  },
+  {
+   "id": "exe:078DFA",
+   "speaker": "",
+   "box": "terrain",
+   "jp": "木",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078DFA"
+   ]
+  },
+  {
+   "id": "exe:078E20",
+   "speaker": "",
+   "box": "terrain",
+   "jp": "森",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078E20"
+   ]
+  },
+  {
+   "id": "exe:078E46",
+   "speaker": "",
+   "box": "terrain",
+   "jp": "川",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078E46"
+   ]
+  },
+  {
+   "id": "exe:078E6C",
+   "speaker": "",
+   "box": "terrain",
+   "jp": "浅瀬",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078E6C"
+   ]
+  },
+  {
+   "id": "exe:078E92",
+   "speaker": "",
+   "box": "terrain",
+   "jp": "橋",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078E92"
+   ]
+  },
+  {
+   "id": "exe:078EB8",
+   "speaker": "",
+   "box": "terrain",
+   "jp": "山",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078EB8"
+   ]
+  },
+  {
+   "id": "exe:078EDE",
+   "speaker": "",
+   "box": "terrain",
+   "jp": "地層",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078EDE"
+   ]
+  },
+  {
+   "id": "exe:078F04",
+   "speaker": "",
+   "box": "terrain",
+   "jp": "壁",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078F04"
+   ]
+  },
+  {
+   "id": "exe:078F2A",
+   "speaker": "",
+   "box": "terrain",
+   "jp": "銅像",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078F2A"
+   ]
+  },
+  {
+   "id": "exe:078F50",
+   "speaker": "",
+   "box": "terrain",
+   "jp": "空",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078F50"
+   ]
+  },
+  {
+   "id": "exe:078F76",
+   "speaker": "",
+   "box": "terrain",
+   "jp": "機体",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078F76"
+   ]
+  },
+  {
+   "id": "exe:078F9C",
+   "speaker": "",
+   "box": "terrain",
+   "jp": "吹き抜け",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078F9C"
+   ]
+  },
+  {
+   "id": "exe:078FC2",
+   "speaker": "",
+   "box": "terrain",
+   "jp": "深い穴",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078FC2"
+   ]
+  },
+  {
+   "id": "exe:078FE8",
+   "speaker": "",
+   "box": "terrain",
+   "jp": "ドラグーン",
+   "en": "",
+   "max": 20,
+   "at": [
+    "078FE8"
+   ]
+  },
+  {
+   "id": "exe:07900E",
+   "speaker": "",
+   "box": "terrain",
+   "jp": "岩盤",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07900E"
+   ]
+  },
+  {
+   "id": "exe:079034",
+   "speaker": "",
+   "box": "terrain",
+   "jp": "井戸",
+   "en": "",
+   "max": 20,
+   "at": [
+    "079034"
+   ]
+  },
+  {
+   "id": "exe:07905A",
+   "speaker": "",
+   "box": "terrain",
+   "jp": "柱",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07905A"
+   ]
+  },
+  {
+   "id": "exe:079080",
+   "speaker": "",
+   "box": "terrain",
+   "jp": "貯水池",
+   "en": "",
+   "max": 20,
+   "at": [
+    "079080"
+   ]
+  },
+  {
+   "id": "exe:0790A6",
+   "speaker": "",
+   "box": "terrain",
+   "jp": "砂漠",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0790A6"
+   ]
+  },
+  {
+   "id": "exe:0790CC",
+   "speaker": "",
+   "box": "terrain",
+   "jp": "建物",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0790CC"
+   ]
+  },
+  {
+   "id": "exe:0790F2",
+   "speaker": "",
+   "box": "terrain",
+   "jp": "床",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0790F2"
+   ]
+  },
+  {
+   "id": "exe:079118",
+   "speaker": "",
+   "box": "terrain",
+   "jp": "甲板",
+   "en": "",
+   "max": 20,
+   "at": [
+    "079118"
+   ]
+  },
+  {
+   "id": "exe:07913E",
+   "speaker": "",
+   "box": "terrain",
+   "jp": "玉座",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07913E"
+   ]
+  },
+  {
+   "id": "exe:079164",
+   "speaker": "",
+   "box": "terrain",
+   "jp": "機械",
+   "en": "",
+   "max": 20,
+   "at": [
+    "079164"
+   ]
+  },
+  {
+   "id": "exe:07918A",
+   "speaker": "",
+   "box": "terrain",
+   "jp": "しげみ",
+   "en": "",
+   "max": 20,
+   "at": [
+    "07918A"
+   ]
+  },
+  {
+   "id": "exe:0791B0",
+   "speaker": "",
+   "box": "terrain",
+   "jp": "はしご",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0791B0"
+   ]
+  },
+  {
+   "id": "exe:0791D6",
+   "speaker": "",
+   "box": "terrain",
+   "jp": "階段",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0791D6"
+   ]
+  },
+  {
+   "id": "exe:0791FC",
+   "speaker": "",
+   "box": "terrain",
+   "jp": "通気口",
+   "en": "",
+   "max": 20,
+   "at": [
+    "0791FC"
+   ]
+  },
+  {
+   "id": "exe:079222",
+   "speaker": "",
+   "box": "terrain",
+   "jp": "滝",
+   "en": "",
+   "max": 20,
+   "at": [
+    "079222"
+   ]
+  },
+  {
+   "id": "exe:092750",
+   "speaker": "",
+   "box": "system",
+   "jp": "ダメ",
+   "en": "",
+   "max": 23,
+   "at": [
+    "092750"
+   ]
+  },
+  {
+   "id": "exe:0927A0",
+   "speaker": "",
+   "box": "system",
+   "jp": "数が変",
+   "en": "",
+   "max": 15,
+   "at": [
+    "0927A0"
+   ]
+  },
+  {
+   "id": "exe:092808",
+   "speaker": "",
+   "box": "system",
+   "jp": "数が変",
+   "en": "",
+   "max": 7,
+   "at": [
+    "092808"
+   ],
+   "same": "exe:0927A0"
+  }
+ ]
+}

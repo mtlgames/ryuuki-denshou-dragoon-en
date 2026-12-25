@@ -18,7 +18,7 @@ After a fresh clone: `git config core.hooksPath tools/hooks`.
 - Tools, gitignored, this repo's own copies (version and URL in each `SOURCE.txt`; fetch with the skill's `fetch_emu.py`): `tools/pcsx/` (PCSX-Redux qa-3), `tools/bios/scph5500.bin` (psx-bios), `tools/mkpsxiso/` (v2.30), `tools/xdelta3/` (v3.1.0), `tools/armips/` (v0.11.0).
 - Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
 - Disc files: `tools/disc.py` (unpacks to `work/tree`), LZ: `tools/lzik.py`, images: `tools/tim.py`; `python -X utf8 tools/recon_check.py` re-checks `docs/re/`.
-- Text: `script/`. Tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
+- Text: `script/` (`python -X utf8 tools/extract.py`; script VM in `tools/vm.py`, codes in `tools/codec.py`). Tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
 
 ## Rulings
 - Edit source files (.py .lua .asm .tbl .json) only with the file-edit tool; scripts here read and analyse, never `.replace()` and write back.
