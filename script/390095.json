@@ -19,7 +19,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……んっ？",
-   "en": "",
+   "en": "...Hm?",
    "at": [
     "00B7"
    ],
@@ -46,7 +46,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "何か落ちてる……！",
-   "en": "",
+   "en": "Something's lying here...!",
    "at": [
     "00FE"
    ],
@@ -59,7 +59,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0]　[@]　セディは　[#40][I260][#70]を手に入れた！",
-   "en": "",
+   "en": "[!0]　[@]　Sedon got [#40][I260][#70]!",
    "at": [
     "0154"
    ],

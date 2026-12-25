@@ -5,7 +5,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]カレリア",
-   "en": "",
+   "en": "[!0][#50]Karelia",
    "at": [
     "013F"
    ],
@@ -91,7 +91,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]宿屋の女将メイミー",
-   "en": "",
+   "en": "[!0][#50]Innkeeper Mamie",
    "at": [
     "03EC"
    ],
@@ -265,7 +265,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]エミル",
-   "en": "",
+   "en": "[!0][#50]Emil",
    "at": [
     "0A73"
    ],
@@ -388,7 +388,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]ティーナ",
-   "en": "",
+   "en": "[!0][#50]Tina",
    "at": [
     "0EB7"
    ],
@@ -445,7 +445,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]ルシーネ",
-   "en": "",
+   "en": "[!0][#50]Lucine",
    "at": [
     "1081"
    ],
@@ -529,7 +529,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]ディファ",
-   "en": "",
+   "en": "[!0][#50]Difa",
    "at": [
     "1322"
    ],
@@ -617,7 +617,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]ウェルニー",
-   "en": "",
+   "en": "[!0][#50]Wernie",
    "at": [
     "15E1"
    ],
@@ -645,7 +645,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]星の道具屋エルル",
-   "en": "",
+   "en": "[!0][#50]Star Item Seller Elulu",
    "at": [
     "16D6"
    ],
@@ -702,7 +702,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]星の巫女ラーリィ",
-   "en": "",
+   "en": "[!0][#50]Star Priestess Lahry",
    "at": [
     "1897"
    ],
@@ -732,7 +732,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]星の巫女ジュリ",
-   "en": "",
+   "en": "[!0][#50]Star Priestess Juli",
    "at": [
     "1998"
    ],
@@ -758,7 +758,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]星の巫女ファイリ",
-   "en": "",
+   "en": "[!0][#50]Star Priestess Phylli",
    "at": [
     "1A5D"
    ],
@@ -786,7 +786,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]星の巫女ウェリー",
-   "en": "",
+   "en": "[!0][#50]Star Priestess Welly",
    "at": [
     "1B5C"
    ],
@@ -847,7 +847,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]メリー",
-   "en": "",
+   "en": "[!0][#50]Mary",
    "at": [
     "1D60"
    ],
@@ -1100,7 +1100,7 @@
    "speaker": "",
    "box": "title",
    "jp": "　　　星達の神殿　　　　",
-   "en": "",
+   "en": "    Temple of the Stars",
    "max": 24,
    "at": [
     "32E2"

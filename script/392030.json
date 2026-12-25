@@ -5,7 +5,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]船員ガータ",
-   "en": "",
+   "en": "[!0][#50]Sailor Garda",
    "at": [
     "0186"
    ],
@@ -149,7 +149,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]船員カーポ",
-   "en": "",
+   "en": "[!0][#50]Sailor Carpo",
    "at": [
     "05D8"
    ],
@@ -1044,7 +1044,7 @@
    "speaker": "",
    "box": "title",
    "jp": "　　　サンライズ号　　　",
-   "en": "",
+   "en": "          The Sunrise",
    "max": 24,
    "at": [
     "250A"

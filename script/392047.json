@@ -5,7 +5,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]デニス",
-   "en": "",
+   "en": "[!0][#50]Dennis",
    "at": [
     "0120"
    ],
@@ -60,7 +60,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]バギー",
-   "en": "",
+   "en": "[!0][#50]Buggy",
    "at": [
     "02C2"
    ],
@@ -872,7 +872,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]メリーナ",
-   "en": "",
+   "en": "[!0][#50]Merina",
    "at": [
     "1D4D"
    ],
@@ -931,7 +931,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]料理人カッポ",
-   "en": "",
+   "en": "[!0][#50]Chef Cappo",
    "at": [
     "1F47"
    ],
@@ -1087,7 +1087,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]解放軍兵士ジャムル",
-   "en": "",
+   "en": "[!0][#50]Liberator Jamul",
    "at": [
     "24CC"
    ],
@@ -1179,7 +1179,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]解放軍兵士ウェルド",
-   "en": "",
+   "en": "[!0][#50]Liberator Weld",
    "at": [
     "2835"
    ],
@@ -1307,7 +1307,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]解放軍兵士リネル",
-   "en": "",
+   "en": "[!0][#50]Liberator Linell",
    "at": [
     "2CB8"
    ],
@@ -1366,7 +1366,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]解放軍兵士ガゥホーク",
-   "en": "",
+   "en": "[!0][#50]Liberator Gawhawk",
    "at": [
     "2EAD"
    ],
@@ -1545,7 +1545,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]解放軍兵士ディーン",
-   "en": "",
+   "en": "[!0][#50]Liberator Dean",
    "at": [
     "34D9"
    ],
@@ -1695,7 +1695,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]解放軍兵士ディルス",
-   "en": "",
+   "en": "[!0][#50]Liberator Dils",
    "at": [
     "39F2"
    ],
@@ -2236,7 +2236,7 @@
    "speaker": "",
    "box": "title",
    "jp": "解放組織ソルフォルス本部",
-   "en": "",
+   "en": "  Solfors Headquarters",
    "max": 24,
    "at": [
     "512C"

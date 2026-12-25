@@ -141,7 +141,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "……………………。",
-   "en": "",
+   "en": "......",
    "at": [
     "074E"
    ],
@@ -377,7 +377,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……！！",
-   "en": "",
+   "en": "...!!",
    "at": [
     "0C4B"
    ],
@@ -690,7 +690,7 @@
    "speaker": "",
    "box": "title",
    "jp": "　　　天地の塔内部　　　",
-   "en": "",
+   "en": "  In Heaven-Earth Tower",
    "max": 24,
    "at": [
     "20CD"

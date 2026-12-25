@@ -139,7 +139,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国衛兵ガビット",
-   "en": "",
+   "en": "[!0][#50]Imperial Guard Gabbit",
    "at": [
     "0470"
    ],
@@ -713,7 +713,7 @@
    "speaker": "",
    "box": "title",
    "jp": "　帝国城塞見張りの塔　　",
-   "en": "",
+   "en": "    Fortress Watchtower",
    "max": 24,
    "at": [
     "184E"

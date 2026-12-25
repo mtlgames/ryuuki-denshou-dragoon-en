@@ -5,7 +5,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]この番号は、現在使われておりません！[@]※ＴＡＬＫ００９９",
-   "en": "",
+   "en": "[!0][#70]This number is not in service![@]*TALK0099",
    "at": [
     "0066"
    ],
@@ -18,7 +18,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!8][#70]かくして、",
-   "en": "",
+   "en": "[!8][#70]And so,",
    "at": [
     "0186"
    ],
@@ -58,7 +58,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!8][#70]セディの旅は終わった……。",
-   "en": "",
+   "en": "[!8][#70]Sedon's journey came to[n]an end...",
    "at": [
     "01A6"
    ],
@@ -99,7 +99,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!8][#70]まだ見ぬ世界は",
-   "en": "",
+   "en": "[!8][#70]The world he never saw",
    "at": [
     "0272"
    ],
@@ -126,7 +126,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!8][#70]遠い闇の彼方へと消え、",
-   "en": "",
+   "en": "[!8][#70]fades into distant darkness,",
    "at": [
     "028F"
    ],
@@ -153,7 +153,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!8][#70]小さな希望という名の魂は",
-   "en": "",
+   "en": "[!8][#70]and a small soul named Hope",
    "at": [
     "02B4"
    ],
@@ -180,7 +180,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!8][#70]永遠の眠りにつく……。",
-   "en": "",
+   "en": "[!8][#70]falls into eternal sleep...",
    "at": [
     "02DB"
    ],
@@ -207,7 +207,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!8][#70]そしてそれは、",
-   "en": "",
+   "en": "[!8][#70]And all of this",
    "at": [
     "039C"
    ],
@@ -234,7 +234,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!8][#70]ひとつの時代が終わろうとする",
-   "en": "",
+   "en": "[!8][#70]happened on the day an age",
    "at": [
     "03B9"
    ],
@@ -261,7 +261,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!8][#70]そんな日の出来事だった……。",
-   "en": "",
+   "en": "[!8][#70]was drawing to its close...",
    "at": [
     "03E4"
    ],

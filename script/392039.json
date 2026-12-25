@@ -59,7 +59,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "・・・・・・・！！！！",
-   "en": "",
+   "en": "...!!!!",
    "at": [
     "042E"
    ],
@@ -168,7 +168,7 @@
    "speaker": "",
    "box": "title",
    "jp": "　　　どこかの海岸　　　",
-   "en": "",
+   "en": "        Unknown Shore",
    "max": 24,
    "at": [
     "07B3"
@@ -179,7 +179,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0][#70]この番号は、現在使われておりません！[@]※ＴＡＬＫ２０３９",
-   "en": "",
+   "en": "[!0][#70]This number is not in service![@]*TALK2039",
    "at": [
     "0826"
    ],

@@ -5,7 +5,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]豪剣のジークハルト",
-   "en": "",
+   "en": "[!0][#50]Sieghart the Mighty Sword",
    "at": [
     "06B1"
    ],
@@ -35,7 +35,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]ディン",
-   "en": "",
+   "en": "[!0][#50]Din",
    "at": [
     "0781"
    ],
@@ -80,7 +80,7 @@
    "speaker": "",
    "box": "title",
    "jp": "　　豪剣ジークハルト　　",
-   "en": "",
+   "en": "  Mighty Sword Sieghart",
    "max": 24,
    "at": [
     "08DA"

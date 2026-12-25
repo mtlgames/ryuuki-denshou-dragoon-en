@@ -5,7 +5,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国兵サディオン",
-   "en": "",
+   "en": "[!0][#50]Imperial Soldier Sadion",
    "at": [
     "01B9"
    ],
@@ -209,7 +209,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国兵ガブルフィッド",
-   "en": "",
+   "en": "[!0][#50]Imperial Soldier Gablfid",
    "at": [
     "0897"
    ],
@@ -328,7 +328,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国兵ジバール",
-   "en": "",
+   "en": "[!0][#50]Imperial Soldier Jibal",
    "at": [
     "0CB1"
    ],
@@ -385,7 +385,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国兵ベスティーバ",
-   "en": "",
+   "en": "[!0][#50]Imperial Soldier Bestiva",
    "at": [
     "0E8B"
    ],
@@ -473,7 +473,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国兵ガンバッド",
-   "en": "",
+   "en": "[!0][#50]Imperial Soldier Gunbad",
    "at": [
     "1193"
    ],
@@ -590,7 +590,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国兵グインビード",
-   "en": "",
+   "en": "[!0][#50]Imperial Soldier Gwinbead",
    "at": [
     "1598"
    ],
@@ -1112,7 +1112,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国兵ユング",
-   "en": "",
+   "en": "[!0][#50]Imperial Soldier Jung",
    "at": [
     "2412"
    ],
@@ -1222,7 +1222,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]ビッド",
-   "en": "",
+   "en": "[!0][#50]Bidd",
    "at": [
     "26F7"
    ],
@@ -1372,7 +1372,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]カプリア",
-   "en": "",
+   "en": "[!0][#50]Capria",
    "at": [
     "2BF3"
    ],
@@ -1491,7 +1491,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]リリアン",
-   "en": "",
+   "en": "[!0][#50]Lillian",
    "at": [
     "2FE7"
    ],
@@ -1579,7 +1579,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]プリエラ",
-   "en": "",
+   "en": "[!0][#50]Priella",
    "at": [
     "32B9"
    ],
@@ -1698,7 +1698,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]ミニー",
-   "en": "",
+   "en": "[!0][#50]Minnie",
    "at": [
     "36A8"
    ],
@@ -1784,7 +1784,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]フェリスン",
-   "en": "",
+   "en": "[!0][#50]Ferrison",
    "at": [
     "3954"
    ],
@@ -1903,7 +1903,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]カーブル",
-   "en": "",
+   "en": "[!0][#50]Carble",
    "at": [
     "3D61"
    ],
@@ -2082,7 +2082,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]宿屋エリオーネ",
-   "en": "",
+   "en": "[!0][#50]Innkeeper Elione",
    "at": [
     "436A"
    ],
@@ -2466,7 +2466,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]パープル",
-   "en": "",
+   "en": "[!0][#50]Purple",
    "at": [
     "50F4"
    ],
@@ -2523,7 +2523,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国兵ビリッド",
-   "en": "",
+   "en": "[!0][#50]Imperial Soldier Bilid",
    "at": [
     "52D8"
    ],
@@ -2582,7 +2582,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]船員ハーミット",
-   "en": "",
+   "en": "[!0][#50]Sailor Hermit",
    "at": [
     "54CE"
    ],
@@ -2670,7 +2670,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]船員ザブール",
-   "en": "",
+   "en": "[!0][#50]Sailor Zaboul",
    "at": [
     "57DE"
    ],
@@ -2781,7 +2781,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]秘書エアランド",
-   "en": "",
+   "en": "[!0][#50]Secretary Airland",
    "at": [
     "5B13"
    ],
@@ -2836,7 +2836,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]秘書ポールビート",
-   "en": "",
+   "en": "[!0][#50]Secretary Paulbeat",
    "at": [
     "5CB1"
    ],
@@ -2866,7 +2866,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]カペット爺さん",
-   "en": "",
+   "en": "[!0][#50]Old Man Carpet",
    "at": [
     "5DE5"
    ],
@@ -2979,7 +2979,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]ウェルパーソン",
-   "en": "",
+   "en": "[!0][#50]Wellperson",
    "at": [
     "615A"
    ],
@@ -3417,7 +3417,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]神父ウラナス",
-   "en": "",
+   "en": "[!0][#50]Father Uranus",
    "at": [
     "6E0C"
    ],
@@ -3978,7 +3978,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]僧侶マキュル",
-   "en": "",
+   "en": "[!0][#50]Priest Macul",
    "at": [
     "7EBA"
    ],
@@ -4093,7 +4093,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]僧侶ホワイト",
-   "en": "",
+   "en": "[!0][#50]Priest White",
    "at": [
     "8250"
    ],
@@ -4148,7 +4148,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]酒場主人ガビル",
-   "en": "",
+   "en": "[!0][#50]Barkeep Gabill",
    "at": [
     "8410"
    ],
@@ -4263,7 +4263,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]店員ラパン",
-   "en": "",
+   "en": "[!0][#50]Clerk Lapin",
    "at": [
     "87E0"
    ],
@@ -4322,7 +4322,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]リーバ爺さん",
-   "en": "",
+   "en": "[!0][#50]Old Man Reba",
    "at": [
     "89C8"
    ],
@@ -4495,7 +4495,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]武器屋キルバン",
-   "en": "",
+   "en": "[!0][#50]Weapon Seller Kilban",
    "at": [
     "8E0A"
    ],
@@ -4610,7 +4610,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]防具屋マミティール",
-   "en": "",
+   "en": "[!0][#50]Armor Seller Mamitil",
    "at": [
     "91D3"
    ],
@@ -4723,7 +4723,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]道具屋ペティ",
-   "en": "",
+   "en": "[!0][#50]Item Seller Petty",
    "at": [
     "9580"
    ],
@@ -4836,7 +4836,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]カルク",
-   "en": "",
+   "en": "[!0][#50]Calc",
    "at": [
     "991A"
    ],
@@ -4866,7 +4866,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]銃器屋ガンバロック",
-   "en": "",
+   "en": "[!0][#50]Gun Seller Gunbarrock",
    "at": [
     "9A48"
    ],
@@ -4985,7 +4985,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]ハウェン",
-   "en": "",
+   "en": "[!0][#50]Hawen",
    "at": [
     "9E6C"
    ],
@@ -5042,7 +5042,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]ディゼン",
-   "en": "",
+   "en": "[!0][#50]Dizen",
    "at": [
     "A042"
    ],
@@ -5279,7 +5279,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]フェニー",
-   "en": "",
+   "en": "[!0][#50]Fenny",
    "at": [
     "A83E"
    ],

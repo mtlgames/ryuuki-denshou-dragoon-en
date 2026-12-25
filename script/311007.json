@@ -5,7 +5,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]ゲイト",
-   "en": "",
+   "en": "[!0][#50]Gate",
    "at": [
     "0889"
    ],
@@ -122,7 +122,7 @@
    "speaker": "",
    "box": "title",
    "jp": "対決！　謀略のランドール",
-   "en": "",
+   "en": "  Duel! Scheming Randall",
    "max": 24,
    "at": [
     "0B00"

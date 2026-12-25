@@ -5,7 +5,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]衛兵ジャリス",
-   "en": "",
+   "en": "[!0][#50]Guard Jaris",
    "at": [
     "014D"
    ],
@@ -35,7 +35,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]衛兵バスタン",
-   "en": "",
+   "en": "[!0][#50]Guard Bastan",
    "at": [
     "0263"
    ],
@@ -556,7 +556,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]召使いジーン",
-   "en": "",
+   "en": "[!0][#50]Servant Jean",
    "at": [
     "0F10"
    ],
@@ -613,7 +613,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]衛兵ジル",
-   "en": "",
+   "en": "[!0][#50]Guard Zill",
    "at": [
     "10F0"
    ],
@@ -670,7 +670,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]衛兵バドワルド",
-   "en": "",
+   "en": "[!0][#50]Guard Badwald",
    "at": [
     "12D4"
    ],
@@ -771,7 +771,7 @@
    "speaker": "",
    "box": "title",
    "jp": "　　ラファール宮殿　　　",
-   "en": "",
+   "en": "         Rafale Palace",
    "max": 24,
    "at": [
     "17BA"

@@ -17,3 +17,7 @@ D1-D9 are the owner's standing answers for unattended runs (harness prompt), not
 | D7 | 2026-12-26 | Existing saves or states | provide, none | None; build the debug tool. |
 | D8 | 2026-12-26 | Review agent | agent:model:effort | `antigravity:gemini-4-neon-high`, run with the skill's `review_agent.py`. |
 | D9 | 2026-12-26 | Publishing | agent, owner | Owner only: no `gh release create`, no visibility change. The run ends at a verified release zip. |
+| D10 | 2026-12-26 | Names the OVA's English release has | game romanisation, OVA release | OVA (ADV Films): Sedon, May, Millie, Layne, Bubb, Lilith, Raymond, Bashua, Gabriel. Follows D2. |
+| D11 | 2026-12-26 | 黄昏し週末 / 永遠の週末 | keep the "weekend", use "end of days" | Twilight Weekend / Eternal Weekend: 392067 explains that the war fell on a weekend, and the pun on 終末 is lost either way. |
+| D12 | 2026-12-26 | Kinship words as address (お兄ちゃん) | keep Japanese, English | English (Big Brother, Granny); name honorifics stay (D1). |
+| D13 | 2026-12-26 | Line breaks | translators, tool | The tool wraps (`batches.py arrange`); four rows a box is the limit, because a full box scrolls without waiting. |

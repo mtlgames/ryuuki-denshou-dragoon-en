@@ -1,0 +1,58 @@
+"""tools/batches.py: English is wrapped to its box and checked against this game's text format."""
+import unittest
+
+import batches
+import boxtext
+
+HERO = [(["セディ"], ["Sedon"], ["Sedy"])]
+
+
+class Wrap(unittest.TestCase):
+    def test_rows_fill_and_breaks_stay(self):
+        self.assertEqual(boxtext.wrap("word " * 9 + "end", 168), "word word word word word[n]word word word word end")
+        self.assertEqual(boxtext.wrap("One[n]Two", 168), "One[n]Two")
+
+    def test_no_short_last_row(self):
+        for row in boxtext.wrap("There is nothing here for you to see, so go", 168).split("[n]"):
+            self.assertGreater(len(row), 7)
+
+    def test_codes_are_not_split(self):
+        self.assertIn("[%-5H024]", boxtext.wrap("You have [%-5H024] gel " + "and more " * 5, 168))
+
+
+class Check(unittest.TestCase):
+    def setUp(self):
+        self.old = batches._limits
+        batches._limits = {"x": (168, 2)}
+
+    def tearDown(self):
+        batches._limits = self.old
+
+    def bad(self, jp, en):
+        e = {"id": "x", "jp": jp, "box": "dialogue"}
+        return batches.problems(e, batches.arrange(e, en), HERO)
+
+    def test_good(self):
+        self.assertEqual(self.bad("セディ、行こう！", "Let's go, Sedon!"), [])
+        self.assertEqual(self.bad("[!0]　はい[@]　いいえ", "[!0]　Yes[@]　No"), [])
+
+    def test_problems(self):
+        for jp, en, want in (
+                ("セディ、行こう！", "Let's go!", "Sedon"),
+                ("セディと、セディ", "Sedon and Sedy", "Sedy"),
+                ("[#40]剣[#70]だ", "It's a sword", "control codes"),
+                ("長い", "far too long " * 8, "the box holds 2"),
+                ("[!0]　はい[@]　いいえ", "[!0]Yes[@]No", "full-width spaces"),
+                ("[>]大[<]小", "[>]Big[<][n]small", "[<][@][n]"),
+        ):
+            with self.subTest(en=en):
+                self.assertIn(want, " / ".join(self.bad(jp, en)))
+
+    def test_title_is_centred_within_its_bytes(self):
+        e = {"id": "t", "jp": "　森　", "box": "title", "max": 24}
+        self.assertRegex(batches.arrange(e, "Mana Village"), r"^ +Mana Village$")
+        self.assertEqual(batches.arrange(e, "m" * 24), "m" * 24)
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -89,7 +89,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]ミュルフル",
-   "en": "",
+   "en": "[!0][#50]Mulful",
    "at": [
     "05B6"
    ],
@@ -320,7 +320,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]パティオン",
-   "en": "",
+   "en": "[!0][#50]Pation",
    "at": [
     "0CA8"
    ],
@@ -437,7 +437,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]ガーハイン",
-   "en": "",
+   "en": "[!0][#50]Garhein",
    "at": [
     "1085"
    ],
@@ -654,7 +654,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]キュル爺さん",
-   "en": "",
+   "en": "[!0][#50]Old Man Curl",
    "at": [
     "1762"
    ],
@@ -804,7 +804,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]ティルバ婆さん",
-   "en": "",
+   "en": "[!0][#50]Granny Tilba",
    "at": [
     "1C86"
    ],
@@ -923,7 +923,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国兵バルバッサ",
-   "en": "",
+   "en": "[!0][#50]Imperial Soldier Balbassa",
    "at": [
     "2090"
    ],
@@ -980,7 +980,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]プルエル",
-   "en": "",
+   "en": "[!0][#50]Pluel",
    "at": [
     "2261"
    ],
@@ -1351,7 +1351,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国兵ジャミング",
-   "en": "",
+   "en": "[!0][#50]Imperial Soldier Jamming",
    "at": [
     "2CAC"
    ],
@@ -1406,7 +1406,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国兵ディオス",
-   "en": "",
+   "en": "[!0][#50]Imperial Soldier Dios",
    "at": [
     "2E76"
    ],
@@ -1633,7 +1633,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]サリア",
-   "en": "",
+   "en": "[!0][#50]Salia",
    "at": [
     "352E"
    ],
@@ -1736,7 +1736,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]ティディール爺さん",
-   "en": "",
+   "en": "[!0][#50]Old Man Tideal",
    "at": [
     "388B"
    ],
@@ -1949,7 +1949,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国兵ランドモッブ",
-   "en": "",
+   "en": "[!0][#50]Imperial Soldier Randmob",
    "at": [
     "3FCC"
    ],
@@ -2091,7 +2091,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]ユリア",
-   "en": "",
+   "en": "[!0][#50]Julia",
    "at": [
     "4453"
    ],
@@ -2208,7 +2208,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国兵ギニア",
-   "en": "",
+   "en": "[!0][#50]Imperial Soldier Guinea",
    "at": [
     "47F5"
    ],
@@ -2267,7 +2267,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]メミール",
-   "en": "",
+   "en": "[!0][#50]Memille",
    "at": [
     "49FB"
    ],
@@ -2475,7 +2475,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国衛兵",
-   "en": "",
+   "en": "[!0][#50]Imperial Guard",
    "at": [
     "5089"
    ],
@@ -3205,7 +3205,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…………！！",
-   "en": "",
+   "en": "......!!",
    "at": [
     "7BBB"
    ],
@@ -3297,7 +3297,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]ごっつい傭兵",
-   "en": "",
+   "en": "[!0][#50]Burly Mercenary",
    "at": [
     "8525"
    ],
@@ -3511,7 +3511,7 @@
    "speaker": "ごっつい傭兵",
    "box": "dialogue",
    "jp": "…………………。",
-   "en": "",
+   "en": "......",
    "at": [
     "8A34"
    ],
@@ -4839,7 +4839,7 @@
    "speaker": "",
    "box": "title",
    "jp": "　ガルバード帝国城下　　",
-   "en": "",
+   "en": "    Galbard Castle Town",
    "max": 24,
    "at": [
     "B20E"

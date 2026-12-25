@@ -6,10 +6,12 @@ Exit 1 when a box has no measured row and shot, or an English text does not fit 
 Blind spot: a row the script draws in pieces (a text ending in [;] goes on in the next one) is checked piece by piece;
 a tour's WRAP lines (tools/debug/boxreport.py) show the ones that are too wide together.
 """
+import json
 import re
 import subprocess
 import sys
 from concurrent.futures import ProcessPoolExecutor
+from functools import lru_cache
 
 import codec
 import disc
@@ -26,13 +28,26 @@ DIALOGUE = (168, 264)  # px beside a portrait, and without one
 MEASURED = (48, 72, 96, 108, 144, 168, 192, 216, 240, 264, 276, 288, 360, 552, 576)
 
 
+NAMES = {"C": ("title",), "L": ("terrain",), "M": ("spell",), "N": ("party", "enemy"), "I": ("class-item",), "c": ("class-item",)}
+FIRST_ITEM = "exe:075B10"  # Copper Sword
+
+
+@lru_cache
+def widest(kind):
+    """The widest English name the code [I214], [N250] ... can insert. Classes and items share one area of the EXE."""
+    names = [e["en"].strip() for p in extract.SCRIPT.glob("*.json") if kind == "C" or p.stem == "exe"
+             for e in json.loads(p.read_text(encoding="utf-8"))["entries"] if e["box"] in NAMES[kind] and not e.get("same")
+             and not (kind == "I" and e["id"] < FIRST_ITEM) and not (kind == "c" and e["id"] >= FIRST_ITEM)]
+    return max(names, key=font.width) if all(names) else "W" * 20
+
+
 def plain(line):
     """The line as drawn: a number as its digits, an inserted name at its longest."""
     def token(m):
         if n := re.fullmatch(r"(?:%-?(\d))?H\d+", m[1]):
             return "0" * int(n[1] or 3)
         kind = re.match(r"([ILMNcC])\d", m[1])
-        return {"C": "W" * 24, "L": "W" * 16}.get(kind[1], "W" * 20) if kind else ""
+        return widest(kind[1]) if kind else ""
     return codec.TOKEN.sub(token, line)
 
 
@@ -65,12 +80,71 @@ def fits(row, px, scale=1):
     return xs[-1] <= (px if scale == 1 else last) and all(x <= last for x in xs[:-1])
 
 
-def boxes(entries_by_file):
-    """{entry id: (group, px)}; one group per width, since only the width wraps a row (the height just scrolls)."""
-    scripts, out = extract.scripts(), {}
-    names = [n for n in entries_by_file if n != "exe"]
+def wrap(text, px):
+    """text with [n] put in where a row is full; the breaks it has stay. A last row of one short word is avoided."""
+    out, scale = [], 1
+    for part in re.split(r"(\[n\]|\[@\])", text):
+        if part in ("[n]", "[@]"):
+            out.append(part)
+            continue
+        big = 2 if px >= PICTURE or scale == 2 or "[>]" in part else 1
+        rows = _fill(part, px, big)
+        if len(rows) > 1 and len(codec.TOKEN.sub("", rows[-1])) < 8:
+            for less in range(CELL, px // 3, CELL):
+                even = _fill(part, px - less, big)
+                if len(even) > len(rows):
+                    break
+                if len(codec.TOKEN.sub("", even[-1])) >= 8:
+                    rows = even
+                    break
+        out.append("[n]".join(rows))
+        for code in re.findall(r"\[([<>])\]", part):
+            scale = 2 if code == ">" else 1
+    return "".join(out)
+
+
+def _fill(text, px, scale):
+    rows = []
+    for word in re.split(r" (?![^\[]*\])", text):  # not the space of a [ ] token
+        if rows and fits(f"{rows[-1]} {word}", px, scale):
+            rows[-1] += " " + word
+        else:
+            rows.append(word)
+    return rows
+
+
+def found_windows(entries_by_file):
+    """{file: windows.windows of its script}"""
+    scripts, names = extract.scripts(), [n for n in entries_by_file if n != "exe"]
     with ProcessPoolExecutor(6) as pool:
-        found = dict(zip(names, pool.map(windows.windows, (scripts[int(n)] for n in names), chunksize=4)))
+        return dict(zip(names, pool.map(windows.windows, (scripts[int(n)] for n in names), chunksize=4)))
+
+
+def limits(entries_by_file):
+    """{entry id: (px, rows)} for script text: the rows a window holds under its name plate before it scrolls without
+    waiting for a button. A text the script repeats (`same`) gets the tightest of its places."""
+    found = found_windows(entries_by_file)
+    where, out = boxes(entries_by_file, found), {}
+    for name, entries in entries_by_file.items():
+        before = None
+        for e in entries:
+            if name != "exe" and e["id"] in where:
+                px, japanese = where[e["id"]][1], e["jp"].count("[n]") + 1
+                sizes = [s for s in found[name][int(e["at"][0], 16)] if s and s[0] >= min(px, DIALOGUE[0])]
+                plate = before is not None and before["box"] == "plate" and e["box"] != "plate"
+                rows = min(h for _, h in sizes) // CELL - plate if sizes else 4 if e["speaker"] else japanese
+                if e["box"] in ("plate", "title"):
+                    rows = 1
+                key = e.get("same") or e["id"]
+                old = out.get(key, (px, 99))
+                out[key] = min(px, old[0]), min(max(rows, japanese), old[1])
+            before = e
+    return out
+
+
+def boxes(entries_by_file, found=None):
+    """{entry id: (group, px)}; one group per width, since only the width wraps a row (the height just scrolls)."""
+    out, found = {}, found or found_windows(entries_by_file)
     for name, entries in entries_by_file.items():
         for e in entries:
             if e["box"] in ("debug", "save-title"):

@@ -5,7 +5,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]係官バーニャ",
-   "en": "",
+   "en": "[!0][#50]Officer Banya",
    "at": [
     "010C"
    ],
@@ -62,7 +62,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]サディ",
-   "en": "",
+   "en": "[!0][#50]Sadie",
    "at": [
     "02E0"
    ],
@@ -90,7 +90,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]ビアン",
-   "en": "",
+   "en": "[!0][#50]Bian",
    "at": [
     "03BC"
    ],
@@ -176,7 +176,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]ガーディン",
-   "en": "",
+   "en": "[!0][#50]Gardin",
    "at": [
     "066B"
    ],
@@ -351,7 +351,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]所長ガブリエフ",
-   "en": "",
+   "en": "[!0][#50]Director Gabrief",
    "at": [
     "0B9B"
    ],
@@ -593,7 +593,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]所員リーベック",
-   "en": "",
+   "en": "[!0][#50]Clerk Liebeck",
    "at": [
     "1260"
    ],
@@ -621,7 +621,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]ゴットベル",
-   "en": "",
+   "en": "[!0][#50]Gottbell",
    "at": [
     "1351"
    ],
@@ -680,7 +680,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]駐屯兵バッツ",
-   "en": "",
+   "en": "[!0][#50]Garrison Soldier Butz",
    "at": [
     "153F"
    ],
@@ -770,7 +770,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]船員ラディ",
-   "en": "",
+   "en": "[!0][#50]Sailor Laddy",
    "at": [
     "182D"
    ],
@@ -885,7 +885,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]駐在兵ガリム",
-   "en": "",
+   "en": "[!0][#50]Garrison Soldier Galim",
    "at": [
     "1BDA"
    ],
@@ -944,7 +944,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]駐在兵ノエル",
-   "en": "",
+   "en": "[!0][#50]Garrison Soldier Noel",
    "at": [
     "1DC8"
    ],
@@ -1034,7 +1034,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]駐在兵カークマイト",
-   "en": "",
+   "en": "[!0][#50]Garrison Soldier Kirk",
    "at": [
     "20CF"
    ],
@@ -1165,7 +1165,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]駐在兵隊長バーンウェイン",
-   "en": "",
+   "en": "[!0][#50]Garrison Captain Bernwein",
    "at": [
     "24C1"
    ],
@@ -1632,7 +1632,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]駐在兵ダディル",
-   "en": "",
+   "en": "[!0][#50]Garrison Soldier Dadill",
    "at": [
     "331C"
    ],
@@ -1758,7 +1758,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]駐在兵ジャンブ",
-   "en": "",
+   "en": "[!0][#50]Garrison Soldier Jamb",
    "at": [
     "376D"
    ],
@@ -1784,7 +1784,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]駐在兵ガルゼルブ",
-   "en": "",
+   "en": "[!0][#50]Garrison Soldier Galz",
    "at": [
     "3824"
    ],
@@ -1841,7 +1841,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]受け付けダーゼル",
-   "en": "",
+   "en": "[!0][#50]Receptionist Dazel",
    "at": [
     "39F8"
    ],
@@ -1898,7 +1898,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]船員ガムリア",
-   "en": "",
+   "en": "[!0][#50]Sailor Gamlia",
    "at": [
     "3BD4"
    ],
@@ -1955,7 +1955,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]交易所職員バニングス",
-   "en": "",
+   "en": "[!0][#50]Trading Clerk Bannings",
    "at": [
     "3D93"
    ],
@@ -2072,7 +2072,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]貿易商人ハワード",
-   "en": "",
+   "en": "[!0][#50]Trader Howard",
    "at": [
     "413D"
    ],
@@ -2133,7 +2133,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]ラッド",
-   "en": "",
+   "en": "[!0][#50]Ladd",
    "at": [
     "4347"
    ],
@@ -2190,7 +2190,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]マーリム",
-   "en": "",
+   "en": "[!0][#50]Marlim",
    "at": [
     "451B"
    ],
@@ -2247,7 +2247,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]カーチス",
-   "en": "",
+   "en": "[!0][#50]Curtis",
    "at": [
     "46F8"
    ],
@@ -2329,7 +2329,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]エニー",
-   "en": "",
+   "en": "[!0][#50]Annie",
    "at": [
     "4972"
    ],
@@ -2473,7 +2473,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]ナーバ",
-   "en": "",
+   "en": "[!0][#50]Narva",
    "at": [
     "4DD6"
    ],
@@ -2650,7 +2650,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]武器屋ガッド",
-   "en": "",
+   "en": "[!0][#50]Weapon Seller Gadd",
    "at": [
     "5343"
    ],
@@ -2709,7 +2709,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]道具屋ナーバス",
-   "en": "",
+   "en": "[!0][#50]Item Seller Nervous",
    "at": [
     "553C"
    ],
@@ -2768,7 +2768,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]冒険者ジャニール",
-   "en": "",
+   "en": "[!0][#50]Adventurer Janille",
    "at": [
     "575C"
    ],

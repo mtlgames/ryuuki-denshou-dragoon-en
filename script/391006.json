@@ -328,7 +328,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]男の声",
-   "en": "",
+   "en": "[!0][#50]Man's Voice",
    "at": [
     "0918"
    ],
@@ -383,7 +383,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国兵１",
-   "en": "",
+   "en": "[!0][#50]Imperial Soldier 1",
    "at": [
     "0E86"
    ],
@@ -413,7 +413,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国兵２",
-   "en": "",
+   "en": "[!0][#50]Imperial Soldier 2",
    "at": [
     "0F65"
    ],

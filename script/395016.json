@@ -61,7 +61,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]謎の少女",
-   "en": "",
+   "en": "[!0][#50]Mysterious Girl",
    "at": [
     "02F9"
    ],
@@ -1305,7 +1305,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝王ジェダイ＝ガルバード",
-   "en": "",
+   "en": "[!0][#50]Emperor Jedai Galbard",
    "at": [
     "2FF1"
    ],
@@ -2194,7 +2194,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]近衛兵ジジバル",
-   "en": "",
+   "en": "[!0][#50]Royal Guard Jijibal",
    "at": [
     "42EE"
    ],
@@ -2251,7 +2251,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]近衛兵ハーンバインド",
-   "en": "",
+   "en": "[!0][#50]Royal Guard Harnbind",
    "at": [
     "44B6"
    ],
@@ -2279,7 +2279,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]見張り兵カトラッシュ",
-   "en": "",
+   "en": "[!0][#50]Lookout Cutlass",
    "at": [
     "458D"
    ],
@@ -2307,7 +2307,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]見張り兵デディス",
-   "en": "",
+   "en": "[!0][#50]Lookout Dedis",
    "at": [
     "4684"
    ],
@@ -2362,7 +2362,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国衛兵フリード",
-   "en": "",
+   "en": "[!0][#50]Imperial Guard Fried",
    "at": [
     "484C"
    ],
@@ -2448,7 +2448,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]フリード",
-   "en": "",
+   "en": "[!0][#50]Fried",
    "at": [
     "4B0B"
    ],
@@ -2532,7 +2532,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]なるみ",
-   "en": "",
+   "en": "[!0][#50]Narumi",
    "at": [
     "4D4E"
    ],

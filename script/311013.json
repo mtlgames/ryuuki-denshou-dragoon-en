@@ -5,7 +5,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]キュイ",
-   "en": "",
+   "en": "[!0][#50]Kyui",
    "at": [
     "0884"
    ],
@@ -126,7 +126,7 @@
    "speaker": "",
    "box": "title",
    "jp": "　　　樹海での戦い　　　",
-   "en": "",
+   "en": "Battle in the Deep Wood",
    "max": 24,
    "at": [
     "0FA0"
@@ -137,7 +137,7 @@
    "speaker": "",
    "box": "title",
    "jp": "　　　闇に潜む魔獣　　　",
-   "en": "",
+   "en": "     Beasts in the Dark",
    "max": 24,
    "at": [
     "0FC0"

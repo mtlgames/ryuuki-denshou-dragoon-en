@@ -5,7 +5,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]リリス",
-   "en": "",
+   "en": "[!0][#50]Lilith",
    "at": [
     "0897"
    ],
@@ -62,7 +62,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]バシュア",
-   "en": "",
+   "en": "[!0][#50]Bashua",
    "at": [
     "0DCC"
    ],
@@ -181,7 +181,7 @@
    "speaker": "",
    "box": "title",
    "jp": "　　　　不穏な影　　　　",
-   "en": "",
+   "en": "        Ominous Shadow",
    "max": 24,
    "at": [
     "10CB"
@@ -192,7 +192,7 @@
    "speaker": "",
    "box": "title",
    "jp": "対決！　暗黒の男バシュア",
-   "en": "",
+   "en": "  Duel! Dark Man Bashua",
    "max": 24,
    "at": [
     "10EB"

@@ -1099,7 +1099,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国衛兵バルドアーツ",
-   "en": "",
+   "en": "[!0][#50]Imperial Guard Baldarts",
    "at": [
     "30E1"
    ],
@@ -1158,7 +1158,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国衛兵ビリースン",
-   "en": "",
+   "en": "[!0][#50]Imperial Guard Billieson",
    "at": [
     "32DD"
    ],
@@ -1188,7 +1188,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国衛兵ヴィブパーズ",
-   "en": "",
+   "en": "[!0][#50]Imperial Guard Vibpers",
    "at": [
     "33F2"
    ],
@@ -2170,7 +2170,7 @@
    "speaker": "",
    "box": "title",
    "jp": "　ガルバード帝国城塞　　",
-   "en": "",
+   "en": "      Galbard Fortress",
    "max": 24,
    "at": [
     "7127"

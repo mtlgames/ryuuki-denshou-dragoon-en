@@ -5,7 +5,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝王ジェダイ",
-   "en": "",
+   "en": "[!0][#50]Emperor Jedai",
    "at": [
     "0557"
    ],
@@ -236,7 +236,7 @@
    "speaker": "",
    "box": "title",
    "jp": "　　　悲しき帝王　　　　",
-   "en": "",
+   "en": "  The Sorrowful Emperor",
    "max": 24,
    "at": [
     "0A5B"

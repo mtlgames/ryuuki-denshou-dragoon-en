@@ -4,6 +4,8 @@ In a tour (tools/debug/boxtour.py) a line that wraps by itself means a wrong lim
 screen is text the extractor missed.
 """
 import re
+from bisect import bisect_right
+from concurrent.futures import ProcessPoolExecutor
 
 import boxtext
 import codec
@@ -18,17 +20,11 @@ TORTURE = "".join(chr(c) for c in range(0x21, 0x7F) if chr(c) not in "[]") + "  
 
 def fill(start, width):
     """start, then filler, as long as it draws inside width."""
-    text = start
-    while text and font.width(text) > width:
-        text = text[:-1]
-    best = text
-    for c in FILL * 9:
-        text += c
-        if font.width(text) > width:
-            break
-        if boxtext.fits(text, width):
-            best = text
-    return best
+    text = start + FILL * 9
+    n = bisect_right(range(len(text) + 1), width, key=lambda n: font.width(text[:n])) - 1
+    while n > len(start) and not boxtext.fits(text[:n], width):
+        n -= 1
+    return text[:n]
 
 
 def row_marker(line, start, width, box, scale):
@@ -65,13 +61,19 @@ def growth(rows):
     return sum(len(codec.encode(t, english=True)) - len(codec.encode(e["jp"])) for e, t in rows)
 
 
+def file_texts(job):
+    """[(entry, marker)] of one file, its rows as full as the script buffer allows. room: bytes free, None = no limit."""
+    rows, room = job
+    for limit in (999, 168, 100, 0):
+        out = [(e, marker(e, min(limit, px), px)) for e, px in rows]
+        if room is None or growth(out) <= room:
+            break
+    return out
+
+
 def texts(entries):
     room = {str(fid): insert.LIMIT - len(d) for fid, d in extract.scripts().items()}
-    where, out = boxtext.boxes(entries), {}
-    for name, es in entries.items():
-        for limit in (999, 168, 100, 0):
-            rows = [(e, marker(e, min(limit, where[e["id"]][1]), where[e["id"]][1])) for e in es if e["id"] in where]
-            if name not in room or growth(rows) <= room[name]:
-                break
-        out[name] = rows
-    return out
+    where = boxtext.boxes(entries)
+    jobs = [([(e, where[e["id"]][1]) for e in es if e["id"] in where], room.get(name)) for name, es in entries.items()]
+    with ProcessPoolExecutor(8) as pool:
+        return dict(zip(entries, pool.map(file_texts, jobs)))

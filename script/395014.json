@@ -5,7 +5,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国衛兵ガルバ",
-   "en": "",
+   "en": "[!0][#50]Imperial Guard Galba",
    "at": [
     "013B"
    ],
@@ -66,7 +66,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国兵リガー",
-   "en": "",
+   "en": "[!0][#50]Imperial Soldier Rigger",
    "at": [
     "036F"
    ],
@@ -125,7 +125,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国衛兵カチュオン",
-   "en": "",
+   "en": "[!0][#50]Imperial Guard Cachuon",
    "at": [
     "0578"
    ],
@@ -153,7 +153,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国兵オーウィッド",
-   "en": "",
+   "en": "[!0][#50]Imperial Soldier Owid",
    "at": [
     "065C"
    ],
@@ -243,7 +243,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国銃兵ルガール",
-   "en": "",
+   "en": "[!0][#50]Imperial Gunman Lugal",
    "at": [
     "0994"
    ],
@@ -302,7 +302,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国魔術師ガープ",
-   "en": "",
+   "en": "[!0][#50]Imperial Sorcerer Garp",
    "at": [
     "0BA4"
    ],
@@ -363,7 +363,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国兵デスハワード",
-   "en": "",
+   "en": "[!0][#50]Imperial Soldier Howard",
    "at": [
     "0DF0"
    ],
@@ -480,7 +480,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国衛兵カプル",
-   "en": "",
+   "en": "[!0][#50]Imperial Guard Capule",
    "at": [
     "11C8"
    ],
@@ -535,7 +535,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国衛兵エスピード",
-   "en": "",
+   "en": "[!0][#50]Imperial Guard Espeed",
    "at": [
     "136C"
    ],
@@ -592,7 +592,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国衛兵ハミッド",
-   "en": "",
+   "en": "[!0][#50]Imperial Guard Hamid",
    "at": [
     "1545"
    ],
@@ -678,7 +678,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国衛兵ジドール",
-   "en": "",
+   "en": "[!0][#50]Imperial Guard Jidol",
    "at": [
     "17EB"
    ],
@@ -737,7 +737,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国衛兵ジュピタ",
-   "en": "",
+   "en": "[!0][#50]Imperial Guard Jupiter",
    "at": [
     "1A06"
    ],
@@ -825,7 +825,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国衛兵サタン",
-   "en": "",
+   "en": "[!0][#50]Imperial Guard Satan",
    "at": [
     "1CF8"
    ],
@@ -882,7 +882,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国衛兵ハデス",
-   "en": "",
+   "en": "[!0][#50]Imperial Guard Hades",
    "at": [
     "1ED7"
    ],
@@ -941,7 +941,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]侍女ガーナ",
-   "en": "",
+   "en": "[!0][#50]Maid Garna",
    "at": [
     "20DB"
    ],
@@ -969,7 +969,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]侍女エリィ",
-   "en": "",
+   "en": "[!0][#50]Maid Elly",
    "at": [
     "21D3"
    ],
@@ -1028,7 +1028,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]侍女ハミルン",
-   "en": "",
+   "en": "[!0][#50]Maid Hamelin",
    "at": [
     "23BF"
    ],
@@ -1085,7 +1085,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国衛兵ジード",
-   "en": "",
+   "en": "[!0][#50]Imperial Guard Zeed",
    "at": [
     "2584"
    ],
@@ -1140,7 +1140,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]秘書ディルス",
-   "en": "",
+   "en": "[!0][#50]Secretary Dils",
    "at": [
     "2736"
    ],
@@ -1168,7 +1168,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]秘書ハウゼン",
-   "en": "",
+   "en": "[!0][#50]Secretary Hausen",
    "at": [
     "2825"
    ],
@@ -1229,7 +1229,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国兵ファルス",
-   "en": "",
+   "en": "[!0][#50]Imperial Soldier Falus",
    "at": [
     "2A4F"
    ],
@@ -1290,7 +1290,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国衛兵ガルバック",
-   "en": "",
+   "en": "[!0][#50]Imperial Guard Galback",
    "at": [
     "2CA7"
    ],
@@ -1316,7 +1316,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]騎士ガーディー",
-   "en": "",
+   "en": "[!0][#50]Knight Gardy",
    "at": [
     "2D73"
    ],
@@ -1344,7 +1344,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]騎士リッド",
-   "en": "",
+   "en": "[!0][#50]Knight Lid",
    "at": [
     "2E75"
    ],
@@ -1403,7 +1403,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国衛兵ガブス",
-   "en": "",
+   "en": "[!0][#50]Imperial Guard Gabs",
    "at": [
     "305E"
    ],
@@ -1431,7 +1431,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]騎士団隊長バイウェル",
-   "en": "",
+   "en": "[!0][#50]Knight Captain Biwell",
    "at": [
     "3155"
    ],
@@ -1755,7 +1755,7 @@
    "speaker": "騎士団隊長バイウェル",
    "box": "dialogue",
    "jp": "…………？？？",
-   "en": "",
+   "en": "......???",
    "at": [
     "38BF"
    ],
@@ -1811,7 +1811,7 @@
    "speaker": "騎士団隊長バイウェル",
    "box": "dialogue",
    "jp": "…………………？？？？？？",
-   "en": "",
+   "en": "......??????",
    "at": [
     "3A0D"
    ],
@@ -1987,7 +1987,7 @@
    "speaker": "騎士団隊長バイウェル",
    "box": "dialogue",
    "jp": "…………………………。",
-   "en": "",
+   "en": "......",
    "at": [
     "3E39"
    ],
@@ -2611,7 +2611,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国衛兵ビルゲル",
-   "en": "",
+   "en": "[!0][#50]Imperial Guard Bilgel",
    "at": [
     "4ED8"
    ],
@@ -3657,7 +3657,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国衛兵ジルバーン",
-   "en": "",
+   "en": "[!0][#50]Imperial Guard Jilburn",
    "at": [
     "6AD3"
    ],
@@ -4299,7 +4299,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "………？？？？？？",
-   "en": "",
+   "en": "...??????",
    "at": [
     "7D70"
    ],
@@ -4397,7 +4397,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国衛兵ウルディアス",
-   "en": "",
+   "en": "[!0][#50]Imperial Guard Urdias",
    "at": [
     "807F"
    ],
@@ -4981,7 +4981,7 @@
    "speaker": "帝国衛兵ウルディアス",
    "box": "dialogue",
    "jp": "………！！！！！",
-   "en": "",
+   "en": "...!!!!!",
    "at": [
     "9261"
    ],
@@ -5303,7 +5303,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国兵ザッド",
-   "en": "",
+   "en": "[!0][#50]Imperial Soldier Zad",
    "at": [
     "9B61"
    ],
@@ -5740,7 +5740,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国兵ガルバック",
-   "en": "",
+   "en": "[!0][#50]Imperial Soldier Galback",
    "at": [
     "A992"
    ],
@@ -5810,7 +5810,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]伝令兵",
-   "en": "",
+   "en": "[!0][#50]Messenger",
    "at": [
     "BAA1"
    ],
@@ -5852,7 +5852,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……………？？",
-   "en": "",
+   "en": "......??",
    "at": [
     "BB7D"
    ],
@@ -6062,7 +6062,7 @@
    "speaker": "",
    "box": "title",
    "jp": "　ガルバード城塞内部　　",
-   "en": "",
+   "en": "Inside Galbard Fortress",
    "max": 24,
    "at": [
     "BFE9"

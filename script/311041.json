@@ -5,7 +5,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]ドゥフト",
-   "en": "",
+   "en": "[!0][#50]Duft",
    "at": [
     "0633"
    ],
@@ -33,7 +33,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]メル",
-   "en": "",
+   "en": "[!0][#50]Mel",
    "at": [
     "06DB"
    ],
@@ -148,7 +148,7 @@
    "speaker": "",
    "box": "title",
    "jp": "　　　大魔導の影　　　　",
-   "en": "",
+   "en": "  Shadow of the Archmage",
    "max": 24,
    "at": [
     "0961"

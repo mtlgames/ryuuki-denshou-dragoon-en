@@ -137,7 +137,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国兵ガディアル",
-   "en": "",
+   "en": "[!0][#50]Imperial Soldier Gadial",
    "at": [
     "04E3"
    ],
@@ -167,7 +167,7 @@
    "speaker": "",
    "box": "title",
    "jp": "　　　城塞ドラグーン　　",
-   "en": "",
+   "en": "      Fortress Dragoon",
    "max": 24,
    "at": [
     "05A7"

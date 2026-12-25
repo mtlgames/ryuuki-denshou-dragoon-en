@@ -1,4 +1,5 @@
 """Phase 5: the English font, the letter-pair engine (asm/text.asm) and strings put back into scripts at any length."""
+import os
 import struct
 import tempfile
 import unittest
@@ -89,7 +90,10 @@ class Boxes(unittest.TestCase):
         where = {"a": ("w168", 168), "p": ("w552", 552)}
         bad = lambda i, en: len(list(boxtext.problems({"x": [(entry(i), en)]}, where)))  # noqa: E731
         self.assertEqual([bad("a", "m" * 28), bad("a", "m" * 29), bad("a", "ok[n]" + "m" * 29)], [0, 1, 1])
-        self.assertEqual([bad("a", "[I250] is " + "m" * 4), bad("a", "[I250] is " + "m" * 5)], [0, 1])
+        name = boxtext.widest("I")  # an inserted item name counts at its widest
+        self.assertEqual(bad("a", f"{name}[n]" + "m" * 28), 0)
+        self.assertEqual(boxtext.plain("[I250]"), name)
+        self.assertEqual([bad("a", "[I250]"), bad("a", "[I250]" + "m" * 28)], [0, 1])
         self.assertEqual([bad("p", "m" * 44), bad("p", "m" * 46), bad("p", "[>]Hi[<][n]you")], [0, 1, 1])
 
 
@@ -120,8 +124,9 @@ class Game(unittest.TestCase):
     def test_every_script_keeps_its_code(self):
         texts = marker.texts(build.committed())
         jobs = [(f, d, texts[str(f)]) for f, d in extract.scripts().items() if texts.get(str(f))]
-        with ProcessPoolExecutor(6) as pool:
-            self.assertEqual([f for f, ok in pool.map(relocated, jobs, chunksize=4) if not ok], [])
+        jobs.sort(key=lambda job: -len(job[1]))  # the longest first, so no worker ends alone
+        with ProcessPoolExecutor(min(12, max(2, (os.cpu_count() or 4) - 4))) as pool:
+            self.assertEqual([f for f, ok in pool.map(relocated, jobs) if not ok], [])
 
     def test_archive_replace(self):
         archive = (disc.unpack() / "RYUKI.BIN").read_bytes()

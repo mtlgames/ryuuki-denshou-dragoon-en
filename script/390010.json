@@ -5,7 +5,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#66]　おまけドラマを再生します・・・",
-   "en": "",
+   "en": "[!0][#66]　Now playing the bonus drama...",
    "at": [
     "0062"
    ],
@@ -18,7 +18,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!4][#50]それは、幾多の困難を乗り越え結ばれた２人の、[n][!0]　",
-   "en": "",
+   "en": "[!4][#50]This is the story of two who were joined[n][!0]　after overcoming countless hardships.",
    "at": [
     "0186",
     "01C3"
@@ -33,7 +33,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!3][#50]美しくも険しい、愛の物語である・・・。",
-   "en": "",
+   "en": "[!3][#50]A tale of love, beautiful and harsh...",
    "at": [
     "01D8"
    ],

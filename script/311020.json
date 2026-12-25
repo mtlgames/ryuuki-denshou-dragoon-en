@@ -63,7 +63,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]ガモン",
-   "en": "",
+   "en": "[!0][#50]Gamon",
    "at": [
     "0D6F"
    ],
@@ -180,7 +180,7 @@
    "speaker": "",
    "box": "title",
    "jp": "　　　山賊との戦い　　　",
-   "en": "",
+   "en": "    Battle with Bandits",
    "max": 24,
    "at": [
     "1061"
@@ -191,7 +191,7 @@
    "speaker": "",
    "box": "title",
    "jp": "　　獣を操りしもの　　　",
-   "en": "",
+   "en": "  He Who Commands Beasts",
    "max": 24,
    "at": [
     "1081"

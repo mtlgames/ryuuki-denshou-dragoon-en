@@ -192,7 +192,7 @@
    "speaker": "",
    "box": "save-title",
    "jp": "竜機伝承　ＤＲＡＧＯＯＮ　　　　　　",
-   "en": "",
+   "en": "Ryuuki Denshou - Dragoon",
    "max": 63,
    "at": [
     "069E98"
@@ -203,7 +203,7 @@
    "speaker": "",
    "box": "party",
    "jp": "セディ",
-   "en": "",
+   "en": "Sedon",
    "max": 20,
    "at": [
     "06AF3D"
@@ -214,7 +214,7 @@
    "speaker": "",
    "box": "party",
    "jp": "ミュウ",
-   "en": "",
+   "en": "May",
    "max": 20,
    "at": [
     "06AF89"
@@ -225,7 +225,7 @@
    "speaker": "",
    "box": "party",
    "jp": "ミリィ",
-   "en": "",
+   "en": "Millie",
    "max": 20,
    "at": [
     "06AFD5"
@@ -236,7 +236,7 @@
    "speaker": "",
    "box": "party",
    "jp": "レイン",
-   "en": "",
+   "en": "Layne",
    "max": 20,
    "at": [
     "06B021"
@@ -247,7 +247,7 @@
    "speaker": "",
    "box": "party",
    "jp": "ゲイト",
-   "en": "",
+   "en": "Gate",
    "max": 20,
    "at": [
     "06B06D"
@@ -258,7 +258,7 @@
    "speaker": "",
    "box": "party",
    "jp": "リリス",
-   "en": "",
+   "en": "Lilith",
    "max": 20,
    "at": [
     "06B0B9"
@@ -269,7 +269,7 @@
    "speaker": "",
    "box": "party",
    "jp": "バブレート",
-   "en": "",
+   "en": "Bubbrett",
    "max": 20,
    "at": [
     "06B105"
@@ -280,7 +280,7 @@
    "speaker": "",
    "box": "party",
    "jp": "シルバ",
-   "en": "",
+   "en": "Silva",
    "max": 20,
    "at": [
     "06B151"
@@ -291,7 +291,7 @@
    "speaker": "",
    "box": "party",
    "jp": "キュイ",
-   "en": "",
+   "en": "Kyui",
    "max": 20,
    "at": [
     "06B19D"
@@ -314,7 +314,7 @@
    "speaker": "",
    "box": "party",
    "jp": "ジェノア",
-   "en": "",
+   "en": "Genoa",
    "max": 20,
    "at": [
     "06B235"
@@ -325,7 +325,7 @@
    "speaker": "",
    "box": "party",
    "jp": "ディン",
-   "en": "",
+   "en": "Din",
    "max": 20,
    "at": [
     "06B281"
@@ -336,7 +336,7 @@
    "speaker": "",
    "box": "party",
    "jp": "メル",
-   "en": "",
+   "en": "Mel",
    "max": 20,
    "at": [
     "06B2CD"
@@ -347,7 +347,7 @@
    "speaker": "",
    "box": "party",
    "jp": "バシュア",
-   "en": "",
+   "en": "Bashua",
    "max": 20,
    "at": [
     "06B319"
@@ -358,7 +358,7 @@
    "speaker": "",
    "box": "party",
    "jp": "マール",
-   "en": "",
+   "en": "Marl",
    "max": 20,
    "at": [
     "06B365"
@@ -369,7 +369,7 @@
    "speaker": "",
    "box": "party",
    "jp": "プティル",
-   "en": "",
+   "en": "Petil",
    "max": 20,
    "at": [
     "06B3B1"
@@ -380,7 +380,7 @@
    "speaker": "",
    "box": "party",
    "jp": "ダミー",
-   "en": "",
+   "en": "Dummy",
    "max": 20,
    "at": [
     "06B3FD"
@@ -427,7 +427,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "謎の兵士１",
-   "en": "",
+   "en": "Mystery Soldier 1",
    "max": 20,
    "at": [
     "06BC4D"
@@ -438,7 +438,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "謎の兵士２",
-   "en": "",
+   "en": "Mystery Soldier 2",
    "max": 20,
    "at": [
     "06BC99"
@@ -449,7 +449,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "雪オオカミ",
-   "en": "",
+   "en": "Snow Wolf",
    "max": 20,
    "at": [
     "06BD31"
@@ -484,7 +484,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "群れのボス",
-   "en": "",
+   "en": "Pack Leader",
    "max": 20,
    "at": [
     "06BE15"
@@ -555,7 +555,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "魔獣",
-   "en": "",
+   "en": "Demon Beast",
    "max": 20,
    "at": [
     "06C029"
@@ -626,7 +626,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "剣士",
-   "en": "",
+   "en": "Swordsman",
    "max": 20,
    "at": [
     "06C23D"
@@ -649,7 +649,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "騎士",
-   "en": "",
+   "en": "Knight",
    "max": 20,
    "at": [
     "06C2D5"
@@ -672,7 +672,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "僧侶",
-   "en": "",
+   "en": "Priest",
    "max": 20,
    "at": [
     "06C36D"
@@ -731,7 +731,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "魔法使い",
-   "en": "",
+   "en": "Magician",
    "max": 20,
    "at": [
     "06C4E9"
@@ -754,7 +754,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "弓兵",
-   "en": "",
+   "en": "Bowman",
    "max": 20,
    "at": [
     "06C581"
@@ -897,7 +897,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "アークランド",
-   "en": "",
+   "en": "Arkland",
    "max": 20,
    "at": [
     "06C95D"
@@ -908,7 +908,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "暗殺者",
-   "en": "",
+   "en": "Assassin",
    "max": 20,
    "at": [
     "06C9F5"
@@ -1027,7 +1027,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "投石兵",
-   "en": "",
+   "en": "Stone Thrower",
    "max": 20,
    "at": [
     "06CD39"
@@ -1086,7 +1086,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "司祭",
-   "en": "",
+   "en": "High Priest",
    "max": 20,
    "at": [
     "06CEB5"
@@ -1109,7 +1109,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "魔導師",
-   "en": "",
+   "en": "Mage",
    "max": 20,
    "at": [
     "06CF99"
@@ -1216,7 +1216,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "ランドール",
-   "en": "",
+   "en": "Randall",
    "max": 20,
    "at": [
     "06D245"
@@ -1299,7 +1299,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "盗賊",
-   "en": "",
+   "en": "Thief",
    "max": 20,
    "at": [
     "06D4A5"
@@ -1430,7 +1430,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "盗賊団首領",
-   "en": "",
+   "en": "Thief Leader",
    "max": 20,
    "at": [
     "06D7E9"
@@ -1573,7 +1573,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "隊長",
-   "en": "",
+   "en": "Captain",
    "max": 20,
    "at": [
     "06DBC5"
@@ -1584,7 +1584,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "オーク",
-   "en": "",
+   "en": "Orc",
    "max": 20,
    "at": [
     "06DC5D"
@@ -1895,7 +1895,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "オーガウルフ",
-   "en": "",
+   "en": "Ogre Wolf",
    "max": 20,
    "at": [
     "06E461"
@@ -1906,7 +1906,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "デスクロー",
-   "en": "",
+   "en": "Death Claw",
    "max": 20,
    "at": [
     "06E4AD"
@@ -1941,7 +1941,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "ゾンビ",
-   "en": "",
+   "en": "Zombie",
    "max": 20,
    "at": [
     "06E591"
@@ -1976,7 +1976,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "グール",
-   "en": "",
+   "en": "Ghoul",
    "max": 20,
    "at": [
     "06E675"
@@ -2023,7 +2023,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "ゴースト",
-   "en": "",
+   "en": "Ghost",
    "max": 20,
    "at": [
     "06E7A5"
@@ -2034,7 +2034,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "ポルターガイスト",
-   "en": "",
+   "en": "Poltergeist",
    "max": 20,
    "at": [
     "06E7F1"
@@ -2117,7 +2117,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "キラーバット",
-   "en": "",
+   "en": "Killer Bat",
    "max": 20,
    "at": [
     "06EA51"
@@ -2128,7 +2128,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "ブラックバット",
-   "en": "",
+   "en": "Black Bat",
    "max": 20,
    "at": [
     "06EA9D"
@@ -2175,7 +2175,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "コウモリ",
-   "en": "",
+   "en": "Bat",
    "max": 20,
    "at": [
     "06EC19"
@@ -2270,7 +2270,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "キュイ",
-   "en": "",
+   "en": "Kyui",
    "max": 20,
    "at": [
     "06EEC5"
@@ -2281,7 +2281,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "ドルイド",
-   "en": "",
+   "en": "Druid",
    "max": 20,
    "at": [
     "06EF5D"
@@ -2340,7 +2340,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "傭兵",
-   "en": "",
+   "en": "Mercenary",
    "max": 20,
    "at": [
     "06F0D9"
@@ -2555,7 +2555,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "バシュア",
-   "en": "",
+   "en": "Bashua",
    "max": 20,
    "at": [
     "06F631"
@@ -2746,7 +2746,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "ジークハルト",
-   "en": "",
+   "en": "Sieghart",
    "max": 20,
    "at": [
     "06FB3D"
@@ -3009,7 +3009,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "ガモン",
-   "en": "",
+   "en": "Gamon",
    "max": 20,
    "at": [
     "070211"
@@ -3476,7 +3476,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "戦士",
-   "en": "",
+   "en": "Warrior",
    "max": 20,
    "at": [
     "070ED5"
@@ -3907,7 +3907,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "アルファ",
-   "en": "",
+   "en": "Alpha",
    "max": 20,
    "at": [
     "071A1D"
@@ -3918,7 +3918,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "ガンナー",
-   "en": "",
+   "en": "Gunner",
    "max": 20,
    "at": [
     "071AB5"
@@ -3929,7 +3929,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "砲兵",
-   "en": "",
+   "en": "Artilleryman",
    "max": 20,
    "at": [
     "071B01"
@@ -4168,7 +4168,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "召喚師",
-   "en": "",
+   "en": "Summoner",
    "max": 20,
    "at": [
     "07213D"
@@ -4227,7 +4227,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "ドゥフト",
-   "en": "",
+   "en": "Duft",
    "max": 20,
    "at": [
     "0722B9"
@@ -4250,7 +4250,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "アルシュ",
-   "en": "",
+   "en": "Arche",
    "max": 20,
    "at": [
     "07239D"
@@ -4321,7 +4321,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "アルシュγ",
-   "en": "",
+   "en": "Arche Gamma",
    "max": 20,
    "at": [
     "072565"
@@ -4332,7 +4332,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "アルシュβ",
-   "en": "",
+   "en": "Arche Beta",
    "max": 20,
    "at": [
     "0725B1"
@@ -4367,7 +4367,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "アポステル",
-   "en": "",
+   "en": "Apostel",
    "max": 20,
    "at": [
     "072695"
@@ -4378,7 +4378,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "ゴスペル",
-   "en": "",
+   "en": "Gospel",
    "max": 20,
    "at": [
     "0726E1"
@@ -4401,7 +4401,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "ムッターゴッテス",
-   "en": "",
+   "en": "Muttergottes",
    "max": 20,
    "at": [
     "072779"
@@ -4412,7 +4412,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "飛行艇エスパーダ",
-   "en": "",
+   "en": "Airship Espada",
    "max": 20,
    "at": [
     "0727C5"
@@ -4423,7 +4423,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "飛行艇トリュイト",
-   "en": "",
+   "en": "Airship Truite",
    "max": 20,
    "at": [
     "072811"
@@ -4482,7 +4482,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "巡洋艦エグゾセ",
-   "en": "",
+   "en": "Cruiser Exocet",
    "max": 20,
    "at": [
     "07298D"
@@ -4493,7 +4493,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "巡洋艦ガレオス",
-   "en": "",
+   "en": "Cruiser Galeos",
    "max": 20,
    "at": [
     "0729D9"
@@ -4852,7 +4852,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "マーシュ",
-   "en": "",
+   "en": "Marsh",
    "max": 20,
    "at": [
     "0733A5"
@@ -4863,7 +4863,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "ジュダイ",
-   "en": "",
+   "en": "Jedai",
    "max": 20,
    "at": [
     "07343D"
@@ -5162,7 +5162,7 @@
    "speaker": "",
    "box": "enemy",
    "jp": "狂戦士",
-   "en": "",
+   "en": "Berserker",
    "max": 20,
    "at": [
     "073C41"
@@ -5341,7 +5341,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "剣士",
-   "en": "",
+   "en": "Swordsman",
    "max": 20,
    "at": [
     "074210"
@@ -5352,7 +5352,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "魔剣士",
-   "en": "",
+   "en": "Magic Swordsman",
    "max": 20,
    "at": [
     "074242"
@@ -5363,7 +5363,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "魔法剣士",
-   "en": "",
+   "en": "Spellblade",
    "max": 20,
    "at": [
     "074274"
@@ -5374,7 +5374,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "聖剣士",
-   "en": "",
+   "en": "Holy Swordsman",
    "max": 20,
    "at": [
     "0742A6"
@@ -5385,7 +5385,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ソードマスター",
-   "en": "",
+   "en": "Sword Master",
    "max": 20,
    "at": [
     "0742D8"
@@ -5396,7 +5396,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "謎の少女",
-   "en": "",
+   "en": "Mysterious Girl",
    "max": 20,
    "at": [
     "07430A"
@@ -5407,7 +5407,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "フォースユーザー",
-   "en": "",
+   "en": "Force User",
    "max": 20,
    "at": [
     "07433C"
@@ -5418,7 +5418,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "サイコマスター",
-   "en": "",
+   "en": "Psycho Master",
    "max": 20,
    "at": [
     "07436E"
@@ -5429,7 +5429,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "騎士",
-   "en": "",
+   "en": "Knight",
    "max": 20,
    "at": [
     "0743A0"
@@ -5440,7 +5440,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "聖騎士",
-   "en": "",
+   "en": "Holy Knight",
    "max": 20,
    "at": [
     "0743D2"
@@ -5451,7 +5451,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "魔法騎士",
-   "en": "",
+   "en": "Magic Knight",
    "max": 20,
    "at": [
     "074404"
@@ -5462,7 +5462,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ユニコーンナイト",
-   "en": "",
+   "en": "Unicorn Knight",
    "max": 20,
    "at": [
     "074436"
@@ -5473,7 +5473,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ペガサスナイト",
-   "en": "",
+   "en": "Pegasus Knight",
    "max": 20,
    "at": [
     "074468"
@@ -5484,7 +5484,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "白魔導師",
-   "en": "",
+   "en": "White Mage",
    "max": 20,
    "at": [
     "07449A"
@@ -5495,7 +5495,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "白魔導戦士",
-   "en": "",
+   "en": "White Battlemage",
    "max": 20,
    "at": [
     "0744CC"
@@ -5506,7 +5506,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ホワイトマスター",
-   "en": "",
+   "en": "White Master",
    "max": 20,
    "at": [
     "0744FE"
@@ -5517,7 +5517,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "黒魔導師",
-   "en": "",
+   "en": "Black Mage",
    "max": 20,
    "at": [
     "074530"
@@ -5528,7 +5528,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "黒魔導戦士",
-   "en": "",
+   "en": "Black Battlemage",
    "max": 20,
    "at": [
     "074562"
@@ -5539,7 +5539,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ブラックマスター",
-   "en": "",
+   "en": "Black Master",
    "max": 20,
    "at": [
     "074594"
@@ -5562,7 +5562,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "黒魔導騎士",
-   "en": "",
+   "en": "Black Mage Knight",
    "max": 20,
    "at": [
     "0745F8"
@@ -5573,7 +5573,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ブラックウィザード",
-   "en": "",
+   "en": "Black Wizard",
    "max": 20,
    "at": [
     "07462A"
@@ -5584,7 +5584,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "盗賊",
-   "en": "",
+   "en": "Thief",
    "max": 20,
    "at": [
     "07465C"
@@ -5595,7 +5595,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "アサシン",
-   "en": "",
+   "en": "Assassin",
    "max": 20,
    "at": [
     "07468E"
@@ -5606,7 +5606,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "マジックアサシン",
-   "en": "",
+   "en": "Magic Assassin",
    "max": 20,
    "at": [
     "0746C0"
@@ -5617,7 +5617,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "狩人",
-   "en": "",
+   "en": "Huntsman",
    "max": 20,
    "at": [
     "0746F2"
@@ -5628,7 +5628,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "アーチャー",
-   "en": "",
+   "en": "Archer",
    "max": 20,
    "at": [
     "074724"
@@ -5639,7 +5639,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "スナイパー",
-   "en": "",
+   "en": "Sniper",
    "max": 20,
    "at": [
     "074756"
@@ -5650,7 +5650,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "研究生",
-   "en": "",
+   "en": "Research Student",
    "max": 20,
    "at": [
     "074788"
@@ -5661,7 +5661,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "技師",
-   "en": "",
+   "en": "Engineer",
    "max": 20,
    "at": [
     "0747BA"
@@ -5672,7 +5672,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "スコラー",
-   "en": "",
+   "en": "Scholar",
    "max": 20,
    "at": [
     "0747EC"
@@ -5683,7 +5683,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "傭兵",
-   "en": "",
+   "en": "Mercenary",
    "max": 20,
    "at": [
     "07481E"
@@ -5694,7 +5694,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ハンター",
-   "en": "",
+   "en": "Hunter",
    "max": 20,
    "at": [
     "074850"
@@ -5705,7 +5705,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "マシーナリィー",
-   "en": "",
+   "en": "Machinist",
    "max": 20,
    "at": [
     "074882"
@@ -5716,7 +5716,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "竜の子供",
-   "en": "",
+   "en": "Dragon Child",
    "max": 20,
    "at": [
     "0748B4"
@@ -5727,7 +5727,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ウォータードラゴン",
-   "en": "",
+   "en": "Water Dragon",
    "max": 20,
    "at": [
     "0748E6"
@@ -5738,7 +5738,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "アースドラゴン",
-   "en": "",
+   "en": "Earth Dragon",
    "max": 20,
    "at": [
     "074918"
@@ -5749,7 +5749,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "マスタードラゴン",
-   "en": "",
+   "en": "Master Dragon",
    "max": 20,
    "at": [
     "07494A"
@@ -5760,7 +5760,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "星使い",
-   "en": "",
+   "en": "Starcaller",
    "max": 20,
    "at": [
     "07497C"
@@ -5771,7 +5771,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "スターマスター",
-   "en": "",
+   "en": "Star Master",
    "max": 20,
    "at": [
     "0749AE"
@@ -5782,7 +5782,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "コスモマスター",
-   "en": "",
+   "en": "Cosmo Master",
    "max": 20,
    "at": [
     "0749E0"
@@ -5793,7 +5793,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "運び屋",
-   "en": "",
+   "en": "Courier",
    "max": 20,
    "at": [
     "074A12"
@@ -5804,7 +5804,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "キャリアー",
-   "en": "",
+   "en": "Carrier",
    "max": 20,
    "at": [
     "074A44"
@@ -5815,7 +5815,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "アイテムマスター",
-   "en": "",
+   "en": "Item Master",
    "max": 20,
    "at": [
     "074A76"
@@ -5826,7 +5826,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "幼獣",
-   "en": "",
+   "en": "Young Beast",
    "max": 20,
    "at": [
     "074AA8"
@@ -5837,7 +5837,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ユニコーン",
-   "en": "",
+   "en": "Unicorn",
    "max": 20,
    "at": [
     "074ADA"
@@ -5848,7 +5848,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ペガサス",
-   "en": "",
+   "en": "Pegasus",
    "max": 20,
    "at": [
     "074B0C"
@@ -5859,7 +5859,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ヒポグリフ",
-   "en": "",
+   "en": "Hippogriff",
    "max": 20,
    "at": [
     "074B3E"
@@ -5870,7 +5870,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "グリフォン",
-   "en": "",
+   "en": "Griffon",
    "max": 20,
    "at": [
     "074B70"
@@ -5881,7 +5881,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "暗殺者首領",
-   "en": "",
+   "en": "Assassin Leader",
    "max": 20,
    "at": [
     "074BA2"
@@ -5892,7 +5892,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "暗黒剣士",
-   "en": "",
+   "en": "Dark Swordsman",
    "max": 20,
    "at": [
     "074BD4"
@@ -5903,7 +5903,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "暗黒騎士",
-   "en": "",
+   "en": "Dark Knight",
    "max": 20,
    "at": [
     "074C06"
@@ -5914,7 +5914,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "飛行艇トリュイト",
-   "en": "",
+   "en": "Airship Truite",
    "max": 20,
    "at": [
     "074C38"
@@ -5925,7 +5925,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "飛行艇エスパーダ",
-   "en": "",
+   "en": "Airship Espada",
    "max": 20,
    "at": [
     "074C6A"
@@ -5936,7 +5936,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "飛行艇エポラール",
-   "en": "",
+   "en": "Airship Epaulard",
    "max": 20,
    "at": [
     "074C9C"
@@ -5947,7 +5947,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "巡洋艦ガレオス",
-   "en": "",
+   "en": "Cruiser Galeos",
    "max": 20,
    "at": [
     "074CCE"
@@ -5958,7 +5958,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "巡洋艦エグゾセ",
-   "en": "",
+   "en": "Cruiser Exocet",
    "max": 20,
    "at": [
     "074D00"
@@ -5969,7 +5969,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ガンナー",
-   "en": "",
+   "en": "Gunner",
    "max": 20,
    "at": [
     "074D32"
@@ -5992,7 +5992,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "帝王",
-   "en": "",
+   "en": "Emperor",
    "max": 20,
    "at": [
     "074D96"
@@ -6003,7 +6003,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ポリティシャン",
-   "en": "",
+   "en": "Politician",
    "max": 20,
    "at": [
     "074DC8"
@@ -6014,7 +6014,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ダークソーサラー",
-   "en": "",
+   "en": "Dark Sorcerer",
    "max": 20,
    "at": [
     "074DFA"
@@ -6025,7 +6025,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "剣闘士",
-   "en": "",
+   "en": "Gladiator",
    "max": 20,
    "at": [
     "074E2C"
@@ -6036,7 +6036,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ウィッチ",
-   "en": "",
+   "en": "Witch",
    "max": 20,
    "at": [
     "074E5E"
@@ -6047,7 +6047,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "獣操士",
-   "en": "",
+   "en": "Beast Tamer",
    "max": 20,
    "at": [
     "074E90"
@@ -6058,7 +6058,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ゲートマスター",
-   "en": "",
+   "en": "Gate Master",
    "max": 20,
    "at": [
     "074EC2"
@@ -6069,7 +6069,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ビースト",
-   "en": "",
+   "en": "Beast",
    "max": 20,
    "at": [
     "074EF4"
@@ -6080,7 +6080,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "コマンドー",
-   "en": "",
+   "en": "Commando",
    "max": 20,
    "at": [
     "074F26"
@@ -6103,7 +6103,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "戦士",
-   "en": "",
+   "en": "Warrior",
    "max": 20,
    "at": [
     "074F8A"
@@ -6114,7 +6114,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "狂戦士",
-   "en": "",
+   "en": "Berserker",
    "max": 20,
    "at": [
     "074FBC"
@@ -6125,7 +6125,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "暗黒戦士",
-   "en": "",
+   "en": "Dark Warrior",
    "max": 20,
    "at": [
     "074FEE"
@@ -6172,7 +6172,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ヒポグリフナイト",
-   "en": "",
+   "en": "Hippogriff Knight",
    "max": 20,
    "at": [
     "0750B6"
@@ -6183,7 +6183,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "グリフォンナイト",
-   "en": "",
+   "en": "Griffon Knight",
    "max": 20,
    "at": [
     "0750E8"
@@ -6206,7 +6206,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "はぐれ剣士",
-   "en": "",
+   "en": "Stray Swordsman",
    "max": 20,
    "at": [
     "07514C"
@@ -6241,7 +6241,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ダークスナイパー",
-   "en": "",
+   "en": "Dark Sniper",
    "max": 20,
    "at": [
     "0751E2"
@@ -6252,7 +6252,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "スナイプマスター",
-   "en": "",
+   "en": "Snipe Master",
    "max": 20,
    "at": [
     "075214"
@@ -6275,7 +6275,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ローグ",
-   "en": "",
+   "en": "Rogue",
    "max": 20,
    "at": [
     "075278"
@@ -6298,7 +6298,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "マスターアサシン",
-   "en": "",
+   "en": "Master Assassin",
    "max": 20,
    "at": [
     "0752DC"
@@ -6309,7 +6309,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "サマナーライト",
-   "en": "",
+   "en": "Summoner Right",
    "max": 20,
    "at": [
     "07530E"
@@ -6320,7 +6320,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "サマナーレフト",
-   "en": "",
+   "en": "Summoner Left",
    "max": 20,
    "at": [
     "075340"
@@ -6331,7 +6331,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ソーサラー",
-   "en": "",
+   "en": "Sorcerer",
    "max": 20,
    "at": [
     "075372"
@@ -6342,7 +6342,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ドルイド",
-   "en": "",
+   "en": "Druid",
    "max": 20,
    "at": [
     "0753A4"
@@ -6353,7 +6353,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ウィザード",
-   "en": "",
+   "en": "Wizard",
    "max": 20,
    "at": [
     "0753D6"
@@ -6364,7 +6364,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ネクロマンサー",
-   "en": "",
+   "en": "Necromancer",
    "max": 20,
    "at": [
     "075408"
@@ -6375,7 +6375,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "クレリック",
-   "en": "",
+   "en": "Cleric",
    "max": 20,
    "at": [
     "07543A"
@@ -6386,7 +6386,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ダークプリースト",
-   "en": "",
+   "en": "Dark Priest",
    "max": 20,
    "at": [
     "07546C"
@@ -6397,7 +6397,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "プリーストマスター",
-   "en": "",
+   "en": "Priest Master",
    "max": 20,
    "at": [
     "07549E"
@@ -6408,7 +6408,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "パラディン",
-   "en": "",
+   "en": "Paladin",
    "max": 20,
    "at": [
     "0754D0"
@@ -6419,7 +6419,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ビショップ",
-   "en": "",
+   "en": "Bishop",
    "max": 20,
    "at": [
     "075502"
@@ -6430,7 +6430,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ビショップガイスト",
-   "en": "",
+   "en": "Bishop Geist",
    "max": 20,
    "at": [
     "075534"
@@ -6441,7 +6441,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "スリンガー",
-   "en": "",
+   "en": "Slinger",
    "max": 20,
    "at": [
     "075566"
@@ -6452,7 +6452,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ボーラー",
-   "en": "",
+   "en": "Bowler",
    "max": 20,
    "at": [
     "075598"
@@ -6463,7 +6463,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "スナッパー",
-   "en": "",
+   "en": "Snapper",
    "max": 20,
    "at": [
     "0755CA"
@@ -6474,7 +6474,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "雪オオカミ",
-   "en": "",
+   "en": "Snow Wolf",
    "max": 20,
    "at": [
     "0755FC"
@@ -6485,7 +6485,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ウルフファング",
-   "en": "",
+   "en": "Wolf Fang",
    "max": 20,
    "at": [
     "07562E"
@@ -6496,7 +6496,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "オーガウルフ",
-   "en": "",
+   "en": "Ogre Wolf",
    "max": 20,
    "at": [
     "075660"
@@ -6507,7 +6507,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "シロクマ",
-   "en": "",
+   "en": "Polar Bear",
    "max": 20,
    "at": [
     "075692"
@@ -6518,7 +6518,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "アイアンクロー",
-   "en": "",
+   "en": "Iron Claw",
    "max": 20,
    "at": [
     "0756C4"
@@ -6529,7 +6529,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "デスクロー",
-   "en": "",
+   "en": "Death Claw",
    "max": 20,
    "at": [
     "0756F6"
@@ -6540,7 +6540,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "コウモリ",
-   "en": "",
+   "en": "Bat",
    "max": 20,
    "at": [
     "075728"
@@ -6551,7 +6551,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ブラックバット",
-   "en": "",
+   "en": "Black Bat",
    "max": 20,
    "at": [
     "07575A"
@@ -6562,7 +6562,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "キラーバット",
-   "en": "",
+   "en": "Killer Bat",
    "max": 20,
    "at": [
     "07578C"
@@ -6573,7 +6573,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "オーク",
-   "en": "",
+   "en": "Orc",
    "max": 20,
    "at": [
     "0757BE"
@@ -6584,7 +6584,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ボスオーク",
-   "en": "",
+   "en": "Boss Orc",
    "max": 20,
    "at": [
     "0757F0"
@@ -6595,7 +6595,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "グレイトオーク",
-   "en": "",
+   "en": "Great Orc",
    "max": 20,
    "at": [
     "075822"
@@ -6606,7 +6606,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ゾンビ",
-   "en": "",
+   "en": "Zombie",
    "max": 20,
    "at": [
     "075854"
@@ -6617,7 +6617,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "グール",
-   "en": "",
+   "en": "Ghoul",
    "max": 20,
    "at": [
     "075886"
@@ -6628,7 +6628,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ゴースト",
-   "en": "",
+   "en": "Ghost",
    "max": 20,
    "at": [
     "0758B8"
@@ -6639,7 +6639,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ポルターガイスト",
-   "en": "",
+   "en": "Poltergeist",
    "max": 20,
    "at": [
     "0758EA"
@@ -6650,7 +6650,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "攻撃艇アルシュ",
-   "en": "",
+   "en": "Gunship Arche",
    "max": 20,
    "at": [
     "07591C"
@@ -6661,7 +6661,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "攻撃艇アルシュβ",
-   "en": "",
+   "en": "Gunship Arche Beta",
    "max": 20,
    "at": [
     "07594E"
@@ -6672,7 +6672,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "攻撃艇アルシュγ",
-   "en": "",
+   "en": "Gunship Arche Gamma",
    "max": 20,
    "at": [
     "075980"
@@ -6683,7 +6683,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "巡洋艦アポステル",
-   "en": "",
+   "en": "Cruiser Apostel",
    "max": 20,
    "at": [
     "0759B2"
@@ -6694,7 +6694,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "巡洋艦ゴスペル",
-   "en": "",
+   "en": "Cruiser Gospel",
    "max": 20,
    "at": [
     "0759E4"
@@ -6705,7 +6705,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "空母ムッターゴッテス",
-   "en": "",
+   "en": "Carrier Muttergottes",
    "max": 20,
    "at": [
     "075A16"
@@ -6716,7 +6716,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ランボー",
-   "en": "",
+   "en": "Rambo",
    "max": 20,
    "at": [
     "075A48"
@@ -6727,7 +6727,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "砲兵",
-   "en": "",
+   "en": "Artilleryman",
    "max": 20,
    "at": [
     "075A7A"
@@ -6738,7 +6738,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "炸裂弾砲兵",
-   "en": "",
+   "en": "Burst Artillery",
    "max": 20,
    "at": [
     "075AAC"
@@ -6749,7 +6749,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ミサイル砲兵",
-   "en": "",
+   "en": "Missile Artillery",
    "max": 20,
    "at": [
     "075ADE"
@@ -6760,7 +6760,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "銅の剣",
-   "en": "",
+   "en": "Copper Sword",
    "max": 20,
    "at": [
     "075B10"
@@ -6771,7 +6771,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "銀の剣",
-   "en": "",
+   "en": "Silver Sword",
    "max": 20,
    "at": [
     "075B4E"
@@ -6782,7 +6782,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ソードブレイカー",
-   "en": "",
+   "en": "Sword Breaker",
    "max": 20,
    "at": [
     "075B8C"
@@ -6793,7 +6793,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "レッドファランクス",
-   "en": "",
+   "en": "Red Phalanx",
    "max": 20,
    "at": [
     "075BCA"
@@ -6804,7 +6804,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "無双雷",
-   "en": "",
+   "en": "Peerless Thunder",
    "max": 20,
    "at": [
     "075C08"
@@ -6815,7 +6815,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "機械の剣",
-   "en": "",
+   "en": "Machine Sword",
    "max": 20,
    "at": [
     "075C46"
@@ -6826,7 +6826,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ホーリーソード",
-   "en": "",
+   "en": "Holy Sword",
    "max": 20,
    "at": [
     "075C84"
@@ -6837,7 +6837,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "エクスカリバー",
-   "en": "",
+   "en": "Excalibur",
    "max": 20,
    "at": [
     "075CC2"
@@ -6848,7 +6848,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ブラッディソード",
-   "en": "",
+   "en": "Bloody Sword",
    "max": 20,
    "at": [
     "075D00"
@@ -6859,7 +6859,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ウラヌスソード",
-   "en": "",
+   "en": "Uranus Sword",
    "max": 20,
    "at": [
     "075D3E"
@@ -6870,7 +6870,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ナイフ",
-   "en": "",
+   "en": "Knife",
    "max": 20,
    "at": [
     "075D7C"
@@ -6881,7 +6881,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "銀のナイフ",
-   "en": "",
+   "en": "Silver Knife",
    "max": 20,
    "at": [
     "075DBA"
@@ -6892,7 +6892,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "アサシンダガー",
-   "en": "",
+   "en": "Assassin Dagger",
    "max": 20,
    "at": [
     "075DF8"
@@ -6903,7 +6903,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "機械のナイフ",
-   "en": "",
+   "en": "Machine Knife",
    "max": 20,
    "at": [
     "075E36"
@@ -6914,7 +6914,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ジャックザリパー",
-   "en": "",
+   "en": "Jack the Ripper",
    "max": 20,
    "at": [
     "075E74"
@@ -6925,7 +6925,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "竹の槍",
-   "en": "",
+   "en": "Bamboo Spear",
    "max": 20,
    "at": [
     "075EB2"
@@ -6936,7 +6936,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "グローランス",
-   "en": "",
+   "en": "Glow Lance",
    "max": 20,
    "at": [
     "075EF0"
@@ -6947,7 +6947,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "アーマーランス",
-   "en": "",
+   "en": "Armor Lance",
    "max": 20,
    "at": [
     "075F2E"
@@ -6958,7 +6958,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ファイアスピア",
-   "en": "",
+   "en": "Fire Spear",
    "max": 20,
    "at": [
     "075F6C"
@@ -6969,7 +6969,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "クリスタルスピア",
-   "en": "",
+   "en": "Crystal Spear",
    "max": 20,
    "at": [
     "075FAA"
@@ -6980,7 +6980,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "沙悟浄の槍",
-   "en": "",
+   "en": "Sha Wujing's Spear",
    "max": 20,
    "at": [
     "075FE8"
@@ -6991,7 +6991,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ホーリーランス",
-   "en": "",
+   "en": "Holy Lance",
    "max": 20,
    "at": [
     "076026"
@@ -7002,7 +7002,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "モーニングスター",
-   "en": "",
+   "en": "Morning Star",
    "max": 20,
    "at": [
     "076064"
@@ -7013,7 +7013,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "プラチナメイス",
-   "en": "",
+   "en": "Platinum Mace",
    "max": 20,
    "at": [
     "0760A2"
@@ -7024,7 +7024,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "鉄のツメ",
-   "en": "",
+   "en": "Iron Claws",
    "max": 20,
    "at": [
     "0760E0"
@@ -7035,7 +7035,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ドラゴンのツメ",
-   "en": "",
+   "en": "Dragon Claws",
    "max": 20,
    "at": [
     "07611E"
@@ -7046,7 +7046,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "木のロッド",
-   "en": "",
+   "en": "Wooden Rod",
    "max": 20,
    "at": [
     "07615C"
@@ -7057,7 +7057,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "青銅のロッド",
-   "en": "",
+   "en": "Bronze Rod",
    "max": 20,
    "at": [
     "07619A"
@@ -7068,7 +7068,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "鉄のロッド",
-   "en": "",
+   "en": "Iron Rod",
    "max": 20,
    "at": [
     "0761D8"
@@ -7079,7 +7079,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ドルイドの杖",
-   "en": "",
+   "en": "Druid's Staff",
    "max": 20,
    "at": [
     "076216"
@@ -7090,7 +7090,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ソーサラーの杖",
-   "en": "",
+   "en": "Sorcerer's Staff",
    "max": 20,
    "at": [
     "076254"
@@ -7101,7 +7101,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ウィザードの杖",
-   "en": "",
+   "en": "Wizard's Staff",
    "max": 20,
    "at": [
     "076292"
@@ -7112,7 +7112,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "機械のロッド",
-   "en": "",
+   "en": "Machine Rod",
    "max": 20,
    "at": [
     "0762D0"
@@ -7123,7 +7123,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ホーリーロッド",
-   "en": "",
+   "en": "Holy Rod",
    "max": 20,
    "at": [
     "07630E"
@@ -7134,7 +7134,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ロングボウ",
-   "en": "",
+   "en": "Longbow",
    "max": 20,
    "at": [
     "07634C"
@@ -7145,7 +7145,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ボウガン",
-   "en": "",
+   "en": "Crossbow",
    "max": 20,
    "at": [
     "07638A"
@@ -7156,7 +7156,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "灼熱の弓",
-   "en": "",
+   "en": "Blazing Bow",
    "max": 20,
    "at": [
     "0763C8"
@@ -7167,7 +7167,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "凍えの弓",
-   "en": "",
+   "en": "Freezing Bow",
    "max": 20,
    "at": [
     "076406"
@@ -7178,7 +7178,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "機械の弓",
-   "en": "",
+   "en": "Machine Bow",
    "max": 20,
    "at": [
     "076444"
@@ -7189,7 +7189,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "光速の弓",
-   "en": "",
+   "en": "Lightspeed Bow",
    "max": 20,
    "at": [
     "076482"
@@ -7200,7 +7200,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ハンドガン",
-   "en": "",
+   "en": "Handgun",
    "max": 20,
    "at": [
     "0764C0"
@@ -7211,7 +7211,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ショットガン",
-   "en": "",
+   "en": "Shotgun",
    "max": 20,
    "at": [
     "0764FE"
@@ -7222,7 +7222,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "スナイパーショット",
-   "en": "",
+   "en": "Sniper Shot",
    "max": 20,
    "at": [
     "07653C"
@@ -7233,7 +7233,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "マグナム２０２５",
-   "en": "",
+   "en": "Magnum 2025",
    "max": 20,
    "at": [
     "07657A"
@@ -7244,7 +7244,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ガトリングガン",
-   "en": "",
+   "en": "Gatling Gun",
    "max": 20,
    "at": [
     "0765B8"
@@ -7255,7 +7255,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ナパームガン",
-   "en": "",
+   "en": "Napalm Gun",
    "max": 20,
    "at": [
     "0765F6"
@@ -7266,7 +7266,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "布の袋",
-   "en": "",
+   "en": "Cloth Bag",
    "max": 20,
    "at": [
     "076634"
@@ -7277,7 +7277,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "革の袋",
-   "en": "",
+   "en": "Leather Bag",
    "max": 20,
    "at": [
     "076672"
@@ -7288,7 +7288,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "魔法の袋",
-   "en": "",
+   "en": "Magic Bag",
    "max": 20,
    "at": [
     "0766B0"
@@ -7299,7 +7299,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "召喚の水晶玉",
-   "en": "",
+   "en": "Summoning Crystal",
    "max": 20,
    "at": [
     "0766EE"
@@ -7310,7 +7310,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "精霊の水晶玉",
-   "en": "",
+   "en": "Spirit Crystal",
    "max": 20,
    "at": [
     "07672C"
@@ -7321,7 +7321,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "知識の書",
-   "en": "",
+   "en": "Book of Knowledge",
    "max": 20,
    "at": [
     "07676A"
@@ -7332,7 +7332,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "賢者の辞典",
-   "en": "",
+   "en": "Sage's Dictionary",
    "max": 20,
    "at": [
     "0767A8"
@@ -7343,7 +7343,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ホーリーバイブル",
-   "en": "",
+   "en": "Holy Bible",
    "max": 20,
    "at": [
     "0767E6"
@@ -7354,7 +7354,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "革の鎧",
-   "en": "",
+   "en": "Leather Armor",
    "max": 20,
    "at": [
     "076824"
@@ -7365,7 +7365,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "青銅の鎧",
-   "en": "",
+   "en": "Bronze Armor",
    "max": 20,
    "at": [
     "076862"
@@ -7376,7 +7376,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "鉄の鎧",
-   "en": "",
+   "en": "Iron Armor",
    "max": 20,
    "at": [
     "0768A0"
@@ -7387,7 +7387,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ファイアアーマー",
-   "en": "",
+   "en": "Fire Armor",
    "max": 20,
    "at": [
     "0768DE"
@@ -7398,7 +7398,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "クリスタルアーマー",
-   "en": "",
+   "en": "Crystal Armor",
    "max": 20,
    "at": [
     "07691C"
@@ -7409,7 +7409,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ライトニングアーマー",
-   "en": "",
+   "en": "Lightning Armor",
    "max": 20,
    "at": [
     "07695A"
@@ -7420,7 +7420,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "機械の鎧",
-   "en": "",
+   "en": "Machine Armor",
    "max": 20,
    "at": [
     "076998"
@@ -7431,7 +7431,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ガイアの鎧",
-   "en": "",
+   "en": "Gaia Armor",
    "max": 20,
    "at": [
     "0769D6"
@@ -7442,7 +7442,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "漆黒の鎧",
-   "en": "",
+   "en": "Pitch-Black Armor",
    "max": 20,
    "at": [
     "076A14"
@@ -7453,7 +7453,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "冥王の鎧",
-   "en": "",
+   "en": "Hades Armor",
    "max": 20,
    "at": [
     "076A52"
@@ -7464,7 +7464,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "革の胸あて",
-   "en": "",
+   "en": "Leather Breastplate",
    "max": 20,
    "at": [
     "076A90"
@@ -7475,7 +7475,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "銀の胸あて",
-   "en": "",
+   "en": "Silver Breastplate",
    "max": 20,
    "at": [
     "076ACE"
@@ -7486,7 +7486,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "紅の胸あて",
-   "en": "",
+   "en": "Crimson Breastplate",
    "max": 20,
    "at": [
     "076B0C"
@@ -7497,7 +7497,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "アイアンベスト",
-   "en": "",
+   "en": "Iron Vest",
    "max": 20,
    "at": [
     "076B4A"
@@ -7508,7 +7508,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "メタルプロテクター",
-   "en": "",
+   "en": "Metal Protector",
    "max": 20,
    "at": [
     "076B88"
@@ -7519,7 +7519,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "フルメタルジャケット",
-   "en": "",
+   "en": "Full Metal Jacket",
    "max": 20,
    "at": [
     "076BC6"
@@ -7530,7 +7530,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "うろこのスーツ",
-   "en": "",
+   "en": "Scale Suit",
    "max": 20,
    "at": [
     "076C04"
@@ -7541,7 +7541,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ドラゴンスーツ",
-   "en": "",
+   "en": "Dragon Suit",
    "max": 20,
    "at": [
     "076C42"
@@ -7552,7 +7552,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ボロのローブ",
-   "en": "",
+   "en": "Tattered Robe",
    "max": 20,
    "at": [
     "076C80"
@@ -7563,7 +7563,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "僧侶の服",
-   "en": "",
+   "en": "Priest's Garb",
    "max": 20,
    "at": [
     "076CBE"
@@ -7574,7 +7574,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "布のローブ",
-   "en": "",
+   "en": "Cloth Robe",
    "max": 20,
    "at": [
     "076CFC"
@@ -7585,7 +7585,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "絹のローブ",
-   "en": "",
+   "en": "Silk Robe",
    "max": 20,
    "at": [
     "076D3A"
@@ -7596,7 +7596,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "風水師の道着",
-   "en": "",
+   "en": "Geomancer's Garb",
    "max": 20,
    "at": [
     "076D78"
@@ -7607,7 +7607,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "魔導師の道着",
-   "en": "",
+   "en": "Mage's Garb",
    "max": 20,
    "at": [
     "076DB6"
@@ -7618,7 +7618,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "陰陽の道着",
-   "en": "",
+   "en": "Yin-Yang Garb",
    "max": 20,
    "at": [
     "076DF4"
@@ -7629,7 +7629,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "火炎魔神のローブ",
-   "en": "",
+   "en": "Flame Demon Robe",
    "max": 20,
    "at": [
     "076E32"
@@ -7640,7 +7640,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "氷魔神のローブ",
-   "en": "",
+   "en": "Ice Demon Robe",
    "max": 20,
    "at": [
     "076E70"
@@ -7651,7 +7651,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "雷神のローブ",
-   "en": "",
+   "en": "Thunder God Robe",
    "max": 20,
    "at": [
     "076EAE"
@@ -7662,7 +7662,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "風神のローブ",
-   "en": "",
+   "en": "Wind God Robe",
    "max": 20,
    "at": [
     "076EEC"
@@ -7673,7 +7673,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "冥王のローブ",
-   "en": "",
+   "en": "Hades Robe",
    "max": 20,
    "at": [
     "076F2A"
@@ -7684,7 +7684,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "妖精王のローブ",
-   "en": "",
+   "en": "Fairy King Robe",
    "max": 20,
    "at": [
     "076F68"
@@ -7695,7 +7695,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "星使いのはごろも",
-   "en": "",
+   "en": "Starcaller Raiment",
    "max": 20,
    "at": [
     "076FA6"
@@ -7706,7 +7706,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "彗星のはごろも",
-   "en": "",
+   "en": "Comet Raiment",
    "max": 20,
    "at": [
     "076FE4"
@@ -7717,7 +7717,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "白衣",
-   "en": "",
+   "en": "Lab Coat",
    "max": 20,
    "at": [
     "077022"
@@ -7728,7 +7728,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "研究用防護服",
-   "en": "",
+   "en": "Lab Protective Suit",
    "max": 20,
    "at": [
     "077060"
@@ -7739,7 +7739,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ポーション",
-   "en": "",
+   "en": "Potion",
    "max": 20,
    "at": [
     "07709E"
@@ -7750,7 +7750,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ハイポーション",
-   "en": "",
+   "en": "Hi-Potion",
    "max": 20,
    "at": [
     "0770DC"
@@ -7761,7 +7761,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ポーションドルイド",
-   "en": "",
+   "en": "Druid Potion",
    "max": 20,
    "at": [
     "07711A"
@@ -7772,7 +7772,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ポーションウィザード",
-   "en": "",
+   "en": "Wizard Potion",
    "max": 20,
    "at": [
     "077158"
@@ -7783,7 +7783,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "フェニックスストーン",
-   "en": "",
+   "en": "Phoenix Stone",
    "max": 20,
    "at": [
     "077196"
@@ -7794,7 +7794,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "アンティドーテ",
-   "en": "",
+   "en": "Antidote",
    "max": 20,
    "at": [
     "0771D4"
@@ -7805,7 +7805,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "プチキュアン",
-   "en": "",
+   "en": "Petit Curean",
    "max": 20,
    "at": [
     "077212"
@@ -7816,7 +7816,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "手榴弾",
-   "en": "",
+   "en": "Hand Grenade",
    "max": 20,
    "at": [
     "077250"
@@ -7827,7 +7827,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "シェルボマー",
-   "en": "",
+   "en": "Shell Bomber",
    "max": 20,
    "at": [
     "07728E"
@@ -7838,7 +7838,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "スーパーボマー",
-   "en": "",
+   "en": "Super Bomber",
    "max": 20,
    "at": [
     "0772CC"
@@ -7849,7 +7849,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "スリープクレイモア",
-   "en": "",
+   "en": "Sleep Claymore",
    "max": 20,
    "at": [
     "07730A"
@@ -7860,7 +7860,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "フリーズクレイモア",
-   "en": "",
+   "en": "Freeze Claymore",
    "max": 20,
    "at": [
     "077348"
@@ -7871,7 +7871,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ポイズンクレイモア",
-   "en": "",
+   "en": "Poison Claymore",
    "max": 20,
    "at": [
     "077386"
@@ -7882,7 +7882,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ナックラーボマー",
-   "en": "",
+   "en": "Knuckler Bomber",
    "max": 20,
    "at": [
     "0773C4"
@@ -7893,7 +7893,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "イダテンストーン",
-   "en": "",
+   "en": "Idaten Stone",
    "max": 20,
    "at": [
     "077402"
@@ -7904,7 +7904,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "イダテンリング",
-   "en": "",
+   "en": "Idaten Ring",
    "max": 20,
    "at": [
     "077440"
@@ -7915,7 +7915,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ブラックオーブ",
-   "en": "",
+   "en": "Black Orb",
    "max": 20,
    "at": [
     "07747E"
@@ -7926,7 +7926,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ホワイトオーブ",
-   "en": "",
+   "en": "White Orb",
    "max": 20,
    "at": [
     "0774BC"
@@ -7937,7 +7937,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "アシュラストーン",
-   "en": "",
+   "en": "Asura Stone",
    "max": 20,
    "at": [
     "0774FA"
@@ -7948,7 +7948,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "アシュラリング",
-   "en": "",
+   "en": "Asura Ring",
    "max": 20,
    "at": [
     "077538"
@@ -7959,7 +7959,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "フライシード",
-   "en": "",
+   "en": "Fly Seed",
    "max": 20,
    "at": [
     "077576"
@@ -7970,7 +7970,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "火のアミュレット",
-   "en": "",
+   "en": "Fire Amulet",
    "max": 20,
    "at": [
     "0775B4"
@@ -7981,7 +7981,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "氷のアミュレット",
-   "en": "",
+   "en": "Ice Amulet",
    "max": 20,
    "at": [
     "0775F2"
@@ -7992,7 +7992,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "雷のアミュレット",
-   "en": "",
+   "en": "Thunder Amulet",
    "max": 20,
    "at": [
     "077630"
@@ -8003,7 +8003,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "風のアミュレット",
-   "en": "",
+   "en": "Wind Amulet",
    "max": 20,
    "at": [
     "07766E"
@@ -8014,7 +8014,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "腐のアミュレット",
-   "en": "",
+   "en": "Decay Amulet",
    "max": 20,
    "at": [
     "0776AC"
@@ -8025,7 +8025,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "冥のアミュレット",
-   "en": "",
+   "en": "Underworld Amulet",
    "max": 20,
    "at": [
     "0776EA"
@@ -8036,7 +8036,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "機銃",
-   "en": "",
+   "en": "Machine Gun",
    "max": 20,
    "at": [
     "077728"
@@ -8047,7 +8047,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "焼夷弾",
-   "en": "",
+   "en": "Incendiary Bomb",
    "max": 20,
    "at": [
     "077766"
@@ -8058,7 +8058,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "主砲",
-   "en": "",
+   "en": "Main Cannon",
    "max": 20,
    "at": [
     "0777A4"
@@ -8069,7 +8069,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "砲弾",
-   "en": "",
+   "en": "Cannon Shell",
    "max": 20,
    "at": [
     "0777E2"
@@ -8080,7 +8080,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "炸裂弾",
-   "en": "",
+   "en": "Burst Shell",
    "max": 20,
    "at": [
     "077820"
@@ -8091,7 +8091,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ミサイル",
-   "en": "",
+   "en": "Missile",
    "max": 20,
    "at": [
     "07785E"
@@ -8102,7 +8102,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "投石機",
-   "en": "",
+   "en": "Catapult",
    "max": 20,
    "at": [
     "07789C"
@@ -8113,7 +8113,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "銃",
-   "en": "",
+   "en": "Gun",
    "max": 20,
    "at": [
     "0778DA"
@@ -8124,7 +8124,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "香り杉の煎じ茶",
-   "en": "",
+   "en": "Scented Cedar Tea",
    "max": 20,
    "at": [
     "077918"
@@ -8135,7 +8135,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "青りんご",
-   "en": "",
+   "en": "Green Apple",
    "max": 20,
    "at": [
     "077956"
@@ -8146,7 +8146,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "枇杷",
-   "en": "",
+   "en": "Loquat",
    "max": 20,
    "at": [
     "077994"
@@ -8157,7 +8157,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "洋ナシ",
-   "en": "",
+   "en": "Pear",
    "max": 20,
    "at": [
     "0779D2"
@@ -8168,7 +8168,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "白ドングリ",
-   "en": "",
+   "en": "White Acorn",
    "max": 20,
    "at": [
     "077A10"
@@ -8179,7 +8179,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "ヒスイの指輪",
-   "en": "",
+   "en": "Jade Ring",
    "max": 20,
    "at": [
     "077A4E"
@@ -8190,7 +8190,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "サファイアの指輪",
-   "en": "",
+   "en": "Sapphire Ring",
    "max": 20,
    "at": [
     "077A8C"
@@ -8201,7 +8201,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "潮風健康法",
-   "en": "",
+   "en": "Sea Breeze Cure",
    "max": 20,
    "at": [
     "077ACA"
@@ -8212,7 +8212,7 @@
    "speaker": "",
    "box": "class-item",
    "jp": "思い出のペンダント",
-   "en": "",
+   "en": "Pendant of Memories",
    "max": 20,
    "at": [
     "077B08"
@@ -8223,7 +8223,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "ファイアーボール",
-   "en": "",
+   "en": "Fireball",
    "max": 20,
    "at": [
     "077CF8"
@@ -8234,7 +8234,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "フレイム系",
-   "en": "",
+   "en": "Flame Magic",
    "max": 20,
    "at": [
     "077D0D"
@@ -8245,7 +8245,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "フレイムエレメント",
-   "en": "",
+   "en": "Flame Element",
    "max": 20,
    "at": [
     "077D2D"
@@ -8268,7 +8268,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "バーニングブラスト",
-   "en": "",
+   "en": "Burning Blast",
    "max": 20,
    "at": [
     "077D62"
@@ -8291,7 +8291,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "アイス",
-   "en": "",
+   "en": "Ice",
    "max": 20,
    "at": [
     "077D97"
@@ -8302,7 +8302,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "フリーズ系",
-   "en": "",
+   "en": "Freeze Magic",
    "max": 20,
    "at": [
     "077DAC"
@@ -8313,7 +8313,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "フリーズ",
-   "en": "",
+   "en": "Freeze",
    "max": 20,
    "at": [
     "077DCC"
@@ -8336,7 +8336,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "ブリザード",
-   "en": "",
+   "en": "Blizzard",
    "max": 20,
    "at": [
     "077E01"
@@ -8359,7 +8359,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "コメット",
-   "en": "",
+   "en": "Comet",
    "max": 20,
    "at": [
     "077E36"
@@ -8370,7 +8370,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "コメット系",
-   "en": "",
+   "en": "Comet Magic",
    "max": 20,
    "at": [
     "077E4B"
@@ -8381,7 +8381,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "スターダストアロー",
-   "en": "",
+   "en": "Stardust Arrow",
    "max": 20,
    "at": [
     "077E6B"
@@ -8404,7 +8404,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "メテオフォール",
-   "en": "",
+   "en": "Meteor Fall",
    "max": 20,
    "at": [
     "077EA0"
@@ -8427,7 +8427,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "ゲイルカッター",
-   "en": "",
+   "en": "Gale Cutter",
    "max": 20,
    "at": [
     "077ED5"
@@ -8438,7 +8438,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "ウインド系",
-   "en": "",
+   "en": "Wind Magic",
    "max": 20,
    "at": [
     "077EEA"
@@ -8449,7 +8449,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "トルネイドストール",
-   "en": "",
+   "en": "Tornado Stall",
    "max": 20,
    "at": [
     "077F0A"
@@ -8472,7 +8472,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "サンダーアロー",
-   "en": "",
+   "en": "Thunder Arrow",
    "max": 20,
    "at": [
     "077F3F"
@@ -8483,7 +8483,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "ライトニング系",
-   "en": "",
+   "en": "Lightning Magic",
    "max": 20,
    "at": [
     "077F54"
@@ -8494,7 +8494,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "ライトニングボム",
-   "en": "",
+   "en": "Lightning Bomb",
    "max": 20,
    "at": [
     "077F74"
@@ -8517,7 +8517,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "シャイニングバースト",
-   "en": "",
+   "en": "Shining Burst",
    "max": 20,
    "at": [
     "077FA9"
@@ -8540,7 +8540,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "ホーリーエレメント",
-   "en": "",
+   "en": "Holy Element",
    "max": 20,
    "at": [
     "077FDE"
@@ -8551,7 +8551,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "ホーリー系",
-   "en": "",
+   "en": "Holy Magic",
    "max": 20,
    "at": [
     "077FF3"
@@ -8562,7 +8562,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "ポイズン",
-   "en": "",
+   "en": "Poison",
    "max": 20,
    "at": [
     "078013"
@@ -8573,7 +8573,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "ポイズン系",
-   "en": "",
+   "en": "Poison Magic",
    "max": 20,
    "at": [
     "078028"
@@ -8584,7 +8584,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "サブリメイション",
-   "en": "",
+   "en": "Sublimation",
    "max": 20,
    "at": [
     "078048"
@@ -8595,7 +8595,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "サブリメイション系",
-   "en": "",
+   "en": "Sublimation Magic",
    "max": 20,
    "at": [
     "07805D"
@@ -8606,7 +8606,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "デストラクション",
-   "en": "",
+   "en": "Destruction",
    "max": 20,
    "at": [
     "07807D"
@@ -8617,7 +8617,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "デストラクション系",
-   "en": "",
+   "en": "Destruction Magic",
    "max": 20,
    "at": [
     "078092"
@@ -8628,7 +8628,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "レストア・アン",
-   "en": "",
+   "en": "Restore Un",
    "max": 20,
    "at": [
     "0780B2"
@@ -8639,7 +8639,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "回復系",
-   "en": "",
+   "en": "Healing Magic",
    "max": 20,
    "at": [
     "0780C7"
@@ -8650,7 +8650,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "レストア・ドゥ",
-   "en": "",
+   "en": "Restore Deux",
    "max": 20,
    "at": [
     "0780E7"
@@ -8673,7 +8673,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "レストア・トロア",
-   "en": "",
+   "en": "Restore Trois",
    "max": 20,
    "at": [
     "07811C"
@@ -8696,7 +8696,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "ディポイズン",
-   "en": "",
+   "en": "Depoison",
    "max": 20,
    "at": [
     "078151"
@@ -8719,7 +8719,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "キュアー",
-   "en": "",
+   "en": "Cure",
    "max": 20,
    "at": [
     "078186"
@@ -8742,7 +8742,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "エレクトロバーン",
-   "en": "",
+   "en": "Electro Burn",
    "max": 20,
    "at": [
     "0781BB"
@@ -8753,7 +8753,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "フォース系",
-   "en": "",
+   "en": "Force Arts",
    "max": 20,
    "at": [
     "0781D0"
@@ -8764,7 +8764,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "パーティクルミサイル",
-   "en": "",
+   "en": "Particle Missile",
    "max": 20,
    "at": [
     "0781F0"
@@ -8787,7 +8787,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "アトムボミング",
-   "en": "",
+   "en": "Atom Bombing",
    "max": 20,
    "at": [
     "078225"
@@ -8810,7 +8810,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "リアクション",
-   "en": "",
+   "en": "Reaction",
    "max": 20,
    "at": [
     "07825A"
@@ -8821,7 +8821,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "攻撃補助系",
-   "en": "",
+   "en": "Support Magic",
    "max": 20,
    "at": [
     "07826F"
@@ -8832,7 +8832,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "ＡＰドレイン",
-   "en": "",
+   "en": "AP Drain",
    "max": 20,
    "at": [
     "07828F"
@@ -8855,7 +8855,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "パワーアップ",
-   "en": "",
+   "en": "Power Up",
    "max": 20,
    "at": [
     "0782C4"
@@ -8878,7 +8878,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "プロテクト",
-   "en": "",
+   "en": "Protect",
    "max": 20,
    "at": [
     "0782F9"
@@ -8901,7 +8901,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "エレメントバリアー",
-   "en": "",
+   "en": "Element Barrier",
    "max": 20,
    "at": [
     "07832E"
@@ -8924,7 +8924,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "マジックバリアー",
-   "en": "",
+   "en": "Magic Barrier",
    "max": 20,
    "at": [
     "078363"
@@ -8947,7 +8947,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "フライアー",
-   "en": "",
+   "en": "Flyer",
    "max": 20,
    "at": [
     "078398"
@@ -8970,7 +8970,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "スキルダウン",
-   "en": "",
+   "en": "Skill Down",
    "max": 20,
    "at": [
     "0783CD"
@@ -8993,7 +8993,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "トーラス",
-   "en": "",
+   "en": "Taurus",
    "max": 20,
    "at": [
     "078402"
@@ -9004,7 +9004,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "召喚魔法系",
-   "en": "",
+   "en": "Summon Magic",
    "max": 20,
    "at": [
     "078417"
@@ -9015,7 +9015,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "サジタリウス",
-   "en": "",
+   "en": "Sagittarius",
    "max": 20,
    "at": [
     "078437"
@@ -9038,7 +9038,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "アクエリアス",
-   "en": "",
+   "en": "Aquarius",
    "max": 20,
    "at": [
     "07846C"
@@ -9061,7 +9061,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "リーオゥ",
-   "en": "",
+   "en": "Leo",
    "max": 20,
    "at": [
     "0784A1"
@@ -9084,7 +9084,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "ソニックブーム",
-   "en": "",
+   "en": "Sonic Boom",
    "max": 20,
    "at": [
     "07850B"
@@ -9095,7 +9095,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "剣士系",
-   "en": "",
+   "en": "Swordsman Arts",
    "max": 20,
    "at": [
     "078520"
@@ -9106,7 +9106,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "ゲイルスラッシャー",
-   "en": "",
+   "en": "Gale Slasher",
    "max": 20,
    "at": [
     "078540"
@@ -9129,7 +9129,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "ハリケーンサプライズ",
-   "en": "",
+   "en": "Hurricane Surprise",
    "max": 20,
    "at": [
     "078575"
@@ -9152,7 +9152,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "風渦斬",
-   "en": "",
+   "en": "Wind Vortex Slash",
    "max": 20,
    "at": [
     "0785AA"
@@ -9163,7 +9163,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "アサシン系",
-   "en": "",
+   "en": "Assassin Arts",
    "max": 20,
    "at": [
     "0785BF"
@@ -9174,7 +9174,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "火竜円月輪",
-   "en": "",
+   "en": "Fire Dragon Chakram",
    "max": 20,
    "at": [
     "0785DF"
@@ -9197,7 +9197,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "我王幻滅陣",
-   "en": "",
+   "en": "King's Mirage Array",
    "max": 20,
    "at": [
     "078614"
@@ -9220,7 +9220,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "ライジングサン",
-   "en": "",
+   "en": "Rising Sun",
    "max": 20,
    "at": [
     "078649"
@@ -9231,7 +9231,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "騎士系",
-   "en": "",
+   "en": "Knight Arts",
    "max": 20,
    "at": [
     "07865E"
@@ -9242,7 +9242,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "クレセントフォーム",
-   "en": "",
+   "en": "Crescent Form",
    "max": 20,
    "at": [
     "07867E"
@@ -9265,7 +9265,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "グランドバスター",
-   "en": "",
+   "en": "Grand Buster",
    "max": 20,
    "at": [
     "0786B3"
@@ -9288,7 +9288,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "スワローウィンド",
-   "en": "",
+   "en": "Swallow Wind",
    "max": 20,
    "at": [
     "0786E8"
@@ -9299,7 +9299,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "射手系",
-   "en": "",
+   "en": "Archer Arts",
    "max": 20,
    "at": [
     "0786FD"
@@ -9310,7 +9310,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "イーグルスラッシャー",
-   "en": "",
+   "en": "Eagle Slasher",
    "max": 20,
    "at": [
     "07871D"
@@ -9333,7 +9333,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "ゲイルペレグリン",
-   "en": "",
+   "en": "Gale Peregrine",
    "max": 20,
    "at": [
     "078752"
@@ -9356,7 +9356,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "早撃ち",
-   "en": "",
+   "en": "Quick Draw",
    "max": 20,
    "at": [
     "078787"
@@ -9367,7 +9367,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "銃器系",
-   "en": "",
+   "en": "Gun Arts",
    "max": 20,
    "at": [
     "07879C"
@@ -9378,7 +9378,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "乱れ撃ち",
-   "en": "",
+   "en": "Wild Shots",
    "max": 20,
    "at": [
     "0787BC"
@@ -9401,7 +9401,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "絨毯爆撃",
-   "en": "",
+   "en": "Carpet Bombing",
    "max": 20,
    "at": [
     "0787F1"
@@ -9424,7 +9424,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "ドラゴン変化",
-   "en": "",
+   "en": "Dragon Change",
    "max": 20,
    "at": [
     "078826"
@@ -9435,7 +9435,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "竜族系",
-   "en": "",
+   "en": "Dragon Arts",
    "max": 20,
    "at": [
     "07883B"
@@ -9446,7 +9446,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "氷のブレス",
-   "en": "",
+   "en": "Ice Breath",
    "max": 20,
    "at": [
     "07885B"
@@ -9469,7 +9469,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "炎のブレス",
-   "en": "",
+   "en": "Fire Breath",
    "max": 20,
    "at": [
     "078890"
@@ -9492,7 +9492,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "ミサイル",
-   "en": "",
+   "en": "Missile",
    "max": 20,
    "at": [
     "0788C5"
@@ -9503,7 +9503,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "マシン系",
-   "en": "",
+   "en": "Machine Arts",
    "max": 20,
    "at": [
     "0788DA"
@@ -9514,7 +9514,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "ビーム",
-   "en": "",
+   "en": "Beam",
    "max": 20,
    "at": [
     "0788FA"
@@ -9537,7 +9537,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "アトミックボム",
-   "en": "",
+   "en": "Atomic Bomb",
    "max": 20,
    "at": [
     "07892F"
@@ -9560,7 +9560,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "観察",
-   "en": "",
+   "en": "Observe",
    "max": 20,
    "at": [
     "078964"
@@ -9583,7 +9583,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "研究",
-   "en": "",
+   "en": "Research",
    "max": 20,
    "at": [
     "078999"
@@ -9606,7 +9606,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "実験",
-   "en": "",
+   "en": "Experiment",
    "max": 20,
    "at": [
     "0789CE"
@@ -9629,7 +9629,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "キバ",
-   "en": "",
+   "en": "Fang",
    "max": 20,
    "at": [
     "078A03"
@@ -9640,7 +9640,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "モンスター系",
-   "en": "",
+   "en": "Monster Arts",
    "max": 20,
    "at": [
     "078A18"
@@ -9651,7 +9651,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "吸血",
-   "en": "",
+   "en": "Blood Drain",
    "max": 20,
    "at": [
     "078A38"
@@ -9674,7 +9674,7 @@
    "speaker": "",
    "box": "spell",
    "jp": "毒霧",
-   "en": "",
+   "en": "Poison Mist",
    "max": 20,
    "at": [
     "078A6D"
@@ -9697,7 +9697,7 @@
    "speaker": "",
    "box": "terrain",
    "jp": "平地",
-   "en": "",
+   "en": "Plains",
    "max": 16,
    "at": [
     "078D88"
@@ -9708,7 +9708,7 @@
    "speaker": "",
    "box": "terrain",
    "jp": "草原",
-   "en": "",
+   "en": "Grassland",
    "max": 16,
    "at": [
     "078DAE"
@@ -9719,7 +9719,7 @@
    "speaker": "",
    "box": "terrain",
    "jp": "荒れ地",
-   "en": "",
+   "en": "Wasteland",
    "max": 16,
    "at": [
     "078DD4"
@@ -9730,7 +9730,7 @@
    "speaker": "",
    "box": "terrain",
    "jp": "木",
-   "en": "",
+   "en": "Tree",
    "max": 16,
    "at": [
     "078DFA"
@@ -9741,7 +9741,7 @@
    "speaker": "",
    "box": "terrain",
    "jp": "森",
-   "en": "",
+   "en": "Forest",
    "max": 16,
    "at": [
     "078E20"
@@ -9752,7 +9752,7 @@
    "speaker": "",
    "box": "terrain",
    "jp": "川",
-   "en": "",
+   "en": "River",
    "max": 16,
    "at": [
     "078E46"
@@ -9763,7 +9763,7 @@
    "speaker": "",
    "box": "terrain",
    "jp": "浅瀬",
-   "en": "",
+   "en": "Shallows",
    "max": 16,
    "at": [
     "078E6C"
@@ -9774,7 +9774,7 @@
    "speaker": "",
    "box": "terrain",
    "jp": "橋",
-   "en": "",
+   "en": "Bridge",
    "max": 16,
    "at": [
     "078E92"
@@ -9785,7 +9785,7 @@
    "speaker": "",
    "box": "terrain",
    "jp": "山",
-   "en": "",
+   "en": "Mountain",
    "max": 16,
    "at": [
     "078EB8"
@@ -9796,7 +9796,7 @@
    "speaker": "",
    "box": "terrain",
    "jp": "地層",
-   "en": "",
+   "en": "Strata",
    "max": 16,
    "at": [
     "078EDE"
@@ -9807,7 +9807,7 @@
    "speaker": "",
    "box": "terrain",
    "jp": "壁",
-   "en": "",
+   "en": "Wall",
    "max": 16,
    "at": [
     "078F04"
@@ -9818,7 +9818,7 @@
    "speaker": "",
    "box": "terrain",
    "jp": "銅像",
-   "en": "",
+   "en": "Statue",
    "max": 16,
    "at": [
     "078F2A"
@@ -9829,7 +9829,7 @@
    "speaker": "",
    "box": "terrain",
    "jp": "空",
-   "en": "",
+   "en": "Sky",
    "max": 16,
    "at": [
     "078F50"
@@ -9840,7 +9840,7 @@
    "speaker": "",
    "box": "terrain",
    "jp": "機体",
-   "en": "",
+   "en": "Hull",
    "max": 16,
    "at": [
     "078F76"
@@ -9851,7 +9851,7 @@
    "speaker": "",
    "box": "terrain",
    "jp": "吹き抜け",
-   "en": "",
+   "en": "Open Shaft",
    "max": 16,
    "at": [
     "078F9C"
@@ -9862,7 +9862,7 @@
    "speaker": "",
    "box": "terrain",
    "jp": "深い穴",
-   "en": "",
+   "en": "Deep Pit",
    "max": 16,
    "at": [
     "078FC2"
@@ -9873,7 +9873,7 @@
    "speaker": "",
    "box": "terrain",
    "jp": "ドラグーン",
-   "en": "",
+   "en": "Dragoon",
    "max": 16,
    "at": [
     "078FE8"
@@ -9884,7 +9884,7 @@
    "speaker": "",
    "box": "terrain",
    "jp": "岩盤",
-   "en": "",
+   "en": "Bedrock",
    "max": 16,
    "at": [
     "07900E"
@@ -9895,7 +9895,7 @@
    "speaker": "",
    "box": "terrain",
    "jp": "井戸",
-   "en": "",
+   "en": "Well",
    "max": 16,
    "at": [
     "079034"
@@ -9906,7 +9906,7 @@
    "speaker": "",
    "box": "terrain",
    "jp": "柱",
-   "en": "",
+   "en": "Pillar",
    "max": 16,
    "at": [
     "07905A"
@@ -9917,7 +9917,7 @@
    "speaker": "",
    "box": "terrain",
    "jp": "貯水池",
-   "en": "",
+   "en": "Reservoir",
    "max": 16,
    "at": [
     "079080"
@@ -9928,7 +9928,7 @@
    "speaker": "",
    "box": "terrain",
    "jp": "砂漠",
-   "en": "",
+   "en": "Desert",
    "max": 16,
    "at": [
     "0790A6"
@@ -9939,7 +9939,7 @@
    "speaker": "",
    "box": "terrain",
    "jp": "建物",
-   "en": "",
+   "en": "Building",
    "max": 16,
    "at": [
     "0790CC"
@@ -9950,7 +9950,7 @@
    "speaker": "",
    "box": "terrain",
    "jp": "床",
-   "en": "",
+   "en": "Floor",
    "max": 16,
    "at": [
     "0790F2"
@@ -9961,7 +9961,7 @@
    "speaker": "",
    "box": "terrain",
    "jp": "甲板",
-   "en": "",
+   "en": "Deck",
    "max": 16,
    "at": [
     "079118"
@@ -9972,7 +9972,7 @@
    "speaker": "",
    "box": "terrain",
    "jp": "玉座",
-   "en": "",
+   "en": "Throne",
    "max": 16,
    "at": [
     "07913E"
@@ -9983,7 +9983,7 @@
    "speaker": "",
    "box": "terrain",
    "jp": "機械",
-   "en": "",
+   "en": "Machine",
    "max": 16,
    "at": [
     "079164"
@@ -9994,7 +9994,7 @@
    "speaker": "",
    "box": "terrain",
    "jp": "しげみ",
-   "en": "",
+   "en": "Bushes",
    "max": 16,
    "at": [
     "07918A"
@@ -10005,7 +10005,7 @@
    "speaker": "",
    "box": "terrain",
    "jp": "はしご",
-   "en": "",
+   "en": "Ladder",
    "max": 16,
    "at": [
     "0791B0"
@@ -10016,7 +10016,7 @@
    "speaker": "",
    "box": "terrain",
    "jp": "階段",
-   "en": "",
+   "en": "Stairs",
    "max": 16,
    "at": [
     "0791D6"
@@ -10027,7 +10027,7 @@
    "speaker": "",
    "box": "terrain",
    "jp": "通気口",
-   "en": "",
+   "en": "Air Vent",
    "max": 16,
    "at": [
     "0791FC"
@@ -10038,7 +10038,7 @@
    "speaker": "",
    "box": "terrain",
    "jp": "滝",
-   "en": "",
+   "en": "Waterfall",
    "max": 16,
    "at": [
     "079222"

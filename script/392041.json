@@ -19,7 +19,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]マリア",
-   "en": "",
+   "en": "[!0][#50]Maria",
    "at": [
     "01A7"
    ],
@@ -274,7 +274,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "……………………。",
-   "en": "",
+   "en": "......",
    "at": [
     "070C"
    ],
@@ -1179,7 +1179,7 @@
    "speaker": "",
    "box": "title",
    "jp": "　　海岸にたたずむ家　　",
-   "en": "",
+   "en": "    The House by the Sea",
    "max": 24,
    "at": [
     "1D9A"

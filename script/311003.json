@@ -150,7 +150,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]帝国兵",
-   "en": "",
+   "en": "[!0][#50]Imperial Soldier",
    "at": [
     "0F7C"
    ],
@@ -178,7 +178,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]バブレート",
-   "en": "",
+   "en": "[!0][#50]Bubbrett",
    "at": [
     "102F"
    ],
@@ -206,7 +206,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]シルバ",
-   "en": "",
+   "en": "[!0][#50]Silva",
    "at": [
     "10D0"
    ],
@@ -236,7 +236,7 @@
    "speaker": "",
    "box": "title",
    "jp": "フェアルードからの逃亡　",
-   "en": "",
+   "en": "    Escape from Fairoud",
    "max": 24,
    "at": [
     "115B"
@@ -247,7 +247,7 @@
    "speaker": "",
    "box": "title",
    "jp": "　新たなる戦いの序曲　　",
-   "en": "",
+   "en": "  Prelude to New Battles",
    "max": 24,
    "at": [
     "117B"
