@@ -18,7 +18,7 @@ def unpack():
     if not (TREE / "RYUKI.BIN").is_file():
         WORK.mkdir(exist_ok=True)
         subprocess.run([tool("dumpsxiso"), "-x", "tree", "-s", "layout.xml", str(CUE)], cwd=WORK, check=True,
-                       stdout=subprocess.DEVNULL)
+                       stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL)
     return TREE
 
 

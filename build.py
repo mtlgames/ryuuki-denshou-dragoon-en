@@ -20,7 +20,7 @@ def repack(out, layout=disc.WORK / "layout.xml"):
     out.mkdir(parents=True, exist_ok=True)
     image, image_cue = out / "image.bin", out / "image.cue"
     subprocess.run([disc.tool("mkpsxiso"), "-q", "-y", "-o", str(image), "-c", str(image_cue), str(layout)],
-                   check=True, stdout=subprocess.DEVNULL)
+                   check=True, stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL)  # harness stdin is invalid
     # mkpsxiso writes one .bin; the audio track starts at its INDEX 00
     m, s, f = map(int, re.search(r"INDEX 00 (\d+):(\d+):(\d+)", image_cue.read_text()).groups())
     split = (m * 60 * 75 + s * 75 + f) * 2352
