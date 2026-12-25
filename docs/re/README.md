@@ -16,3 +16,4 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | text.md | encoding, script strings, pointers, text ranges | strings verified; VM and control codes partly guessed |
 | font.md | glyph tables and lookup in the EXE | verified |
 | graphics.md | text drawn as graphics | surveyed from TIMs; movies and marker tour open |
+| scenes.md | scene loading, script VM, warp and string viewer | verified in the emulator |

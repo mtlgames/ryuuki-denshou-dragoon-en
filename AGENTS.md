@@ -6,7 +6,8 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Build:    `python -X utf8 build.py`        -> build/dragoon_en.cue + two .bin tracks (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/dragoon_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke`
-- Warp:     not built yet (phase 2); scenes will be listed in `tools/debug/scenes.tsv`. Never ask the user to play to a scene.
+- Warp:     `emu.py build/dragoon_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='m1001_0'" --frames 5000` (names: `docs/re/scenes.md`; list: `tools/debug/scenes.tsv`, made by `tools/debug/scenes.py`). Never ask the user to play to a scene.
+- Any string: `python -X utf8 tools/debug/view.py <file id>:<hex offset>..` shows it in the game's dialogue box.
 - Release:  `python -X utf8 tools/release.py --version X.Y` (added in phase 9; patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (lists rebuildable/downloadable files; `--yes` deletes)
 
