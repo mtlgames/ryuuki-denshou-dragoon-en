@@ -1,1 +1,23 @@
+# Window groups (tools/boxtext.py): px = checked by boxtext.fits; line_max in px. Shots: the marker build in game.
 # group	wrap	line_max	shot	note
+w48	px	48	docs/re/boxes/w48.png	yes/no
+w72	px	72	docs/re/boxes/w72.png	small choices, menu titles; also the texts of the 84 px windows
+w96	px	96	docs/re/boxes/w96.png	menu titles
+w108	px	108	docs/re/boxes/w108.png	menu titles; also the texts of the 120 and 132 px windows
+w144	px	144	docs/re/boxes/w144.png	status column, side windows; also the texts of the 156 px windows
+w168	px	168	docs/re/boxes/w168.png	dialogue beside a portrait, item lists; also the 180 px windows
+w192	px	192	docs/re/boxes/w192.png	menu titles, notices; also the 204 px windows
+w216	px	216	docs/re/boxes/w216.png	notices; also the 228 px windows
+w240	px	240	docs/re/boxes/w240.png	one-line notices (party, item got); also the 252 px windows
+w264	px	264	docs/re/boxes/w264.png	dialogue without a portrait
+w276	px	276	docs/re/boxes/w276.png	status pages, narration
+w288	px	288	docs/re/boxes/w288.png	shop notices, narration; also the 300 px windows
+w360	px	336	docs/re/boxes/w360.png	centred narration: the window starts 20 px left of the screen, so begin rows with 2 full-width spaces or more
+w552	px	552	docs/re/boxes/w552.png	picture captions, letters at double width
+w576	px	576	docs/re/boxes/w576.png	picture captions, letters at double width
+title	px	144	docs/re/boxes/title.png	place and battle names: 24 bytes
+exe-party	px	120	docs/re/boxes/exe-party.png	20 letters
+exe-class-item	px	120	docs/re/boxes/exe-class-item.png	20 letters; a class over 18 wraps the level in the party list
+exe-spell	px	120	docs/re/boxes/exe-spell.png	20 letters
+exe-terrain	px	96	docs/re/boxes/exe-terrain.png	16 letters after a label of up to 8
+exe-enemy	px	120	docs/re/boxes/exe-enemy.png	20 letters

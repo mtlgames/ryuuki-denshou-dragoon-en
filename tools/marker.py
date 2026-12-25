@@ -31,19 +31,18 @@ def fill(start, width):
     return best
 
 
-def line_marker(line, start, width, box):
-    """The Japanese of a line replaced by the marker, filling width px of a box px wide: control codes and full-width
+def row_marker(line, start, width, box, scale):
+    """The Japanese of a row replaced by the marker, filling width px of a box px wide: control codes and full-width
     spaces (column tabs) stay."""
     parts = re.split(r"(\[[^\[\]]+\]|　+)", line)
     cores = [k for k, t in enumerate(parts) if t and not t.startswith(("[", "　"))]
-    alone = len(cores) == 1 and not re.search(r"\[[A-Za-z%]", line) and "　" not in line
+    alone = len(cores) == 1 and not re.search(r"\[[A-Za-z%;]", line) and "　" not in line  # [;]: more text follows
     for n, k in enumerate(cores):
-        room = max(width, boxtext.CELL * len(parts[k])) if alone else boxtext.CELL * len(parts[k])
+        room = max(width // scale, boxtext.CELL * len(parts[k])) if alone else boxtext.CELL * len(parts[k])
         parts[k] = fill(start if n == 0 else "", room)
-    if not re.search(r"\[[A-Za-z%]", line):  # tabs round up, so the parts together can be wider than the Japanese
-        for k in reversed(cores):
-            while parts[k] and not boxtext.fits("".join(parts), box):
-                parts[k] = parts[k][:-1]
+    for k in reversed(cores):  # tabs round up and names can be long: together the parts can be wider than the Japanese
+        while parts[k] and not boxtext.fits("".join(parts), box, scale):
+            parts[k] = parts[k][:-1]
     return "".join(parts)
 
 
@@ -56,9 +55,10 @@ def marker(e, width, box):
         while len(exe.field(e, text)) > e["max"]:
             text = text[:-1]
         return text
-    # only the first line is full: all of them at full width would overrun the 64 KiB script buffer
-    return "[n]".join(line_marker(line, f"{e['id'][3:]}.{k} ", width if k == 0 else 0, box)
-                      for k, line in enumerate(e["jp"].split("[n]")))
+    # only the first row is full: all of them at full width would overrun the 64 KiB script buffer
+    breaks = re.findall(r"\[n\]|\[@\]", e["jp"]) + [""]
+    return "".join(row_marker(row, f"{e['id'][3:]}.{k} ", width if k == 0 else 0, box, scale) + breaks[k]
+                   for k, (row, scale) in enumerate(boxtext.rows(e["jp"], box)))
 
 
 def growth(rows):

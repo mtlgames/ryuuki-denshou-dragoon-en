@@ -6,6 +6,7 @@ from bisect import bisect_left
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
+import boxtext
 import codec
 import disc
 import exe
@@ -71,6 +72,25 @@ class Insert(unittest.TestCase):
         e = {"id": "t", "at": ["000B"], "styles": [""]}
         with self.assertRaisesRegex(ValueError, "over the 64 KiB buffer"):
             insert.rebuild(script(b"\x82\xa0", b"\x82\xa0"), [(e, "ab" * 40000)])
+
+
+class Boxes(unittest.TestCase):
+    def test_width(self):
+        """Windows are (w, h) px; None = unknown to the bytecode walk."""
+        width = lambda jp, *sizes, box="dialogue": boxtext.width({"jp": jp, "box": box}, sizes)  # noqa: E731
+        self.assertEqual(width("あ" * 10, (264, 60), (168, 60), None), 168)
+        self.assertEqual(width("あ" * 20, (264, 60), (168, 60)), 168)  # the game wraps it by itself
+        self.assertEqual(width("　はい[@]　いいえ", (48, 24), (168, 60)), 48)
+        self.assertEqual(width("セディ", (48, 24), (168, 60), box="plate"), 168)
+        self.assertEqual(width("あ", None), 168)
+
+    def test_problems(self):
+        entry = lambda box: {"id": box, "box": box}  # noqa: E731
+        where = {"a": ("w168", 168), "p": ("w552", 552)}
+        bad = lambda i, en: len(list(boxtext.problems({"x": [(entry(i), en)]}, where)))  # noqa: E731
+        self.assertEqual([bad("a", "m" * 28), bad("a", "m" * 29), bad("a", "ok[n]" + "m" * 29)], [0, 1, 1])
+        self.assertEqual([bad("a", "[I250] is " + "m" * 4), bad("a", "[I250] is " + "m" * 5)], [0, 1])
+        self.assertEqual([bad("p", "m" * 44), bad("p", "m" * 46), bad("p", "[>]Hi[<][n]you")], [0, 1, 1])
 
 
 def shape(d, table):

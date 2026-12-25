@@ -19,7 +19,10 @@ triangle on the hub `m2012_0`). Proof: the script-id byte at `0x80131556`, latch
   "number not in use" stubs, shared subroutine scripts). 47 of 224 script files have no other entry, including the
   text-bearing s2056, s2058, s2067, s2074, s2075, s3051, s3053, s3054, s3551, s3552 (they expect a screen
   already up). Their strings are viewable with `view.py`.
-- Shop counter talk (buy/sell menus), mid-battle menus and battle animations, the movies: not scripted yet.
+- Shop counter talk (buy/sell menus), battle animations, the movies: not scripted yet.
+- Battle menus, by hand from the party select of `m1002_0` (`--var ADVANCE=100`, frame 5900, `--state-out`): start
+  begins the battle; in the unit menu hold a direction and press circle (left skills, down items, up move, right
+  attack); cross frees the cursor, circle then shows the tile's terrain or a unit's status; triangle is the options menu.
 - No save editor yet (needed for phase-8 stress saves).
 
 ## String viewer

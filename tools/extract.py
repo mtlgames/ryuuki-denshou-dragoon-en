@@ -103,7 +103,7 @@ def exe_entry(exe, box, off):
     """The NUL-terminated name at off; max = bytes it can use. Name readers take 20 bytes; a debug message only has
     its own 4-byte slot: the zeros after 0x92750 are live variables (gp+0), and filling them hung the boot."""
     end = exe.index(0, off)
-    room = {"debug":(end | 3) - off, "save-title": 63}.get(box, NAME_FIELD)
+    room = {"debug": (end | 3) - off, "save-title": 63, "terrain": 16}.get(box, NAME_FIELD)  # terrain: its box
     return {"id": f"exe:{off:06X}", "speaker": "", "box": box, "jp": codec.decode(exe[off:end]), "en": "",
             "max": room, "at": [f"{off:06X}"]}
 

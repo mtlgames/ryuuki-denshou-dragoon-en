@@ -3,6 +3,8 @@
     python -X utf8 tools/boxtext.py            writes work/boxtext.tsv, then runs the gate against docs/boxes.tsv
 Script text: the window comes from the bytecode (tools/windows.py), checked in game (tools/debug/boxreport.py).
 Exit 1 when a box has no measured row and shot, or an English text does not fit its box.
+Blind spot: a row the script draws in pieces (a text ending in [;] goes on in the next one) is checked piece by piece;
+a tour's WRAP lines (tools/debug/boxreport.py) show the ones that are too wide together.
 """
 import re
 import subprocess
@@ -16,91 +18,101 @@ import font
 import windows
 
 CELL = 12
-PICTURE = 552  # windows this wide are on 640 px screens, where the text is drawn at double width
-FIELDS = {"title": (144, 1)}  # 24 bytes, so 144 px at most
-DIALOGUE = ((168, 60), (264, 60))
+PICTURE = 552  # windows this wide are on 640 px screens: their text is double size, with or without a [>]
+FIELDS = {"title": 144}  # 24 bytes, so 144 px at most
+DIALOGUE = (168, 264)  # px beside a portrait, and without one
+# Window widths seen in game with a shot (docs/boxes.tsv). The ten other widths (60, 84, 120, 132, 156, 180, 204, 228,
+# 252, 300: 105 texts) are in no toured scene, so their texts get the next measured width down.
+MEASURED = (48, 72, 96, 108, 144, 168, 192, 216, 240, 264, 276, 288, 360, 552, 576)
 
 
 def plain(line):
-    """The line as drawn: a number as its digits, a name as the widest name (20 letters)."""
+    """The line as drawn: a number as its digits, an inserted name at its longest."""
     def token(m):
-        code = m[1]
-        if re.match(r"H\d", code):
-            return "0" * 5
-        return "W" * 20 if re.match(r"[ILMNc]\d", code) else "　" * 12 if re.match(r"C\d", code) else ""
+        if n := re.fullmatch(r"(?:%-?(\d))?H\d+", m[1]):
+            return "0" * int(n[1] or 3)
+        kind = re.match(r"([ILMNcC])\d", m[1])
+        return {"C": "W" * 24, "L": "W" * 16}.get(kind[1], "W" * 20) if kind else ""
     return codec.TOKEN.sub(token, line)
 
 
-def jp_width(line):
-    return CELL * len(codec.TOKEN.sub("", line))
+def rows(text, px=0):
+    """[(row, scale)] in a window px wide: [n] and [@] end a row, [>] doubles the size up to [<]."""
+    out, scale = [], 1
+    for row in re.split(r"\[n\]|\[@\]", text):
+        out.append((row, 2 if px >= PICTURE or scale == 2 or "[>]" in row else 1))
+        for code in re.findall(r"\[([<>])\]", row):
+            scale = 2 if code == ">" else 1
+    return out
 
 
-def usable(size):
-    """(text px per line, lines) of a window."""
-    w, h = size
-    return (w // 2 if w >= PICTURE else w), max(1, h // CELL)
+def jp_width(text):
+    return max(scale * CELL * len(codec.TOKEN.sub("", row).rstrip("　")) for row, scale in rows(text))
 
 
-def box(entry, sizes):
-    """(group, px, lines) for a script entry: the narrowest window that can be open there and holds the Japanese."""
-    if entry["box"] in FIELDS:
-        return (entry["box"], *FIELDS[entry["box"]])
-    lines = entry["jp"].split("[n]")
-    need = max(jp_width(t.rstrip("　")) for t in lines)
-    known = sorted((s for s in sizes if s and (entry["box"] != "plate" or s[0] >= DIALOGUE[0][0])), key=usable)
-    fits = [s for s in known if usable(s)[0] >= need] or [s for s in DIALOGUE if s[0] >= need] or known[-1:] or [DIALOGUE[1]]
-    size = fits[0]
-    return (f"w{size[0]}", *usable(size))  # one group per width: only the width wraps a line, the height just scrolls
+def width(entry, sizes):
+    """px of the window a script entry is drawn in: the narrowest that can be open there and holds the Japanese. A
+    longer Japanese row is no sign of a wider window than 168: the game wraps many of them by itself."""
+    need = DIALOGUE[0] if entry["box"] == "plate" else min(jp_width(entry["jp"]), DIALOGUE[0])
+    known = {s[0] for s in sizes if s} or DIALOGUE
+    return min((w for w in known if w >= need), default=max(known))
 
 
-def fits(line, px):
-    """The game wraps when the next letter pair would start past px - 12."""
-    xs = font.layout(codec.encode(plain(line), english=True))
-    return xs[-1] <= px and all(x <= px - CELL for x in xs[:-1])
+def fits(row, px, scale=1):
+    """The game wraps when the next letter pair would start past px - 12; double-size text also at the row's end."""
+    xs = [x * scale for x in font.layout(codec.encode(plain(row), english=True))]
+    last = px - CELL * scale
+    return xs[-1] <= (px if scale == 1 else last) and all(x <= last for x in xs[:-1])
 
 
 def boxes(entries_by_file):
-    """{entry id: (group, px, lines)}"""
+    """{entry id: (group, px)}; one group per width, since only the width wraps a row (the height just scrolls)."""
     scripts, out = extract.scripts(), {}
     names = [n for n in entries_by_file if n != "exe"]
     with ProcessPoolExecutor(6) as pool:
         found = dict(zip(names, pool.map(windows.windows, (scripts[int(n)] for n in names), chunksize=4)))
     for name, entries in entries_by_file.items():
-        sizes = found.get(name, {})
         for e in entries:
             if e["box"] in ("debug", "save-title"):
                 continue  # developer menus stay Japanese; the console draws the save title, not the game (exe.field)
             if name == "exe":
-                out[e["id"]] = (f"exe-{e['box']}", CELL * e["max"] // 2, 1)
+                out[e["id"]] = f"exe-{e['box']}", CELL * e["max"] // 2
+            elif e["box"] in FIELDS:
+                out[e["id"]] = e["box"], FIELDS[e["box"]]
             else:
-                out[e["id"]] = box(e, sizes[int(e["at"][0], 16)])
+                px = max(m for m in MEASURED if m <= width(e, found[name][int(e["at"][0], 16)]))
+                out[e["id"]] = f"w{px}", 336 if px == 360 else px  # x -20 to 340 on a 320 px screen; the Japanese keeps to 336
     return out
 
 
-def problems(entries_by_file, where):
-    """English that is wider than its box or takes more bytes than its field."""
-    for e in (e for es in entries_by_file.values() for e in es if e["en"] and e["id"] in where):
-        group, px, _ = where[e["id"]]
+def problems(texts, where):
+    """English that is wider than its box or takes more bytes than its field. texts: build.translated()."""
+    for e, english in (t for ts in texts.values() for t in ts if t[0]["id"] in where):
+        group, px = where[e["id"]]
         if "max" in e:
-            size = len(codec.encode(e["en"], english=True))
+            size = len(codec.encode(english, english=True))
             if size > e["max"]:
-                yield f"{e['id']}: {size} bytes, {group} takes {e['max']}: {e['en']}"
+                yield f"{e['id']}: {size} bytes, {group} takes {e['max']}: {english}"
             continue
-        for line in e["en"].split("[n]"):
-            if not fits(line, px):
-                yield f"{e['id']}: {font.width(plain(line))} px, {group} takes {px}: {line}"
+        if "[<][n]" in english:  # 392030:11D8 runs on into the next row in the original too
+            yield f"{e['id']}: the game drops a line break right after [<]: write [<][@][n]"
+        for row, scale in rows(english, px):
+            if not fits(row, px, scale):
+                yield f"{e['id']}: {scale * font.width(plain(row))} px, {group} takes {px}: {row}"
 
 
 def main():
     import build
     entries = build.committed()
     where = boxes(entries)
+    texts = build.translated(entries)
+    english = {e["id"]: en for ts in texts.values() for e, en in ts}
     out = disc.WORK / "boxtext.tsv"
+    drawn = lambda text: "\\n".join(plain(row) for row, _ in rows(text)).replace("\t", " ")  # noqa: E731
     with open(out, "w", encoding="utf-8", newline="\n") as f:
         for e in (e for es in entries.values() for e in es if e["id"] in where):
-            f.write("\t".join((e["id"], where[e["id"]][0], plain(e["jp"].replace("[n]", "\\n")).replace("\t", " "),
-                               e["en"].replace("[n]", "\\n"))) + "\n")
-    bad = list(problems(entries, where))
+            f.write("\t".join((e["id"], where[e["id"]][0], drawn(e["jp"]), drawn(english.get(e["id"], "")))) + "\n")
+    bad = list(problems(texts, where))
     print("\n".join(bad))
     gate = subprocess.run([sys.executable, "-X", "utf8", str(disc.ROOT / "tools" / "run_skill.py"), "boxes.py", str(out),
                            str(disc.ROOT / "docs" / "boxes.tsv"), "--root", str(disc.ROOT)], stdin=subprocess.DEVNULL)

@@ -28,10 +28,18 @@ Ops 0x90/0x91 (id, x*2, y*2, width px, height px), 0x93 (select), C3 6D (picture
 `tools/windows.py` reads each string's window from the bytecode; `tools/boxtext.py` turns it into px and lines, and is
 the width gate with `docs/boxes.tsv`. Common boxes: 168x60 beside a portrait, 264x60 without, both name plate + 4 lines.
 
+What fits (`boxtext.fits`): the last letter pair of a row must start by width - 12, else the game wraps it mid-word.
+168 px holds about 28 letters, 264 px 44. `[>]`..`[<]` draws at double width (captions: 46 letters in 552 px). A name
+can be 20 letters (terrain 16, titles 24); rows with an inserted name are checked with the longest. A row drawn in
+pieces (`[;]`) is only checked piece by piece: re-tour the English build and read the WRAP lines. The 360 px narration window starts at x -20:
+336 px, rows centred with full-width spaces (12 px each). A line break right after `[<]` is dropped by the game: write
+`[<][@][n]`. Class names over 18 letters wrap the level in the party list (390098:1D0C). Yes/no boxes are 48 px: 4 letters after the cursor's tab.
+
 ## EXE strings (`tools/extract.py` EXE_RECORDS / EXE_AREAS)
 NUL-terminated cp932. Fixed records: party names 0x6AF3D (stride 76), enemy names 0x6BC4C (stride 76, byte 0 is a
 letter flag), terrain 0x78D88 (stride 38). Scanned areas: classes/items/ships 0x74210, spells 0x77CF8, save title
-0x69E98, system/debug messages 0x800, 0x1488, 0x92750.
+0x69E98 (drawn by the console's memory card screen: full-width Shift-JIS, `exe.field`), engine assert messages 0x800,
+0x1488, 0x92750 (box `debug`: no player sees them, they stay Japanese).
 
 ## Extracted format
 `python -X utf8 tools/extract.py` -> `script/<file id>.json` + `script/exe.json`; keeps `en`.
