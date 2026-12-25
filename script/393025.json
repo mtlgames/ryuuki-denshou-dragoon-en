@@ -1642,7 +1642,7 @@
    "speaker": "参謀バミット",
    "box": "dialogue",
    "jp": "大勢の騎士をガルバード国に視察に[n]向かわせたのだが一向に連絡が入らん。",
-   "en": "We sent a large party of knights to inspect[n]Galbard, but there hasn't been a word from them.",
+   "en": "We sent a large party of knights to observe[n]Galbard, but there hasn't been a word from them.",
    "at": [
     "2F60",
     "2F8C"
@@ -1730,7 +1730,7 @@
    "speaker": "大臣ジアハード",
    "box": "dialogue",
    "jp": "…ガルバードの視察に向かった騎士団の[n]消息不明…。",
-   "en": "The knights who went to inspect Galbard are[n]missing...",
+   "en": "The knights who went to observe Galbard are[n]missing...",
    "at": [
     "323D",
     "326D"
@@ -4278,7 +4278,7 @@
    "speaker": "ビネア女王",
    "box": "dialogue",
    "jp": "ふふふっ。きっとあなたのお仲間の方々も、[n]その瞳を信じてこうして君の歩む道を[n]ともに歩んでくれているのですね。",
-   "en": "Hee hee. I'm sure your companions believe in[n]those eyes, too, and that is why they walk[n]beside you on the path you take.",
+   "en": "Haha. I'm sure your companions believe in those[n]eyes, too, and that is why they walk beside you[n]on the path you take.",
    "at": [
     "A00D",
     "A041",
@@ -4369,7 +4369,7 @@
    "speaker": "ビネア女王",
    "box": "dialogue",
    "jp": "ふふふっ、困難な命を受けて喜ぶ方なんて[n]初めて見ましたわ。",
-   "en": "Hee hee. I have never before seen anyone so[n]happy to be given a difficult mission.",
+   "en": "Haha. I have never before seen anyone so happy[n]to be given a difficult mission.",
    "at": [
     "A27A",
     "A2AC"

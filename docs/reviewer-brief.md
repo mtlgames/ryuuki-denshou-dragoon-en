@@ -19,6 +19,8 @@ translation quality. Return the report as your final message; the controller sav
 - Jokes and wordplay that lost their punch; abbreviated names or terms.
 - Voice, against each speaker's style-reference row: Marl's lisp, Gamon's drawl, Din's rough talk, old folk's じゃ/のう,
   May's courtesy, Silva's bluntness, Sedon's 僕 era against his 俺 era. Emotion as strong as the Japanese.
+- Not an issue: the lake scenes of 393015 (4717-5235, A134-A9AE) are toned down on purpose, the cast are minors (D14).
+  Suggest nothing sexual there. 釣り橋 is "drawbridge" at Fairoud's moat, "suspension bridge" at Garna.
 - Naturalness: stiff or literal English no speaker would say.
 
 ## Report

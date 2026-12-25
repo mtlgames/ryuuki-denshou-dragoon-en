@@ -19,7 +19,10 @@ triangle on the hub `m2012_0`). Proof: the script-id byte at `0x80131556`, latch
   "number not in use" stubs, shared subroutine scripts). 47 of 224 script files have no other entry, including the
   text-bearing s2056, s2058, s2067, s2074, s2075, s3051, s3053, s3054, s3551, s3552 (they expect a screen
   already up). Their strings are viewable with `view.py`.
-- Shop counter talk (buy/sell menus), battle animations, the movies: not scripted yet.
+- Any shop: `SCENE='s94_0+circle'` with `VARS='960=7502,300=1,301=2,302=11,303=0'`: variable 960 is the price-list
+  picture (7500-7543), 300.. the item ids it sells, ended by 0 (`gfx.shops()` pairs them); `.down` moves the cursor.
+- Staff roll: `s1051_2`. Radio call and air raid: `s2040_0`.
+- Battle animations, the movies: not scripted yet.
 - Battle menus, by hand from the party select of `m1002_0` (`--var ADVANCE=100`, frame 5900, `--state-out`): start
   begins the battle; in the unit menu hold a direction and press circle (left skills, down items, up move, right
   attack); cross frees the cursor, circle then shows the tile's terrain or a unit's status; triangle is the options menu.

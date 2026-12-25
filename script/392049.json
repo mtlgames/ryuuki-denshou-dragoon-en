@@ -651,7 +651,7 @@
    "speaker": "酒場主人ジュエル",
    "box": "dialogue",
    "jp": "どう、お兄さんも一杯飲んでいかない？[n]サービスしとくわよ。",
-   "en": "How about it, handsome? Won't you have a drink[n]too? I'll treat you right.",
+   "en": "How about it, handsome? Won't you have a drink[n]too? It's on the house.",
    "at": [
     "16CE",
     "16FE"
@@ -1371,7 +1371,7 @@
    "speaker": "アートネル",
    "box": "dialogue",
    "jp": "ガブガブガブ！！[n]こんな世の中、夢も希望もしらないわっ！！[n]もう私にはお酒しかないのっ！！",
-   "en": "Glug glug glug!! I don't know a thing about hopes[n]and dreams, not in a world like this!! Drink is[n]all I have left!!",
+   "en": "Glug glug glug!! Who cares about hopes and[n]dreams in a world like this!! Drink is all I[n]have left!!",
    "at": [
     "2A96",
     "2AB2",
@@ -1840,7 +1840,7 @@
    "speaker": "ディディ",
    "box": "dialogue",
    "jp": "ねぇお兄ちゃん、[n]カリンお姉ちゃん見なかった？",
-   "en": "Hey, mister, have you seen my big sister Karin?",
+   "en": "Hey, Big Brother, have you seen my big[n]sister Karin?",
    "at": [
     "3A19",
     "3A35"
@@ -1869,7 +1869,7 @@
    "speaker": "ディディ",
    "box": "dialogue",
    "jp": "…カリンお姉ちゃん、僕をおいて[n]いなくなっちゃったんだ…。",
-   "en": "...Karin went away and left me behind...",
+   "en": "Big Sis Karin went away and left me behind...",
    "at": [
     "3AE4",
     "3B0E"

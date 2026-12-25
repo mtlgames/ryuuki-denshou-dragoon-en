@@ -133,7 +133,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "そんなことは聞いてません！[n]それより私の子供達を離して[n]ください！",
-   "en": "I didn't ask you about that![n]Just let go of my children!",
+   "en": "I don't want to hear that![n]Just let go of my children!",
    "at": [
     "0457",
     "047D",
@@ -3173,7 +3173,7 @@
    "speaker": "ニーチャ",
    "box": "dialogue",
    "jp": "お兄ちゃん……ママとタップを……",
-   "en": "Mister... Mommy and Tapp...",
+   "en": "Big Brother... Mommy and Tapp...",
    "at": [
     "7BEC"
    ],
@@ -3310,7 +3310,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…オレ達は追われている身だ。[n]こんな所で油を売ってたら、[n]再びランドールの手の者に[n]見つかるとも限らん。",
-   "en": "...We're wanted men. If we hang[n]around here, Randall's people[n]could easily find us again.",
+   "en": "...We're on the run. If we hang[n]around here, Randall's people[n]could easily find us again.",
    "at": [
     "7F90",
     "7FB8",
@@ -3720,7 +3720,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "だから信じて待とう。[n]それまでお姉ちゃんが[n]ついててあげるから。",
-   "en": "So let us believe in them and[n]wait. Until then, your big sis[n]will stay right by you.",
+   "en": "So let us believe in them and[n]wait. Until then, I will stay[n]right here with you.",
    "at": [
     "8D19",
     "8D39",

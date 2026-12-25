@@ -1515,7 +1515,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "[!3]・・・私の方こそよろしく、セディ。",
-   "en": "[!3]...And here's to you, Sedon.",
+   "en": "[!3]Here's to our life together, too, Sedon.",
    "at": [
     "4CB1"
    ],
@@ -2312,7 +2312,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ただいま、レーネおばさん。",
-   "en": "I'm home, Lene-san.",
+   "en": "I'm home, Auntie Lene.",
    "at": [
     "6155"
    ],
@@ -2728,7 +2728,7 @@
    "speaker": "ガッシュ",
    "box": "dialogue",
    "jp": "お前さん、セディ！？[n]もしかしてセディなのかっ！？",
-   "en": "You... Sedon!? You're not Sedon, are you!?",
+   "en": "You... Sedon!? Could that really be you, Sedon!?",
    "at": [
     "6D3C",
     "6D5C"
@@ -2757,7 +2757,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "もしかしなくてもそうだよ、[n]ガッシュさん。",
-   "en": "I sure am, Gash-san. Who else[n]would I be?",
+   "en": "No \"could\" about it—it's really[n]me, Gash-san!",
    "at": [
     "6DB5",
     "6DDB"
@@ -2970,7 +2970,7 @@
    "speaker": "ガッシュ",
    "box": "dialogue",
    "jp": "もう家に戻ってきたのか、セディ？",
-   "en": "Back home already, Sedon?",
+   "en": "Already been home, Sedon?",
    "at": [
     "72D1"
    ],

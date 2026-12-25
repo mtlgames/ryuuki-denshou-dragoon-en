@@ -452,7 +452,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "…ふふふ……、[n]私をそこまで[n]恨んでいるとは……。",
-   "en": "Heh heh heh... To think that[n]you hate me so deeply...",
+   "en": "Heh... To think that you hate[n]me so deeply...",
    "at": [
     "1173",
     "118D",
@@ -543,7 +543,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…故郷のかたき、[n]そして両親のかたきっ！！",
-   "en": "My hometown's killer... and my[n]parents' killer!!",
+   "en": "The destroyer of my home...[n]and my parents' killer!!",
    "at": [
     "1335",
     "1351"
@@ -860,7 +860,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "…ふふふ、[n]面白いことを言う男だ…。",
-   "en": "Heh heh heh, you say amusing[n]things, boy...",
+   "en": "Heh heh heh... What an amusing[n]man you are...",
    "at": [
     "1BA7",
     "1BBD"
@@ -2318,7 +2318,7 @@
    "speaker": "バシュアの手下達",
    "box": "dialogue",
    "jp": "うきいいいいいっ！！",
-   "en": "Eeeeeeeeek!!",
+   "en": "Skreeeeeeek!!",
    "at": [
     "3F8C"
    ],

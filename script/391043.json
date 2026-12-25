@@ -305,7 +305,7 @@
    "speaker": "大魔導ドゥフト",
    "box": "dialogue",
    "jp": "星の民の血を引くこの[n]ドゥフト様が、この世界で[n]特別な存在であることを[n]存分に思い知らせてあげるわ！",
-   "en": "Duft-sama carries the blood of[n]the Star Folk! I'll make you[n]feel just how special I am in[n]this world!",
+   "en": "I, Duft-sama, carry the[n]blood of the Star Folk! I'll[n]teach you just how special[n]I am in this world!",
    "at": [
     "101C",
     "103C",
@@ -957,7 +957,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "みなしゃん、急ぎましょ！！",
-   "en": "Hurry, hurry, everyone-shan!!",
+   "en": "Hurry, hurry, everyone!!",
    "at": [
     "2D1A"
    ],

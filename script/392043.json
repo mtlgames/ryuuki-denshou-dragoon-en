@@ -273,7 +273,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…ふふふっ、[n]喜んでもらえてよかった！",
-   "en": "...Hee hee hee, I'm so glad you[n]like it!",
+   "en": "Hehe, I'm so glad you like it!",
    "at": [
     "0FE5",
     "0FFD"
@@ -596,7 +596,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "・・・ふふふっ、そんな感じがしただけ。",
-   "en": "...Hee hee hee, it just feels that way to me.",
+   "en": "Hehe, it just felt that way to me.",
    "at": [
     "154C"
    ],
@@ -973,7 +973,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…なぜ３年も[n]思い出せなかったんだ…。",
-   "en": "...How could I not remember[n]for 3 whole years...?",
+   "en": "...How could I not remember[n]for three whole years...?",
    "at": [
     "1D7C",
     "1D94"
@@ -1587,7 +1587,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "・・・・さようなら、[n]・・・私の・・・セディ。",
-   "en": "...Goodbye... ...my... Sedon.",
+   "en": "...Goodbye... my... Sedon.",
    "at": [
     "2BA6",
     "2BC6"

@@ -470,7 +470,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ふん！ミリィ、夜も寝ないで[n]お兄ちゃんのこと[n]待ってたのに…",
-   "en": "Hmph! Millie didn't even sleep,[n]she was waiting up for you,[n]Big Brother...",
+   "en": "Hmph! Millie stayed up all night[n]waiting for you, Big[n]Brother...",
    "at": [
     "0F7A",
     "0FA0",
@@ -1208,7 +1208,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミュウの[n]生まれ故郷を探して…",
-   "en": "If we could look for the place[n]where May was born...",
+   "en": "If you could just look for[n]where May was born...",
    "at": [
     "1E6E",
     "1E82"
@@ -3114,7 +3114,7 @@
    "speaker": "グレック",
    "box": "dialogue",
    "jp": "おっ、セディ。約束通り来てくれたか。[n]それでこそ親友、心の友って奴だ。",
-   "en": "Oh, Sedon! You came, just like you promised.[n]That's what I call a best friend, a true[n]soul mate.",
+   "en": "Oh, Sedon! You came, just like you promised.[n]That's what I call a best friend—a true[n]kindred spirit.",
    "at": [
     "4926",
     "4956"
@@ -3905,7 +3905,7 @@
    "speaker": "ジル村長",
    "box": "dialogue",
    "jp": "大天神フィルソレイナの慈愛を拒絶する行為」",
-   "en": "to spurn great Filsoreina's loving mercy.\"",
+   "en": "to spurn Great Goddess Filsoreina's mercy.\"",
    "at": [
     "5D99"
    ],
@@ -6133,7 +6133,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そういう事って…[n]お前なにやってんだミリィ？",
-   "en": "What's going on? What are you[n]doing, Millie?",
+   "en": "\"That's what's going on\"? What[n]are you doing, Millie?",
    "at": [
     "A650",
     "A66C"

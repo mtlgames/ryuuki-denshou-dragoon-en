@@ -812,7 +812,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "あ、あのねぇ！[n]ミリィだって転んでんだよ！[n]心配くらいしてくれたって、[n]いいじゃないっ！！",
-   "en": "L-listen, you! Millie fell down[n]too, you know! You could at[n]least worry about her a[n]little!!",
+   "en": "L-listen, you! Millie fell down[n]too, you know! You could at[n]least worry about Millie a[n]little!!",
    "at": [
     "2476",
     "2490",
@@ -1176,7 +1176,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "じゃあ、先週、[n]お洗濯頼んだ時は[n]なんで逃げたのよ！",
-   "en": "Then how come you ran away[n]last week when I asked you to[n]do the laundry!?",
+   "en": "Then how come you ran away[n]last week when Millie asked[n]you to do the laundry!?",
    "at": [
     "2C6A",
     "2C84",
@@ -1280,7 +1280,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "こ、こら、そこの少年少女！[n]たのむからオレの話を[n]聞いてくれぇっ！！",
-   "en": "H-hey, boys and girls over[n]there! I'm begging you, listen[n]to meee!!",
+   "en": "H-hey, boy and girl over[n]there! I'm begging you, listen[n]to meee!!",
    "at": [
     "2E64",
     "2E8A",

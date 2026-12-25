@@ -2095,7 +2095,7 @@
    "speaker": "宿屋エリオーネ",
    "box": "dialogue",
    "jp": "いらっしゃい、当宿でのお泊まりは、[n]１晩８０ジェルとなってます。[n]いかがいたしますか？",
-   "en": "Welcome. A night at our inn is 80 gel. What would[n]you like to do?",
+   "en": "Welcome. A night at our inn is 80 gel. Would you[n]like to stay?",
    "at": [
     "4397",
     "43C5",
@@ -2964,7 +2964,7 @@
    "speaker": "カペット爺さん",
    "box": "dialogue",
    "jp": "ワシはこれから何を楽しみに[n]生きていけばいいんじゃろ…。",
-   "en": "What am I supposed to live for now, eh...?",
+   "en": "What am I supposed to live for now...?",
    "at": [
     "609F",
     "60C5"
@@ -3261,7 +3261,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0][#70]　神父様のことについて尋ねる",
-   "en": "[!0][#70]　Ask about the Father",
+   "en": "[!0][#70]　Ask about the priest",
    "at": [
     "6A62"
    ],
@@ -3517,7 +3517,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "…しかし、その初老の男に会うことができれば、[n]ミュウさんの失われた記憶の手がかりに[n]なるのではないでしょうか？",
-   "en": "But if you could meet that elderly man, might he[n]not be a clue to May-san's lost memories?",
+   "en": "But if you could meet that elderly man, might[n]that not provide a clue to May-san's lost[n]memories?",
    "at": [
     "70F4",
     "712C",

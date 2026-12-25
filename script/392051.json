@@ -1224,7 +1224,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "…たしかに自分だけが[n]楽しく生きられればいい、",
-   "en": "It is true that if I alone can[n]live happily, all is well...",
+   "en": "True, \"as long as I alone live[n]happily, that is enough\"...",
    "at": [
     "346F",
     "348F"
@@ -1239,7 +1239,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "そう考えるのは楽だ。",
-   "en": "That is an easy thing[n]to think.",
+   "en": "It is easy to think that way.",
    "at": [
     "34B8"
    ],

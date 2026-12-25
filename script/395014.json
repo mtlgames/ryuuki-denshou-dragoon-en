@@ -195,7 +195,7 @@
    "speaker": "帝国兵オーウィッド",
    "box": "dialogue",
    "jp": "…まあ、あいつは色っぽい女性を見ると理性が[n]みんな吹っ飛んじまうような奴だからな。[n]何度怒られたって、またやるんだろうな。",
-   "en": "Well, show him a sexy woman and every bit of his[n]reason goes flying out the window. He can get[n]chewed out all they like, he'll only do it again.",
+   "en": "Well, show him a sexy woman and every bit of[n]his reason goes flying out the window. No[n]matter how many times he gets chewed out,[n]he'll only do it again.",
    "at": [
     "0784",
     "07BA",
@@ -1533,7 +1533,7 @@
    "speaker": "騎士団隊長バイウェル",
    "box": "dialogue",
    "jp": "…貴様らガルバードの者に話すことなど[n]なにひとつない…。",
-   "en": "I have nothing whatsoever to say to you[n]Galbard folk...",
+   "en": "I have nothing whatsoever to say to you[n]Galbard dogs...",
    "at": [
     "342F",
     "345F"
@@ -1722,7 +1722,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…旅の途中運河に落ちて、[n]空飛ぶ機械により大陸横断、[n]神父に頼まれあんたらのこと、[n]探しに来たってわけさ。",
-   "en": "We fell in a canal, crossed a[n]continent by flying machine,[n]and a Father asked us to look[n]for you lot. The end.",
+   "en": "We fell in a canal, crossed a[n]continent by flying machine,[n]and a priest asked us to look[n]for you lot. The end.",
    "at": [
     "379E",
     "37C2",
@@ -3451,7 +3451,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ごにょ、ごにょ、ごにょ…",
-   "en": "Psst, psst, psst...",
+   "en": "Whisper, whisper, whisper...",
    "at": [
     "656B"
    ],
@@ -3478,7 +3478,7 @@
    "speaker": "帝国衛兵ビルゲル",
    "box": "dialogue",
    "jp": "…………□△○♪×！！",
-   "en": "............#$%&*@!!",
+   "en": "...?! O-oh, oh my...!!",
    "at": [
     "661E"
    ],

@@ -1394,7 +1394,7 @@
    "speaker": "リーナ",
    "box": "dialogue",
    "jp": "これ、お姉ちゃんのお部屋から勝手に持って[n]きたんだけど、リーナ、他にあげられるものが[n]ないからこれでかんべんしてね。",
-   "en": "Lina took this from her big sister's room[n]without asking. She doesn't have anything else[n]to give you, so please make do with this, okay?",
+   "en": "I took this from my big sister's room without[n]asking, 'cause Lina doesn't have anything else[n]to give you, so please make do with this, okay?",
    "at": [
     "2989",
     "29BD",
@@ -2148,7 +2148,7 @@
    "speaker": "エルル",
    "box": "dialogue",
    "jp": "ねえ、カフェレストラン『ショコラ』、[n]あそこのレアチーズケーキ、[n]ちょっと味が変わったと思わない？",
-   "en": "Hey, you know the rare cheesecake at that[n]cafe-restaurant, 'Chocolat'? Don't you think it[n]tastes a little different now?",
+   "en": "Hey, you know the no-bake cheesecake at that[n]cafe-restaurant, 'Chocolat'? Don't you think it[n]tastes a little different now?",
    "at": [
     "41C6",
     "41F6",
@@ -2531,7 +2531,7 @@
    "speaker": "ジェニー",
    "box": "dialogue",
    "jp": "これが普通の女性だったら泣き寝入りしちゃう所[n]なのに…。[n]彼女の行動は私たちも見習わなくてはね。",
-   "en": "Most women would just cry themselves to sleep[n]over it... The rest of us ought to follow her[n]example.",
+   "en": "Most women would just let it slide in silence...[n]The rest of us ought to follow her example.",
    "at": [
     "4EC6",
     "4EFE",
@@ -4034,7 +4034,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "ンなこと言ったって[n]入ってたモンは[n]入ってたのよ！",
-   "en": "Say what you like, if it was in[n]there, it was in there!",
+   "en": "Say what you like—it WAS in[n]there, plain and simple!",
    "at": [
     "93A5",
     "93C3",

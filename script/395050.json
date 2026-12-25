@@ -245,7 +245,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "…フィルソレイナ様っ！！[n]…つ、遂にガルバードの国にも私達を[n]理解してくれる少年、少女が現れましたっ！",
-   "en": "Filsoreina-sama!! A-at long last, a boy and girl[n]who understand us have appeared in the land of[n]Galbard!",
+   "en": "Filsoreina-sama!! A-at long last, boys and girls[n]who understand us have appeared in the land of[n]Galbard!",
    "at": [
     "0BE1",
     "0C05",
@@ -891,7 +891,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "…まあまあ、[n]おふたりしゃん。",
-   "en": "Now, now, you two.",
+   "en": "Now, now, pleash, you two.",
    "at": [
     "1ED1",
     "1EE9"
@@ -1154,7 +1154,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ところで神父様、[n]なにか困ってたみたいだけど、[n]いったいどうしたの…？",
-   "en": "By the way, Father, you looked[n]like you were in trouble.[n]What's wrong?",
+   "en": "By the way, Father, you looked[n]troubled about something.[n]What's wrong?",
    "at": [
     "28C2",
     "28E0",
@@ -1823,7 +1823,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "君たちのような少年が、[n]すんなり入れてもらえるとも思えませんが…。",
-   "en": "I hardly think they would simply let in a boy[n]like you...",
+   "en": "I hardly think they would simply let in[n]youngsters like you...",
    "at": [
     "3C75",
     "3C97"

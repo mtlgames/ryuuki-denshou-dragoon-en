@@ -482,7 +482,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "君達を見ておると、昔のワシを見ておるみたいで、[n]どうにもこうにも協力せずにいられんわ。",
-   "en": "Looking at you lot is like looking at my old self.[n]I just can't help but lend a hand, eh?",
+   "en": "Looking at you lot is like looking at my younger[n]self. I just can't help but lend a hand, eh?",
    "at": [
     "127E",
     "12B8"
@@ -745,7 +745,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……ねぇ、おじさん、[n]その出国許可証はどこに行ったらもらえるの？",
-   "en": "Um, sir? Where do we go to get[n]one of those exit permits?",
+   "en": "Um, mister? Where do we go to[n]get one of those exit[n]permits?",
    "at": [
     "19ED",
     "1A0D"
@@ -892,7 +892,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "おじさん、[n]出国許可証持ってきたよ。",
-   "en": "Sir, we've brought our exit[n]permits.",
+   "en": "Mister, we brought the[n]exit permit!",
    "at": [
     "1F1F",
     "1F35"

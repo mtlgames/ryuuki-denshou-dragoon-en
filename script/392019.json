@@ -586,7 +586,7 @@
    "speaker": "タップ",
    "box": "dialogue",
    "jp": "お兄ちゃん、お姉ちゃん、[n]ママを助けてくれてありがとう！",
-   "en": "Thank you for saving Mommy, mister! You[n]too, miss!",
+   "en": "Thank you for saving Mommy, Big Brother! You[n]too, Big Sis!",
    "at": [
     "10C9",
     "10ED"
@@ -1351,7 +1351,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "さあ言え！[n]この私を愛していると！[n]そして私の后となると！！",
-   "en": "Now say it! Say that you[n]love me! Say that you will be[n]my wife!!",
+   "en": "Now say it! Say that you[n]love me! Say that you will be[n]my queen!!",
    "at": [
     "2226",
     "223C",
@@ -2076,7 +2076,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "この私が？[n]愛するミレムを略奪？",
-   "en": "Me? Robbing my beloved Mirem?",
+   "en": "Me? Stealing my beloved Mirem?",
    "at": [
     "3292",
     "32A8"

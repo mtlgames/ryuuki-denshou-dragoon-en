@@ -190,7 +190,7 @@
    "speaker": "カーチャ",
    "box": "dialogue",
    "jp": "いらっしゃいませ～っ！[n]お泊まりは１晩３０ジェルですが、[n]どうなされますか～っ？",
-   "en": "Welcooome! A room's 30 gel a night! What would you[n]like to dooo?",
+   "en": "Welcooome! A room's 30 gel a night! Would you like[n]to staaay?",
    "at": [
     "06E2",
     "0704",
@@ -1187,7 +1187,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "はははは、ハジメまして！[n]セセ、セディです。",
-   "en": "Ha ha ha, p-pleased to meet[n]you! I'm S-S-Sedon.",
+   "en": "H-h-h-how do you do! I'm[n]S-S-Sedon.",
    "at": [
     "2B7D",
     "2BA1"
@@ -2835,7 +2835,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…そ、そうですか？[n]でもご心配なく…。",
-   "en": "...D-do I not? Please, do not[n]worry about me...",
+   "en": "...D-do you think so? Please[n]do not worry about me...",
    "at": [
     "7DB2",
     "7DD0"
@@ -3013,7 +3013,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "うん、そうだね。[n]ミリィも今日１日歩き[n]すぎでもう足パンパン！",
-   "en": "Yeah, let's. Millie walked way[n]too much today, and her legs[n]are all swollen up!",
+   "en": "Yeah, let's. Millie walked way[n]too much today, and now[n]Millie's legs are totally beat!",
    "at": [
     "810E",
     "812A",
@@ -3902,7 +3902,7 @@
    "speaker": "エリーナ",
    "box": "dialogue",
    "jp": "…愛する人を守りたい、[n]たったそれだけの気持ちが何かを成し遂げる[n]大きな力になる時だってあります。",
-   "en": "...The wish to protect the one you love:[n]sometimes that feeling alone can become a[n]great power that gets things done.",
+   "en": "Sometimes the simple wish to protect the one you[n]love can become a great power, strong enough[n]to accomplish anything.",
    "at": [
     "9C12",
     "9C34",

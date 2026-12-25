@@ -510,7 +510,7 @@
    "speaker": "ガーハイン",
    "box": "dialogue",
    "jp": "まったくランドールさまさまだな、[n]はっはっは！！",
-   "en": "We owe it all to dear old Randall-sama.[n]Ha ha ha!!",
+   "en": "We really owe it all to Randall. Ha ha ha!!",
    "at": [
     "12AE",
     "12DA"
@@ -1616,7 +1616,7 @@
    "speaker": "帝国兵ディオス",
    "box": "dialogue",
    "jp": "城の地下でさんざん火薬の炸裂音を聞かされる[n]もんでな、最近どうも耳の調子が[n]おかしいんだよな…",
-   "en": "They make me listen to gunpowder blasts under[n]the castle all the time, so my ears have been[n]acting up lately...",
+   "en": "I hear gunpowder blasts under the castle all the[n]time, so my ears have been acting up lately...",
    "at": [
     "344A",
     "3480",
@@ -2830,7 +2830,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "マールいやだぁ！[n]放してくだしゃい！",
-   "en": "Marl doeshn't want to! Let[n]go of her!",
+   "en": "Marl doeshn't want to! Pleashe[n]let Marl go!",
    "at": [
     "62E2",
     "62FE"

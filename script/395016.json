@@ -664,7 +664,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…なんだ、あの女は！！",
-   "en": "...Who is that woman!!",
+   "en": "What is that woman!?",
    "at": [
     "1481"
    ],
@@ -803,7 +803,7 @@
    "speaker": "アルファ",
    "box": "dialogue",
    "jp": "くっ…、この私が[n]人間ごときに…！",
-   "en": "Kh... That I could be... by mere[n]humans...!",
+   "en": "Kh... Wounded by mere[n]humans...!",
    "at": [
     "1C5A",
     "1C76"
@@ -1438,7 +1438,7 @@
    "speaker": "帝王ジェダイ＝ガルバード",
    "box": "dialogue",
    "jp": "偉大なる我が父の願い、[n]このジェダイが必ず[n]かなえてみせる！",
-   "en": "The wish of my great father,[n]this Jedai shall fulfill[n]without fail!",
+   "en": "I, Jedai, shall fulfill my great[n]father's wish without fail!",
    "at": [
     "32CB",
     "32ED",
@@ -1647,7 +1647,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "…おや、その女は…[n]……ＡＬＰＨＡタイプ…？",
-   "en": "...Oh? That woman... ......An[n]ALPHA type...?",
+   "en": "Oh? That woman... An ALPHA[n]type...?",
    "at": [
     "373B",
     "3759"
@@ -1969,7 +1969,7 @@
    "speaker": "大魔導ドゥフト",
    "box": "dialogue",
    "jp": "お姉さんと遊びたくなったら[n]いつでもおいで。",
-   "en": "If you ever feel like playing[n]with your big sis, come see me[n]any time.",
+   "en": "If you ever feel like playing[n]with me, come see me any time.",
    "at": [
     "3D9A",
     "3DC0"

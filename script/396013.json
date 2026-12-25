@@ -441,7 +441,7 @@
    "speaker": "サジェスチャン",
    "box": "dialogue",
    "jp": "えっ、おいらが犬に見えるだって？[n]おいおい、このナイスガイをつかまえておいて[n]そりゃ随分な言いぐさだな。",
-   "en": "Huh, I look like a dog to ya? Hey now, that's a[n]fine thing to say to a nice guy like me.",
+   "en": "Huh, I look like a dog to ya? Hey now, that's a[n]fine thing to say to a handsome guy like me.",
    "at": [
     "0ECC",
     "0EF8",
@@ -1099,7 +1099,7 @@
    "speaker": "キュイ",
    "box": "dialogue",
    "jp": "…ボク、助けたい！[n]みんなを助けたい！！",
-   "en": "I... I wanna help! I wanna help[n]everybody!!",
+   "en": "I... I wanna save them! I wanna[n]save everybody!!",
    "at": [
     "2679",
     "2697"

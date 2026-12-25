@@ -59,7 +59,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!6][#70][>]きゃあああああああーーーーっ！！！[<]",
-   "en": "[!6][#70][>]Eeeeeeeeeeeek!!![<]",
+   "en": "[!6][#70][>]Aaaaaaaaaaaah!!![<]",
    "at": [
     "10DA"
    ],
@@ -111,7 +111,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!6][#70][>]・・・いったい何が、[n]世界に何が起こったというんだぁーっ！！[<]",
-   "en": "[!6][#70][>]...What's happening? What in the world is happening!![<]",
+   "en": "[!6][#70][>]What is this?! What's happened to the world!![<]",
    "at": [
     "126B",
     "1291"

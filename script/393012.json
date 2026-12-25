@@ -406,7 +406,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0]　[#50]セディ[#70]は今までのいきさつを話した…　　",
-   "en": "[!0]　　　[#50]Sedon[#70] told him the whole story...",
+   "en": "[!0]　　[#50]Sedon[#70] told the whole story...",
    "at": [
     "0C89"
    ],
@@ -1076,7 +1076,7 @@
    "speaker": "駐在兵カークマイト",
    "box": "dialogue",
    "jp": "どうやら他国からやって来る心ない者達の[n]仕業らしい、これは少し見張りの兵を[n]増やさねばならんか。",
-   "en": "It seems to be the work of heartless types[n]from other countries. We may have to put more[n]men on watch.",
+   "en": "It seems to be the work of unruly types from[n]other countries. We may have to put more men[n]on watch.",
    "at": [
     "21EB",
     "221D",
@@ -2342,7 +2342,7 @@
    "speaker": "エニー",
    "box": "dialogue",
    "jp": "お姉ちゃんね、エニーにだけリンゴくれないの。[n]他のお友達にはみんなあげてるのに……。",
-   "en": "The big girl won't give any apples to Annie. Just[n]Annie. She gives them to all my friends...",
+   "en": "Big Sis won't give any apples to Annie. Just[n]Annie. She gives them to all my friends...",
    "at": [
     "4997",
     "49CF"
@@ -2371,7 +2371,7 @@
    "speaker": "エニー",
    "box": "dialogue",
    "jp": "お姉ちゃん、きっとエニーのこと嫌いなんだわ。[n]ぐすっ、ぐすっ……。",
-   "en": "I bet she hates Annie. *Sniff, sniff*...",
+   "en": "I bet Big Sis hates Annie. Sniff, sniff...",
    "at": [
     "4A86",
     "4ABE"

@@ -537,7 +537,7 @@
    "speaker": "獣操師ガモン",
    "box": "dialogue",
    "jp": "なんだ、お前は…？",
-   "en": "What are you...?",
+   "en": "Who are you...?",
    "at": [
     "0DF7"
    ],
@@ -1256,7 +1256,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "アークランドは[n]元の姿に戻ったよ…。",
-   "en": "Arkland's back to his[n]old self...",
+   "en": "Arkland changed back to[n]normal...",
    "at": [
     "2ED9",
     "2EF3"
@@ -1285,7 +1285,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…そ、そうなのか！？",
-   "en": "...H-he is!?",
+   "en": "...H-he did!?",
    "at": [
     "2F44"
    ],
@@ -1746,7 +1746,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "俺に力がなかっただけだ…。[n]だからこんな少女にまで心配を[n]かけてしまう……。",
-   "en": "I just wasn't strong enough...[n]That's why even a girl like her[n]ends up worrying about me...",
+   "en": "I just wasn't strong enough...[n]That's why I end up making[n]even a girl like her worry...",
    "at": [
     "3972",
     "3998",
@@ -1943,7 +1943,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "……みなさんご一緒だという[n]ことはミレムさん達を無事[n]助けられたのですね？",
-   "en": "If you are all here together,[n]then you were able to save[n]Mirem-san and her family?",
+   "en": "If you are all here together,[n]then you were able to save[n]Mirem-san and the others?",
    "at": [
     "3EA3",
     "3EC9",
@@ -2058,7 +2058,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……「えっ」って……[n]……覚えてないの、[n]ミュウ？",
-   "en": "What do you mean, \"huh\"...? You[n]don't remember, May?",
+   "en": "What do you mean, \"what\"...? You[n]don't remember, May?",
    "at": [
     "4055",
     "4075",
@@ -2396,7 +2396,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "……私は君の最愛の夫を……[n]カッシュを……",
-   "en": "I... Your beloved husband... I[n]took Cash and...",
+   "en": "I... What I did to your beloved[n]husband... to Cash...",
    "at": [
     "4988",
     "49AE"
@@ -2881,7 +2881,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "貴方達のお知り合いですか？",
-   "en": "Are they friends of yours?",
+   "en": "Is he someone you know?",
    "at": [
     "5756"
    ],

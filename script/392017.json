@@ -605,7 +605,7 @@
    "speaker": "コーディ",
    "box": "dialogue",
    "jp": "庭に２羽ニワトリがいる……[n]金を産むニワトリが２羽庭に……。",
-   "en": "Two chickens in the yard... How much gold could[n]two gold chickens lay, if two gold chickens[n]could lay gold...?",
+   "en": "Two chickens in the yard... How many gold eggs[n]could two cluckers cluck, if two cluckers could[n]cluck gold...?",
    "at": [
     "1567",
     "158D"
@@ -1421,7 +1421,7 @@
    "speaker": "ニーチャ",
    "box": "dialogue",
    "jp": "またね、東のたいりくからおふねがきたの。[n]あとでママにおふねを見につれていって[n]もらうんだよ。",
-   "en": "Guess what! A big boat came from the[n]east continent. Mommy's gonna take me to[n]see it later.",
+   "en": "Guess what! Another boat came from the[n]eastern continent! Mommy's gonna take me to[n]see it later.",
    "at": [
     "2BFA",
     "2C2E",
@@ -1675,7 +1675,7 @@
    "speaker": "カーリッシュ",
    "box": "dialogue",
    "jp": "よし、また山から拾ってきた北クヌギの実、[n]白ドングリを「宝石」だと言って、おみやげ用に[n]高い値段で売りつけてやるか。",
-   "en": "Right, I'll take the white acorns I picked off the[n]northern oaks in the hills, call them 'jewels',[n]and sell them as souvenirs at a fat price again.",
+   "en": "Right, I'll take the white acorns I found under[n]the northern mountain oaks, call them \"jewels,\"[n]and sell them as souvenirs at a fat price again.",
    "at": [
     "3299",
     "32CD",
@@ -2534,7 +2534,7 @@
    "speaker": "フェイル",
    "box": "dialogue",
    "jp": "……釣りとは一日千秋の思いを楽しむもの。[n]こうやって竿を降ろすことそのものを楽しめれば[n]それでいいのさ……。",
-   "en": "...Fishing is savoring each day as if it were a[n]thousand autumns. If you can enjoy the simple[n]act of lowering your rod, that is enough...",
+   "en": "...Fishing is about savoring the long wait, when a[n]single day feels like a thousand years. If you[n]can enjoy the simple act of dropping a line like[n]this, that is enough...",
    "at": [
     "4D79",
     "4DAD",

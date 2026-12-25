@@ -1509,7 +1509,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "しかし、蒼い目の竜様は伝承通りならば、[n]神の使いとして地上を見守る存在…",
-   "en": "But if the legend is true, the great Blue-Eyed[n]Dragon is a messenger of the gods, who watches[n]over the world above...",
+   "en": "But if the legend is true, the great Blue-Eyed[n]Dragon is a messenger of the gods, who watches[n]over the earth...",
    "at": [
     "2F54",
     "2F86"
@@ -2399,7 +2399,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…そう、２人はまだ[n]死んだと決まった[n]わけじゃない！",
-   "en": "Right. Nobody's said for sure[n]that those two are dead yet!",
+   "en": "Right. We don't know for sure[n]that those two are dead yet!",
    "at": [
     "4214",
     "4232",

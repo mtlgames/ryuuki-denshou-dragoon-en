@@ -9,11 +9,11 @@ contact sheets; opening movie frames from a cold boot. Ids are `<file id>`, all 
 
 | Ids | What | Seen in game |
 |---|---|---|
-| 400000, 400001 | battle UI atlas (red and grey sets) | "Total" and "G" in the shop; battle menu: phase 8 |
+| 400000, 400001 | battle UI atlas (red and grey sets) | yes (shop, battle of `m1002_0`) |
 | 407500-407543 | shop price lists; `gfx.shops()` takes the items of each from the scripts, names from `script/` | yes (`s94_0`) |
 | 408000-408006 | narration cards, handwritten style | no script loads them: unused |
-| 409852 | time-passed captions (392015) | phase 8 |
-| 409853 | win/lose conditions | phase 8 |
+| 409852 | time-passed captions (392015) | yes (`m2015_10`) |
+| 409853 | win/lose conditions | yes (battle of `m1002_0`) |
 | 409854 | victory banner | phase 8 |
 | 409855 | item categories, shop signs, "Power", effect lines | yes (`s94_0`) |
 | 409971-409977 | staff roll (names: Hepburn, some readings are guesses) | yes (`s1051_2`) |

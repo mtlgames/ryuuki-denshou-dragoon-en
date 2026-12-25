@@ -330,7 +330,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…きっと、ペンダント探すのに[n]手間取ってるんだよ。",
-   "en": "...I bet he's just having[n]trouble finding the pendant.",
+   "en": "...He's probably just having[n]trouble finding the pendant.",
    "at": [
     "0F15",
     "0F3D"
@@ -577,7 +577,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "……心配ないってば！[n]だって、お兄ちゃん、[n]いままで一度だってミリィとの[n]約束破ったコトないもん。",
-   "en": "...I said don't worry! Big[n]Brother's never broken a[n]promise to Millie, not[n]even once.",
+   "en": "...Come on, don't worry! Big[n]Brother's never broken a[n]promise to Millie, not[n]even once.",
    "at": [
     "17EE",
     "180E",
@@ -908,7 +908,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ふぇん……。",
-   "en": "Waaah...",
+   "en": "Sniff...",
    "at": [
     "260C"
    ],
@@ -1141,7 +1141,7 @@
    "speaker": "衛兵サントス",
    "box": "dialogue",
    "jp": "なぜならこれは、戦争で死んだ母さんの形見……[n]あの草一本残らなかった、「黄昏し週末」後、[n]跡形もなく燃え尽きたわが家から[n]唯一見つけた母さんの遺品なのさ……。",
-   "en": "Mother died in the war. The[n]\"Twilight Weekend\" left not a[n]blade of grass, and of our[n]home, only this keepsake...",
+   "en": "It belonged to my mother, who[n]died in the war... The \"Twilight[n]Weekend\" burned our home to[n]ash, and it was all I found...",
    "at": [
     "30EF",
     "3127",

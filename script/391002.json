@@ -73,7 +73,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "うわ～っ、[n]魔獣がいっぱいいる！",
-   "en": "Whoa, there's a whole bunch[n]of beasts!",
+   "en": "Whoa, there's a whole bunch of[n]demon beasts!",
    "at": [
     "0478",
     "048E"
@@ -326,7 +326,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "あれは……！[n]魔獣の群れ！？",
-   "en": "Is that...! A pack of beasts!?",
+   "en": "That's...! A pack of demon[n]beasts!?",
    "at": [
     "10B6",
     "10CE"

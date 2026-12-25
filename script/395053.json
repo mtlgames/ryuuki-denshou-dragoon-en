@@ -404,7 +404,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…あ、[n]あれはランドール！！",
-   "en": "...Ah, that's Randall!!",
+   "en": "Th-that's Randall!!",
    "at": [
     "1CB7",
     "1CC9"
@@ -602,7 +602,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "私をバカにした[n]愚かな人間どもをこの世から[n]駆逐できる日が！！",
-   "en": "The day I can wipe from this[n]world the foolish humans who[n]made a fool of me!!",
+   "en": "The day I can wipe from this[n]world the wretched fools who[n]dared mock me!!",
    "at": [
     "26BA",
     "26D4",
@@ -1223,7 +1223,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "…では驚きついでに、[n]もうひとついいことを教えて[n]さしあげましょうか？",
-   "en": "...Then, while you are at it,[n]shall I tell you one more nice[n]little thing?",
+   "en": "Then, since you are so[n]surprised, shall I tell you one[n]more nice little thing?",
    "at": [
     "37E2",
     "3802",
@@ -1254,7 +1254,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "ウェルディーンの都を殺し屋を[n]雇って破壊させたのは、なにを[n]隠そう私です。",
-   "en": "The one who hired an assassin[n]and had the city of Weldeen[n]destroyed was, to be frank,[n]none other than I.",
+   "en": "The one who hired an[n]assassin to destroy the city[n]of Weldeen was, truth be[n]told, none other than I.",
    "at": [
     "3882",
     "38AA",

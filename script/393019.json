@@ -1946,7 +1946,7 @@
    "speaker": "店員エミリー",
    "box": "dialogue",
    "jp": "…当店は只今準備中なのですぅ。",
-   "en": "We're, like, still getting ready to opennn.",
+   "en": "We're still getting ready to opennn...",
    "at": [
     "3DE8"
    ],
@@ -3564,7 +3564,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…奴に町を襲われたあの時に[n]重傷を負った私をバブが[n]助けてくれなかったら、[n]私はもうこの世には…",
-   "en": "When he hit my town, I was[n]badly hurt... If you hadn't[n]saved me, Bubb, I'd have left[n]this world...",
+   "en": "When he attacked my town, I[n]was badly hurt... If you hadn't[n]saved me, Bubb, I wouldn't still[n]be here...",
    "at": [
     "7953",
     "7979",

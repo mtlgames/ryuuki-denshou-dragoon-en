@@ -1466,7 +1466,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "あの日・・・、ガブリエル博士がマーシュの野望に[n]気づいて私を遠くへ逃がしたあの日・・・",
-   "en": "That day... when Dr. Gabriel found out Marsh's[n]ambition and let me escape, far away...",
+   "en": "That day... when Dr. Gabriel discovered Marsh's[n]ambition and helped me escape, far away...",
    "at": [
     "3FD3",
     "400D"
@@ -1840,7 +1840,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "世界の存在そのものを消し去るのだああっ！！",
-   "en": "Erase the world from existenceeeee!!",
+   "en": "Erase the very existence of this woooorld!!",
    "at": [
     "56C9"
    ],

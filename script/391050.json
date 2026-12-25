@@ -46,7 +46,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "いや、いいってことよ。[n]それよりなんでシルバが[n]フェアルードの帝国軍に？",
-   "en": "Ahh, don't mention it. But[n]what're ya doin' with Fairoud's[n]Imperial army, Silva?",
+   "en": "Ahh, don't mention it. But[n]what're ya doin' with the[n]Imperial troops in[n]Fairoud, Silva?",
    "at": [
     "02D1",
     "02F3",
@@ -1351,7 +1351,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "一度本部に戻ってから、[n]これからのことを考えよう。",
-   "en": "We'll go back to HQ, then[n]figure out what comes next.",
+   "en": "We'll go back to[n]headquarters, then figure[n]out what comes next.",
    "at": [
     "1F60",
     "1F82"

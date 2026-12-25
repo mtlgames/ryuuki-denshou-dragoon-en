@@ -17,6 +17,8 @@ Read-only: no edits, no git, no subagents. Return the report as your final messa
 - Voice: each character sounds like the same person all chapter and matches their style-reference row: speech quirks,
   register, how they address others. Name the line where a voice drifts or goes neutral.
 - Emotion: anger, fear, grief and comedy beats are as strong as the Japanese; a running gag keeps its punchline.
+- Not an issue: the lake scenes of 393015 (4717-5235, A134-A9AE) are toned down on purpose, the cast are minors (D14).
+  Suggest nothing sexual there. 釣り橋 is "drawbridge" at Fairoud's moat, "suspension bridge" at Garna.
 - Accuracy only where a line breaks one of the above; single-line accuracy was reviewed already.
 
 ## Report

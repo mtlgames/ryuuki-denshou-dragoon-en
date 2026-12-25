@@ -349,7 +349,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…あの後奇跡的に、[n]生きてこの大陸に[n]打ち上げられてさ…",
-   "en": "After all that, it was a[n]miracle. We got washed up on[n]this continent alive...",
+   "en": "After all that, it was some[n]kinda miracle—we washed up on[n]this continent alive...",
    "at": [
     "107D",
     "109B",
@@ -380,7 +380,7 @@
    "speaker": "キュイ",
    "box": "dialogue",
    "jp": "…で、お姉ちゃんたちと[n]会うために、あちこち歩き[n]まわったんだ！",
-   "en": "And then we walked all over[n]the place, so we could see you[n]again, Big Sis!",
+   "en": "And then we walked all over[n]the place, so we could see Big[n]Sis and everyone again!",
    "at": [
     "1138",
     "115A",
@@ -558,7 +558,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…うん、あの空飛ぶ機械は[n]ラファールを攻めるための[n]武器なんだ！",
-   "en": "Yeah, those flying[n]machines are weapons for[n]attacking Rafale!",
+   "en": "Yeah, those machines up in the[n]sky are weapons for[n]attacking Rafale!",
    "at": [
     "14E5",
     "1509",
@@ -732,7 +732,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "知らないのかい？[n]しょうがないなぁ、[n]それじゃボクが一から説明…",
-   "en": "You don't know? Oh, very well.[n]Then I shall explain it from[n]the very begi--",
+   "en": "You don't know? Well, guess I'll[n]just have to explain it from[n]the very begi--",
    "at": [
     "1860",
     "187C",
@@ -881,7 +881,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…ゴホッ、ゴホッ…",
-   "en": "*Cough*, *cough*...",
+   "en": "...Cough, cough...",
    "at": [
     "2195"
    ],
@@ -1663,7 +1663,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…あっちは確か[n]ラファールがあるほう…",
-   "en": "Surely Rafale lies in that[n]direction...",
+   "en": "If I remember right, Rafale lies[n]in that direction...",
    "at": [
     "55E0",
     "55FA"

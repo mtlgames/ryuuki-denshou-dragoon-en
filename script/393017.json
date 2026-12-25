@@ -337,7 +337,7 @@
    "speaker": "バルーガ",
    "box": "dialogue",
    "jp": "おかしいのぉ…、[n]もうすぐラファール建国１００周年の[n]建国祭が行われるというのに、いつまで経っても[n]他国からの客人がいらっしゃらん。",
-   "en": "Strange, very strange... It's nearly time for[n]the Founding Festival, Rafale's 100th[n]anniversary, and still no guests have come from[n]other lands.",
+   "en": "Strange, eh...? It's nearly time for the Founding[n]Festival, Rafale's 100th anniversary, yet not a[n]single guest has come from other lands.",
    "at": [
     "0C7B",
     "0C97",
@@ -370,7 +370,7 @@
    "speaker": "バルーガ",
    "box": "dialogue",
    "jp": "今回は由緒正しきラファール王朝の王女、[n]メリィーヌ姫様の王位継承式典を兼ねる[n]重要な祭なのじゃがの…。",
-   "en": "And such an important festival, too.[n]Princess Merine-sama, heir to Rafale's[n]ancient royal line, will take the throne on[n]the very same day...",
+   "en": "And a mighty important festival it is,[n]too—Princess Merine-sama, heir to Rafale's[n]ancient royal line, takes the throne on the very[n]same day, mind you...",
    "at": [
     "0DB0",
     "0DE2",
@@ -871,7 +871,7 @@
    "speaker": "チュリス",
    "box": "dialogue",
    "jp": "チュリスね、ちゃっき道でころんで、[n]あんよイタイイタイしちゃったの。",
-   "en": "Y'know what? Chulis fell down in da road jus' now,[n]an' my leg got a big owie-owie.",
+   "en": "Y'know what? Chulis fell down on the woad just[n]now, and my foot got a big owie!",
    "at": [
     "1E2E",
     "1E5C"
@@ -900,7 +900,7 @@
    "speaker": "チュリス",
    "box": "dialogue",
    "jp": "でもね、むらちゃきのかみのお姉ちゃんが[n]イタイイタイ飛んでけ、ってしてくれたら、[n]ほんとうにイタイイタイ飛んでいっちゃった！",
-   "en": "But den da big sis wif da puhple hair said[n]\"Owie-owie, fly away!\" An' da owie-owie weally did[n]fly away!",
+   "en": "But then the big sis with the purple hair went[n]\"Owie, owie, fly away!\" And the owie weally did[n]fly away!",
    "at": [
     "1F0F",
     "1F41",
@@ -1305,7 +1305,7 @@
    "speaker": "謎の男１",
    "box": "dialogue",
    "jp": "…余談だが、この合言葉はハイラッドの[n]ベン博士にちなんでつけさしてもらった。",
-   "en": "By the way, we took that password from Dr.[n]Ben, over in Hailad.",
+   "en": "By the way, we named that password after Dr.[n]Ben, over in Hailad.",
    "at": [
     "2C0A",
     "2C3A"

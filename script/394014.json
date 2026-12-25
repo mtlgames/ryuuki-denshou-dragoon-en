@@ -1933,7 +1933,7 @@
    "speaker": "サナミ",
    "box": "dialogue",
    "jp": "兵器産業に手を染める会社が大きくなるのは[n]あまりいい気分がしないわ…。",
-   "en": "It doesn't sit very well with me, seeing a company[n]that dabbles in the arms industry get so big...",
+   "en": "It doesn't sit very well with me, seeing a company[n]mixed up in the arms industry get so big...",
    "at": [
     "324D",
     "3281"
@@ -2705,7 +2705,7 @@
    "speaker": "フェイル",
    "box": "dialogue",
    "jp": "まちの北に大きな建物があるでちょ？[n]あれは、“かいしゃ”っていうものなんだって。",
-   "en": "See the big building at the north end of town?[n]That'sh a thing called a \"cumpany\".",
+   "en": "See the big building at the north end of town?[n]That's a thing called a \"company\".",
    "at": [
     "4A6B",
     "4A99"
@@ -2734,7 +2734,7 @@
    "speaker": "フェイル",
    "box": "dialogue",
    "jp": "フェイルのパパも、そのかいしゃって[n]所に毎日勤めてるんだよ。",
-   "en": "Fayle's papa works at that cumpany place every[n]single day!",
+   "en": "Fayle's papa works at that \"company\" place every[n]single day!",
    "at": [
     "4B58",
     "4B86"

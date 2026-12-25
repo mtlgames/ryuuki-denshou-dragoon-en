@@ -1268,7 +1268,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…どうにかして村長を、[n]そしてこの村を[@]助けてあげたい…。",
-   "en": "...I want to help the chief[n]somehow, and this[@]village too...",
+   "en": "I want to help the chief[n]somehow,[@]and this village too...",
    "at": [
     "29FF",
     "2A21"
@@ -1436,7 +1436,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "しかし大きくなったなセディ、[n]昔の君とあまりにも違ってた[n]から全然わからなかった！",
-   "en": "But you've grown so big,[n]Sedon. You're so different[n]from back then, I didn't know[n]you at all!",
+   "en": "You've really grown, Sedon![n]You're so different from[n]back then, I didn't[n]recognize you at all!",
    "at": [
     "2E3F",
     "2E67",
@@ -3431,7 +3431,7 @@
    "speaker": "道具屋ハミー",
    "box": "dialogue",
    "jp": "お役に立てました？[n]立てたのなら、とってもいいのですが…。",
-   "en": "Was it of any use to you? I'd be so very glad if[n]it was...",
+   "en": "Was I of any help to you? I'd be so very glad if[n]I was...",
    "at": [
     "695A",
     "6978"

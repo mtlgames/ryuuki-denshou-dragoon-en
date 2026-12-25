@@ -1521,7 +1521,7 @@
    "speaker": "侍女フェリーナ",
    "box": "dialogue",
    "jp": "…王城が、そして町が帝国の兵士達に占拠され、[n]奴隷のような扱いを受けていた時、[n]いつか貴方が助けてくれると信じることが[n]どれだけ私の心の支えとなってくれたことか…。",
-   "en": "...When the Empire's soldiers held the castle and[n]the town, and treated us like slaves, you can't[n]know how much it held me up to believe that[n]you'd come and save me one day...",
+   "en": "...When the Empire's soldiers occupied the[n]castle and the town, and treated us like slaves,[n]you can't imagine how much it kept me going to[n]believe that you'd come and save me one day...",
    "at": [
     "3B7E",
     "3BB6",
@@ -2021,7 +2021,7 @@
    "speaker": "衛兵クレンドル",
    "box": "dialogue",
    "jp": "レイン王子が王位を継ぎ、再びこの国を統治して[n]くれれば、少しは王妃様の悩みも安らぐの[n]だろうに。",
-   "en": "If Prince Layne would take the throne and rule[n]this country once more, it might ease Her[n]Majesty's troubles a little.",
+   "en": "If Prince Layne would take the throne and give[n]this country a ruler once more, it might ease[n]Her Majesty's troubles a little.",
    "at": [
     "4A94",
     "4ACC",

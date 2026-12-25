@@ -1280,7 +1280,7 @@
    "speaker": "エイミー",
    "box": "dialogue",
    "jp": "ほらほら、ボクちゃん達、[n]お酒が飲めないんだったらさっさと出て行って。",
-   "en": "Come on, little boys. If you can't drink, then[n]hurry up and get out.",
+   "en": "Come on, kiddos. If you can't drink, then hurry[n]up and get out.",
    "at": [
     "2A03",
     "2A27"
@@ -1422,7 +1422,7 @@
    "speaker": "ベッカー",
    "box": "dialogue",
    "jp": "きちんと税金さえ納めていれば[n]朝から酒を飲もうが遊び呆けようが、[n]誰もとがめはしない。",
-   "en": "As long as you pay your taxes like you should,[n]you can drink from morning on or fool around all[n]day, and nobody will blame you.",
+   "en": "As long as you pay your taxes like you should,[n]you can drink from morning on or fool around all[n]day, and nobody will say a word.",
    "at": [
     "2E30",
     "2E58",

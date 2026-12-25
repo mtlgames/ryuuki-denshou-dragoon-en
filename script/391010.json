@@ -183,7 +183,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "……いいえ、なにも……。",
-   "en": "...No, I did not say anything...",
+   "en": "...No, nothing...",
    "at": [
     "08C1"
    ],
@@ -1548,7 +1548,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "おいセディ、こんな盗人、[n]仲間にしなくてもいいんじゃ[n]ないか？",
-   "en": "Hey, Sedon, do we really[n]need to team up with a thief[n]like her?",
+   "en": "Hey, Sedon, do we really[n]need to team up with thieves[n]like them?",
    "at": [
     "349C",
     "34C0",
@@ -1610,7 +1610,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "まあいいじゃないか、バブ。[n]このお兄さんの言うことは[n]間違っちゃいない。",
-   "en": "It's all right, Bubb. What[n]mister here says isn't wrong.",
+   "en": "It's all right, Bubb. What this[n]guy says isn't wrong.",
    "at": [
     "361C",
     "3642",
@@ -2292,7 +2292,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "もしかして、お姉さんの[n]言うことホンキにした？",
-   "en": "Don't tell me you took this big[n]sister seriously?",
+   "en": "Don't tell me you actually[n]believed me?",
    "at": [
     "4366",
     "4388"

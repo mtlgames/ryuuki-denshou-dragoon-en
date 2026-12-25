@@ -777,7 +777,7 @@
    "speaker": "道具屋店主エディン",
    "box": "dialogue",
    "jp": "どうだい、うちはモノの新鮮さじゃあ、どこにも[n]負けないってことがお分かりいただけたかな？[n]新しい道具は使っても安心だよ！",
-   "en": "Well? Now do you see that nobody beats our[n]shop when it comes to fresh goods? With[n]brand-new tools, you can rest easy!",
+   "en": "Well? Now do you see that nobody beats our[n]shop when it comes to fresh goods? With[n]brand-new items, you can rest easy!",
    "at": [
     "1B31",
     "1B69",
@@ -926,7 +926,7 @@
    "speaker": "ガルフ",
    "box": "dialogue",
    "jp": "……う……！！[n]わが家には見ての通り息子しかおらんよ。",
-   "en": "Urk...!! A-as you can see, there's nobody but a[n]son in this house.",
+   "en": "Urk...!! A-as you can see, we only have a son in[n]this house.",
    "at": [
     "2052",
     "206C"
@@ -1217,7 +1217,7 @@
    "speaker": "ファズ",
    "box": "dialogue",
    "jp": "それからじゃ、アインホルンの湖に眠ると[n]言われる湖の守り神『蒼い目の竜』がこの村を[n]苦しめ始めたのは……。",
-   "en": "It was after that, mark my words, that the[n]Blue-Eyed Dragon, the guardian god said to sleep[n]in Lake Einhorn, began to torment this[n]village...",
+   "en": "It was right after that, mind you, that the[n]Blue-Eyed Dragon, the guardian god said to sleep[n]in Lake Einhorn, began to torment this[n]village...",
    "at": [
     "2934",
     "2966",
@@ -2017,7 +2017,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…俺はこいつらと違って、[n]子供じゃないんだがな…。",
-   "en": "Unlike these two, I'm no child,[n]you know...",
+   "en": "Unlike these kids, I'm no child,[n]you know...",
    "at": [
     "3F08",
     "3F2C"
@@ -3000,7 +3000,7 @@
    "speaker": "クロア",
    "box": "dialogue",
    "jp": "だから湖から悪い竜が出てきたって、[n]自慢の弓でスパパーン、ってやっつけて[n]くれるよ！",
-   "en": "So even if a bad dragon comes out of the lake,[n]she'll take her trusty bow and go pew, pew, pew,[n]and beat it!",
+   "en": "So even if a bad dragon comes out of the lake,[n]she'll take her trusty bow and go thwip, thwip,[n]bam, and beat it!",
    "at": [
     "632B",
     "6359",
@@ -3694,7 +3694,7 @@
    "speaker": "村人",
    "box": "dialogue",
    "jp": "…そのかわり、旅人と思われる２人の少女が…！",
-   "en": "But there are two girls instead, travelers by[n]the look of them...!",
+   "en": "Instead, two girls—travelers, by the look of[n]them—were...!",
    "at": [
     "8C63"
    ],
