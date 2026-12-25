@@ -15,5 +15,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Later:** VM jump/offset opcodes before changing string lengths (phase 4/7); movies other than the opening are
   unchecked for text and speech; half-width font hook (phase 5).
 - **Not checked:** keyboard input in the PCSX-Redux window (headless input is verified).
+- **Harness:** runs checks with an invalid stdin handle. A `subprocess` call that redirects any stream must also
+  pass `stdin` (`DEVNULL` or `input=`), else WinError 6.
 - **Open bugs:** none.
 - **Waiting on the user:** nothing.
