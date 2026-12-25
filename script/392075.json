@@ -79,7 +79,7 @@
    "speaker": "大臣クエール",
    "box": "dialogue",
    "jp": "今の王子の顔は男の顔ですじゃ。[n]それはひとり国を出て己を鍛えたからこそ[n]できる顔つきなのでしょうな。",
-   "en": "You have the face of a man now, my prince. A[n]face one only gets by leaving home alone and[n]training hard.",
+   "en": "You have the face of a man now, my prince. A[n]face one only gets by setting out from home[n]alone and training hard.",
    "at": [
     "0281",
     "02AB",
@@ -404,7 +404,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ま、待てよクエール！[n]俺は今考えておくって……",
-   "en": "H-hey, wait, Quayle! I only said[n]I'd think about...",
+   "en": "H-hey, wait, Quayle! I only said[n]I'd think it over...",
    "at": [
     "0B06",
     "0B26"

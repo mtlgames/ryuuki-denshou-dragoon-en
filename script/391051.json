@@ -898,7 +898,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "だから私のことは・・・[n]・・・もう、いいの・・・。",
-   "en": "So, as for me... It is all right now...",
+   "en": "So please, do not worry about me... It is all[n]right now...",
    "at": [
     "21EC",
     "220E"
@@ -1810,7 +1810,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・だって私は、[@]決してあなたと生きていけない身体・・・。",
-   "en": "Because this body of mine...[@]can never live its life with you...",
+   "en": "Because with this body of mine...[@]I can never live my life with you...",
    "at": [
     "50FE"
    ],
@@ -1823,7 +1823,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・どんなにあなたを好きになっても・・・",
-   "en": "No matter how deeply I fall for you...",
+   "en": "No matter how deeply I come to love you...",
    "at": [
     "5188"
    ],
@@ -2002,7 +2002,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "セディ、まだ迷ってるのか？",
-   "en": "Still can't make up your mind, Sedon?",
+   "en": "Still hesitating, Sedon?",
    "at": [
     "5865"
    ],
@@ -2097,7 +2097,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そうだぜ、セディ！[n]そんな気弱なセディはおいらの知ってるセディじゃねえな。",
-   "en": "Yeah, Sedon! A Sedon this chicken-hearted ain't[n]the Sedon I know.",
+   "en": "Yeah, Sedon! Bein' all timid like that ain't the[n]Sedon I know.",
    "at": [
     "5D15",
     "5D33"
@@ -2221,7 +2221,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・そうか・・・。",
-   "en": "I see...",
+   "en": "Of course...",
    "at": [
     "6215"
    ],

@@ -656,7 +656,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ディーン、お願いだ。[n]なにも聞かずここを[n]通してくれないか？",
-   "en": "Please, Dean. Could you let us[n]through and not ask why?",
+   "en": "Please, Dean. Could you let us[n]through, no questions asked?",
    "at": [
     "17A3",
     "17C3",
@@ -716,7 +716,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "頼む、ディーン。[n]オレとお前の仲じゃないか…",
-   "en": "Please, Dean. It's you and me[n]we're talking about...",
+   "en": "Please, Dean. We go way back,[n]you and me...",
    "at": [
     "1911",
     "192D"
@@ -745,7 +745,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "幼き時、同じ師のもとで[n]槍術を修行した仲間だろ？",
-   "en": "We learned the spear from the[n]same master when we were[n]little, didn't we?",
+   "en": "We learned the spear under the[n]same master as kids, right?",
    "at": [
     "1984",
     "19A6"
@@ -774,7 +774,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "苦しみも楽しみも[n]わかちあった……",
-   "en": "We shared the hard times and[n]the fun...",
+   "en": "We shared the good times and[n]the bad...",
    "at": [
     "19FB",
     "1A17"
@@ -830,7 +830,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "友達として……、[n]王子じゃなくレインとして……[n]……頼む、ディーン。",
-   "en": "As a friend... not as the[n]prince, just as Layne...[n]...please, Dean.",
+   "en": "As a friend... not as the[n]prince, just as Layne...[n]please, Dean.",
    "at": [
     "1B07",
     "1B23",
@@ -919,7 +919,7 @@
    "speaker": "衛兵ディーン",
    "box": "dialogue",
    "jp": "……さあ行きな、レイン。[n]オレの目になにも[n]映っていない間に。",
-   "en": "...Go on, Layne. While my eyes aren't seeing[n]a thing.",
+   "en": "...Now go, Layne. While my eyes aren't seeing[n]a thing.",
    "at": [
     "1FD4",
     "1FF8",

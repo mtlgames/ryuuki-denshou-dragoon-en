@@ -48,7 +48,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "いや、礼にはおよばんよ。[n]お前さんたちのような若者と航海が出来て、[n]私自身、とても満足しているのだからね。",
-   "en": "No, no, there's no need for thanks. Sailing with[n]young folk like you lads has been a real[n]pleasure for me, too.",
+   "en": "No, no, there's no need for thanks. Sailing with[n]young folk like you has been a real pleasure for[n]me, too.",
    "at": [
     "0282",
     "02A6",
@@ -588,7 +588,7 @@
    "speaker": "パンピー",
    "box": "dialogue",
    "jp": "クウゥ～ン…。",
-   "en": "Awooo...",
+   "en": "Whiiine...",
    "at": [
     "129B"
    ],
@@ -701,7 +701,7 @@
    "speaker": "船員エッソ",
    "box": "dialogue",
    "jp": "だから無事港につくことが出来たら、俺は彼女の[n]身体を癒してやる意味でも、美しく磨いて[n]やるようにしてるのさ……。",
-   "en": "So whenever we make it safely into port, I[n]polish her up till she's beautiful. It's my way of[n]healing that body of hers...",
+   "en": "So whenever we make it safely into port, I[n]polish her up till she's beautiful. It's my way of[n]soothing that body of hers...",
    "at": [
     "160A",
     "1642",
@@ -945,7 +945,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "君たちのような若者が旅をするのは大変なことだ。[n]しかし、どんな事があってもくじけずに最後まで[n]やり通すのだよ。",
-   "en": "A journey's a hard thing for young folk like you[n]lads. But whatever happens, don't lose heart,[n]and see it through to the end.",
+   "en": "A journey's a hard thing for young folk like you.[n]But whatever happens, don't lose heart, and see[n]it through to the end.",
    "at": [
     "1EF8",
     "1F32",
@@ -1270,7 +1270,7 @@
    "speaker": "チーチャ",
    "box": "dialogue",
    "jp": "私、母さんが私を男に生んでくれなかったのが、[n]残念でならないの。[n]……だって女だと船乗りになれないじゃない？",
-   "en": "I'll never get over the fact that Mother didn't[n]have me as a boy. ...I mean, a girl can't become a[n]sailor, can she?",
+   "en": "I'll never get over Mother not bringing me into[n]this world as a boy. ...I mean, a girl can't become[n]a sailor, can she?",
    "at": [
     "29BE",
     "29F6",

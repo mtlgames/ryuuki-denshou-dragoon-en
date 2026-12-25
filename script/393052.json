@@ -19,7 +19,7 @@
    "speaker": "観客達",
    "box": "dialogue",
    "jp": "………………（一同沈黙）。",
-   "en": "......... (Dead silence.)",
+   "en": "... (Dead silence.)",
    "at": [
     "138C"
    ],
@@ -46,7 +46,7 @@
    "speaker": "観客達",
    "box": "dialogue",
    "jp": "………（一同呆然）。",
-   "en": "...... (Everyone is dumbstruck.)",
+   "en": "... (Everyone is dumbstruck.)",
    "at": [
     "56D1"
    ],
@@ -210,7 +210,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……お姉さん！[n]屋台から果物を盗んだだろう？",
-   "en": "...Miss! You stole fruit from[n]that stall, didn't you?",
+   "en": "Miss! You stole fruit from[n]that stall, didn't you?",
    "at": [
     "5B4A",
     "5B64"
@@ -266,7 +266,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "僕は見てたんだぞ！[n]お姉さんが店のおじさんの気を[n]引いているあいだに、隣の[n]子供に果物を盗ませるのを！",
-   "en": "I saw it all! While you were[n]distracting the stall man, you[n]had the kid next to you steal[n]the fruit!",
+   "en": "I saw it all! While you were[n]distracting the stall owner,[n]you had the kid next to you[n]steal the fruit!",
    "at": [
     "5C49",
     "5C67",
@@ -819,7 +819,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "……ハハハッ、[n]答えられないじゃん！",
-   "en": "...Ha ha ha! See, you[n]can't answer!",
+   "en": "Ha ha ha! See, you[n]can't answer!",
    "at": [
     "6AD2",
     "6AEC"
@@ -848,7 +848,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "自分の意見も言えない奴が、[n]人に説教しようなんて[n]ちゃんちゃらおかしいね。",
-   "en": "Somebody who can't even[n]speak his own mind wants to[n]preach at people? Don't make[n]me laugh.",
+   "en": "Somebody who can't even give[n]his own opinion wants to[n]preach at people? Don't make[n]me laugh.",
    "at": [
     "6B4A",
     "6B70",
@@ -1223,7 +1223,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "…ぼうや、[n]…あんたが考えている正義が、[n]必ずしもすべての人にとっての[n]正義じゃない…。",
-   "en": "...Listen, kid. ...The justice you[n]believe in isn't always justice[n]for everybody...",
+   "en": "Listen, kid... The justice you[n]believe in isn't always justice[n]for everybody...",
    "at": [
     "73E2",
     "73F8",
@@ -1375,7 +1375,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "お、お姉さん……、[n]……ぼ、僕……",
-   "en": "M-miss... ...I, um...",
+   "en": "M-miss... I, um...",
    "at": [
     "76B6",
     "76D4"
@@ -1493,7 +1493,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…おいセディ、[n]あんな盗賊風情の女の[n]言ったことなんか[n]気にすんなって。",
-   "en": "...Hey, Sedon, don't let it get[n]to you. She's just some thief,[n]who cares what she says?",
+   "en": "Hey, Sedon, don't let it get[n]to you. Who cares what some[n]thief says?",
    "at": [
     "799A",
     "79B4",

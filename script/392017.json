@@ -33,7 +33,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……セディ、港を探そう。[n]この国を一刻も早く離れた[n]ほうがいい！",
-   "en": "...Sedon, let's find the harbor.[n]We'd better leave this country[n]as soon as we can!",
+   "en": "Sedon, let's find the harbor.[n]We'd better leave this country[n]as soon as we can!",
    "at": [
     "02AF",
     "02D3",
@@ -332,7 +332,7 @@
    "speaker": "ミシェル",
    "box": "dialogue",
    "jp": "ピンク色の髪をした女の子？[n]いえ、私はずっとここにいたけど、[n]そのような娘が町の外に出て行くのは[n]見なかったわよ。",
-   "en": "A girl with pink hair? No, I've been here the[n]whole time, but I haven't seen a girl like that[n]leave town.",
+   "en": "A girl with pink hair? No, I've been here the[n]whole time, and I haven't seen a girl like that[n]leave town.",
    "at": [
     "0BFB",
     "0C21",
@@ -634,7 +634,7 @@
    "speaker": "コーディ",
    "box": "dialogue",
    "jp": "よし、なんだか知らんが屋敷の警備が[n]手薄になった。[n]金のニワトリを頂くなら今のうちだな！",
-   "en": "All right, I dunno why, but the mansion's hardly[n]guarded now. If I want those golden chickens,[n]now's my chance!",
+   "en": "All right, I dunno why, but the mansion's hardly[n]guarded now. Now's my chance to swipe those[n]golden chickens!",
    "at": [
     "1646",
     "1674",
@@ -1192,7 +1192,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ちぇっ、ちょっと[n]触っただけなのに、[n]そんなに怒らなくたって…。",
-   "en": "Boo, Millie only touched it a[n]little. You don't have to[n]get so mad...",
+   "en": "Aw, Millie only touched it a[n]little. You don't have to[n]get so mad...",
    "at": [
     "25B0",
     "25CC",
@@ -1733,7 +1733,7 @@
    "speaker": "カーリッシュ",
    "box": "dialogue",
    "jp": "新雪のごとき純白、可憐な山の宝石、[n]レムリア名物、白ドングリはいりませんか～っ。",
-   "en": "White as fresh snow, the dainty gem of the[n]mountains! Lemuria's specialty! Get your[n]white acorns!",
+   "en": "White as fresh snow, the dainty jewel of[n]the mountains! Lemuria's specialty! Get your[n]white acorns!",
    "at": [
     "3478",
     "34A6"
@@ -2314,7 +2314,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "可愛いし、おとなしいし、[n]それになんてったってタマゴを産むし！",
-   "en": "They're cute, they're quiet, and best of all,[n]they lay eggs!",
+   "en": "They're cute, they're gentle, and best of all,[n]they lay eggs!",
    "at": [
     "471F",
     "4743"
@@ -3173,7 +3173,7 @@
    "speaker": "カッツ",
    "box": "dialogue",
    "jp": "オムレツにスクランブルエッグに目玉焼き……[n]うううっ、考えただけでよだれがあふれて[n]止まらないよ。",
-   "en": "Omelets, scrambled eggs, fried eggs... Oooh,[n]just thinking about it makes my mouth water[n]nonstop.",
+   "en": "Omelets, scrambled eggs, fried eggs... Oooh, I[n]can't stop drooling just thinking about it.",
    "at": [
     "61BF",
     "61F5",
@@ -3848,7 +3848,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ねえ、おじさん、[n]ここにアークランド[n]って人いる？",
-   "en": "Hey, mister, is there a man[n]called Arkland in here?",
+   "en": "Hey, mister, is there someone[n]named Arkland in there?",
    "at": [
     "790A",
     "7926",
@@ -4087,7 +4087,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…お母さんって…！",
-   "en": "...It said 'Mommy'...!",
+   "en": "...That voice said 'Mommy'...!",
    "at": [
     "7ED6"
    ],
@@ -4968,7 +4968,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "は、早く中に…[n]…入ろう……。",
-   "en": "L-let's just... ...go inside...",
+   "en": "L-let's just... go inside...",
    "at": [
     "90D9",
     "90F3"

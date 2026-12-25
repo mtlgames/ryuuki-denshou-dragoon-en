@@ -509,7 +509,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ラファールに[n]急ぎましょう！！！",
-   "en": "We have to hurry to Rafale!!!",
+   "en": "We have to hurry to Rafale!!",
    "at": [
     "1EFC",
     "1F14"
@@ -778,7 +778,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "とりあえず町を[n]探そうよ！",
-   "en": "Let's look for a town, anyway!",
+   "en": "Let's look for a town first!",
    "at": [
     "4480",
     "449A"

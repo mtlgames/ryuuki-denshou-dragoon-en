@@ -381,7 +381,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0]　[n][!0]　　　　雪に埋もれ冷えきった彼女の身体を",
-   "en": "[!0]　[n][!0]　forest's edge to the cabin, and nursed her to",
+   "en": "[!0]　[n][!0]　forest's edge to the cabin, and cared for her",
    "at": [
     "0FE5",
     "0FF5"
@@ -396,7 +396,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0]　[n][!0]　　　　　　　暖めるべく看病した。",
-   "en": "[!0]　[n][!0]　warm her body, chilled through by the snow.",
+   "en": "[!0]　[n][!0]　to warm her snow-chilled body.",
    "at": [
     "1030",
     "1040"
@@ -781,7 +781,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…『ドラグーン』が[n]どうとか言ってたけど…。",
-   "en": "She said something about a[n]'Dragoon'...",
+   "en": "She said something about[n]'Dragoon'...",
    "at": [
     "1FB5",
     "1FD3"
@@ -1118,7 +1118,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…あっ、[n]鍋が吹いてる！",
-   "en": "Ah! The pot's boiling over!",
+   "en": "Ah! The pot's about to[n]boil over!",
    "at": [
     "2C63",
     "2C77"
@@ -1423,7 +1423,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]ちょうどよかった。[n]今、温かいシチューができたところなんだ。[<]",
-   "en": "[>]You're just in time. I've made some nice hot stew.[<]",
+   "en": "[>]You're just in time. I just finished making some[n]nice hot stew.[<]",
    "at": [
     "3654",
     "3673"
@@ -1870,7 +1870,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]ここは静寂の森っていう、深い森の中。[<]",
-   "en": "[>]This is the Forest of Silence, a deep forest.[<]",
+   "en": "[>]We're deep in what's called the Forest of Silence.[<]",
    "at": [
     "3E68"
    ],
@@ -1897,7 +1897,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]そして今僕たちがいるのは、[n]僕と父さんが山にこもって剣の修行をする時に[n]泊まる山小屋さ。[<]",
-   "en": "[>]And we're in the cabin where Father and I stay[n]when we go off into the mountains to train with[n]the sword.[<]",
+   "en": "[>]And we're in the cabin where Father and I stay[n]when we head into the mountains for sword[n]training.[<]",
    "at": [
     "3EE1",
     "3F08",
@@ -2316,7 +2316,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]・・・い、いや、あやまる事なんかないよ。[n]たぶん倒れていた時に、[n]なにかのショックで記憶が飛んでしまったんだ。[<]",
-   "en": "[>]N-no, you don't have to apologize. I bet some[n]kind of shock knocked your memory out while you[n]were lying there.[<]",
+   "en": "[>]N-no, you don't have to apologize. I bet some[n]shock when you collapsed just wiped your memory.[<]",
    "at": [
     "46D1",
     "4706",
@@ -2849,7 +2849,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[>]・・・ふふふっ。[n]ええ、ではご馳走にならせて頂きますわ。[<]",
-   "en": "[>]Hee hee. Yes, then I will gladly accept your[n]invitation.[<]",
+   "en": "[>]Hee hee. Yes, then I will gladly accept your[n]kind offer.[<]",
    "at": [
     "5230",
     "524D"
@@ -2938,7 +2938,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…えっ…？[n]…そ、そうですね。",
-   "en": "Huh...? Oh... y-yes, well...",
+   "en": "Oh...? Um... y-yes, well...",
    "at": [
     "54CA",
     "54E0"
@@ -3167,7 +3167,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…えっ…？",
-   "en": "Huh...?",
+   "en": "Oh...?",
    "at": [
     "5855"
    ],

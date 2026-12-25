@@ -276,7 +276,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…あっちにも！",
-   "en": "There's one over there, too!",
+   "en": "Over there, too!",
    "at": [
     "12FE"
    ],
@@ -761,7 +761,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…これで飛行機械が[n]飛ばせるぞっ！！",
-   "en": "Now we can fly the flying[n]machine!!",
+   "en": "Now we can get the flying[n]machine in the air!!",
    "at": [
     "2DF1",
     "2E0F"
@@ -832,7 +832,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "うん、みんなのおかげだ、[n]ありがとう！",
-   "en": "Yeah, and it's all thanks to[n]you. Thank you, everyone!",
+   "en": "Yeah, it's thanks to all of you.[n]Thank you!",
    "at": [
     "30FA",
     "311E"

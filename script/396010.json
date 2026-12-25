@@ -92,7 +92,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "[!0][#50][>]シルバ[n]そ、そうだけど・・・。[n]それよりここはいったい・・・？[<]",
-   "en": "[!0][#50][>]Silva[n]Y-yes, that's us...[n]But what is this place...?[<]",
+   "en": "[!0][#50][>]Silva[n]Y-yes, we did...[n]But what is this place...?[<]",
    "at": [
     "0388",
     "03A0",
@@ -222,7 +222,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "[!0][#50][>]セディ[n]早くしないとハイラッドのみんなが[n]あの空飛ぶ城に・・・！！[<]",
-   "en": "[!0][#50][>]Sedon[n]If we don't hurry, that flying castle will get[n]everyone in Hailad...!![<]",
+   "en": "[!0][#50][>]Sedon[n]If we don't hurry, that flying castle will wipe[n]out everyone in Hailad...!![<]",
    "at": [
     "0739",
     "0751",
@@ -239,7 +239,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "[!0][#50][>]メル[n]・・・・・・・・・・・・。[<]",
-   "en": "[!0][#50][>]Mel[n]............[<]",
+   "en": "[!0][#50][>]Mel[n]......[<]",
    "at": [
     "07B4",
     "07CA"
@@ -877,7 +877,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…姉さんよ、[n]あんたいったい…？",
-   "en": "Hey, sister... just who the heck[n]are you...?",
+   "en": "Hey, sister... just who the hell[n]are you...?",
    "at": [
     "1ABE",
     "1AD6"

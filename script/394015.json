@@ -883,7 +883,7 @@
    "speaker": "メリィーヌ",
    "box": "dialogue",
    "jp": "この作戦で皆さんには、[n]陸路を使いガルバードの[n]新しい城塞に乗り込んで[n]欲しいのです。",
-   "en": "In this operation, I would like[n]you to go by land and enter[n]Galbard's new fortress.",
+   "en": "In this operation, I would like[n]you to go by land and storm[n]Galbard's new fortress.",
    "at": [
     "14F0",
     "1512",
@@ -1185,7 +1185,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ああ！！この戦いで、[n]すべてが終わることを祈って！",
-   "en": "Yeah!! Here's hoping this battle[n]will end it all!",
+   "en": "Yeah!! Here's hoping this battle[n]ends it for good!",
    "at": [
     "1AE0",
     "1B00"
@@ -1883,7 +1883,7 @@
    "speaker": "メリィーヌ",
    "box": "dialogue",
    "jp": "しかし現実には帝国の急速な[n]機械軍事技術の進歩は、[n]我々を遥かに凌駕しています。",
-   "en": "But in reality, the Empire's[n]war machines advance so[n]rapidly that they far[n]surpass our own.",
+   "en": "But in reality, the Empire's[n]rapid advances in machine[n]warfare far surpass our own.",
    "at": [
     "2AE5",
     "2B0B",
@@ -2268,7 +2268,7 @@
    "speaker": "メリィーヌ",
    "box": "dialogue",
    "jp": "諜報部による極秘調査の結果、[n]ガルバード本国の城塞地下に、[n]巨大な機械兵器の工場の存在が[n]浮き彫りになってきたのです。",
-   "en": "A secret inquiry has exposed[n]a huge war machine factory[n]beneath the fortress in the[n]Galbard homeland.",
+   "en": "Our spies' secret inquiry has[n]exposed a huge war machine[n]factory beneath the fortress[n]in the Galbard homeland.",
    "at": [
     "32FB",
     "3323",
@@ -2727,7 +2727,7 @@
    "speaker": "解放軍兵士ジッドバルド",
    "box": "dialogue",
    "jp": "メリィーヌ様は立派なお方だ。",
-   "en": "Merine-sama is a magnificent person.",
+   "en": "Merine-sama is a truly admirable person.",
    "at": [
     "3D17"
    ],
@@ -2842,7 +2842,7 @@
    "speaker": "解放軍兵士ラーシア",
    "box": "dialogue",
    "jp": "我々は帝国の無差別な侵略で暗く閉ざされた[n]世界を再び照らし出す太陽のような存在に[n]なるべく自分達にそう命名したのだ。",
-   "en": "The Empire's indiscriminate invasion has shut[n]the world in darkness. We took that name[n]because we want to be like a sun that lights it[n]up again.",
+   "en": "The Empire's indiscriminate invasion has plunged[n]the world into darkness. We took that name[n]because we want to be like a sun that lights it[n]up again.",
    "at": [
     "40D5",
     "4109",
@@ -2899,7 +2899,7 @@
    "speaker": "解放軍ガルバッツ",
    "box": "dialogue",
    "jp": "我々ソルフォルスを率いる若き指導者、[n]メリィーヌ様はこの中におられる。",
-   "en": "Merine-sama, the young leader of our[n]Solfors, is inside.",
+   "en": "Merine-sama, the young leader of the[n]Solfors, is inside.",
    "at": [
     "42CA",
     "42FA"
@@ -3602,7 +3602,7 @@
    "speaker": "ゴルドエイト先生",
    "box": "dialogue",
    "jp": "せっかくの休みにわざわざ学校に来るなんて…。[n]君たちはなんて寂しいんだ…！！",
-   "en": "Coming to school when you've finally got a[n]vacation... What a lonely bunch you are...!!",
+   "en": "Coming to school when you've finally got a[n]vacation... What a sad bunch you are...!!",
    "at": [
     "597B",
     "59B3"
@@ -4950,7 +4950,7 @@
    "speaker": "武器屋ビグザ",
    "box": "dialogue",
    "jp": "あらまあ、いらっしゃいまし！[n]ハイラッドが誇る名工による匠の技を[n]とくとご覧ください！",
-   "en": "My, my, welcome! Please feast your eyes on the[n]skill of Hailad's proud master craftsmen!",
+   "en": "My, my, welcome! Please feast your eyes on the[n]skill of Hailad's finest master craftsmen!",
    "at": [
     "84D1",
     "84F9",
@@ -5012,7 +5012,7 @@
    "speaker": "武器屋ビグザ",
    "box": "dialogue",
    "jp": "ハイラッドが誇る名工は[n]代が替わっても腕に濁り無し！[n]ま、そこの処をわかって頂きたいんだけど…",
-   "en": "Hailad's proud master craftsmen may change[n]with the generations, but their skill never[n]clouds! Well, I do hope you'll appreciate that...",
+   "en": "Generations may pass, but the skill of Hailad's[n]finest master craftsmen never dulls! Well, I do[n]hope you'll appreciate that...",
    "at": [
     "86FE",
     "8720",
@@ -5073,7 +5073,7 @@
    "speaker": "銃器屋フラウフ",
    "box": "dialogue",
    "jp": "どんなに良くできた剣や防具を装備した強者にも[n]三歩離れて銃で狙えば勝利はあなたのもの。[n]銃に勝る武器はありません。",
-   "en": "Even against the mightiest warrior in the[n]finest sword and armor, step back three[n]paces, aim a gun, and victory is yours. No[n]weapon beats a gun.",
+   "en": "Even against the mightiest warrior with the[n]finest sword and armor, step back three[n]paces, aim a gun, and victory is yours. No[n]weapon beats a gun.",
    "at": [
     "892C",
     "8964",
@@ -5250,7 +5250,7 @@
    "speaker": "ウェィル",
    "box": "dialogue",
    "jp": "…私達はこの城塞都市を最後の砦として、[n]かろうじてガルバード帝国の容赦なき攻撃から[n]逃れ生きている。",
-   "en": "With this fortress city as our last stronghold,[n]we just barely survive, out of reach of the[n]Galbard Empire's merciless attacks.",
+   "en": "With this fortress city as our last stronghold,[n]we just barely survive the Galbard Empire's[n]merciless attacks.",
    "at": [
     "8F48",
     "8F7A",
@@ -5372,7 +5372,7 @@
    "speaker": "ウェィル",
    "box": "dialogue",
    "jp": "…ワシは[n]娘一人幸せにしてやれんのか…。",
-   "en": "I can't even make my one and only daughter[n]happy...",
+   "en": "Can't I make even my own daughter happy...?",
    "at": [
     "9364",
     "9378"
@@ -5955,7 +5955,7 @@
    "speaker": "宿屋の女将エイリン",
    "box": "dialogue",
    "jp": "お客様、まことに申し訳ありませんが、[n]お金が足りないようですので[n]お泊めするわけにはまいりません。",
-   "en": "I am terribly sorry, sir, but you don't seem to[n]have enough money, so I'm afraid we can't let[n]you stay.",
+   "en": "I am terribly sorry, but you don't seem to[n]have enough money, so I'm afraid we can't let[n]you stay.",
    "at": [
     "A781",
     "A7B1",
@@ -6080,7 +6080,7 @@
    "speaker": "ミリンダ",
    "box": "dialogue",
    "jp": "あの時は建国祭へ行けなかったことがとても[n]悔しかったけれど、今は橋を落として下さったの[n]が神の思し召しだったと素直に感謝しています。",
-   "en": "I was so upset back then that I couldn't go[n]to the Founding Festival, but now I simply[n]give thanks that the fall of the bridge was[n]God's will.",
+   "en": "I was so upset back then that I couldn't go to[n]the Founding Festival, but now I simply give[n]thanks that the fall of the bridge was the[n]gods' will.",
    "at": [
     "AC1D",
     "AC51",
@@ -6201,7 +6201,7 @@
    "speaker": "ネイ",
    "box": "dialogue",
    "jp": "やはりハイラッドテクニクスの奴ら、[n]とんでもないことをしておったの…。",
-   "en": "So those Hailad Technics folk were up to[n]something outrageous after all...",
+   "en": "So those Hailad Technics folk were up to[n]something terrible after all...",
    "at": [
     "B05B",
     "B089"
@@ -7203,7 +7203,7 @@
    "speaker": "解放軍兵士バディ",
    "box": "dialogue",
    "jp": "本会議室への一級士官以下の入場は[n]軍規により認められていない……",
-   "en": "By military regulation, officers of the first[n]class and below may not enter the main[n]conference room...",
+   "en": "By military regulation, officers of the first[n]class and below may not enter this[n]conference room...",
    "at": [
     "D03C",
     "D068"

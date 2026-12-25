@@ -134,7 +134,7 @@
    "speaker": "船員ガータ",
    "box": "dialogue",
    "jp": "長髪の老人が甲板に出てこなかったかって？[n]いや、そんな奴は来てないぜ。",
-   "en": "Did an old man with long hair come out on deck?[n]Nope, nobody like that's been by.",
+   "en": "An old man with long hair, out on deck? Nope,[n]nobody like that's been by.",
    "at": [
     "0511",
     "0545"
@@ -768,7 +768,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……でも父さんや、母さんの[n]ことを気遣って、ひとりこの[n]国に残ることを決心したんだ。",
-   "en": "...But she was worried about[n]Father and Mother, so she[n]decided to stay in this[n]country alone.",
+   "en": "...But she was worried about[n]Father and Mother, so she[n]decided to stay behind alone.",
    "at": [
     "163B",
     "1661",

@@ -538,7 +538,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "ふふふふふっ。",
-   "en": "Hee hee hee.",
+   "en": "Hee hee.",
    "at": [
     "1B4A"
    ],
@@ -969,7 +969,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ふぁ～あ、ミリィ、[n]お腹がいっぱいになったら[n]眠くなっちゃった。",
-   "en": "Fwaaah... Millie's all full, and[n]now Millie's sleepy.",
+   "en": "*Yawn*... Millie's all full, and[n]now Millie's sleepy.",
    "at": [
     "2455",
     "2473",
@@ -1234,7 +1234,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ミリィのヤツに至っては、[n]僕のすることにいちいち、[n]けちをつけるんだぜ！",
-   "en": "And Millie's the worst,[n]she picks on every single[n]thing I do!",
+   "en": "And Millie's the worst! She[n]picks on every single[n]thing I do!",
    "at": [
     "2E82",
     "2EA8",
@@ -1292,7 +1292,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "私、セディさん達の会話、[n]触れ合う手のひらに[n]人の温かさを感じるの…。",
-   "en": "In the way you all talk,[n]Sedon-san, in the touch of[n]hands, I feel people's[n]warmth...",
+   "en": "In the way you all talk,[n]Sedon-san, in the touch of[n]hands, I feel human warmth...",
    "at": [
     "2FE8",
     "300C",
@@ -1323,7 +1323,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そんなもんかな？",
-   "en": "Is that how it is?",
+   "en": "You really think so?",
    "at": [
     "30B1"
    ],

@@ -307,7 +307,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "こいつを作動させれば、[n]この場にいるお前たちはおろか[n]人間どもは皆この世から[n]消え去る。",
-   "en": "Once I set it in motion, not[n]only you who stand here, but[n]all of mankind will vanish from[n]this world.",
+   "en": "Once I activate it, not only[n]you who stand here, but all[n]of mankind will vanish from[n]this world.",
    "at": [
     "1566",
     "1588",
@@ -340,7 +340,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…なんですって！！？",
-   "en": "What did you say!!?",
+   "en": "What did you say!?",
    "at": [
     "1650"
    ],
@@ -491,7 +491,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "機械によって得られた[n]この無限の力、とくと見るが[n]いい！",
-   "en": "Behold well this infinite[n]power, granted to me by the[n]machine!",
+   "en": "Behold this infinite power,[n]granted to me by machinery!",
    "at": [
     "19E7",
     "1A07",
@@ -998,7 +998,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……うわあああああっ！！！",
-   "en": "Uwaaaaaaah!!!",
+   "en": "Aaaaaaaah!!!",
    "at": [
     "35EF"
    ],
@@ -1327,7 +1327,7 @@
    "speaker": "アルファ",
    "box": "dialogue",
    "jp": "この世界の人たちをこれ以上、すきにはさせない！",
-   "en": "I won't let you toy with these people anymore!",
+   "en": "No more toying with the people of this world!",
    "at": [
     "3DB5"
    ],
@@ -1644,7 +1644,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "・・・きゃあああああああああっ！！！",
-   "en": "Kyaaaaaaaaaaah!!!",
+   "en": "Aaaaaaaaaaah!!!",
    "at": [
     "435B"
    ],
@@ -1811,7 +1811,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "さあアルファよっ！！[n]私に代わりこの世界を滅ぼせええええっ！！！",
-   "en": "Now, Alpha!! Destroy this world in my steeeaaad!!!",
+   "en": "Now, Alpha!! Destroy this world for meeeee!!!",
    "at": [
     "5635",
     "5655"

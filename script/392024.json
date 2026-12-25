@@ -540,7 +540,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "しゅっこくきょかしょう？[n]なにそれ、おじさん？",
-   "en": "Eggzit permit? What's[n]that, mister?",
+   "en": "Ex-it per-mit? What's[n]that, mister?",
    "at": [
     "1426",
     "144A"
@@ -1487,7 +1487,7 @@
    "speaker": "船員ディール",
    "box": "dialogue",
    "jp": "海が好きな女の子って、素敵っス……。[n]ああ……おいら彼女のことが……",
-   "en": "A girl who loves the sea... Ain't that lovely,[n]yessir... Ahh... I think I'm...",
+   "en": "A girl who loves the sea... Ain't that lovely,[n]yessir... Ahh... I think I'm falling for...",
    "at": [
     "30BE",
     "30EE"
@@ -1871,7 +1871,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "とりあえず、[n]この町の人に相談して[n]みませんか？",
-   "en": "Why do we not ask the people[n]of this town for advice first?",
+   "en": "Shall we ask the people of[n]this town for advice first?",
    "at": [
     "3EF6",
     "3F0E",
@@ -1960,7 +1960,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "アークランドって人の[n]お家、町の北の大きな[n]お屋敷らしいよ。",
-   "en": "They say that Arkland's house[n]is the great big mansion in[n]the north of town.",
+   "en": "They say that Arkland guy's[n]house is the great big mansion[n]in the north of town.",
    "at": [
     "40D1",
     "40F1",
@@ -2102,7 +2102,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "これはこれはレイン殿下、[n]こんなところでお会いするとは奇遇ですな。",
-   "en": "Well, well, Prince Layne, Your Highness! Fancy[n]meeting you in a place like this. What a[n]coincidence.",
+   "en": "Well, well, Your Highness, Prince Layne! Fancy[n]meeting you in a place like this. What a[n]coincidence.",
    "at": [
     "4924",
     "4948"
@@ -2218,7 +2218,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "しかし今度ばかりはどこにも逃げ場が[n]見あたりませんな。[n]これぞ袋のネズミという奴ですな、レイン殿下。",
-   "en": "This time, however, I see nowhere left for you[n]to run. Rats in a trap, as they say, Prince[n]Layne, Your Highness.",
+   "en": "This time, however, I see nowhere left for you[n]to run. Rats in a trap, as they say, Your[n]Highness, Prince Layne.",
    "at": [
     "4BF6",
     "4C24",
@@ -2527,7 +2527,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ミリィ、やっぱりお父ちゃんと[n]お母ちゃんを残してこの国[n]出れないよ……。",
-   "en": "Millie just can't leave the[n]country and leave Daddy and[n]Mommy behind...",
+   "en": "Millie just can't leave the[n]country with Daddy and Mommy[n]still behind...",
    "at": [
     "54D2",
     "54FA",

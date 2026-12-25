@@ -34,5 +34,6 @@ contact sheets; opening movie frames from a cold boot. Ids are `<file id>`, all 
 pseudo-text). 407550, 407560, 407561 are shop backgrounds without text.
 
 ## Not yet checked
-- Movies other than the opening (`RYUKI.STR`): burned-in text and spoken lines.
+- The opening's audio by ear (assumed a theme song, no spoken lines). `RYUKI.STR` holds that one movie only (1800
+  frames, one audio channel; contact sheet checked: no text but the logo), so there are no other movies.
 - 406020 has tiny rotated lettering on a planet (looks Latin); 410700-410808 strip icons are too small to read.

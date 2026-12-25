@@ -349,7 +349,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…あの後奇跡的に、[n]生きてこの大陸に[n]打ち上げられてさ…",
-   "en": "After all that, it was some[n]kinda miracle—we washed up on[n]this continent alive...",
+   "en": "After all that, by some[n]miracle, we washed up on this[n]continent alive...",
    "at": [
     "107D",
     "109B",
@@ -645,7 +645,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…で、でも船もないのに[n]どうやって…。",
-   "en": "B-but how, when you don't even[n]have a ship...?",
+   "en": "B-but how, when there's no[n]ship...?",
    "at": [
     "16AF",
     "16D1"
@@ -732,7 +732,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "知らないのかい？[n]しょうがないなぁ、[n]それじゃボクが一から説明…",
-   "en": "You don't know? Well, guess I'll[n]just have to explain it from[n]the very begi--",
+   "en": "You don't know? Well, guess I'll[n]just have to explain it from[n]the very begi—",
    "at": [
     "1860",
     "187C",
@@ -1055,7 +1055,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…そ、それじゃ行こうか、[n]レイン…",
-   "en": "S-so, shall we go, Layne...?",
+   "en": "S-so, should we get going,[n]Layne...?",
    "at": [
     "292F",
     "2953"
@@ -1578,7 +1578,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…セディ、あれ！？",
-   "en": "Sedon, look at that!?",
+   "en": "Sedon, look! What is that!?",
    "at": [
     "4806"
    ],
@@ -1808,7 +1808,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…せめてボクの[n]飛行機械が使えれば…",
-   "en": "If only we could use my flying[n]machine, at least...",
+   "en": "If only we could use my flying[n]machine...",
    "at": [
     "5B4B",
     "5B65"

@@ -81,7 +81,7 @@
    "speaker": "ボルガン",
    "box": "dialogue",
    "jp": "おい、ちょっと待ってくれ、[n]お客さん。",
-   "en": "Hey, hold on a minute, mister.",
+   "en": "Hey, hold on a minute, friend.",
    "at": [
     "0727",
     "074D"
@@ -110,7 +110,7 @@
    "speaker": "ボルガン",
    "box": "dialogue",
    "jp": "お客さん、[n]まだあんたの飲んだ分の、[n]勘定もらってないぜ。",
-   "en": "Mister, you still haven't paid me for what[n]you drank.",
+   "en": "You still haven't paid me for what you[n]drank, friend.",
    "at": [
     "093E",
     "0954",
@@ -716,7 +716,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "おい、チビったら！[n]聞いてんのか、おい！！",
-   "en": "Hey, I said, squirt! Are you[n]listening to me, hey!!",
+   "en": "Hey, squirt, I'm talking to[n]you! Are you even listening!?",
    "at": [
     "20BA",
     "20D8"
@@ -2192,7 +2192,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "ふふふっ…。",
-   "en": "Hee hee hee...",
+   "en": "Hehehe...",
    "at": [
     "4B80"
    ],
@@ -2279,7 +2279,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "………！！！！",
-   "en": "...!!!!",
+   "en": "...!!",
    "at": [
     "4F91"
    ],
@@ -2337,7 +2337,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "………！！！！！",
-   "en": "...!!!!!",
+   "en": "...!!!",
    "at": [
     "5079"
    ],
@@ -2468,7 +2468,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "…じゃ、じゃあな、少年。[n]これからは店に入る時には、[n]十分に注意したまえ。",
-   "en": "...W-well, so long, young man.[n]In future, do take great care[n]when entering a tavern.",
+   "en": "...W-well, so long, young man.[n]In the future, do take great[n]care when entering a tavern.",
    "at": [
     "5331",
     "5355",
@@ -2767,7 +2767,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "[!4][#70]ミリィって可愛い…[@]",
-   "en": "[!4][#70]Millie is so cute...[@]",
+   "en": "[!4][#70]Millie's cute...[@]",
    "at": [
     "61F6"
    ],

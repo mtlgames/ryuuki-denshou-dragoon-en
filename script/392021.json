@@ -48,7 +48,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "まるで鏡のように[n]深く透き通ってる…。",
-   "en": "It's so deep and clear, it's[n]just like a mirror...",
+   "en": "It's crystal clear, just like a[n]mirror...",
    "at": [
     "01E9",
     "0205"
@@ -150,7 +150,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0]　　[#50]セディ[#70]は[#40]おいしい水[#70]を手に入れた！　　",
-   "en": "[!0]　　　[#50]Sedon[#70] got some [#40]delicious water[#70]!",
+   "en": "[!0]　　　[#50]Sedon[#70] got some [#40]fresh water[#70]!",
    "at": [
     "044E"
    ],

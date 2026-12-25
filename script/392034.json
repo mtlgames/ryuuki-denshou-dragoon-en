@@ -335,7 +335,7 @@
    "speaker": "イリア",
    "box": "dialogue",
    "jp": "ここはベスティーン、[n]人々の記憶から忘れ去られた村……。",
-   "en": "This is Bestine, the village forgotten by the[n]memory of man...",
+   "en": "This is Bestine, a village lost to human[n]memory...",
    "at": [
     "0CD9",
     "0CF9"
@@ -459,7 +459,7 @@
    "speaker": "イリア",
    "box": "dialogue",
    "jp": "ここはベスティーンの村。[n]人々の記憶から忘れ去られた村……。",
-   "en": "This is the village of Bestine. The village[n]forgotten by the memory of man...",
+   "en": "This is the village of Bestine. A village lost to[n]human memory...",
    "at": [
     "10F4",
     "1118"

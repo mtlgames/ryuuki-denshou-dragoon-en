@@ -310,7 +310,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "…ねえねえ、マール、[n]また一緒に行って[n]いいでしゅ？",
-   "en": "Um, um, can Marl come along[n]with you again?",
+   "en": "Um, um, ish it okay if Marl[n]comesh along with you again?",
    "at": [
     "0801",
     "0821",
@@ -372,7 +372,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "わ～い、[n]やったでしゅ！！",
-   "en": "Yaaay, Marl did it!!",
+   "en": "Yaaay, yesh!!",
    "at": [
     "093F",
     "0953"
@@ -481,7 +481,7 @@
    "speaker": "セシリア",
    "box": "dialogue",
    "jp": "あら、こんにちは…。[n]…もしかしてあなた達、[n]戦士様？",
-   "en": "Oh, hello there... Could it be that you are[n]warriors?",
+   "en": "Oh, hello there... Are you warriors, by[n]any chance?",
    "at": [
     "0C1A",
     "0C3A",
@@ -668,7 +668,7 @@
    "speaker": "セシリア",
    "box": "dialogue",
    "jp": "こんにちは、ここはマナ。[n]蒼きアインホルンの湖の畔の小さな村。",
-   "en": "Hello, and welcome to Mana, a small village on the[n]shore of the blue Lake Einhorn.",
+   "en": "Hello, and welcome to Mana, a small village on the[n]shore of azure Lake Einhorn.",
    "at": [
     "11C9",
     "11ED"
@@ -816,7 +816,7 @@
    "speaker": "デイビィ",
    "box": "dialogue",
    "jp": "あんたら旅の者かい？[n]…こんな時に村に来るなんて物好きな…。",
-   "en": "You folks travelers? Coming to this village at a[n]time like this... There's no accounting for taste.",
+   "en": "You folks travelers? Coming to this village[n]at a time like this... You've got a strange[n]idea of fun.",
    "at": [
     "169A",
     "16BA"
@@ -1471,7 +1471,7 @@
    "speaker": "トッドガルド",
    "box": "dialogue",
    "jp": "風が止まった…、[n]…これは来るかもしれん。",
-   "en": "The wind has died... This may mean it is coming.",
+   "en": "The wind has died... It may be coming.",
    "at": [
     "2A69",
     "2A85"
@@ -2030,7 +2030,7 @@
    "speaker": "トッドガルド",
    "box": "dialogue",
    "jp": "…蒼い目の竜様が[n]地上にその姿をお現しになる。",
-   "en": "The great Blue-Eyed Dragon is showing itself[n]above the ground.",
+   "en": "The great Blue-Eyed Dragon is showing itself to[n]the world above.",
    "at": [
     "3CBA",
     "3CD6"
@@ -3420,7 +3420,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…セディ、私、[n]セディのこと信じてたのに…。",
-   "en": "Sedon, I... I believed in you,[n]Sedon...",
+   "en": "Sedon... I trusted you...",
    "at": [
     "5B17",
     "5B31"
@@ -3708,7 +3708,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ガ～～～～ン！！！",
-   "en": "DOOOOOOM!!!",
+   "en": "DUUUUUN!!!",
    "at": [
     "6132"
    ],
@@ -4420,7 +4420,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…チェッ。",
-   "en": "Aw, phooey.",
+   "en": "Aw, man...",
    "at": [
     "6F4B"
    ],
@@ -4714,7 +4714,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ねえねえ、ミュウ、[n]水浴び行こう、水浴び！",
-   "en": "Hey, hey, May, let's go bathing![n]Come on, bathing!",
+   "en": "Hey, hey, May, let's go for a[n]dip! Come on, a dip!",
    "at": [
     "88CB",
     "88E9"
@@ -5552,7 +5552,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…えいっ！！",
-   "en": "...Take that!!",
+   "en": "Take that!!",
    "at": [
     "9DCA"
    ],
@@ -5579,7 +5579,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…キャッ！！",
-   "en": "...Eek!!",
+   "en": "Eek!!",
    "at": [
     "9E4A"
    ],
@@ -6069,7 +6069,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "・・・・・・・・・・・・・・・。[n]・・・ぷぷぷっ・・・。",
-   "en": "...............[n]...Pfffft...",
+   "en": "......[n]...Pfffft...",
    "at": [
     "A68B",
     "A6B7"
@@ -6613,7 +6613,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "おかえしですっ、[n]リリスさん！！",
-   "en": "That is my revenge,[n]Lilith-san!!",
+   "en": "Right back at you,[n]Lilith-san!!",
    "at": [
     "B20C",
     "B228"
@@ -7203,7 +7203,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "・・・竜だとっ！！！？",
-   "en": "A dragon!!!?",
+   "en": "A dragon!!?",
    "at": [
     "C0C6"
    ],
@@ -7229,7 +7229,7 @@
    "speaker": "蒼い目の竜",
    "box": "dialogue",
    "jp": "[#60]ギャアアアアアアアアアオオッ！！！！",
-   "en": "[#60]GRAAAAAAAAOOOOH!!!!",
+   "en": "[#60]GRAAAAAAAAOOOOH!!!",
    "at": [
     "C11A"
    ],
@@ -7323,7 +7323,7 @@
    "speaker": "蒼い目の竜",
    "box": "dialogue",
    "jp": "[#60]ギャアアアアアアアアオオオオオオッ！！！！",
-   "en": "[#60]GRAAAAAOOOOOOOH!!!!",
+   "en": "[#60]GRAAAAAOOOOOOOH!!!",
    "at": [
     "C2AB"
    ],

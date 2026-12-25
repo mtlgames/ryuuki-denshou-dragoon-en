@@ -223,7 +223,7 @@
    "speaker": "冒険者オルボス",
    "box": "dialogue",
    "jp": "…かつてガルバード軍による侵略戦争勃発時、[n]その卓越した魔法力をもって、ラファールの[n]騎士達を後方より手助けしたという[n]ウェルディーンの民…",
-   "en": "Long ago, when the Galbard army began its war of[n]invasion, the people of Weldeen used their[n]superb magic to aid the knights of Rafale from[n]the rear...",
+   "en": "Long ago, when the Galbard army began its war of[n]invasion, the people of Weldeen used their[n]superb magic to aid the knights of Rafale from[n]behind the lines...",
    "at": [
     "0885",
     "08BB",
@@ -1141,7 +1141,7 @@
    "speaker": "ハウゼン",
    "box": "dialogue",
    "jp": "…しかし、そのあか抜けた身なりから察するに、[n]おそらくハイラッドの人間じゃねぇかな？",
-   "en": "But going by those stylish clothes, I'd bet she's[n]from Hailad, wouldn't you say?",
+   "en": "But going by those stylish clothes, she's[n]probably from Hailad, if you ask me.",
    "at": [
     "219A",
     "21D2"
@@ -2090,7 +2090,7 @@
    "speaker": "召使いイブ",
    "box": "dialogue",
    "jp": "ルーカス様はハイラッドの都市に、[n]“てっぽー”っていうのをつくる工場を[n]持ってるんだって。",
-   "en": "They say Lucas-sama has a factory in the city[n]of Hailad that makes these things called[n]\"gunns\".",
+   "en": "They say Lucas-sama has a factory in the city[n]of Hailad that makes these things called \"guns\".",
    "at": [
     "408B",
     "40B7",

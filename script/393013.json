@@ -18,7 +18,7 @@
    "speaker": "店員ティーナ",
    "box": "dialogue",
    "jp": "いらっしゃいませ。[n]カフェレストラン『ショコラ』にようこそ。",
-   "en": "Welcome to the cafe-restaurant \"Chocolat.\"",
+   "en": "Welcome to the cafe-restaurant 'Chocolat'.",
    "at": [
     "0153",
     "0171"
@@ -106,7 +106,7 @@
    "speaker": "料理長ケイク",
    "box": "dialogue",
    "jp": "おっと、僕のマロンちゃんが焼けたみたいだ。[n]こんがり美味しくできたかな？",
-   "en": "Oops, sounds like my little Marron-chan is[n]done. I wonder if she's come out nice and[n]golden and yummy?",
+   "en": "Oops, looks like my little Marron-chan is[n]done. I wonder if she's come out nice and[n]golden and yummy?",
    "at": [
     "043E",
     "0474"
@@ -193,7 +193,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "いったいいつになったら[n]案内してくれるんだろう？",
-   "en": "When is somebody ever going to[n]show us to our table?",
+   "en": "When are they ever going to[n]show us to our table?",
    "at": [
     "06D9",
     "06FB"
@@ -307,7 +307,7 @@
    "speaker": "ミリエム",
    "box": "dialogue",
    "jp": "ここのケーキは生クリームが違うのよ。[n]舌の先で溶けていくまろやかさが[n]たまんないのよね。",
-   "en": "It's the whipped cream that makes the cakes here[n]special. So mellow, the way it melts on the tip of[n]your tongue... I just can't get enough.",
+   "en": "It's the whipped cream that makes the cakes[n]here special. So smooth and rich, the way it[n]melts on the tip of your tongue... I just can't[n]get enough.",
    "at": [
     "0A93",
     "0AC3",
@@ -421,7 +421,7 @@
    "speaker": "バーティン",
    "box": "dialogue",
    "jp": "こんな店は死んでも来るかと思っていたのだが、[n]娘がどうしてもチョコレイトパフェというものを[n]食べたいというのでな。",
-   "en": "I swore I'd die before I set foot in a place like[n]this, but my daughter would insist on eating one[n]of these \"chocolate parfait\" things.",
+   "en": "I swore I'd die before I set foot in a place like[n]this, but my daughter just had to try one of[n]these \"chocolate parfait\" things.",
    "at": [
     "0E0E",
     "0E46",
@@ -656,7 +656,7 @@
    "speaker": "ビリアント",
    "box": "dialogue",
    "jp": "ぶるるる…、[n]ううう、寒い……。[n]これじゃ酒が美味しく飲めないよ…。",
-   "en": "Brrrr... Ooooh, it's cold... How am I supposed to[n]enjoy a drink like this...?",
+   "en": "Brrrr... Ooooh, it's cold... How am I supposed to[n]enjoy my drink in this chill...?",
    "at": [
     "15C1",
     "15D9",
@@ -757,7 +757,7 @@
    "speaker": "店員エイミー",
    "box": "dialogue",
    "jp": "…ダメよお客さん、ウソついちゃ。[n]私はこれでも客商売してんの。[n]１度見た顔は忘れないわ。",
-   "en": "...Now now, no telling fibs. Dealing with[n]customers is my trade, you know. I never forget[n]a face I've seen once.",
+   "en": "Now now, no telling fibs. Dealing with customers[n]is my trade, you know. I never forget a face.",
    "at": [
     "193B",
     "1967",
@@ -874,7 +874,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ああ、そりゃもう！[n]地酒のうまいのを樽で[n]よこしな。[n]一気に飲んでやるよ！！",
-   "en": "Oh, you bet! Bring me your[n]best local sake, a whole[n]barrel of it. I'll down it in[n]one go!!",
+   "en": "Oh, you bet! Bring me your[n]best local brew, a whole[n]barrel of it. I'll down it in[n]one go!!",
    "at": [
     "1CC9",
     "1CE7",
@@ -907,7 +907,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "お酒はダメですよ、[n]レインさん！！",
-   "en": "No drinking, Layne-san!!",
+   "en": "You must not drink,[n]Layne-san!!",
    "at": [
     "1DA2",
     "1DC0"
@@ -936,7 +936,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "そ、そんな……！[n]いいだろ、一杯だけ？",
-   "en": "B-but...! Come on, just one[n]little cup?",
+   "en": "B-but...! Come on, just one[n]little glass?",
    "at": [
     "1E0B",
     "1E27"
@@ -1184,7 +1184,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "会員証…？[n]いったい何のこと？",
-   "en": "Membership card...? What are[n]you talking about?",
+   "en": "Membership card...? What do[n]you mean?",
    "at": [
     "24BF",
     "24D5"
@@ -1421,7 +1421,7 @@
    "speaker": "店員ジェロルド",
    "box": "dialogue",
    "jp": "当店は会員制となっております。[n]ご利用の際は、カウンターにて会員証を[n]提示してください。",
-   "en": "This is a members-only establishment. To make[n]use of it, please present your membership card[n]at the counter.",
+   "en": "This is a members-only establishment. If you[n]wish to enter, please present your membership[n]card at the counter.",
    "at": [
     "2C73",
     "2C9D",
@@ -1908,7 +1908,7 @@
    "speaker": "司会ディジェイ",
    "box": "dialogue",
    "jp": "ちょっとお客さん、[n]勝手にステージ内に入らないでもらえませんか？",
-   "en": "Hey, mister, could you please not walk onto[n]the stage?",
+   "en": "Excuse me, sir, could you please stay off[n]the stage?",
    "at": [
     "3CC3",
     "3CE1"
@@ -2110,7 +2110,7 @@
    "speaker": "踊り子ラミリィ",
    "box": "dialogue",
    "jp": "は～ぁ、疲れた…[n]…すや、すや……。",
-   "en": "Haaah, I'm beat... ...Zzz... zzz...",
+   "en": "Haaah, I'm beat... Zzz... zzz...",
    "at": [
     "43C0",
     "43DC"
@@ -2680,7 +2680,7 @@
    "speaker": "町長リーベンダイク",
    "box": "dialogue",
    "jp": "わしも君達の力になれるよう、[n]微力ならが協力させてもらうよ。",
-   "en": "I'll do what little I can to help you too, eh?",
+   "en": "I'll do what little I can to help you, too.",
    "at": [
     "5434",
     "545C"
@@ -3691,7 +3691,7 @@
    "speaker": "クオーリ",
    "box": "dialogue",
    "jp": "きゃ～ッ、そこ～ッ！！[n]いけ～ッ、やっちゃえ～ッ！！！",
-   "en": "Eeeek, right there!! Go, go! Get him, get hiiim!!!",
+   "en": "Yeaaah, right there!! Go, go! Get him, get hiiim!!!",
    "at": [
     "7509",
     "752B"
@@ -4321,7 +4321,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……おいセディ、[n]せっかくだから[n]前の席で見ようぜ。",
-   "en": "...Hey, Sedon, since we're[n]here, let's go watch from[n]the front row.",
+   "en": "Hey, Sedon, since we're[n]here, let's go watch from[n]the front row.",
    "at": [
     "9003",
     "901F",

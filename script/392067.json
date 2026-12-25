@@ -119,7 +119,7 @@
    "speaker": "大臣クエール",
    "box": "dialogue",
    "jp": "[!0]　３大陸について",
-   "en": "[!0]　The 3 Continents",
+   "en": "[!0]　The Three Continents",
    "at": [
     "03C6"
    ],
@@ -355,7 +355,7 @@
    "speaker": "大臣クエール",
    "box": "dialogue",
    "jp": "当国フェアルードは、[n]この世界を形成する３大陸の中のひとつ、[n]レムリア大陸のほぼ中央に位置する王国じゃ。",
-   "en": "Fairoud is a kingdom lying near the center of[n]Lemuria, one of the 3 continents that make up[n]this world.",
+   "en": "Fairoud is a kingdom lying near the center of[n]Lemuria, one of the three continents that make[n]up this world.",
    "at": [
     "0930",
     "0950",
@@ -508,7 +508,7 @@
    "speaker": "大臣クエール",
    "box": "dialogue",
    "jp": "圧倒的軍事力を持つガルバードの攻撃に、必死の[n]防衛もむなしく敵軍の城下内への進入を許し、[n]友国ラファールからの援軍が来るころには、[n]城下は見る影なく破壊されてしまったのじゃ。",
-   "en": "We fought desperately, but Galbard's[n]overwhelming might broke into the castle town.[n]By the time our ally Rafale sent help, it was[n]ruined beyond recognition.",
+   "en": "We fought desperately, but Galbard's[n]overwhelming might broke into the castle town.[n]By the time reinforcements from our ally Rafale[n]arrived, it was ruined beyond recognition.",
    "at": [
     "0E85",
     "0EBD",
@@ -605,7 +605,7 @@
    "speaker": "大臣クエール",
    "box": "dialogue",
    "jp": "３大陸とはなにかじゃと？[n]おぬし達、学校で習ってはおらぬのか？",
-   "en": "What are the 3 continents, you ask? Did they not[n]teach you that in school?",
+   "en": "What are the three continents, you ask? Did[n]they not teach you that in school?",
    "at": [
     "124B",
     "126F"
@@ -663,7 +663,7 @@
    "speaker": "大臣クエール",
    "box": "dialogue",
    "jp": "３大陸とは、この世界を形成する３つの大地の[n]ことじゃ。",
-   "en": "The 3 continents are the three great lands[n]that make up this world.",
+   "en": "The three continents are the three great lands[n]that make up this world.",
    "at": [
     "1417",
     "144D"
@@ -903,7 +903,7 @@
    "speaker": "大臣クエール",
    "box": "dialogue",
    "jp": "アザンドラは『地の国』と呼ばれている。[n]その土地から、多くの鉱物が産出されるからじゃ。",
-   "en": "Azandra is called the 'Land of Earth', because[n]its soil yields a great many minerals.",
+   "en": "Azandra is called the 'Land of Earth', because[n]the land there yields a great many minerals.",
    "at": [
     "1BE7",
     "1C19"
@@ -961,7 +961,7 @@
    "speaker": "大臣クエール",
    "box": "dialogue",
    "jp": "ただし今は、ラファール国の手により[n]武装解除され、アザンドラへ向かう海路は[n]すべて封鎖しておる。",
-   "en": "These days, however, Rafale has disarmed it, and[n]every sea route to Azandra is sealed off.",
+   "en": "Now, however, Rafale has disarmed it, and every[n]sea route to Azandra is sealed off.",
    "at": [
     "1DDD",
     "1E0B",

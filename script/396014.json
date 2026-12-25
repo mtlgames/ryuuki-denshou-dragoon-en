@@ -250,7 +250,7 @@
    "speaker": "宿屋の女将メイミー",
    "box": "dialogue",
    "jp": "あら、たった１０ジェルも払えないの？[n]甲斐性のない勇者さんたちね。",
-   "en": "Oh my, you can't even pay a mere 10 gel? What[n]hopeless providers you heroes are.",
+   "en": "Oh my, you can't even pay a mere 10 gel? What a[n]hopeless bunch of heroes you are.",
    "at": [
     "09B5",
     "09E5"
@@ -278,7 +278,7 @@
    "speaker": "エミル",
    "box": "dialogue",
    "jp": "……えっ、お酒？[n]ごめんなさい、キミたちのような肉体のある人に[n]飲んでいただけるようなものはなにもないの。",
-   "en": "Huh, a drink? I'm sorry, but I don't have a thing[n]that people with bodies like you could drink.",
+   "en": "Huh, a drink? I'm sorry, but I don't have a thing[n]that people who still have bodies, like you,[n]could drink.",
    "at": [
     "0A98",
     "0AB4",

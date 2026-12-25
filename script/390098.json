@@ -99,7 +99,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　だれのステータスを見ますか？",
-   "en": "[!0][#70]　Whose status will you see?",
+   "en": "[!0][#70]　Whose status will you check?",
    "at": [
     "036A"
    ],
@@ -374,7 +374,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#40][I282][#70]を廃棄します！",
-   "en": "[!0][#70]Discarding [#40][I282][#70]!",
+   "en": "[!0][#70]Discard [#40][I282][#70]?",
    "at": [
     "0DEF"
    ],
@@ -1820,7 +1820,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70][N281]に[#40][I282][#70]を使用します！",
-   "en": "[!0][#70]Using [#40][I282][#70] on [N281]!",
+   "en": "[!0][#70]Use [#40][I282][#70] on [N281]?",
    "at": [
     "3E58"
    ],
@@ -2328,7 +2328,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#40]『竜機伝承』のブロックを発見で",
-   "en": "[!0][#40]No \"Ryuuki Denshou\"",
+   "en": "[!0][#40]No 'Ryuuki Denshou'",
    "at": [
     "4C2F"
    ],

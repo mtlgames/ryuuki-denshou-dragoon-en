@@ -223,7 +223,7 @@
    "speaker": "眼鏡の男",
    "box": "dialogue",
    "jp": "でも魔法石がないとボクと博士でやっと完成させた、[n]あの飛行機械を飛ばすことができないし・・・。",
-   "en": "But without a magic stone, we can't fly the[n]flying machine the doctor and I just finished...",
+   "en": "But with no magic stone, the flying machine the[n]doctor and I finally finished can't fly...",
    "at": [
     "0747",
     "0783"
@@ -279,7 +279,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "どうしたのさ、お兄さん、[n]こんなに天気がいいのにそんなに浮かない顔して？",
-   "en": "What's up, mister? Why the long face on such a[n]beautiful day?",
+   "en": "What's up, pal? Why the long face on such a[n]beautiful day?",
    "at": [
     "085A",
     "087E"
@@ -545,7 +545,7 @@
    "speaker": "眼鏡の男",
    "box": "dialogue",
    "jp": "…ボクは毎日地下の研究室で[n]昼夜なく研究してるんだ。",
-   "en": "I do research in a cellar lab[n]every day, day and night.",
+   "en": "I'm down in my cellar lab,[n]researching day and night.",
    "at": [
     "0F47",
     "0F6D"
@@ -1608,7 +1608,7 @@
    "speaker": "ルル",
    "box": "dialogue",
    "jp": "あの眼鏡のお兄ちゃん、[n]もう何時間もう～ん、う～んと[n]うなされてばっかり。",
-   "en": "That big boy with the glasses has been going[n]\"hmmm, hmmm\" for hours and hours now, like he's[n]having a bad dream.",
+   "en": "That mister with the glasses has been going[n]\"uuugh, uuugh\" for hours and hours now, like[n]he's having a bad dream.",
    "at": [
     "27E2",
     "2804",
@@ -1666,7 +1666,7 @@
    "speaker": "ルル",
    "box": "dialogue",
    "jp": "眼鏡のお兄ちゃんっ、[n]元気になったみたいだねっ！[n]ルル、心配したんだよっ！",
-   "en": "Hey, big boy with the glasses, you're all better[n]now! Lulu was worried about you!",
+   "en": "Hey, mister with the glasses, you're all better[n]now! Lulu was worried about you!",
    "at": [
     "2980",
     "29A0",
@@ -1990,7 +1990,7 @@
    "speaker": "ラビィド",
    "box": "dialogue",
    "jp": "こりゃ月給、そうとう削られちゃうなぁ。[n]…トホホホ…",
-   "en": "They're going to take a huge chunk out of my pay[n]for this... Boo hoo hoo...",
+   "en": "They're going to take a huge chunk out of my pay[n]for this... Woe is me...",
    "at": [
     "3417",
     "3449"
@@ -3001,7 +3001,7 @@
    "speaker": "警備員ランドイッド",
    "box": "dialogue",
    "jp": "我が社で生産された製品の他国への輸送は、[n]この運河に船を乗り入れ直接荷物を運ぶのだ。",
-   "en": "When our company ships its products to other[n]countries, the ships come right up this canal[n]and are loaded here.",
+   "en": "When our company sends its products to other[n]countries, ships come right up this canal to[n]haul the cargo directly.",
    "at": [
     "547D",
     "54B1"

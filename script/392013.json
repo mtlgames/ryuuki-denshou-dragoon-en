@@ -18,7 +18,7 @@
    "speaker": "ジェスタ",
    "box": "dialogue",
    "jp": "くそっ、いくら働いても、[n]あの「イエロー」の若造どもが高い税金を[n]要求するせいで、いっこうに生活が楽にならん！",
-   "en": "Damn it! However hard I work, life never gets[n]any easier, because those young punks at[n]\"Yellow\" demand such high taxes!",
+   "en": "Damn it! No matter how hard I work, life never[n]gets any easier, because those young punks at[n]\"Yellow\" demand such high taxes!",
    "at": [
     "011C",
     "0140",
@@ -167,7 +167,7 @@
    "speaker": "ジェスタ",
    "box": "dialogue",
    "jp": "でなければ、再びこうして我々に与えられた[n]チャンスは全く意味のないものになってしまう。",
-   "en": "If we don't, this chance we've been given once[n]again will have been for nothing at all.",
+   "en": "If we don't, this second chance we've been given[n]will have been for nothing at all.",
    "at": [
     "05E9",
     "061D"
@@ -847,7 +847,7 @@
    "speaker": "ボルガン",
    "box": "dialogue",
    "jp": "解放直後でたいしたもてなしもできませんが、[n]どうぞごゆっくりしていらしてください。",
-   "en": "We've only just been freed, so I can't offer you[n]much of a welcome, but please, make yourselves[n]at home.",
+   "en": "We've only just been freed, so I can't offer[n]you much hospitality, but please, make[n]yourselves at home.",
    "at": [
     "1C4A",
     "1C80"
@@ -1599,7 +1599,7 @@
    "speaker": "僧侶ミシェール",
    "box": "dialogue",
    "jp": "…まったくボルガンさんったら、[n]町が解放された途端に商売を始めちゃって。[n]ホントに商魂たくましい人だわ。",
-   "en": "...Honestly, that Borgan-san! The town had[n]barely been liberated and he was already open[n]for business. The man really is a born merchant.",
+   "en": "...Honestly, that Borgan-san! The town had[n]barely been liberated and he was already open[n]for business. The man never misses a chance to[n]turn a profit.",
    "at": [
     "337D",
     "33A7",
@@ -1661,7 +1661,7 @@
    "speaker": "カゼット",
    "box": "dialogue",
    "jp": "１０年前の戦争以来、[n]この国もすっかり変わってしまった。",
-   "en": "Since the war 10 years ago, this country's[n]changed beyond all knowing.",
+   "en": "Since the war ten years ago, this country's[n]changed beyond all knowing.",
    "at": [
     "35A7",
     "35C7"
@@ -2257,7 +2257,7 @@
    "speaker": "バリック",
    "box": "dialogue",
    "jp": "むふふふ……やっぱりこの安っぽさが、[n]たまらなく魅力的なんだよな、[n]牛皮の盾は。",
-   "en": "Mwahaha... It's how cheap it feels that makes a[n]cowhide shield so irresistible!",
+   "en": "Hehehe... It's how cheap it feels that makes a[n]cowhide shield so irresistible!",
    "at": [
     "489B",
     "48CB",
@@ -2345,7 +2345,7 @@
    "speaker": "アネット",
    "box": "dialogue",
    "jp": "やっぱり王様っていてくれたほうがいいわ。[n]国を支えてくれる人がいないと、[n]やっぱり毎日が不安だもの…。",
-   "en": "I guess it is better to have a king after all.[n]With nobody there to hold up the country, I get[n]scared every day...",
+   "en": "I guess it is better to have a king after all.[n]With nobody there to hold up the country, I feel[n]uneasy every day...",
    "at": [
     "4B53",
     "4B87",
@@ -2857,7 +2857,7 @@
    "speaker": "アレン",
    "box": "dialogue",
    "jp": "今の私達はもはや一文無しです…。",
-   "en": "Now we haven't got a penny to our name...",
+   "en": "Now we haven't got a single gel to our name...",
    "at": [
     "5C3E"
    ],
@@ -3322,7 +3322,7 @@
    "speaker": "ヘイン",
    "box": "dialogue",
    "jp": "“黄昏し週末”から町を復興してくれた[n]ゲイトさんは再び僕たちの前にその姿を現し、[n]そしてランドールの手から王国を[n]取り返してくれた！",
-   "en": "Gate-san, who rebuilt our town after the[n]\"Twilight Weekend\", has appeared before us[n]again, and he's taken the kingdom back from[n]Randall!",
+   "en": "Gate-san, who rebuilt our town after the[n]\"Twilight Weekend,\" has appeared before us[n]again, and he's taken the kingdom back from[n]Randall!",
    "at": [
     "6AB5",
     "6AE5",
@@ -3355,7 +3355,7 @@
    "speaker": "ヘイン",
    "box": "dialogue",
    "jp": "やっぱりゲイトさんは僕たちを見捨てて[n]町を出ていったんじゃなかったんだ！！",
-   "en": "I knew it! Gate-san didn't leave town because[n]he'd given up on us!!",
+   "en": "I knew it! Gate-san didn't abandon us when he[n]left town!!",
    "at": [
     "6BE8",
     "6C18"

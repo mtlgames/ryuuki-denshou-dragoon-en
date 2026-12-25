@@ -193,7 +193,7 @@
    "speaker": "ジル村長",
    "box": "dialogue",
    "jp": "…いや、あまりにも大きくなっていたもの[n]じゃから、気づかなかったわい……。",
-   "en": "No, it's just that you've grown so big, I didn't[n]recognize you, my boy...",
+   "en": "No, it's just that you've grown so tall, I didn't[n]recognize you, my boy...",
    "at": [
     "0457",
     "0489"
@@ -449,7 +449,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…大丈夫さ、[n]この通り、元気、元気！",
-   "en": "I'm fine. See? Fit as a fiddle!",
+   "en": "I'm fine. See? Alive and[n]kicking!",
    "at": [
     "0AED",
     "0B05"
@@ -960,7 +960,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "婆ちゃん、元気？",
-   "en": "Are you keeping well, Granny?",
+   "en": "How've you been, Granny?",
    "at": [
     "1860"
    ],
@@ -1271,7 +1271,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "…ふたりとも……[n]…こんなに大きくなって。[n]よく帰って来てくれたわね…。",
-   "en": "Both of you... You've grown[n]so big. I'm so glad you've[n]come home...",
+   "en": "Both of you... You've grown[n]so much. I'm so glad you've[n]come home...",
    "at": [
     "2179",
     "2195",
@@ -1329,7 +1329,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "…ええ、母さんは全然大丈夫。",
-   "en": "Yes, your mother is[n]just fine.",
+   "en": "Yes, Mother is just fine.",
    "at": [
     "22A3"
    ],
@@ -1530,7 +1530,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "あなたがミュウさんと旅だった[n]あの日の気持ちを忘れてなけ[n]れば、きっとまた会えるわ。",
-   "en": "If you still remember how you[n]felt the day you set out with[n]May-san, you'll surely meet[n]her again.",
+   "en": "If you still remember how[n]you felt the day you set out[n]with May-san, you'll surely[n]see her again.",
    "at": [
     "261F",
     "2647",
@@ -1971,7 +1971,7 @@
    "speaker": "マッシュ",
    "box": "dialogue",
    "jp": "しかし大きくなったなぁ。[n]ワシより背が高いんじゃねぇか？",
-   "en": "But my, how you've grown. You might even be[n]taller than me, eh?",
+   "en": "Still, look how you've grown. You might even be[n]taller than me, eh?",
    "at": [
     "335A",
     "337E"

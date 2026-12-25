@@ -152,7 +152,7 @@
    "speaker": "武器屋ビグザ",
    "box": "dialogue",
    "jp": "あらまあ、いらっしゃいまし！[n]ハイラッドが誇る名工による[n]匠の技をとくとご覧ください！",
-   "en": "My, my, welcome! Please feast your eyes on the[n]skill of Hailad's proud master craftsmen!",
+   "en": "My, my, welcome! Please feast your eyes on the[n]skill of Hailad's finest master craftsmen!",
    "at": [
     "074D",
     "0775",
@@ -183,7 +183,7 @@
    "speaker": "武器屋ビグザ",
    "box": "dialogue",
    "jp": "どうです、他ではちょっとマネできない[n]この細工は。[n]一度手に取ったら手放せないでしょう？[n]またいらしてくださいね！",
-   "en": "What do you think? Workmanship nobody else can[n]match. Once you pick it up, you can't put it[n]down, can you? Do come again!",
+   "en": "What do you think? Workmanship nobody else can[n]match. Once you pick one up, you can't put it[n]down, can you? Do come again!",
    "at": [
     "0863",
     "0893",
@@ -216,7 +216,7 @@
    "speaker": "武器屋ビグザ",
    "box": "dialogue",
    "jp": "ハイラッドが誇る名工は代が替わっても腕に[n]変わりはない。[n]ま、そこの処をわかって頂きたいんだけど…",
-   "en": "Hailad's proud master craftsmen may change[n]with the generations, but their skill never[n]does. Well, I do hope you'll appreciate that...",
+   "en": "Generations may pass, but the skill of Hailad's[n]finest master craftsmen never changes. Well, I[n]do hope you'll appreciate that...",
    "at": [
     "0990",
     "09C4",
@@ -397,7 +397,7 @@
    "speaker": "銃器屋フラウフ",
    "box": "dialogue",
    "jp": "どんなに良くできた剣や防具を装備した強者にも、[n]三歩離れて銃で狙えば勝利はあなたのもの。[n]銃に勝る武器はありません。",
-   "en": "Even against the mightiest warrior in the[n]finest sword and armor, step back three[n]paces, aim a gun, and victory is yours. No[n]weapon beats a gun.",
+   "en": "Even against the mightiest warrior with the[n]finest sword and armor, step back three[n]paces, aim a gun, and victory is yours. No[n]weapon beats a gun.",
    "at": [
     "0FAF",
     "0FE9",
@@ -910,7 +910,7 @@
    "speaker": "スタッフ３",
    "box": "dialogue",
    "jp": "わたしはかつて社長を目指し、もう社長だ。[n]社長はいいぞ～っ、椅子の上で眠れるし、[n]仕事は大変だ。[n]最近押○守に似てると言われて困っている。",
-   "en": "I once aimed to be a company president, and now[n]I am one. It's great! You can sleep in your chair,[n]and the work is hard. Lately I'm troubled by[n]people saying I look like Mamoru O*hii.",
+   "en": "I once aimed to be a company president, and now[n]I am one. It's great! You can sleep in your chair,[n]and the work is hard. Lately people keep saying[n]I look like Mamoru O*hii, and it bothers me.",
    "at": [
     "2128",
     "215C",
@@ -942,7 +942,7 @@
    "speaker": "スタッフ４",
    "box": "dialogue",
    "jp": "わたしはプログラムのＨ佐藤さんだ。[n]眠いのでもうすぐ寝ます。",
-   "en": "I'm the programmer, H. Sato-san. I'm sleepy, so[n]I'll be going to bed soon.",
+   "en": "I'm H. Sato-san from programming. I'm sleepy, so[n]I'll be going to bed soon.",
    "at": [
     "226B",
     "2299"
@@ -1300,7 +1300,7 @@
    "speaker": "スタッフ１６",
    "box": "dialogue",
    "jp": "わたし超オタクじゃありません！[n]わたし、マジメな人間なんですってば！[n]なんだかねむいわ。",
-   "en": "I am not a mega-otaku! I'm a serious person, I[n]tell you! Somehow I'm sleepy.",
+   "en": "I am not a mega-otaku! I'm a serious person, I[n]tell you! I'm kinda sleepy...",
    "at": [
     "2E79",
     "2EA3",
@@ -1392,7 +1392,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "ここは元ハイラッドテクニクス社の、[n]重機研究開発工場のあった場所、[n]今はそのまま施設をソルフォルスが譲り受け、[n]対帝国用の兵器工場として利用しております。",
-   "en": "Here stood the heavy machinery R&D plant of[n]Hailad Technics. The Solfors took over the[n]facilities, and now use them as a factory for[n]weapons against the Empire.",
+   "en": "This was once Hailad Technics' heavy machinery[n]R&D plant. The Solfors took over the facilities[n]as they were, and now use them as a factory[n]for weapons against the Empire.",
    "at": [
     "3189",
     "31B7",
@@ -1572,7 +1572,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "鉄工業を中心に、各種機械産業、[n]そして要の銃火器産業の成功で急成長を遂げた[n]同社は、それによりもたらされる外貨により、[n]国民の生活を大いに潤わせていきます。",
-   "en": "Based on ironworking, it grew rapidly through[n]its success in machinery and, above all,[n]firearms. The foreign money it earned greatly[n]enriched the people's lives.",
+   "en": "Based on ironworking, it grew rapidly through[n]its success in machinery and, above all,[n]firearms. The foreign wealth it brought in[n]greatly enriched the people's lives.",
    "at": [
     "36DC",
     "3706",
@@ -1634,7 +1634,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "現在の機械技術のほとんどはここ１０年の間に、[n]ベレトの手によって開発されたものといっても[n]過言ではないでしょう。",
-   "en": "It would be no exaggeration to say that nearly[n]all of today's machine technology was developed[n]in these ten years by Beretto's hand.",
+   "en": "It would be no exaggeration to say that nearly[n]all of today's machine technology was developed[n]over the past ten years by Beretto's hand.",
    "at": [
     "38FC",
     "3934",
@@ -1665,7 +1665,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "しかし、近年は商売至上主義に走り、[n]挙げ句の果てには軍事帝国にまで金銭で[n]技術を提供、その結果現在の惨事を招いたのは[n]ご承知の通りです。",
-   "en": "In recent years, however, it put business first[n]and even sold its technology to a military[n]empire. As you know, that led to the disaster we[n]see today.",
+   "en": "In recent years, however, it put profit above[n]all else and even sold its technology to a[n]military empire. As you know, that led to the[n]disaster we see today.",
    "at": [
     "3A13",
     "3A41",
@@ -1787,7 +1787,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "それを受け、組織技術部は自走可能な対空[n]高射砲を同施設にて、約一月で完成させました。[n]そしてこの高射砲が幾度となく空襲から街を[n]救ったのは記憶に新しいところです。",
-   "en": "In reply, the division built a self-propelled[n]anti-air cannon here in about a month. How often[n]it has saved the city from air raids is still[n]fresh in our memory.",
+   "en": "In response, the division built a self-propelled[n]anti-air cannon here in about a month. How often[n]it has saved the city from air raids is still[n]fresh in our memory.",
    "at": [
     "3E4A",
     "3E7C",
@@ -1820,7 +1820,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "また西の研究開発工場では、ソルフォルス初の[n]攻撃型飛行機械の開発が進められています。",
-   "en": "Meanwhile, the R&D plant to the west is[n]developing the first flying machine the Solfors[n]have ever built for attack.",
+   "en": "Meanwhile, the R&D plant to the west is[n]developing the Solfors' first attack flying[n]machine.",
    "at": [
     "3F9D",
     "3FD3"
@@ -1878,7 +1878,7 @@
    "speaker": "エミリー",
    "box": "dialogue",
    "jp": "ガルバード帝国機と同等のものを造り出すための[n]研究は２年の歳月を費やしていますが、[n]まもなく実践に投入するエントリータイプの[n]機体が完成する模様です。",
-   "en": "The research to build a match for the Galbard[n]Empire's craft has taken two years, but it seems[n]the entry-type model we will soon send into[n]battle is nearly complete.",
+   "en": "The research to build a match for the Galbard[n]Empire's craft has taken two years, but it seems[n]the first model we will soon send into battle is[n]nearly complete.",
    "at": [
     "417B",
     "41B3",
@@ -2026,7 +2026,7 @@
    "speaker": "バディアル",
    "box": "dialogue",
    "jp": "学者というのは本当に罪な人種だよ。[n]己の好奇心を満たすためなら、[n]平気で世界を滅ぼすようなものを作ってしまう。",
-   "en": "Scholars are a truly sinful breed. To satisfy[n]their own curiosity, they'll calmly make things[n]that could destroy the world.",
+   "en": "Scholars are a truly sinful breed. To satisfy[n]their own curiosity, they'll make things that[n]could destroy the world without a second[n]thought.",
    "at": [
     "463C",
     "466A",
@@ -2267,7 +2267,7 @@
    "speaker": "バディック",
    "box": "dialogue",
    "jp": "しかし同時にその時が、最終戦争の合図…。[n]総力戦は免れまい……。",
-   "en": "But that will also be the signal for the final[n]war... There will be no avoiding an all-out[n]battle...",
+   "en": "But that will also be the signal for the final[n]war... There will be no avoiding an all-out war...",
    "at": [
     "4E5A",
     "4E8E"

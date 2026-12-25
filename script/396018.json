@@ -76,7 +76,7 @@
    "speaker": "ガブリエル博士",
    "box": "dialogue",
    "jp": "…なんとまだドラグーンに[n]取り込まれておらん者が[n]おったか…。",
-   "en": "What's this... There are still[n]some whom Dragoon has not[n]swallowed up...?",
+   "en": "What is this... There are still[n]some whom Dragoon has not[n]swallowed up...?",
    "at": [
     "0343",
     "0367",
@@ -200,7 +200,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "私らはこの城に乗った[n]時から死を覚悟してんだ。",
-   "en": "We've been ready to die[n]from the moment we got[n]on this castle.",
+   "en": "We've been ready to die[n]from the moment we[n]boarded this castle.",
    "at": [
     "05F9",
     "0619"
@@ -494,7 +494,7 @@
    "speaker": "ガブリエル博士",
    "box": "dialogue",
    "jp": "…なんということだ、[n]まだ城に残る者が[n]おったか……。",
-   "en": "What is this... There are still[n]people left in the castle...?",
+   "en": "Good heavens... There are[n]still people left in the[n]castle...?",
    "at": [
     "0DDB",
     "0DFB",

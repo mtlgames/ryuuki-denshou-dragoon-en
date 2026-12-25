@@ -106,7 +106,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "なんだ、やかましい！[n]お前の話などに貸す耳は持っておらん！！",
-   "en": "What now? Pipe down! I've got no ears for[n]anything you have to say!!",
+   "en": "What now? Pipe down! I'm not listening to a word[n]you have to say!!",
    "at": [
     "0306",
     "0326"
@@ -512,7 +512,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "くくく……そういうことか。[n]しかし小僧の浅知恵、サルにも劣るってのは[n]まさにこのこと。",
-   "en": "Heh heh heh... So that's your game. A brat's[n]bright idea, dumber than a monkey's! That's this[n]to a tee.",
+   "en": "Heh heh heh... So that's your game. Talk about a[n]brat's bright idea: dumber than a monkey's!",
    "at": [
     "1084",
     "10AA",
@@ -1036,7 +1036,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "…………！！！！[n]……あんたは！？",
-   "en": "......!!! ...You're...!?",
+   "en": "...!!! ...You're...!?",
    "at": [
     "27D3",
     "27EF"
@@ -1208,7 +1208,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "こいつらを逃がしたりしたら、ランドール様が[n]黙っていやせんぜ！",
-   "en": "If I let 'em get away, Randall-sama won't take it[n]lying down, sir!",
+   "en": "If I let 'em get away, Randall-sama won't let it[n]slide, sir!",
    "at": [
     "2C32",
     "2C68"
@@ -1705,7 +1705,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "それを聞いて[n]まさかとは思ったんだけど[n]妙に胸がざわめいてさ。",
-   "en": "When I heard that, I thought,[n]\"It can't be,\" but I couldn't[n]shake this weird, uneasy[n]feeling.",
+   "en": "When I heard that, I thought,[n]\"No way,\" but I couldn't shake[n]this weird, uneasy feeling.",
    "at": [
     "3BE2",
     "3BFA",
@@ -2865,7 +2865,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "ランドール様、[n]壁の向こうから何やら声が聞こえます。",
-   "en": "Randall-sama, I hear some sort of voices from[n]behind this wall.",
+   "en": "Randall-sama, I hear voices coming from behind[n]this wall.",
    "at": [
     "5BF3",
     "5C0D"

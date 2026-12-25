@@ -907,7 +907,7 @@
    "speaker": "ジェミニー",
    "box": "dialogue",
    "jp": "…もしかしてドロボウさんかなぁ？",
-   "en": "Maybe he's Mister Burglar?",
+   "en": "Maybe he's a burglar?",
    "at": [
     "1EFD"
    ],
@@ -1231,7 +1231,7 @@
    "speaker": "ガーナ",
    "box": "dialogue",
    "jp": "フェアルードが再び、[n]昔のような平穏な日々を取り戻せたのは、[n]みんなランドール首相のおかげだよ。",
-   "en": "It's all thanks to Prime Minister Randall that[n]Fairoud has got its peaceful days back, just[n]like the old times.",
+   "en": "It's all thanks to Prime Minister Randall that[n]Fairoud has its peaceful days back, just like[n]old times.",
    "at": [
     "2918",
     "2938",
@@ -1874,7 +1874,7 @@
    "speaker": "エルザ",
    "box": "dialogue",
    "jp": "スラッと細い身体、流れるよな金髪、[n]そして、何よりもあの翠玉のように[n]蒼く澄んだ瞳…。",
-   "en": "That slim, slender figure, that flowing blond[n]hair, and above all, those clear eyes, as blue[n]as a jewel...",
+   "en": "That tall, slender figure, that flowing[n]blond hair, and above all, those clear,[n]jewel-blue eyes...",
    "at": [
     "3DE6",
     "3E14",
@@ -2329,7 +2329,7 @@
    "speaker": "ハイネス",
    "box": "dialogue",
    "jp": "帝国軍から解放されてからというもの町の者は皆、[n]以前のような他人まかせな生き方ではなく、[n]自分達自身で新たな第一歩を模索している。",
-   "en": "Ever since we were freed from the Imperial army,[n]the townsfolk have stopped leaving everything[n]to others. They're feeling out a new first step[n]for themselves.",
+   "en": "Ever since we were freed from the Imperial army,[n]the townsfolk have stopped leaving everything[n]to others. They're trying to find a new way[n]forward on their own.",
    "at": [
     "4B6D",
     "4BA7",
@@ -2808,7 +2808,7 @@
    "speaker": "ベイン",
    "box": "dialogue",
    "jp": "これというのもみんな解放軍の方々のおかげ、[n]本当にありがとうございます。",
-   "en": "It's all thanks to you people of the Liberation[n]Army. Thank you, truly.",
+   "en": "It's all thanks to everyone in the Liberation[n]Army. Thank you, truly.",
    "at": [
     "5976",
     "59AC"

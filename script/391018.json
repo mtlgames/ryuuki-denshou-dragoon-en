@@ -76,7 +76,7 @@
    "speaker": "帝国兵士",
    "box": "dialogue",
    "jp": "ジークハルト様に申し上げますっ！[n]何者かがこの砦に侵入したようです！",
-   "en": "Sieghart-sama, I beg to report! Someone[n]appears to have broken into the fort!",
+   "en": "Reporting, Sieghart-sama! Someone appears to[n]have broken into the fort!",
    "at": [
     "0500",
     "052C"
@@ -399,7 +399,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…命拾いしたのは、[n]むしろ俺たちの方かもな…。",
-   "en": "If anybody got off easy today,[n]it was us...",
+   "en": "If anybody got away with their[n]life today, it was us...",
    "at": [
     "1E16",
     "1E34"

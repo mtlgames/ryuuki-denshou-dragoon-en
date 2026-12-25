@@ -9,3 +9,4 @@ graphics.md: a redrawn image that still shows Japanese in game: the archive had 
 graphics.md: sprites cut one glyph (a currency letter) out of a list picture; after moving a column, look for other draws with the old u.
 translation.md: rows of two texts that share one box need a joint row check, not one per text.
 translation.md: a name + title check (殿 -> -dono) must skip 殿下.
+platform-ps1.md: Ryuuki Denshou's line-break op only flags the last queued glyph, so after an instant row it can be lost; Japanese rows that fill the window exactly hide it (build.py FILL). Tour the English build and compare row positions, not only WRAP lines.

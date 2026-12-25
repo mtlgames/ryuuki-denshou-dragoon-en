@@ -592,7 +592,7 @@
    "speaker": "女王ビネア",
    "box": "dialogue",
    "jp": "宿はこちらで用意しますから、[n]ミュウさんの故郷が見つかるまで遠慮せず、[n]この国にいてくださいね。",
-   "en": "We shall arrange an inn for you, so please feel[n]free to stay in this country until May-san's[n]home is found.",
+   "en": "We shall arrange lodging for you, so please feel[n]free to stay in this country until May-san's[n]home is found.",
    "at": [
     "1ABE",
     "1AE6",
@@ -1631,7 +1631,7 @@
    "speaker": "大臣バブリート",
    "box": "dialogue",
    "jp": "…派兵はいけませんぞ、女王様！[n]これ以上この城から兵がいなくなったら、[n]もしもの時にだれがこの城を守るのですか！！",
-   "en": "You mustn't send more troops, Your Majesty! If[n]any more soldiers leave this castle, who's to[n]defend it when the worst happens, eh!!",
+   "en": "You mustn't send more troops, Your Majesty! If[n]any more soldiers leave this castle, who's to[n]defend it if the worst happens!?",
    "at": [
     "5641",
     "566B",
@@ -2336,7 +2336,7 @@
    "speaker": "ビネア女王",
    "box": "dialogue",
    "jp": "…ふふふっ、[n]きっと、あなたのお仲間の方々も、その瞳を信じて、",
-   "en": "Haha. I'm sure your companions believe in those[n]eyes, too...",
+   "en": "Haha. I am sure your companions believe in those[n]eyes, too...",
    "at": [
     "6F38",
     "6F50"
@@ -2636,7 +2636,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ああ、そりゃもう！[n]地酒のうまいのを樽でよこしな。[n]一気に飲んでやるよ！！",
-   "en": "Oh, you bet! Bring me your[n]best local sake, a whole[n]barrel of it. I'll down it in[n]one go!!",
+   "en": "Oh, you bet! Bring me your[n]best local brew, a whole[n]barrel of it. I'll down it in[n]one go!!",
    "at": [
     "775E",
     "777C",

@@ -64,7 +64,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]兵士ハミット",
-   "en": "[!0][#50]Soldier Hammit",
+   "en": "[!0][#50]Guard Hammit",
    "at": [
     "02E2"
    ],
@@ -394,7 +394,7 @@
    "speaker": "衛兵エバーソン",
    "box": "dialogue",
    "jp": "ここは由緒正しきラファールの宮殿。[n]世界の覇者であり、平和の象徴でもあらせられる、[n]ラファール女王ビネア様のお住まいに[n]なられるお城だ。",
-   "en": "This is the historic palace of Rafale. It is the[n]residence of Vinea-sama, queen of Rafale, leader[n]of the world and symbol of its peace.",
+   "en": "This is the historic palace of Rafale. It is the[n]residence of Vinea-sama, queen of Rafale,[n]sovereign of the world and symbol of its peace.",
    "at": [
     "0B5D",
     "0B8B",
@@ -597,7 +597,7 @@
    "speaker": "侍女エリーネス",
    "box": "dialogue",
    "jp": "…ちなみに左の入り口は、私達侍女の控え室、[n]そして宮殿で働く者たちが使う食堂を兼ねた[n]調理室ですが…",
-   "en": "The doorway on the left, by the way, leads to[n]our maids' waiting room, and to the kitchen,[n]which is also the mess hall for those who work[n]in the palace...",
+   "en": "The doorway on the left, by the way, leads to[n]the maids' lounge, and to the kitchen, which is[n]also the mess hall for those who work in the[n]palace...",
    "at": [
     "121B",
     "1251",
@@ -714,7 +714,7 @@
    "speaker": "侍女ルーイン",
    "box": "dialogue",
    "jp": "ここは私たち侍女の控え室。[n]お仕事の合間に休憩をとったり、[n]交代で仮眠をとったりするお部屋よ。",
-   "en": "This is our maids' waiting room. It's where we[n]take breaks between jobs, or take turns[n]having a nap.",
+   "en": "This is the maids' lounge. It's where we[n]take breaks between jobs, or take turns[n]having a nap.",
    "at": [
     "15E6",
     "160C",
@@ -773,7 +773,7 @@
    "speaker": "侍女アリア",
    "box": "dialogue",
    "jp": "…侍女の仕事ってホント、大変。",
-   "en": "*Sigh* Being a maid is really hard work.",
+   "en": "Being a maid really is hard work...",
    "at": [
     "17DA"
    ],
@@ -800,7 +800,7 @@
    "speaker": "侍女アリア",
    "box": "dialogue",
    "jp": "女王様や姫様のお世話から、[n]兵士様たちの食事の準備、果ては宮殿の掃除や[n]庭の水まき、雑草取りまでみんな私達の仕事。",
-   "en": "We look after the queen and the princess,[n]cook for the soldiers, clean the palace, water[n]the garden, and even pull the weeds. It's all[n]our job.",
+   "en": "We look after the queen and the princess,[n]prepare the soldiers' meals, clean the palace,[n]water the garden, and even pull the weeds. It's[n]all our job.",
    "at": [
     "188D",
     "18B3",
@@ -1505,7 +1505,7 @@
    "speaker": "侍女ビビィ",
    "box": "dialogue",
    "jp": "…今年、メリィーヌ姫様は１８。[n]新たな女王の誕生を皆で祝いましょう。",
-   "en": "This year, Princess Merine is 18. Let us all[n]celebrate the birth of a new queen.",
+   "en": "This year, Princess Merine is 18. Let us all[n]celebrate the crowning of a new queen.",
    "at": [
     "2FFD",
     "3027"
@@ -1534,7 +1534,7 @@
    "speaker": "侍女ビビィ",
    "box": "dialogue",
    "jp": "…そして私は言いたいです。[n]この平和で豊かな時代を築いてくれた[n]ビネア女王様。今までありがとうございます、[n]本当にお疲れさま…と。",
-   "en": "And there is something I would like to say to[n]Queen Vinea, who built this age of peace and[n]plenty for us. Thank you for everything, and[n]well done.",
+   "en": "And there is something I would like to say to[n]Queen Vinea, who built this age of peace and[n]plenty for us. Thank you for everything. You[n]have truly earned your rest.",
    "at": [
     "30E0",
     "3106",
@@ -1775,7 +1775,7 @@
    "speaker": "軍事学者ハミルトン",
    "box": "dialogue",
    "jp": "…『黄昏し週末』の時、彼らがあの過ちを[n]おかさなかったら、我が軍をもってしても[n]フェアルードを助けられんかったかもしれん。",
-   "en": "If they hadn't made that mistake during the[n]\"Twilight Weekend\", even our army might not have[n]been able to save Fairoud.",
+   "en": "If they hadn't made that mistake during the[n]'Twilight Weekend', even our army might not have[n]been able to save Fairoud.",
    "at": [
     "394D",
     "397F",
@@ -1866,7 +1866,7 @@
    "speaker": "軍事学者ハミルトン",
    "box": "dialogue",
    "jp": "…果ては時間や運といった目に見えぬ力[n]までが勝敗を左右する要素となる。",
-   "en": "And in the end, even forces we can't see, like[n]time and luck, become factors that decide who[n]wins and who loses.",
+   "en": "Even forces we can't see, like time and[n]luck, become factors that decide who wins[n]and who loses.",
    "at": [
     "3C83",
     "3CB3"
@@ -1985,7 +1985,7 @@
    "speaker": "学者ピート",
    "box": "dialogue",
    "jp": "…ふむふむ……。[n]世界の中央にあるといわれる天と地を結ぶ塔は、[n]星々の神が住む国へと続いているか…。",
-   "en": "Hmm, I see, I see... \"The tower that joins heaven[n]and earth, said to stand at the center of the[n]world, leads to the land where the gods of the[n]stars dwell...\"",
+   "en": "Hmm, I see, I see... \"The tower that joins heaven[n]and earth, said to stand at the center of the[n]world, leads to the land where the goddess of[n]the stars dwells...\"",
    "at": [
     "407D",
     "4099",

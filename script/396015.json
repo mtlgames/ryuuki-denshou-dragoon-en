@@ -19,7 +19,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…いったい何が[n]見えるんだろ？",
-   "en": "What am I going to see in[n]here...?",
+   "en": "What am I going to see, I[n]wonder...?",
    "at": [
     "00B8",
     "00D2"
@@ -269,7 +269,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…所詮非力な人間の一人に[n]すぎないのです。",
-   "en": "In the end, I am only one more[n]powerless human.",
+   "en": "In the end, I am merely one[n]powerless human.",
    "at": [
     "0825",
     "0849"
@@ -354,7 +354,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "一際大きく輝く恒星を巨大な[n]竜とし、地の民を滅ぼそうと[n]しました…。",
-   "en": "...she made the brightest star[n]a giant dragon, to destroy the[n]people of the earth...",
+   "en": "...she turned the brightest[n]star into a giant dragon, to[n]destroy the people of the[n]earth...",
    "at": [
     "0962",
     "0988",
@@ -652,7 +652,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そしてこれからも！！[n]最後まであきらめたりは[n]しない！！",
-   "en": "And we'll keep on fighting!! We[n]won't give up, not until the[n]very end!!",
+   "en": "And we'll keep on fighting!![n]We'll never give up, right to[n]the very end!!",
    "at": [
     "0F12",
     "0F32",

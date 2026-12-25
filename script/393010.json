@@ -627,7 +627,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "……セディさん、[n]この兵隊さん返事がないわ。",
-   "en": "...Sedon-san, this soldier[n]does not answer.",
+   "en": "...Sedon-san, this soldier is[n]not answering.",
    "at": [
     "15F5",
     "1611"
@@ -942,7 +942,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…この兵隊さんも[n]潮風健康法の最中なんだな…。",
-   "en": "So this soldier's in the middle[n]of a Sea Breeze Cure, too...",
+   "en": "So this soldier's in the middle[n]of the Sea Breeze Cure, too...",
    "at": [
     "1D1C",
     "1D38"
@@ -1099,7 +1099,7 @@
    "speaker": "リーナ",
    "box": "dialogue",
    "jp": "もし見つけられたらリーナ、[n]お兄ちゃんにイイものア・ゲ・ル！",
-   "en": "If you find Lina, she'll give you something[n]niiice, Big Brother!",
+   "en": "If you find me, Lina'll give you something niiice,[n]Big Brother!",
    "at": [
     "2249",
     "226F"
@@ -1325,7 +1325,7 @@
    "speaker": "リーナ",
    "box": "dialogue",
    "jp": "お兄ちゃん達、かくれんぼの天才だね。[n]それじゃあ約束どおり、いいものあげるよ。",
-   "en": "You're hide-and-seek geniuses, Big Brothers.[n]Okay, Lina will give you something nice, just like[n]she promised.",
+   "en": "You're hide-and-seek geniuses, Big Brothers.[n]Okay, Lina'll give you something nice, just like I[n]promised.",
    "at": [
     "2779",
     "27A9"
@@ -1819,7 +1819,7 @@
    "speaker": "ラーウ",
    "box": "dialogue",
    "jp": "ゴメン、今ちょうど在庫をきらしてしまったよ。[n]悪いがまた今度来てチョーダイ。[n]次までには必ず在庫を入れておくから。",
-   "en": "Sorry, I'm all sold out just now. Come back[n]another time, pretty pleeease? I'll be sure to[n]have more in by then.",
+   "en": "Sorry, I'm all sold out just now. Do come back[n]another time, won't ya? I'll be sure to have more[n]in by then.",
    "at": [
     "3774",
     "37AC",
@@ -2086,7 +2086,7 @@
    "speaker": "ミーナ",
    "box": "dialogue",
    "jp": "レビンさんとこのビィーナ君、[n]カッコイイと思わない？",
-   "en": "Veena-kun, from Levin-san's place... Don't you[n]think he's, like, totally cool?",
+   "en": "Veena-kun, from Levin-san's place... Don't you[n]think he's super cool?",
    "at": [
     "3FB4",
     "3FDC"
@@ -2442,7 +2442,7 @@
    "speaker": "果物屋ハウゼン",
    "box": "dialogue",
    "jp": "……ったく、変な言いがかりをつけられるは、[n]商品の果物はかっさらわれるわで、[n]さっぱりついとらん！",
-   "en": "...Sheesh! First I get accused of nonsense, then[n]I get my fruit swiped. I've got no luck at all!",
+   "en": "...Sheesh! First I get hit with some bogus[n]accusation, then my fruit gets swiped. I've got[n]no luck at all!",
    "at": [
     "4BAD",
     "4BE3",
@@ -2848,7 +2848,7 @@
    "speaker": "駐在兵エルリッシュ",
    "box": "dialogue",
    "jp": "あの女も女だよな。[n]だいたい果物は自然の木々から採れるんだから、[n]虫ぐらいいたって当然だって～の！",
-   "en": "That woman's just as bad, y'know. Fruit grows on[n]trees, out in nature, so OF COURSE there's gonna[n]be a worm or two!",
+   "en": "That woman's a real piece of work, y'know. Fruit[n]grows on trees, out in nature, so OF COURSE[n]there's gonna be a worm or two!",
    "at": [
     "58ED",
     "590B",
@@ -2938,7 +2938,7 @@
    "speaker": "エルス",
    "box": "dialogue",
    "jp": "いいぞっ、負けるなっ！！",
-   "en": "You tell him! Don't let him win!!",
+   "en": "Go get 'em! Don't back down!!",
    "at": [
     "5BF4"
    ],
@@ -3476,7 +3476,7 @@
    "speaker": "バーニン",
    "box": "dialogue",
    "jp": "いや、悪かった、[n]ごめん、ごめん。",
-   "en": "No, that was mean of me. Sorry, sorry.",
+   "en": "Ah, that was mean of me. Sorry, sorry.",
    "at": [
     "6CFD",
     "6D19"
@@ -4005,7 +4005,7 @@
    "speaker": "果物屋ハウゼン",
    "box": "dialogue",
    "jp": "柔らかな果肉が詰まっていてこそすれ、[n]イモ虫など入っているわけがなかろうが！",
-   "en": "It's packed with nice soft flesh, that's what![n]There's no way you'd find a worm in it!",
+   "en": "It's packed with soft, tender flesh, that's[n]what! There's no way you'd find a worm in it!",
    "at": [
     "9305",
     "9335"
@@ -4415,7 +4415,7 @@
    "speaker": "果物屋ハウゼン",
    "box": "dialogue",
    "jp": "お～し、望むところだ！",
-   "en": "Fiiine, bring it on!",
+   "en": "All riiight, bring it on!",
    "at": [
     "A0F5"
    ],

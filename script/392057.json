@@ -379,7 +379,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!0]　[#50]セディ[#70]はいままでの経緯を[#50]王妃[#70]に話した　",
-   "en": "[!0]　[#50]Sedon[#70] told the [#50]queen[#70] the whole story.",
+   "en": "[!0]　[#50]Sedon[#70] told the [#50]Queen[#70] the whole story.",
    "at": [
     "0F96"
    ],
@@ -636,7 +636,7 @@
    "speaker": "エリーネ王妃",
    "box": "dialogue",
    "jp": "「ドラグーン」…？[n]…竜騎兵のことですね。",
-   "en": "\"Dragoon\"...? ...You must mean the dragoons, the[n]soldiers.",
+   "en": "\"Dragoon\"...? ...You must mean the dragoon[n]soldiers.",
    "at": [
     "1668",
     "1686"
@@ -1160,7 +1160,7 @@
    "speaker": "エリーネ王妃",
    "box": "dialogue",
    "jp": "それ以後、政治は国民の代表が行い我々王族は[n]国が国として保つための礎（いしずえ）として[n]国を見守っているにすぎないの…。",
-   "en": "Since then, the people's representatives have[n]governed. We royals merely watch over the[n]country, as the foundation that lets it remain a[n]country...",
+   "en": "Since then, the people's representatives have[n]governed. We royals merely watch over the[n]country, as the foundation that holds it[n]together...",
    "at": [
     "2404",
     "243A",
@@ -1481,7 +1481,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "仲間なんだから[n]遠慮なんて無用だよ！",
-   "en": "And friends don't have to be[n]shy with each other!",
+   "en": "And friends don't have to hold[n]back with each other!",
    "at": [
     "2BD9",
     "2BF3"
@@ -1591,7 +1591,7 @@
    "speaker": "エリーネ王妃",
    "box": "dialogue",
    "jp": "ふふっ、[n]いいお友達を持ちましたね、ミュウさん。",
-   "en": "Hee hee. You have found yourself some good[n]friends, May-san.",
+   "en": "My, you have found yourself some good friends,[n]May-san.",
    "at": [
     "2EA2",
     "2EB6"

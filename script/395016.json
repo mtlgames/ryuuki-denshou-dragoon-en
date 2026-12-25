@@ -46,7 +46,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "…遂にお前の力を[n]借りる時がきた…",
-   "en": "...At long last, the time has[n]come to borrow your power...",
+   "en": "...At long last, the time has[n]come to call upon your[n]power...",
    "at": [
     "0275",
     "0291"
@@ -165,7 +165,7 @@
    "speaker": "謎の少女",
    "box": "dialogue",
    "jp": "はい、マーシュ様の[n]…仰せのままに。",
-   "en": "Yes, Marsh-sama. ...As you[n]command.",
+   "en": "Yes, Marsh-sama... As you[n]command.",
    "at": [
     "04C7",
     "04E5"
@@ -256,7 +256,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…なんだとっ！",
-   "en": "...What did he say!?",
+   "en": "What did he say!?",
    "at": [
     "06CA"
    ],
@@ -283,7 +283,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "…誰だね、我々の話を[n]盗み聞きするネズミは…",
-   "en": "...Who might you be? A rat,[n]listening in on our[n]conversation...",
+   "en": "Who is this rat, listening in on[n]our conversation...?",
    "at": [
     "0831",
     "0851"
@@ -370,7 +370,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…今の会話聞いたよ、[n]あんた、世界を消し去るって[n]どういうことよ！",
-   "en": "...We heard all that. What do[n]you mean, you're going to[n]erase the world!?",
+   "en": "We heard all that. What do you[n]mean, you're going to erase[n]the world!?",
    "at": [
     "0BE4",
     "0C04",
@@ -430,7 +430,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…仕方がない！？",
-   "en": "...No use!?",
+   "en": "No use!?",
    "at": [
     "0D3E"
    ],
@@ -486,7 +486,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "そして選ばれなかったものは、[n]必然的に滅んでゆく…、[n]…そういうことだ。",
-   "en": "And those who were not[n]chosen will inevitably[n]perish... ...That is how it is.",
+   "en": "And those who were not[n]chosen will inevitably[n]perish... That is how it is.",
    "at": [
     "0E30",
     "0E58",
@@ -863,7 +863,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "…本来なら貴様らを地獄に[n]送ってやるところだが、[n]今はアルファを治す方が[n]先決だ…。",
-   "en": "...By rights I would send you[n]all to hell, but for now,[n]healing Alpha comes first...",
+   "en": "Normally I would send you all to[n]hell, but for now, healing Alpha[n]comes first...",
    "at": [
     "1DC8",
     "1DEC",
@@ -923,7 +923,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…待てっ！",
-   "en": "...Hold it!",
+   "en": "Hold it!",
    "at": [
     "219E"
    ],
@@ -950,7 +950,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "貴様たちのことは忘れんよ。",
-   "en": "I shall not forget you people.",
+   "en": "I shall not forget any of you.",
    "at": [
     "222C"
    ],
@@ -1004,7 +1004,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…うわっ！！",
-   "en": "...Whoa!!",
+   "en": "Whoa!!",
    "at": [
     "2997"
    ],
@@ -1318,7 +1318,7 @@
    "speaker": "帝王ジェダイ＝ガルバード",
    "box": "dialogue",
    "jp": "ついにこの時が来た。[n]父の無念を晴らすこの時が…！",
-   "en": "At last, the hour has come.[n]The hour to avenge my[n]father's bitter regret...!",
+   "en": "At last, the hour has come.[n]The hour to lay my father's[n]bitter regret to rest...!",
    "at": [
     "301A",
     "303A"
@@ -1529,7 +1529,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "飛空機甲師団は無敵の軍隊！[n]戦略飛空攻撃艇に死角なし！",
-   "en": "Our armored air division is an[n]invincible army! Our strategic[n]gunships have no blind spot!",
+   "en": "Our armored air division is an[n]invincible army! Our strategic[n]gunships have no weakness!",
    "at": [
     "34DB",
     "3501"
@@ -1591,7 +1591,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "…すべては[n]ジェダイ皇帝のためにっ！！",
-   "en": "...All for the sake of[n]Emperor Jedai!!",
+   "en": "All for the sake of[n]Emperor Jedai!!",
    "at": [
     "3621",
     "3637"
@@ -1620,7 +1620,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "…くっくっく！",
-   "en": "...Heh heh heh!",
+   "en": "Heh heh heh!",
    "at": [
     "36A3"
    ],
@@ -1647,7 +1647,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "…おや、その女は…[n]……ＡＬＰＨＡタイプ…？",
-   "en": "Oh? That woman... An ALPHA[n]type...?",
+   "en": "Oh? That girl... An ALPHA[n]type...?",
    "at": [
     "373B",
     "3759"
@@ -2461,7 +2461,7 @@
    "speaker": "フリード",
    "box": "dialogue",
    "jp": "苦節１２年！[n]遂にこの日が来たっ！",
-   "en": "12 years of hardship! At last, this day[n]has come!",
+   "en": "Twelve years of hardship! At last, this day[n]has come!",
    "at": [
     "4B32",
     "4B4A"
@@ -2545,7 +2545,7 @@
    "speaker": "なるみ",
    "box": "dialogue",
    "jp": "…いくら移植といっても３ヶ月じゃなぁ。[n]もう少し時間があれば…",
-   "en": "...Sure, it's only a port, but 3 months, really...[n]If we just had a little more time...",
+   "en": "...Sure, it's only a port, but three months,[n]really... If we just had a little more time...",
    "at": [
     "4D73",
     "4DA5"

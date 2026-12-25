@@ -75,7 +75,7 @@
    "speaker": "キュイ",
    "box": "dialogue",
    "jp": "ミュウお姉ちゃん…、[n]もう会えないのかなぁ…。",
-   "en": "Will I never get to see my Big[n]Sis May again...?",
+   "en": "Will I never get to see Big Sis[n]May again...?",
    "at": [
     "0801",
     "0821"
@@ -131,7 +131,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "なあ、キュイ…、[n]マナの村に私と[n]一緒に戻るか…？",
-   "en": "Hey, Kyui... Do you want to go[n]back to Mana village with me...?",
+   "en": "Hey, Kyui... Do you want to go[n]back to Mana Village with me...?",
    "at": [
     "0901",
     "091D",
@@ -869,7 +869,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "セディ、それじゃ、[n]ラファールの宮殿に[n]行ってみようか？",
-   "en": "So, Sedon, shall we go and see[n]about Rafale's palace?",
+   "en": "So, Sedon, ready to go check[n]out Rafale's palace?",
    "at": [
     "2DBB",
     "2DD9",
@@ -1098,7 +1098,7 @@
    "speaker": "ハルク",
    "box": "dialogue",
    "jp": "オレっちみたいに旅が趣味の人間にとって[n]これほどありがたいことはないねぇ。",
-   "en": "For a guy like me, whose hobby is travel,[n]there's nothing I could be more thankful for.",
+   "en": "For a guy like me who travels for fun, I couldn't[n]ask for anything better.",
    "at": [
     "32FB",
     "332D"

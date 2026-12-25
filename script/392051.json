@@ -729,7 +729,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "話は最後まで聞け！！",
-   "en": "Hear me out to the end!!",
+   "en": "Hear me out!!",
    "at": [
     "1FAE"
    ],
@@ -1077,7 +1077,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "…それより、セディ、[n]お前には私の持つ力、[n]技のすべてを教えたつもりだ。",
-   "en": "More to the point, Sedon, I[n]believe I have taught you all[n]my strength and all my skills.",
+   "en": "More to the point, Sedon, I[n]believe I have passed on all[n]my strength and skill to you.",
    "at": [
     "31D9",
     "31F9",

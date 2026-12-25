@@ -5,7 +5,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!6][#70][>]一気に城を落とす。全機急降下、随時爆撃開始！！[<]",
-   "en": "[!6][#70][>]Take the castle in one go. All craft, dive! Bomb[n]at will!![<]",
+   "en": "[!6][#70][>]Take the castle in one strike. All craft, dive! Bomb[n]at will!![<]",
    "at": [
     "0E48"
    ],
@@ -44,7 +44,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!6][#70][>]この国を跡形もなくこの世から燃やし尽くすまで、[n][!6][#70]破壊し続けるのだ！！[<]",
-   "en": "[!6][#70][>]Keep destroying until this country is[n][!6][#70]burned from the earth without a trace!![<]",
+   "en": "[!6][#70][>]Keep up the destruction until this country is[n][!6][#70]burned from the earth without a trace!![<]",
    "at": [
     "0F57",
     "0F97"

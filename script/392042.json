@@ -19,7 +19,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…………ん？",
-   "en": "......Hm?",
+   "en": "...Hm?",
    "at": [
     "0266"
    ],
@@ -73,7 +73,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "……！！！！",
-   "en": "...!!!!",
+   "en": "...!!!",
    "at": [
     "06B0"
    ],
@@ -240,7 +240,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…うんっ……。",
-   "en": "...Okay...",
+   "en": "...Yes...",
    "at": [
     "0A84"
    ],
@@ -714,7 +714,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0]この時の止まった場所に[@]　[@]　",
-   "en": "[!0]Here, in this timeless place,[@]　[@]　",
+   "en": "[!0]Here, where time stood still,[@]　[@]　",
    "at": [
     "22F2"
    ],

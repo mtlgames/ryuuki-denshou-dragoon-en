@@ -19,7 +19,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…いたっ、ランドール！[n]たくさんの兵を[n]引き連れているわ！",
-   "en": "...There he is, Randall! And he[n]has a whole army with him!",
+   "en": "There he is, Randall! And he has[n]a whole army with him!",
    "at": [
     "00FC",
     "011E",
@@ -110,7 +110,7 @@
    "speaker": "ゲイト",
    "box": "dialogue",
    "jp": "…貴様をこの先に通す[n]わけにはいかん！！",
-   "en": "...I cannot let you go any[n]farther!!",
+   "en": "I cannot let you go any[n]farther!!",
    "at": [
     "03F0",
     "0410"
@@ -256,7 +256,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "…まあいいでしょう、[n]ただし今度はそんな姿に[n]なるだけじゃ済みませんよ。",
-   "en": "...Oh, very well. But this time,[n]you will not get off with[n]merely looking like that.",
+   "en": "Oh, very well. But this time,[n]you will not get off with[n]merely ending up like that.",
    "at": [
     "0900",
     "0920",
@@ -287,7 +287,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "…この偉大なるランドール様に[n]逆らったことを、死をもって[n]償ってもらいますからね。",
-   "en": "...You will pay with your life[n]for defying me, the great[n]Randall-sama.",
+   "en": "You will pay with your life for[n]defying me, the great[n]Randall-sama.",
    "at": [
     "09A2",
     "09CA",
@@ -405,7 +405,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…ああ、セディ！！",
-   "en": "...Yeah, Sedon!!",
+   "en": "Yeah, Sedon!!",
    "at": [
     "0CB9"
    ],
@@ -513,7 +513,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…あなたはいったい！？",
-   "en": "...Who in the world are you!?",
+   "en": "Who in the world are you!?",
    "at": [
     "191E"
    ],
@@ -596,7 +596,7 @@
    "speaker": "ゲイト",
    "box": "dialogue",
    "jp": "…ランドールに[n]魔法をかけられていたのだ。",
-   "en": "...Randall had cast a[n]spell on me.",
+   "en": "Randall had cast a[n]spell on me.",
    "at": [
     "1AB0",
     "1ACA"
@@ -681,7 +681,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ゲイトさん、[n]俺たちと共に帝国と戦って[n]くれませんか！？",
-   "en": "...Gate-san, will you fight the[n]Empire with us!?",
+   "en": "Gate-san, will you fight the[n]Empire with us!?",
    "at": [
     "1C6D",
     "1C87",
@@ -712,7 +712,7 @@
    "speaker": "ゲイト",
    "box": "dialogue",
    "jp": "…ああ、喜んで協力させて[n]もらうよ。",
-   "en": "...Yes. I would be glad to[n]help you.",
+   "en": "Yes. I would be glad to[n]help you.",
    "at": [
     "1D2F",
     "1D53"
@@ -770,7 +770,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…やった！",
-   "en": "...Yay!",
+   "en": "Yay!",
    "at": [
     "1E95"
    ],
@@ -797,7 +797,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…どうしたの、[n]ミリィ、嬉しそうだけど。",
-   "en": "...What is it, Millie? You[n]look happy.",
+   "en": "What is it, Millie? You[n]look happy.",
    "at": [
     "1F65",
     "1F7F"
@@ -909,7 +909,7 @@
    "speaker": "ゲイト",
    "box": "dialogue",
    "jp": "…はははははっ、[n]それじゃ行きましょうか、[n]皆さん。",
-   "en": "...Hahahaha! Well then, shall we[n]be going, everyone?",
+   "en": "Hahahaha! Well then, shall we be[n]going, everyone?",
    "at": [
     "23ED",
     "2409",

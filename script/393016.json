@@ -310,7 +310,7 @@
    "speaker": "冒険者カーツ",
    "box": "dialogue",
    "jp": "…この村にあんな化け物がいたなんて…。[n]それで村人がみんな、怯えていたのか……。",
-   "en": "To think there was a monster like that at this[n]village... So that's why the villagers were all so[n]scared...",
+   "en": "To think there was a monster like that near this[n]village... So that's why the villagers were all so[n]scared...",
    "at": [
     "0BD8",
     "0C0A"
@@ -746,7 +746,7 @@
    "speaker": "道具屋店主エディン",
    "box": "dialogue",
    "jp": "いらっしゃいませっ！[n]新装開店、エディンの道具屋は[n]こちらとなっておりますっ！！！",
-   "en": "Welcome! Edin's Item Shop, all spruced up for its[n]grand reopening, is right here!!!",
+   "en": "Welcome! Edin's Item Shop, all spruced up for its[n]grand reopening, is right here!!",
    "at": [
     "1A19",
     "1A39",
@@ -836,7 +836,7 @@
    "speaker": "マティ",
    "box": "dialogue",
    "jp": "でもそれも仕方ないわ。[n]だって大事な１人娘を失ってしまったのですもの、[n]……うううっ。",
-   "en": "But who could blame him? We've lost our precious[n]only daughter, after all... *sob*...",
+   "en": "But who could blame him? We've lost our precious[n]only daughter, after all... Ohhh...",
    "at": [
     "1D4D",
     "1D6F",
@@ -867,7 +867,7 @@
    "speaker": "マティ",
    "box": "dialogue",
    "jp": "……もう蒼い目の竜様を恐れる必要はないわ……。[n]だって私達の娘はもういないんですもの、[n]……うううっ。",
-   "en": "We've no need to fear the great Blue-Eyed[n]Dragon anymore... Because our daughter is[n]already gone... *sob*...",
+   "en": "We've no need to fear the great Blue-Eyed[n]Dragon anymore... Because our daughter is[n]already gone... Ohhh...",
    "at": [
     "1E4E",
     "1E88",
@@ -1306,7 +1306,7 @@
    "speaker": "ファズ",
    "box": "dialogue",
    "jp": "…村に伝わる伝承は、真にはならなかった。[n]しかしワシにはどうもこのまま事が終わるとは[n]思えん……。",
-   "en": "So the village legend did not come true. But[n]somehow, I can't believe this is the end of it...",
+   "en": "So the village legend did not come true. But[n]mark my words, I can't believe this is the end[n]of it...",
    "at": [
     "2BF9",
     "2C2D",
@@ -1541,7 +1541,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "…湖に巣喰う大蛇を倒してくれた上に、[n]さらわれた娘達まで助け出してもらって…",
-   "en": "You slew the giant snake that nested in the[n]lake, and rescued the stolen girls besides...",
+   "en": "You slew the giant snake that nested in the[n]lake, and rescued the abducted girls besides...",
    "at": [
     "32FB",
     "332B"
@@ -2289,7 +2289,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "[#70][!0]　　　　[!4]我々プリアティーズの大地の民は、[n][!0]　[n][#70][!0]　[!4]遥か昔に星々の神フィルソレイナ様のお力により[n][!0]　[n][#70][!0]　[!4]大空に輝くあまたの星達が地上に振り下ろされ、[n][!0]　[n][#70][!0]　　　[!4]その命が大地に育まれ、生まれた民……。",
-   "en": "[#70][!0]　[!4]Long ago, Filsoreina-sama, goddess of the stars,[n][!0]　[n][#70][!0]　　[!4]cast countless stars of heaven to the ground.[n][!0]　[n][#70][!0]　[!4]There the land nurtured them to life, and so were[n][!0]　[n][#70][!0]　　[!4]born we, the people of the earth of Priaties...",
+   "en": "[#70][!0]　[!4]Long ago, Filsoreina-sama, goddess of the stars,[n][!0]　[n][#70][!0]　　[!4]cast countless stars of heaven to the ground.[n][!0]　[n][#70][!0]　　　[!4]There the land nurtured them to life, and so[n][!0]　[n][#70][!0]　[!4]we were born, the people of the earth of[n]Priaties...",
    "at": [
     "4671",
     "46AC",
@@ -2579,7 +2579,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "[#70][!0]　[!4]……その後蒼い目の竜は、自分の役目を果たすと[n][!0]　[n][#70][!0]　[!4]その湖の中にその身を沈め、そして永い眠りに[n][!0]　[n][#70][!0]　　　　　　　[!4]ついたという……。",
-   "en": "[#70][!0]　　[!4]The Blue-Eyed Dragon, its duty now fulfilled,[n][!0]　[n][#70][!0]　　　[!4]sank its body into the waters of that lake,[n][!0]　[n][#70][!0]　　[!4]and there, they say, fell into a long sleep...",
+   "en": "[#70][!0]　　[!4]The Blue-Eyed Dragon, its duty now fulfilled,[n][!0]　[n][#70][!0]　　　[!4]sank down into the waters of that lake,[n][!0]　[n][#70][!0]　　[!4]and there, they say, fell into a long sleep...",
    "at": [
     "547A",
     "54BB",
@@ -3219,7 +3219,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "そして私は村長という立場にありながら、[n]彼女達の優しさに甘え、自分に娘がいるにも[n]関わらず、それを黙認してきた…。",
-   "en": "And I, their own Village Chief, leaned on their[n]kindness. Though I have a daughter myself, I[n]looked on and said nothing...",
+   "en": "And I, their own Village Chief, took advantage[n]of their kindness. Though I have a daughter[n]myself, I looked on and said nothing...",
    "at": [
     "79B2",
     "79E4",
@@ -3530,7 +3530,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "…わ、わかった！",
-   "en": "V-very well!",
+   "en": "A-all right!",
    "at": [
     "84D6"
    ],
@@ -3557,7 +3557,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "……と、ところで、シルバは？",
-   "en": "B-by the way, where is Silva?",
+   "en": "W-wait... where is Silva?",
    "at": [
     "886E"
    ],
@@ -3776,7 +3776,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "…あっ、ああ、[n]わかった！",
-   "en": "Y-yes, I understand!",
+   "en": "R-right, I'm coming!",
    "at": [
     "8EA6",
     "8EC0"

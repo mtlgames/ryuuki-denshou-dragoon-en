@@ -222,7 +222,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……おいおいおい、[n]全然入ってないぞ？[n]これじゃ足りんよ……[n]……って、あれっ！？",
-   "en": "...Hey, hey, hey, there's[n]nothing in this glass! This[n]won't do at all... ...Wait, huh!?",
+   "en": "...Hey, hey, hey, there's[n]nothing in this glass! This[n]won't do at all... Wait, huh!?",
    "at": [
     "0E3E",
     "0E5C",
@@ -709,7 +709,7 @@
    "speaker": "帝国兵",
    "box": "dialogue",
    "jp": "…ソルフォルスの奴らが我が城に向かって侵攻し[n]始めたという情報が、たった今入った。",
-   "en": "...We have just received word that the Solfors[n]have begun to advance on our castle.",
+   "en": "We have just received word that the Solfors[n]have begun to advance on our castle.",
    "at": [
     "2330",
     "2368"
@@ -1282,7 +1282,7 @@
    "speaker": "クエール",
    "box": "dialogue",
    "jp": "王子、約束ですぞ！[n]帝国軍を倒したあかつきには必ず王になって[n]もらいますからなっ！",
-   "en": "You promised, my prince! The day the[n]Imperial army is beaten, you will become[n]king without fail!",
+   "en": "You promised, mind, my prince! The day the[n]Imperial army is beaten, you will become king[n]without fail!",
    "at": [
     "3317",
     "3335",
@@ -1755,7 +1755,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "お前は俺のことなんかより[n]この城を、そしてフェリーナを[n]守ることだけを考えろ。",
-   "en": "Don't you think about me. Just[n]think about protecting this[n]castle, and Felina.",
+   "en": "Never mind me. Just think[n]about protecting this castle,[n]and Felina.",
    "at": [
     "422A",
     "424E",
@@ -2287,7 +2287,7 @@
    "speaker": "衛兵ダンチェ",
    "box": "dialogue",
    "jp": "…そしてそれが実現し、ここが完全に[n]閉鎖された時、争いのない真の平和な時代が来る、[n]そう願いたいものだ。",
-   "en": "...And when that comes true, and this place is[n]closed for good, an age of true peace without[n]conflict will come. That is what I want to hope.",
+   "en": "...And when that comes true, and this place is[n]closed for good, an age of true peace without[n]conflict will come. That is my hope, at least.",
    "at": [
     "532E",
     "535C",
@@ -3074,7 +3074,7 @@
    "speaker": "侍女ラーフェル",
    "box": "dialogue",
    "jp": "あの頃、私はまだ８歳の子供でしたが、[n]生き残ったお城の兵士の方々が[n]住む所のなくなった私達の世話をしてくれた事を、[n]今でも鮮明に覚えています。",
-   "en": "I was only a child of 8 back then, but I still[n]remember vividly how the surviving castle[n]soldiers took care of us when we had nowhere[n]left to live.",
+   "en": "I was only eight years old back then, but I still[n]remember vividly how the surviving castle[n]soldiers took care of us when we had nowhere[n]left to live.",
    "at": [
     "6DA3",
     "6DD3",
@@ -3414,7 +3414,7 @@
    "speaker": "侍女フェリーナ",
    "box": "dialogue",
    "jp": "ディーンったら、解放軍が城内に乗り込んだ時、[n]真っ先に私を見つけて駆け寄ってきたの。[n]戦いよりも女を助けることを優先するなんて、[n]彼、戦士としての自覚が足りないのかもね。",
-   "en": "When the Liberation Army stormed the castle,[n]that Dean found me first thing and came[n]running. Putting a woman ahead of the battle![n]Maybe he isn't cut out to be a warrior.",
+   "en": "When the Liberation Army stormed the castle,[n]that Dean found me first thing and came[n]running. Putting a woman ahead of the battle![n]Maybe he lacks a proper warrior's sense of duty.",
    "at": [
     "78B7",
     "78EF",
@@ -3577,7 +3577,7 @@
    "speaker": "エリオット",
    "box": "dialogue",
    "jp": "…たぶん違うんだろうなぁ。",
-   "en": "...He probably isn't.",
+   "en": "...It's probably not me, though.",
    "at": [
     "7EA5"
    ],
@@ -4401,7 +4401,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……いつも悪いな、[n]バーウィン。",
-   "en": "...Sorry to always trouble[n]you, Berwin.",
+   "en": "...Sorry for always putting[n]you out, Berwin.",
    "at": [
     "988C",
     "98AA"
@@ -4488,7 +4488,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……あ、ああ。",
-   "en": "...Y-Yeah.",
+   "en": "...Y-yeah.",
    "at": [
     "9AF9"
    ],
@@ -4544,7 +4544,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "そ、そうだ……。",
-   "en": "Th-That's right...",
+   "en": "Th-that's right...",
    "at": [
     "9C5D"
    ],
@@ -4631,7 +4631,7 @@
    "speaker": "衛兵ファレン",
    "box": "dialogue",
    "jp": "今、時代はまさに変革の時を迎えようとして[n]いるのかもしれませんね。",
-   "en": "Perhaps the times are about to reach their[n]moment of change, right now.",
+   "en": "Perhaps the times really are on the verge of[n]changing, right now.",
    "at": [
     "9F1A",
     "9F4E"
@@ -4971,7 +4971,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……そ、そうだね……。",
-   "en": "...Y-Yeah, you're right...",
+   "en": "...Y-yeah, you're right...",
    "at": [
     "A67E"
    ],

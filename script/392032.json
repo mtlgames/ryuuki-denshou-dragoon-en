@@ -328,7 +328,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "だって……[n]……私はあなたに助けて[n]もらってばっかり……。",
-   "en": "I mean... all you ever do is[n]help me...",
+   "en": "Because... you are always the[n]one who has to help me...",
    "at": [
     "0878",
     "088E",
@@ -1591,7 +1591,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "でも、ホントよかった！[n]ミュウが元気になって。",
-   "en": "I'm really glad, though! You're[n]feeling better, May.",
+   "en": "Still, I'm really glad you're[n]feeling better, May!",
    "at": [
     "1F3E",
     "1F60"
@@ -1705,7 +1705,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "てへへへへ…。",
-   "en": "Hee hee hee...",
+   "en": "Ehehehe...",
    "at": [
     "20F7"
    ],
@@ -1763,7 +1763,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "うん、そうだね、[n]セディ！",
-   "en": "Yeah, let's do that, Sedon!",
+   "en": "Yes, let's do that, Sedon!",
    "at": [
     "21E7",
     "2203"
@@ -1792,7 +1792,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ぶるぶるぶるぶる…！！[n]うわ～っ、寒ぅ～っ！！",
-   "en": "Brrrrrrrr...!! Wow, it's[n]freeeezing!!",
+   "en": "Brrrrrrrr...!! Whoa, it's[n]freeeezing!!",
    "at": [
     "254E",
     "2570"

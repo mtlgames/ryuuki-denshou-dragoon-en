@@ -1180,7 +1180,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…『希望のきのみ』って名前[n]なんだけど、僕が持ってても[n]しょうがないからここに[n]植えておこうよ。",
-   "en": "It's called the \"Seed of[n]Hope\". It's no use just[n]sitting in my pocket, so[n]let's plant it here.",
+   "en": "It's called the 'Seed of[n]Hope'. It's no use just[n]sitting in my pocket, so[n]let's plant it here.",
    "at": [
     "28DE",
     "2904",
@@ -1429,7 +1429,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ああ、セディのおかげで[n]元気が戻ってきたよ。",
-   "en": "Yeah. Thanks to you, Sedon, I've got my[n]spirits back.",
+   "en": "Yeah. Thanks to you, Sedon,[n]I've got my spirits back.",
    "at": [
     "30C5",
     "30E9"
@@ -1514,7 +1514,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ははは、[n]それじゃ行こうか、みんな。",
-   "en": "Hahaha! All right, everybody,[n]shall we get going?",
+   "en": "Hahaha! All right, everybody,[n]let's get moving.",
    "at": [
     "3245",
     "325B"

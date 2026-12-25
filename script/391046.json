@@ -164,7 +164,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "……だれっ！！？",
-   "en": "Who's there!!?",
+   "en": "Who's there!?",
    "at": [
     "0627"
    ],
@@ -402,7 +402,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "我が僕、ジェダイよ！！[n]あのこざかしい者どもを[n]この世から葬りされ！！",
-   "en": "Jedai, my servant!! Bury these[n]impudent wretches, and rid[n]this world of them!!",
+   "en": "Jedai, my servant!! Wipe[n]these impudent wretches[n]from this world!!",
    "at": [
     "0CCF",
     "0CF1",
@@ -636,7 +636,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "…私自身、貴様たちを[n]あなどっていたのかもしれん。",
-   "en": "Perhaps I, too, have been[n]taking you too lightly.",
+   "en": "Perhaps I myself have been[n]taking you too lightly.",
    "at": [
     "1A37",
     "1A57"

@@ -1010,7 +1010,7 @@
    "speaker": "グレック",
    "box": "dialogue",
    "jp": "あっ、待って母さん、[n]まだセディに話が…！",
-   "en": "Ah, wait, Mom! I'm not done talking to Sedon...!",
+   "en": "Ah, wait, Mother! I'm not done talking to[n]Sedon...!",
    "at": [
     "2E26",
     "2E46"
@@ -1488,7 +1488,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!3]・・・ミュウ、これからもよろしくな！",
-   "en": "[!3]...May, here's to our life together!",
+   "en": "[!3]May, here's to our life together!",
    "at": [
     "4C4C"
    ],
@@ -1542,7 +1542,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!3]・・・ミュウ、行こう！！！[n][!3]僕たちの新しい未来に向かって！！",
-   "en": "[!3]...May, let's go!!![n][!3]On to our new future!!",
+   "en": "[!3]May, let's go!!![n][!3]On to our new future!!",
    "at": [
     "4D14",
     "4D3C"
@@ -1571,7 +1571,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "[!3]・・・私、セディとならどこにでも行ける！！[n][!3]どんな危険なことだって楽しく思えちゃう！",
-   "en": "[!3]...With you, Sedon, I can go anywhere!![n][!3]Even the worst danger will feel like fun!",
+   "en": "[!3]With you, Sedon, I can go anywhere!![n][!3]Even the worst danger will feel like fun!",
    "at": [
     "4D98",
     "4DD0"
@@ -1600,7 +1600,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "[!3]よし、また世界を旅しよう！！！[n][!3]・・・今度は二人だけでっ！！",
-   "en": "[!3]All right, let's travel the world again!!![n][!3]...This time, just the two of us!!",
+   "en": "[!3]All right, let's travel the world again!!![n][!3]This time, just the two of us!!",
    "at": [
     "4E34",
     "4E60"
@@ -1629,7 +1629,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "[!3]・・・うんっ、セディ！！！",
-   "en": "[!3]...Yes, Sedon!!!",
+   "en": "[!3]Yes, Sedon!!!",
    "at": [
     "4EB8"
    ],
@@ -1778,7 +1778,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "よしよし、元気だったか、[n]ベル！",
-   "en": "Good boy, good boy. Have you[n]been well, Bell?",
+   "en": "Good boy, good boy! How've you[n]been, Bell?",
    "at": [
     "5284",
     "52A8"
@@ -3023,7 +3023,7 @@
    "speaker": "ミレン",
    "box": "dialogue",
    "jp": "あらセディ君、こんにちは。[n]今日は朝からいい天気ね。",
-   "en": "Why, hello, Sedon-kun. Lovely weather since[n]morning today, isn't it?",
+   "en": "Why, hello, Sedon-kun. It's been lovely weather[n]all morning, hasn't it?",
    "at": [
     "7427",
     "744D"
@@ -3083,7 +3083,7 @@
    "speaker": "ミレン",
    "box": "dialogue",
    "jp": "朝日の光だけが持つ、鮮やかな光翼のきらめき…[n]これって生命の息吹にも通じるものがあるよね。",
-   "en": "The vivid glitter of wings of light, which only[n]the morning sun has... It's like the very breath[n]of life.",
+   "en": "Those vivid, glittering wings of light that only[n]the morning sun has... It's like the very breath[n]of life.",
    "at": [
     "7609",
     "7641"
@@ -3183,7 +3183,7 @@
    "speaker": "ミレン",
    "box": "dialogue",
    "jp": "隠したってだめよ、セディ君。[n]お姉さんにはちゃんとわかってるんだから。",
-   "en": "It's no use hiding it, Sedon-kun. Your big sis[n]here can tell.",
+   "en": "It's no use hiding it, Sedon-kun. You can't fool[n]an older girl like me.",
    "at": [
     "78CB",
     "78F3"
@@ -3446,7 +3446,7 @@
    "speaker": "ミレン",
    "box": "dialogue",
    "jp": "ああ、なんて今日は素晴らしい日なのかしら。[n]この日、神が私に与えてくれた幸せは、[n]生涯決して忘れませんわ！",
-   "en": "Oh, what a wonderful day this is! The happiness[n]God has given me today, I shall never forget as[n]long as I live!",
+   "en": "Oh, what a wonderful day this is! The happiness[n]the gods have given me today, I shall never[n]forget as long as I live!",
    "at": [
     "805E",
     "8094",
@@ -3922,7 +3922,7 @@
    "speaker": "セルディオ",
    "box": "dialogue",
    "jp": "…そ、そういえばよく見りゃ…",
-   "en": "N-now that you mention it, looking closer...",
+   "en": "N-now that I take a closer look...",
    "at": [
     "8CA3"
    ],

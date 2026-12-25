@@ -548,7 +548,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…私たちがこうして助かって[n]るんだ、他のみんなだって[n]どこか他の海岸に流れ着いて[n]いるかもしれない。",
-   "en": "We made it out like this, didn't[n]we? The others might've washed[n]up on some other shore[n]somewhere.",
+   "en": "We made it out like this, didn't[n]we? The others might've washed[n]up on another shore[n]somewhere.",
    "at": [
     "1553",
     "1579",
@@ -1008,7 +1008,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…さあ行こうか、[n]みんな…！",
-   "en": "Well, everybody, shall we go...?",
+   "en": "Come on, everybody, let's go...!",
    "at": [
     "23E6",
     "2402"

@@ -333,7 +333,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "（……ど、どうしよう、[n]レイン？）",
-   "en": "(...Wh-What do we do, Layne?)",
+   "en": "(...Wh-what do we do, Layne?)",
    "at": [
     "123B",
     "125D"
@@ -455,7 +455,7 @@
    "speaker": "警備兵２",
    "box": "dialogue",
    "jp": "ま、待て……[n]こいつ、どこかで見たことが…",
-   "en": "W-Wait... I've seen this guy somewhere...",
+   "en": "W-wait... I've seen this guy somewhere...",
    "at": [
     "18B8",
     "18D0"
@@ -627,7 +627,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "なぜですかな？[n]そ奴らは、王国に逆らう罪人。[n]罪人は町の治安を保持する[n]我々が裁くのが筋でしょう。",
-   "en": "And why is that? They are[n]rebels against the kingdom. We[n]keep the peace, so it is ours[n]to judge criminals.",
+   "en": "And why is that? They are[n]criminals who defied the[n]kingdom. We keep the peace, so[n]it is ours to judge them.",
    "at": [
     "1FFB",
     "2015",
@@ -867,7 +867,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "お前達のような心の濁った大人[n]なんか、信じちゃいけないって[n]ことくらいはな！",
-   "en": "I can see I should never trust[n]grown-ups with hearts as[n]muddy as yours!",
+   "en": "I can see I should never trust[n]grown-ups with hearts as[n]rotten as yours!",
    "at": [
     "24FF",
     "2527",
@@ -1432,7 +1432,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "……レインさんっ！[n]大丈夫ですかっ！！！",
-   "en": "...Layne-san! Are you[n]all right!?",
+   "en": "Layne-san! Are you all right!?",
    "at": [
     "3C80",
     "3C9E"
@@ -1779,7 +1779,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "……さあ女、私と一緒に来るんだ！！",
-   "en": "...Come along, girl. You're coming with me!!",
+   "en": "Now then, girl, you're coming with me!!",
    "at": [
     "4930"
    ],
@@ -2025,7 +2025,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…少年、ランドールの[n]目の見えない隙に[n]この場から逃げるぞ！",
-   "en": "...Kid, let's get out of here[n]while Randall can't see!",
+   "en": "Kid, let's get out of here while[n]Randall can't see!",
    "at": [
     "5429",
     "5449",
@@ -2834,7 +2834,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……あ、あなたは[n]昼間の兵隊さん！？",
-   "en": "...Y-you're the soldier from[n]this afternoon!?",
+   "en": "...Y-you're the soldier from[n]earlier today!?",
    "at": [
     "8184",
     "81A0"
@@ -3403,7 +3403,7 @@
    "speaker": "衛兵サントス",
    "box": "dialogue",
    "jp": "若葉達の芽を摘ますわけにはいかないからなっ！",
-   "en": "I can't let them be nipped in a place like this!",
+   "en": "I can't let them be nipped in the bud here!",
    "at": [
     "953B"
    ],

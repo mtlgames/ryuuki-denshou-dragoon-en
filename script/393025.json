@@ -1100,7 +1100,7 @@
    "speaker": "大臣バブリード",
    "box": "dialogue",
    "jp": "…早く姫の娘の顔が見たいの…。[n]それが老い先短いワシの唯一の楽しみなのじゃ。",
-   "en": "How I long to see the face of the princess's own[n]daughter... It's the only joy left to an old man[n]with so few years ahead of him, eh?",
+   "en": "How I long to see the face of the princess's own[n]daughter... It's the only joy left to an old man[n]with so few years ahead of him.",
    "at": [
     "222F",
     "2259"
@@ -1415,7 +1415,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…キャー、[n]アリガト、兵隊さんっ！！",
-   "en": "Eeek! Thank you, mister[n]soldier!!",
+   "en": "Ooh! Thank you, mister[n]soldier!!",
    "at": [
     "2969",
     "297F"
@@ -1614,7 +1614,7 @@
    "speaker": "執事キリコ",
    "box": "dialogue",
    "jp": "…まさか幽霊船？[n]…いや、しかしそんな非現実的なことが…。",
-   "en": "Could it be a ghost ship? ...No, surely nothing so[n]unrealistic...",
+   "en": "Could it be a ghost ship? ...No, surely nothing so[n]far-fetched...",
    "at": [
     "2E7F",
     "2E9B"
@@ -1875,7 +1875,7 @@
    "speaker": "侍女シャンゼ",
    "box": "dialogue",
    "jp": "…せっせ、せっせ。[n]シーツを開いて、マットを入れて…。",
-   "en": "Heave-ho, heave-ho. Spread the sheets, tuck in[n]the mattress...",
+   "en": "Heave-ho, heave-ho. Spread the sheets, slide in[n]the mattress...",
    "at": [
     "36E6",
     "3704"
@@ -2299,7 +2299,7 @@
    "speaker": "女王ビネア",
    "box": "dialogue",
    "jp": "ええ、もちろん本当ですよ。",
-   "en": "Yes, of course, really.",
+   "en": "Yes, of course. Really.",
    "at": [
     "529E"
    ],
@@ -2562,7 +2562,7 @@
    "speaker": "女王ビネア",
    "box": "dialogue",
    "jp": "宿はこちらで用意しますから、[n]ミュウさんの故郷が見つかるまで遠慮せず、[n]ラファールに滞在なさってください。",
-   "en": "We shall arrange an inn for you, so please[n]feel free to stay in Rafale until May-san's[n]home is found.",
+   "en": "We shall arrange lodging for you, so please[n]feel free to stay in Rafale until May-san's[n]home is found.",
    "at": [
     "5DBD",
     "5DE5",
@@ -2706,7 +2706,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…あ、ありがとう…[n]バブさん…。",
-   "en": "...Th-Thank you... Bubb-san...",
+   "en": "...Th-thank you... Bubb-san...",
    "at": [
     "64B8",
     "64D6"
@@ -3249,7 +3249,7 @@
    "speaker": "近衛兵",
    "box": "dialogue",
    "jp": "…女王様に申し上げます！",
-   "en": "I must report to Your Majesty!",
+   "en": "I have a report for Your Majesty!",
    "at": [
     "80EE"
    ],
@@ -3588,7 +3588,7 @@
    "speaker": "大臣バブリート",
    "box": "dialogue",
    "jp": "…派兵はいけませんぞ、女王様！[n]これ以上この城から兵がいなくなったら、[n]もしもの時だれがこの城を守るのですか！？",
-   "en": "You mustn't send more troops, Your Majesty! If[n]any more soldiers leave this castle, who's to[n]defend it when the worst happens, eh!?",
+   "en": "You mustn't send more troops, Your Majesty! If[n]any more soldiers leave this castle, who's to[n]defend it if the worst happens!?",
    "at": [
     "8C46",
     "8C70",
@@ -4278,7 +4278,7 @@
    "speaker": "ビネア女王",
    "box": "dialogue",
    "jp": "ふふふっ。きっとあなたのお仲間の方々も、[n]その瞳を信じてこうして君の歩む道を[n]ともに歩んでくれているのですね。",
-   "en": "Haha. I'm sure your companions believe in those[n]eyes, too, and that is why they walk beside you[n]on the path you take.",
+   "en": "Haha. I am sure your companions believe in those[n]eyes, too, and that is why they walk beside you[n]on the path you take.",
    "at": [
     "A00D",
     "A041",

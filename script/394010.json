@@ -132,7 +132,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ブルックの町さ。[n]木々の緑がとっても[n]綺麗な町なんだ。",
-   "en": "It's Brook. A town with trees[n]all around, all green and[n]beautiful.",
+   "en": "It's Brook. A really[n]pretty town, surrounded[n]by green trees.",
    "at": [
     "04FE",
     "051A",
@@ -1415,7 +1415,7 @@
    "speaker": "小柄な女の子",
    "box": "dialogue",
    "jp": "ねぇ、そこのお姉しゃん！[n]見てないで助けてくだしゃいよぉ！！",
-   "en": "Um, big shish over there! Don't jusht watch, help[n]me, pleashe!!",
+   "en": "Hey, mish over there! Don't jusht watch, help me,[n]pleashe!!",
    "at": [
     "393B",
     "395F"
@@ -1488,7 +1488,7 @@
    "speaker": "小柄な女の子",
    "box": "dialogue",
    "jp": "うん、わかりましゅた！",
-   "en": "Okay, I undershtand!",
+   "en": "Yesh, undershtood!",
    "at": [
     "3C48"
    ],
@@ -1598,7 +1598,7 @@
    "speaker": "小柄な女の子",
    "box": "dialogue",
    "jp": "…ふにゅ、[n]ふにゅ～っ。",
-   "en": "...Funyuuu... Funyuuuuu...",
+   "en": "...Oooh... ooooooh...",
    "at": [
     "4189",
     "419F"
@@ -1627,7 +1627,7 @@
    "speaker": "小柄な女の子",
    "box": "dialogue",
    "jp": "…お姉しゃんたち、[n]たしゅけてくれてありがとう。",
-   "en": "Thank you for helping me, big[n]shishtersh.",
+   "en": "Thank you for helping me,[n]ladiesh.",
    "at": [
     "4734",
     "4752"

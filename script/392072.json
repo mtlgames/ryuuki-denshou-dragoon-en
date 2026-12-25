@@ -483,7 +483,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "なんとでも言え……。[n]私は今の地位と富を得る為に[n]あらゆることをしてきた……。",
-   "en": "Say what you like... I have done[n]everything it took to gain the[n]rank and riches I have now...",
+   "en": "Say what you like... I have[n]done everything it took to[n]gain the status and wealth I[n]have now...",
    "at": [
     "0E4B",
     "0E6B",
@@ -833,7 +833,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "それより２人を離してやれよ。[n]子供なのに可哀想じゃないか！",
-   "en": "Forget that, just let those[n]two go. They're only kids, the[n]poor things!",
+   "en": "Forget that, just let those[n]two go. They're only kids,[n]have a heart!",
    "at": [
     "1C0C",
     "1C34"
@@ -982,7 +982,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "困っている者がいれば、[n]本人が望まなくたって[n]助けたくなっちまうのさ。",
-   "en": "When I see somebody in[n]trouble, I just can't help[n]helping, even if they don't[n]want me to.",
+   "en": "When I see somebody in[n]trouble, I just can't help[n]stepping in, even if they[n]don't want me to.",
    "at": [
     "1E89",
     "1EAB",
@@ -1069,7 +1069,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "この町でアークランド様に[n]逆らうことがどういうことか、[n]その身体に教えてやる！！",
-   "en": "I'll teach your body what it[n]means to defy Arkland-sama in[n]this town!!",
+   "en": "I'll beat it into you what it[n]means to defy Arkland-sama in[n]this town!!",
    "at": [
     "2063",
     "2087",
@@ -1610,7 +1610,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "うおりゃあああああっ！",
-   "en": "Uoryaaaaaah!",
+   "en": "Raaaaaaah!",
    "at": [
     "373B"
    ],
@@ -3600,7 +3600,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "……頑張ってくださいね、[n]セディさん、レインさん。",
-   "en": "...Please do your best,[n]Sedon-san, Layne-san.",
+   "en": "...Good luck, Sedon-san,[n]Layne-san.",
    "at": [
     "85D6",
     "85FA"
@@ -3658,7 +3658,7 @@
    "speaker": "ニーチャ",
    "box": "dialogue",
    "jp": "……んっ、んんっ……、[n]……ママッ……。",
-   "en": "...Mm, mmm... ...Mommy...",
+   "en": "...Mm, mmm... Mommy...",
    "at": [
     "8B6E",
     "8B90"
@@ -3751,7 +3751,7 @@
    "speaker": "ニーチャ",
    "box": "dialogue",
    "jp": "……ぐすん……。[n]……う、うん……。",
-   "en": "...Sniff... ...O-okay...",
+   "en": "...Sniff... O-okay...",
    "at": [
     "8E00",
     "8E1C"

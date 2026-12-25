@@ -48,7 +48,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "今は皆、出港準備で忙しいゆえ、[n]君達の部屋は出航後に係の船員に案内させる。[n]しばらくここで待っていてくれ。",
-   "en": "All hands are busy making ready, so a crewman[n]will show you lads to your cabin once we're[n]under way. Wait here a while, eh?",
+   "en": "All hands are busy making ready, so a crewman[n]will show you young folk to your cabin once[n]we're under way. Wait here a while, eh?",
    "at": [
     "0353",
     "037D",
@@ -79,7 +79,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "サンライズ号、出港準備ィ～ッ！[n]野郎ども、帆を上げろ！！",
-   "en": "Make the Sunrise ready to saaail! Hoist the[n]canvas, ye rascals!!",
+   "en": "Make the Sunrise ready to saaail! Hoist the[n]canvas, lads!!",
    "at": [
     "0C27",
     "0C51"
@@ -191,7 +191,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "よし、サンライズ号、出港する！",
-   "en": "Aye! The Sunrise is putting to sea!",
+   "en": "All right! The Sunrise is putting to sea!",
    "at": [
     "16E2"
    ],

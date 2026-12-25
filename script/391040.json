@@ -46,7 +46,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…いててててっ！！",
-   "en": "...Ow ow ow ow!!",
+   "en": "Ow ow ow ow!!",
    "at": [
     "04E6"
    ],
@@ -160,7 +160,7 @@
    "speaker": "帝国兵",
    "box": "dialogue",
    "jp": "…奴らです！！[n]我が艦にぶつかってきたのは！",
-   "en": "...It's them!! They're the ones who rammed[n]our ship!",
+   "en": "It's them!! They're the ones who rammed our ship!",
    "at": [
     "0CC8",
     "0CE2"
@@ -246,7 +246,7 @@
    "speaker": "帝国軍飛空巡洋艦艦長",
    "box": "dialogue",
    "jp": "…みなさん、[n]あのバカガキどもを始末してさしあげなさい。",
-   "en": "...Everyone, kindly dispose of those[n]idiot brats.",
+   "en": "Everyone, kindly dispose of those idiot brats.",
    "at": [
     "1337",
     "134F"
@@ -302,7 +302,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…ふぅ、[n]なんとか乗り切ったぞ！",
-   "en": "...Phew, we got through that[n]somehow!",
+   "en": "Phew, we got through that[n]somehow!",
    "at": [
     "1CDC",
     "1CF0"
@@ -331,7 +331,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…みんな、早くここから、[n]ここから降りてラファール[n]に行かなきゃ！！",
-   "en": "...Everyone, we have to hurry[n]and get down from here, and go[n]to Rafale!!",
+   "en": "Everyone, we have to hurry and[n]get down from here, and go to[n]Rafale!!",
    "at": [
     "1D7A",
     "1D9E",
@@ -391,7 +391,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…ボクがこいつを[n]操縦してみるよ！",
-   "en": "...I'll try piloting this thing!",
+   "en": "I'll try piloting this thing!",
    "at": [
     "1EEC",
     "1F08"
@@ -420,7 +420,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "…大丈夫か、ジェノア？[n]こんなでかい船、[n]動かしたことあんのか？",
-   "en": "...You sure about this, Genoa?[n]You ever driven a ship this[n]damn big?",
+   "en": "...You sure about this, Genoa?[n]You ever flown a ship this[n]damn big?",
    "at": [
     "1F8C",
     "1FAE",
@@ -507,7 +507,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…よし、みんな、[n]あっちに移ろう！",
-   "en": "...All right, everyone, let's[n]move over to that one!",
+   "en": "All right, everyone, let's move[n]over to that one!",
    "at": [
     "228E",
     "22AA"
@@ -591,7 +591,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…な、なんだっ！",
-   "en": "...W-what was that!",
+   "en": "W-what was that!?",
    "at": [
     "2DCB"
    ],
@@ -618,7 +618,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…きゃあああっ！",
-   "en": "...Eeeeek!",
+   "en": "Eeeeek!",
    "at": [
     "310F"
    ],
@@ -672,7 +672,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…ああ！！",
-   "en": "...R-right!!",
+   "en": "R-right!!",
    "at": [
     "32A5"
    ],
@@ -699,7 +699,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…うわっ、[n]また撃ってきた！",
-   "en": "...Whoa, they're shooting at[n]us again!",
+   "en": "Whoa, they're shooting at[n]us again!",
    "at": [
     "39F2",
     "3A08"

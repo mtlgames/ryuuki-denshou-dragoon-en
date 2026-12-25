@@ -306,7 +306,7 @@
    "speaker": "初老の研究者",
    "box": "dialogue",
    "jp": "…そこ、右翼の回転軸の[n]取り付けが甘い！",
-   "en": "...You there, the pivot on the[n]right wing is loose!",
+   "en": "You there, the pivot on the[n]right wing is loose!",
    "at": [
     "0D5E",
     "0D80"
@@ -335,7 +335,7 @@
    "speaker": "初老の研究者",
    "box": "dialogue",
    "jp": "…そんなことでは、[n]飛んでもすぐ墜ちるぞ！",
-   "en": "...Do it like that, and it will[n]crash as soon as it flies!",
+   "en": "Do it like that, and it will[n]crash as soon as it flies!",
    "at": [
     "0DD3",
     "0DF1"
@@ -447,7 +447,7 @@
    "speaker": "初老の研究者",
    "box": "dialogue",
    "jp": "…ミュウ！！？",
-   "en": "...May!!?",
+   "en": "May!!?",
    "at": [
     "1135"
    ],
@@ -502,7 +502,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…お、おじさん、[n]ミュウのこと知ってるの！？",
-   "en": "...M-mister, do you know May!?",
+   "en": "M-mister, do you know May!?",
    "at": [
     "12D9",
     "12F5"
@@ -560,7 +560,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…えっ、[n]なぜって……",
-   "en": "...Huh? What do you[n]mean, why...?",
+   "en": "What? What do you[n]mean, why...?",
    "at": [
     "146E",
     "1482"
@@ -689,7 +689,7 @@
    "speaker": "初老の研究者",
    "box": "dialogue",
    "jp": "…しかし、お前たち、[n]よくもミュウをこんな危険な場[n]所に連れて来てくれたものだ。",
-   "en": "...But you people, how could you[n]have brought May to a place as[n]dangerous as this?",
+   "en": "Still, how could you all have[n]brought May to a place as[n]dangerous as this?",
    "at": [
     "16A5",
     "16C5",
@@ -776,7 +776,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ミュウ！？",
-   "en": "...May!?",
+   "en": "May!?",
    "at": [
     "1BED"
    ],
@@ -803,7 +803,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "…ミュウしゃんッ！！",
-   "en": "...May-shan!!",
+   "en": "May-shan!!",
    "at": [
     "1C68"
    ],
@@ -830,7 +830,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ど、どうしたの、[n]ミュウ！？",
-   "en": "...W-what's wrong, May!?",
+   "en": "W-what's wrong, May!?",
    "at": [
     "1D3A",
     "1D58"
@@ -919,7 +919,7 @@
    "speaker": "初老の研究者",
    "box": "dialogue",
    "jp": "…少年、頼む。[n]ミュウを連れて[n]ここから出てくれ！！",
-   "en": "...Boy, I beg you. Take May and[n]get out of here!!",
+   "en": "Boy, I beg you. Take May and[n]get out of here!!",
    "at": [
     "1F27",
     "1F41",
@@ -950,7 +950,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…で、でも！！",
-   "en": "...B-but!!",
+   "en": "B-but!!",
    "at": [
     "2028"
    ],
@@ -1173,7 +1173,7 @@
    "speaker": "初老の研究者",
    "box": "dialogue",
    "jp": "…ミュウを連れて早く[n]ここから逃げろ、少年！！",
-   "en": "...Take May and run from here,[n]quickly, boy!!",
+   "en": "Take May and run from here,[n]quickly, boy!!",
    "at": [
     "2710",
     "2730"
@@ -1202,7 +1202,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "なんなんだ、あれは！",
-   "en": "What in the world is that!",
+   "en": "What is that thing!?",
    "at": [
     "27CD"
    ],
@@ -1229,7 +1229,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…飛行機械！？[n]でも、ボクがつくったの[n]よりずっと大きいっ！！",
-   "en": "...A flying machine!? But[n]it's far bigger than the[n]one I built!!",
+   "en": "A flying machine!? But it's far[n]bigger than the one I built!!",
    "at": [
     "2852",
     "286C",
@@ -1469,7 +1469,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…そうね、メリィーヌさんの[n]ところに戻り、作戦結果を[n]報告しましょう。",
-   "en": "...Yes. Let's go back to[n]Merine-san and report how[n]the operation turned out.",
+   "en": "Yes. Let's go back to[n]Merine-san and report how[n]the operation turned out.",
    "at": [
     "3051",
     "3077",

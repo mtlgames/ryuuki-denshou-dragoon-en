@@ -18,7 +18,7 @@
    "speaker": "アルファ",
    "box": "dialogue",
    "jp": "…ま、まだ体が[n]言うことを聞かない…！",
-   "en": "My body still... won't do as I[n]tell it...!",
+   "en": "M-my body still... won't[n]obey me...!",
    "at": [
     "05E8",
     "0602"
@@ -47,7 +47,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…こ、この強さ…、[n]いったいなんなんだ…！",
-   "en": "S-so strong... What in the[n]world is this...!?",
+   "en": "Th-this strength... What in[n]the world is it...!?",
    "at": [
     "068C",
     "06AA"
@@ -76,7 +76,7 @@
    "speaker": "アルファ",
    "box": "dialogue",
    "jp": "おろかな人間どもに、[n]等しく死、与えられんことを！",
-   "en": "Upon all you foolish humans,[n]may death be bestowed alike!",
+   "en": "May death be dealt to all you[n]foolish humans alike!",
    "at": [
     "076C",
     "078C"
@@ -105,7 +105,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…く、くそっ…！[n]身体が…、[n]身体が動かない…！！",
-   "en": "D-damn it...! My body... I can't[n]move my body...!!",
+   "en": "D-damn it...! My body... my body[n]won't move...!!",
    "at": [
     "0817",
     "0833",

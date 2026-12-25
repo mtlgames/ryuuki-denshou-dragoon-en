@@ -60,7 +60,7 @@
    "speaker": "エリカ",
    "box": "dialogue",
    "jp": "瞳に写る世界。それが現実だと思っているのね。[n]ふふふっ、地上の人って面白いことをいうわね。",
-   "en": "The world reflected in your eyes. So you take[n]that for reality. Hee hee! People from the earth[n]do say the funniest things.",
+   "en": "The world reflected in your eyes. So you take[n]that for reality. Hehe... People from the earth[n]do say the funniest things.",
    "at": [
     "02A8",
     "02E0"
@@ -118,7 +118,7 @@
    "speaker": "エリカ",
    "box": "dialogue",
    "jp": "あなたたちが“現実”と呼ぶのは、[n]強い信念を持たぬ人間が、その存在を正しいと[n]するため、もしくは都合の悪い真実から目を[n]逸らす為の欺瞞に満ちた世界に過ぎない。",
-   "en": "What you call \"reality\" is just a world of[n]deceit, made by people without strong beliefs[n]to justify their existence, or to look away[n]from awkward truths.",
+   "en": "What you call \"reality\" is just a world of deceit,[n]made by people without strong beliefs to justify[n]their existence, or to look away from[n]inconvenient truths.",
    "at": [
     "0482",
     "04AE",
@@ -209,7 +209,7 @@
    "speaker": "エリカ",
    "box": "dialogue",
    "jp": "まあもっとも地上に降り立った者達のほとんどが、[n]それを真実と勘違いして一生を過ごすんだけどね。",
-   "en": "Then again, most of those who go down to the[n]earth mistake it for the truth and spend their[n]whole lives that way.",
+   "en": "Then again, most of those who descend to the[n]earth mistake it for the truth and spend their[n]whole lives that way.",
    "at": [
     "07A1",
     "07DB"
@@ -369,7 +369,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]ジェーン",
-   "en": "[!0][#50]Jayne",
+   "en": "[!0][#50]Jane",
    "at": [
     "0CC3"
    ],
@@ -382,7 +382,7 @@
    "speaker": "ジェーン",
    "box": "dialogue",
    "jp": "ジェーンね、[n]フィルソレイナ様から聞いたの。",
-   "en": "Jayne heard all about it from Filsoreina-sama.",
+   "en": "Jane heard all about it from Filsoreina-sama.",
    "at": [
     "0CEA",
     "0D02"
@@ -560,7 +560,7 @@
    "speaker": "パティ",
    "box": "dialogue",
    "jp": "ニワトリが自分達人間より程度の低い動物で、[n]柵に閉じこめられているから家畜であるなんて[n]考え方自体が、所詮は自分の存在を示すための[n]欺瞞にすぎないわ。",
-   "en": "Chickens are lower than us humans, and they're[n]livestock because they're in a pen... That whole[n]way of thinking is just a deceit to prove that[n]you exist.",
+   "en": "Chickens are lesser animals than us humans, and[n]they're livestock because they're in a pen... That[n]whole way of thinking is just self-deception to[n]prove that you exist.",
    "at": [
     "12B5",
     "12EB",

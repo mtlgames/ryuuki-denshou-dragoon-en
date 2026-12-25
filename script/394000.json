@@ -179,7 +179,7 @@
    "speaker": "パウエル船長",
    "box": "dialogue",
    "jp": "そうか、もう少しここにいるか。",
-   "en": "I see, you'll be staying here a bit longer.",
+   "en": "Staying here a bit longer, eh?",
    "at": [
     "0961"
    ],
@@ -206,7 +206,7 @@
    "speaker": "パウエル船長",
    "box": "dialogue",
    "jp": "ならワシらはここに待機しておるから、[n]ほかの大陸に行きたくなったらここに来なさい。",
-   "en": "Then we'll be standing by right here. When[n]you want to go to another continent, come[n]and see us.",
+   "en": "Then we'll be standing by right here. When[n]you've a mind to sail for another continent,[n]come and see us.",
    "at": [
     "0A16",
     "0A46"
@@ -714,7 +714,7 @@
    "speaker": "ガモン",
    "box": "dialogue",
    "jp": "…私の名前はガモン、[n]獣操師ガモン様デース！！",
-   "en": "My name is Gamon.[n]Gamon-sama, the great[n]beast tamerrr, YES!!",
+   "en": "My name is Gamon.[n]Gamon-sama, the great[n]beast tamer, YEEES!!",
    "at": [
     "2ED2",
     "2EF2"
@@ -772,7 +772,7 @@
    "speaker": "ガモン",
    "box": "dialogue",
    "jp": "やっと壊れていたガーナ橋が[n]直りましたからネ！",
-   "en": "At long last, the broken Garna[n]bridge is all fiiixed, YOU SEE!",
+   "en": "At long last, the broken Garna[n]Bridge is all fiiixed, YOU SEE!",
    "at": [
     "2FC8",
     "2FEE"
@@ -1904,7 +1904,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "マールたち、[n]これに乗れるんでしゅか！？",
-   "en": "Marl and her friendsh get to[n]ride in thish!?",
+   "en": "Marl and everyone get to ride[n]in thish!?",
    "at": [
     "68E6",
     "68FE"
@@ -1993,7 +1993,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "わ～い、わ～い！[n]マールたち、お空の上を[n]飛べるんでしゅ～！",
-   "en": "Yay, yay! Marl and her friendsh get to fly up in[n]the shky!",
+   "en": "Yay, yay! Marl and everyone get to fly up in[n]the shky!",
    "at": [
     "6A57",
     "6A73",
@@ -2855,7 +2855,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…まったく[n]このお子さまたちは…。",
-   "en": "Good grief, these children...",
+   "en": "Good grief, these kids...",
    "at": [
     "83C6",
     "83DC"
@@ -3027,7 +3027,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…へぇ……",
-   "en": "Riiight...",
+   "en": "Yessir...",
    "at": [
     "8A28"
    ],
@@ -3150,7 +3150,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "よし、エンジンに[n]火が入った！",
-   "en": "All right, the[n]engine's lit!",
+   "en": "All right, the[n]engine's fired up!",
    "at": [
     "A455",
     "A471"

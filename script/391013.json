@@ -311,7 +311,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…これ以上、私のせいで[n]みんなを傷つけたくないの…。",
-   "en": "I do not want anyone else to[n]be hurt because of me...",
+   "en": "I do not want to see everyone[n]hurt because of me any more...",
    "at": [
     "1064",
     "1086"
@@ -717,7 +717,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "今回の事件で痛感させられた。[n]…私がいかに無知だったか…",
-   "en": "What happened in the village[n]taught me a hard lesson... how[n]little I really know.",
+   "en": "This whole business taught me[n]a hard lesson... how little I[n]really know.",
    "at": [
     "1E0E",
     "1E36"
@@ -889,7 +889,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "魔獣と戦いなれてるシルバが[n]いればこの森も怖くないな。",
-   "en": "With Silva around, who's[n]used to fighting beasts,[n]this forest's nothing to be[n]scared of.",
+   "en": "Silva's used to fighting[n]beasts. With her along, this[n]forest's nothing to be[n]scared of.",
    "at": [
     "219A",
     "21C0"
@@ -1142,7 +1142,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…さあて、シルバがいれば[n]この道を切り開くのも[n]楽勝だな。",
-   "en": "Well now, with Silva here,[n]cutting a way through this[n]road'll be a breeze.",
+   "en": "Well now, with Silva here,[n]clearing a path through[n]here'll be a breeze.",
    "at": [
     "265E",
     "2682",

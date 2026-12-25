@@ -222,7 +222,7 @@
    "speaker": "帝国兵ガブルフィッド",
    "box": "dialogue",
    "jp": "…ついに“ミュウ”とかいう女は[n]見つからなかったか…。",
-   "en": "So we never did find that \"May\" woman...",
+   "en": "So we never did find that \"May\" girl...",
    "at": [
     "08CA",
     "08F4"
@@ -723,7 +723,7 @@
    "speaker": "帝国兵グインビード",
    "box": "dialogue",
    "jp": "…おかげでこの町には年頃の娘がいなくてな…。[n]まったく町の巡回をしていてもジジイやババア[n]ばかりで面白くもなんともないぜ。",
-   "en": "So there's not a girl of the right age left in[n]this town... I go out on patrol and it's nothing[n]but old geezers and hags. No fun at all.",
+   "en": "So there's not a single young woman left in this[n]town... I go out on patrol and it's nothing but[n]old geezers and hags. No fun at all.",
    "at": [
     "1A20",
     "1A58",
@@ -811,7 +811,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "（…しまった、[n]バレちまった…！？）",
-   "en": "(Damn, are we found out...!?)",
+   "en": "(Damn, we're busted...!?)",
    "at": [
     "1C45",
     "1C5F"
@@ -1266,7 +1266,7 @@
    "speaker": "ビッド",
    "box": "dialogue",
    "jp": "わしもそのガブリエルとやらみたいに、[n]世の中をアッ、と驚かすようなものを[n]つくってみたいわい。",
-   "en": "I'd like to make something that'd make the[n]whole world gasp too, just like that Gabriel[n]fellow, eh?",
+   "en": "I'd like to build something that'd make the[n]whole world gasp too, just like that Gabriel[n]fellow, eh?",
    "at": [
     "2835",
     "2865",
@@ -1328,7 +1328,7 @@
    "speaker": "ビッド",
    "box": "dialogue",
    "jp": "しか～し、城の設計くらい私にもできるっ！[n]なのになぜ私にはお声がかからんのだ！！",
-   "en": "Buuut! Designing a castle is something even I[n]can do! So why does nobody come calling on me!?",
+   "en": "Buuut! Designing a castle is something even I[n]can do! So why hasn't anyone called on me!?",
    "at": [
     "2A53",
     "2A87"
@@ -1414,7 +1414,7 @@
    "speaker": "カプリア",
    "box": "dialogue",
    "jp": "…でも、造るものみんな中途半端でさ。[n]最近、石炭で動く洗濯機を造ったんだけどね…",
-   "en": "But everything he makes comes out half-baked,[n]you see. Lately he built a washing machine that[n]runs on coal...",
+   "en": "But everything he makes comes out half-baked,[n]you see. Recently he built a washing machine[n]that runs on coal...",
    "at": [
     "2D03",
     "2D33"
@@ -1504,7 +1504,7 @@
    "speaker": "リリアン",
    "box": "dialogue",
    "jp": "数年前、国のお役人からおふれがあったの。[n]技術に長けた者、頭脳明晰な者を軍専属の[n]技術者として城に迎え入れるって。",
-   "en": "A few years ago, there was a notice from the[n]government officials. It said people with[n]skilled hands or brilliant minds would be taken[n]into the castle as army engineers.",
+   "en": "A few years ago, there was a notice from the[n]government officials. It said people with[n]skilled hands or brilliant minds would be[n]brought into the castle as army engineers.",
    "at": [
     "300E",
     "3042",
@@ -1886,7 +1886,7 @@
    "speaker": "フェリスン",
    "box": "dialogue",
    "jp": "せっかく帝国が世界の覇権を握ったというのに、[n]なんで国民であるワシらはこんな悲しい思いを[n]せにゃならんのじゃろか…。",
-   "en": "Here the Empire's gone and won mastery of the[n]world, so why must we, its own people, be made[n]to feel so sad...?",
+   "en": "Here the Empire's gone and won mastery of the[n]world, so why must we, its own people, be left in[n]such misery...?",
    "at": [
     "3C60",
     "3C98",
@@ -2849,7 +2849,7 @@
    "speaker": "秘書ポールビート",
    "box": "dialogue",
    "jp": "ガルバード帝国の少年、少女諸君！[n]君らの未来はきっと我がフェアルードの首相、[n]ランドール様が切り開いてくれることだろう！",
-   "en": "Boys and girls of the Galbard Empire! Your[n]future is sure to be carved out by our own Prime[n]Minister of Fairoud, Randall-sama!",
+   "en": "Boys and girls of the Galbard Empire! Our own[n]Prime Minister of Fairoud, Randall-sama, is sure[n]to carve out your future!",
    "at": [
     "5CE0",
     "5D0C",
@@ -3143,7 +3143,7 @@
    "speaker": "ウェルパーソン",
    "box": "dialogue",
    "jp": "人生を長く生きたおじ様のほうが、[n]きっと女性を大切にしてくれる。[n]私、そう思うのよ…。",
-   "en": "A gentleman who has lived a long life is sure to[n]treat a woman with care. That's what I believe...",
+   "en": "An older gentleman with more life behind him is[n]sure to treat a woman with care. That's what I[n]believe...",
    "at": [
     "66B3",
     "66DF",
@@ -3174,7 +3174,7 @@
    "speaker": "ウェルパーソン",
    "box": "dialogue",
    "jp": "…ランドール様…[n]…ああ、考えれば考えるほど私の心は[n]ランドール様のことで満たされていく…。",
-   "en": "Randall-sama... Aah, the more I think of him, the[n]more my heart fills up with Randall-sama...",
+   "en": "Randall-sama... Aah, the more I think of him, the[n]more my heart fills with thoughts of[n]Randall-sama...",
    "at": [
     "67B6",
     "67D2",
@@ -3639,7 +3639,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "僕たち、その白服の[n]おじさん探してみるよ！",
-   "en": "We'll go look for that man in[n]the white clothes!",
+   "en": "We'll go look for that man in[n]the white coat!",
    "at": [
     "73CC",
     "73EA"
@@ -3668,7 +3668,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "…頑張ってください、少年たちよ。[n]私はいつでも貴方達のことを祈っています。",
-   "en": "Do your best, young ones. I am always praying[n]for you.",
+   "en": "Keep your spirits up, young ones. I am always[n]praying for you.",
    "at": [
     "7491",
     "74BD"
@@ -3961,7 +3961,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "無理をせず気をつけて行くのですよ。[n]力及ばずながら、私もフィルソレイナ様の加護が[n]君たちの頭上に輝くよう、祈り続けております。",
-   "en": "Go carefully, and do not push yourselves too[n]hard. Little as I can do, I will keep praying[n]that Filsoreina-sama's blessing shines above[n]your heads.",
+   "en": "Go carefully, and do not push yourselves too[n]hard. Little as I can do, I will keep praying that[n]Filsoreina-sama's blessing shines down upon you.",
    "at": [
     "7DAF",
     "7DDD",
@@ -4970,7 +4970,7 @@
    "speaker": "銃器屋ガンバロック",
    "box": "dialogue",
    "jp": "…なんか妙なこと考えてねえか？[n]ひとつっきりの命は大事にした方がいいぜ。",
-   "en": "You're not thinking of doing something funny,[n]are you? You've only got one life. Better take[n]care of it.",
+   "en": "You're not thinking of doing anything crazy,[n]are you? You've only got one life. Better take[n]care of it.",
    "at": [
     "9DA8",
     "9DD2"
@@ -4998,7 +4998,7 @@
    "speaker": "ハウェン",
    "box": "dialogue",
    "jp": "私みたいなきゃしゃな女の子にも使えるん[n]ですって、この銃って武器。",
-   "en": "They say even a delicate girl like me can use[n]one of these weapons called guns.",
+   "en": "They say even a delicate girl like me can use[n]this weapon they call a gun.",
    "at": [
     "9E93",
     "9EC5"
@@ -5142,7 +5142,7 @@
    "speaker": "ディゼン",
    "box": "dialogue",
    "jp": "この子に人殺しなんてさせたくないから…[n]…だからもう、戦争はこりごりです。",
-   "en": "I don't want this child to kill people... So please,[n]no more war. I've had enough of it.",
+   "en": "I don't want my boy to kill people... So please,[n]no more war. I've had enough of it.",
    "at": [
     "A334",
     "A366"
@@ -5200,7 +5200,7 @@
    "speaker": "ディゼン",
    "box": "dialogue",
    "jp": "帝国軍はその強大な力で世界を手に入れた。[n]…しかしだからといって我々にいったい何が[n]残ったというのでしょうか…？",
-   "en": "The Imperial army won the world with its mighty[n]strength. But even so, what in the world is left[n]for us...?",
+   "en": "The Imperial army conquered the world with[n]its mighty strength. But even so, what is[n]left for us...?",
    "at": [
     "A51D",
     "A551",
@@ -5292,7 +5292,7 @@
    "speaker": "フェニー",
    "box": "dialogue",
    "jp": "お母さんね、[n]兵隊さんになっちゃダメだって言うんだ。",
-   "en": "Mom says I mustn't become a soldier.",
+   "en": "Mom says I can't become a soldier.",
    "at": [
     "A865",
     "A87D"

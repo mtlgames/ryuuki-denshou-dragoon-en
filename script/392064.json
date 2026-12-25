@@ -19,7 +19,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "ふ～わぁあ！[n]なんで城の中というのは、[n]こんなに退屈なんだろうね……",
-   "en": "Haaaah-wum! Why's it always so[n]boring inside a castle...?",
+   "en": "Yaaawn! Why's it always so[n]boring inside a castle...?",
    "at": [
     "0219",
     "0231",
@@ -917,7 +917,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……………！？[n]ミュウは！？",
-   "en": "......!? Where's May!?",
+   "en": "...!? Where's May!?",
    "at": [
     "2348",
     "2362"
@@ -975,7 +975,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "セディ……さん？",
-   "en": "Sedon... -san?",
+   "en": "Sedon...-san?",
    "at": [
     "2493"
    ],
@@ -1058,7 +1058,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "ええ…、[n]それより[n]セディさん達は…？",
-   "en": "Yes... But what about you,[n]Sedon-san, and Millie-chan...?",
+   "en": "Yes... But what about you two,[n]Sedon-san...?",
    "at": [
     "26D4",
     "26E8",
@@ -1653,7 +1653,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "すみません、おじさん、[n]妹がお腹がいたいって、[n]苦しそうなんだけど……。",
-   "en": "Excuse me, mister. My sister[n]says her tummy hurts, and she[n]looks like she's in pain...",
+   "en": "Excuse me, mister. My sister[n]says her stomach hurts, and[n]she looks like she's in pain...",
    "at": [
     "401B",
     "403D",
@@ -1964,7 +1964,7 @@
    "speaker": "守衛バーネット",
    "box": "dialogue",
    "jp": "………よかろう。",
-   "en": "......Very well.",
+   "en": "...Very well.",
    "at": [
     "47F2"
    ],

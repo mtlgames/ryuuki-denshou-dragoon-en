@@ -181,7 +181,7 @@
    "speaker": "帝国衛兵ガビット",
    "box": "dialogue",
    "jp": "マーシュ参謀は中におられる。[n]詳しい場所は城内の衛兵にでも聞いてくれ。",
-   "en": "Strategist Marsh is inside. Ask the guards in[n]the castle for the exact place.",
+   "en": "Strategist Marsh is inside. Ask the guards in[n]the castle exactly where.",
    "at": [
     "0590",
     "05B8"
@@ -321,7 +321,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "[!0]（…えっ、[n][!0]私が話すのかい？）",
-   "en": "[!0](What?[n][!0]I'm to do the talking?)",
+   "en": "[!0](What?[n][!0]I'm doing the talking?)",
    "at": [
     "0B3A",
     "0B52"

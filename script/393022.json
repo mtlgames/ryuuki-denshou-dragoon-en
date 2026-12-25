@@ -216,7 +216,7 @@
    "speaker": "ラブル",
    "box": "dialogue",
    "jp": "…先生のお話ってむじゅかしすぎて、[n]ぜんぜんわかんない…。",
-   "en": "Teacher's shtories are way too hard. I don't get[n]'em at all...",
+   "en": "Teacher's stories are way too complimicated. I[n]don't get 'em at all...",
    "at": [
     "06FA",
     "0728"
@@ -447,7 +447,7 @@
    "speaker": "僧侶カルディナ",
    "box": "dialogue",
    "jp": "…清き心を大切にしなさい。[n]あなた達がまっすぐ生き続けている限り[n]フィルソレイナ様の微笑みが絶えることは[n]ありません…。",
-   "en": "Take good care of the purity of your[n]hearts. As long as you go on living[n]honestly, Filsoreina-sama will never cease[n]to smile on you...",
+   "en": "Guard the purity of your hearts. As long as you[n]go on living honestly, Filsoreina-sama will[n]never cease to smile on you...",
    "at": [
     "0E80",
     "0EA6",
@@ -608,7 +608,7 @@
    "speaker": "",
    "box": "plate",
    "jp": "[!0][#50]僧侶ディスティー",
-   "en": "[!0][#50]Priest Desty",
+   "en": "[!0][#50]Priestess Desty",
    "at": [
     "1407"
    ],

@@ -597,7 +597,7 @@
    "speaker": "ガーハイン",
    "box": "dialogue",
    "jp": "まったく、こんなことなら戦争なんかせず、[n]細々と暮らしていたほうが良かったぜ！",
-   "en": "If this is what it gets us, we'd have been[n]better off skipping the war and living small!",
+   "en": "If this is what it gets us, we'd have been[n]better off skipping the war and just[n]scraping by!",
    "at": [
     "1565",
     "1599"
@@ -698,7 +698,7 @@
    "speaker": "キュル爺さん",
    "box": "dialogue",
    "jp": "…我々はどうやら大きな思い違いを[n]していたようじゃ。",
-   "en": "It seems we've been making a terrible[n]mistake, eh.",
+   "en": "It seems we were terribly mistaken...",
    "at": [
     "18B8",
     "18E4"
@@ -908,7 +908,7 @@
    "speaker": "ティルバ婆さん",
    "box": "dialogue",
    "jp": "いくら戦いに勝ち、世界を手中に収めても、[n]これでは何の意味もないわい…。",
-   "en": "We may win every battle and hold the whole world[n]in our hands, but it means nothing like this...",
+   "en": "Even if we won the war and hold the whole world[n]in our hands, it means nothing like this...",
    "at": [
     "1FCC",
     "2000"
@@ -1207,7 +1207,7 @@
    "speaker": "プルエル",
    "box": "dialogue",
    "jp": "…ジェダイですって！？[n]皇帝陛下を呼び捨てで呼ぶなんて、[n]あなたたち、いったい何考えてるの！？",
-   "en": "JUST Jedai!? Calling His Majesty the Emperor by[n]his bare name... What are you people thinking!?",
+   "en": "JUST Jedai!? Calling His Majesty the Emperor[n]without his title... What are you people[n]thinking!?",
    "at": [
     "28BD",
     "28DF",
@@ -1251,7 +1251,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ジェダイ様ばんざ～い！",
-   "en": "Long live Jedai-sama!",
+   "en": "Long liiive Jedai-sama!",
    "at": [
     "2995"
    ],
@@ -2400,7 +2400,7 @@
    "speaker": "リーン",
    "box": "dialogue",
    "jp": "リーンはね、大人になったら[n]兵隊さんになりたいんダ。",
-   "en": "When Leene grows up, she's gonna be a[n]soldier, yup!",
+   "en": "When Leene grows up, she's gonna be a soldier!",
    "at": [
     "4DFD",
     "4E23"
@@ -2429,7 +2429,7 @@
    "speaker": "リーン",
    "box": "dialogue",
    "jp": "…そしてね、[n]ラファールをメチャメチャにしてやるんダ！",
-   "en": "And then she's gonna smash Rafale all to[n]bits, yup!",
+   "en": "And then she's gonna smash Rafale all to bits!",
    "at": [
     "4ECC",
     "4EE4"
@@ -2718,7 +2718,7 @@
    "speaker": "帝国兵士",
    "box": "dialogue",
    "jp": "…我々にとって今は国家再建の大切な時…、[n]許可なく領土内に足を踏み入れた輩をそのまま[n]返すわけにはいかん。",
-   "en": "This is a crucial time for rebuilding our[n]nation. We can't just send back anyone who sets[n]foot on our territory without permission.",
+   "en": "This is a crucial time for rebuilding our[n]nation. We can't just let anyone walk away after[n]setting foot on our territory without[n]permission.",
    "at": [
     "58A4",
     "58D8",
@@ -3004,7 +3004,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "僕たちはわめいたりしない！[n]自分の力で乗り切ってみせる！",
-   "en": "We won't scream! We'll get[n]through this on our own!",
+   "en": "We won't kick and scream! We'll[n]get through this on our own!",
    "at": [
     "6E87",
     "6EAD"
@@ -3627,7 +3627,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…それじゃ、ディン…[n]…でいいのかな？",
-   "en": "Then, Din... Is it all right to[n]call you that?",
+   "en": "Then, Din... Is that all right?",
    "at": [
     "8C51",
     "8C71"
@@ -3803,7 +3803,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…なるほど…、[n]…それが銃って武器か…",
-   "en": "I see... So that's the weapon[n]called a gun...",
+   "en": "I see... So that's what they[n]call a gun...",
    "at": [
     "8F57",
     "8F71"
@@ -4273,7 +4273,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "くっ、おもしれぇ女だな。[n]わかったよ、ついてきたきゃ[n]勝手についてきな。",
-   "en": "Heh, you're a funny woman. All[n]right, if ya wanna tag along,[n]suit yourselves.",
+   "en": "Heh, you're an interestin'[n]woman. All right, if ya wanna[n]tag along, suit yourselves.",
    "at": [
     "9988",
     "99AC",

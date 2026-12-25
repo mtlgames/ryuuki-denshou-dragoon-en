@@ -939,7 +939,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "それにさっきみたいに魔物に[n]襲われた時も大勢のほうが[n]心強いし！",
-   "en": "And if monsters attack like[n]they did just now, it's safer[n]with lots of us!",
+   "en": "And if monsters attack like[n]they did just now, it's safer[n]with more of us!",
    "at": [
     "269D",
     "26C3",
@@ -1147,7 +1147,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…ああ、セディ！",
-   "en": "Yes, Sedon!",
+   "en": "Right, Sedon!",
    "at": [
     "2AA9"
    ],

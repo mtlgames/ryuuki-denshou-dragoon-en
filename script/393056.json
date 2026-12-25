@@ -104,7 +104,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…なぜ、[n]貴様がこんな所にっ！！",
-   "en": "What are you doing in a place[n]like this, you bastard!!",
+   "en": "What are you doing in a place[n]like this, you bastard!?",
    "at": [
     "1A7D",
     "1A91"
@@ -669,7 +669,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "…今日は帰るとするか。",
-   "en": "I shall take my leave[n]for today.",
+   "en": "I shall take my leave for[n]tonight.",
    "at": [
     "3BAD"
    ],
@@ -867,7 +867,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ああ、[n]なんとか…。",
-   "en": "Yeah... just about...",
+   "en": "Yeah... barely...",
    "at": [
     "5953",
     "5967"
@@ -1248,7 +1248,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…奴はなぜか[n]私への反撃を手加減した…。",
-   "en": "For some reason, he held back[n]when he struck at me...",
+   "en": "For some reason, he went easy[n]on me when he struck back...",
    "at": [
     "622E",
     "6246"
@@ -1443,7 +1443,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "………！！[n]その、ロケットは！？",
-   "en": "......!! That locket...!?",
+   "en": "...!! That locket...!?",
    "at": [
     "7EA1",
     "7EB7"
@@ -1678,7 +1678,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "なぜ奴が持っているんだ！！",
-   "en": "Why would he have it!!",
+   "en": "Why does he have it!?",
    "at": [
     "822A"
    ],

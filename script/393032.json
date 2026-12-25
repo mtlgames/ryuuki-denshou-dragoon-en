@@ -337,7 +337,7 @@
    "speaker": "男の子",
    "box": "dialogue",
    "jp": "きゃははははっ！！[n]楽しいね、[n]お姉ちゃんたちっ！",
-   "en": "Ahahahaha!! This is fun, isn't[n]it, Big Sis!",
+   "en": "Ahahahaha!! This is fun, isn't[n]it, you two!",
    "at": [
     "0BF2",
     "0C10",
@@ -426,7 +426,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ここがどこかも[n]わからないってのに…。",
-   "en": "We don't even know where we[n]are, and here you are...",
+   "en": "We don't even know where we[n]are, and look at you...",
    "at": [
     "0E46",
     "0E60"
@@ -754,7 +754,7 @@
    "speaker": "男の子",
    "box": "dialogue",
    "jp": "…誰なの君たちはっ！？[n]なぜボクが呼んでないのに[n]ここにいるのっ！？",
-   "en": "Who are you!? I didn't call you,[n]so why are you here!?",
+   "en": "Who are you!? I didn't invite[n]you, so why are you here!?",
    "at": [
     "1776",
     "1798",
@@ -1702,7 +1702,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…それにお前もこいつに[n]捕まって、ひどい目に[n]あったんだろ？",
-   "en": "It carried you off, too. Didn't it do cruel[n]things to you?",
+   "en": "He carried you off, too. Didn't he do cruel[n]things to you?",
    "at": [
     "415E",
     "4180",
@@ -1764,7 +1764,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…えっ？[n]じゃあなぜコイツは[n]村の娘達を生け贄に[n]要求したりしたんだ…！？",
-   "en": "What? Then why did it demand the village girls[n]as sacrifices...!?",
+   "en": "What? Then why did he demand the village girls[n]as sacrifices...!?",
    "at": [
     "4282",
     "4296",
@@ -2175,7 +2175,7 @@
    "speaker": "男の子",
    "box": "dialogue",
    "jp": "…ミュウ…[n]お姉ちゃん…？",
-   "en": "May...? Big Sis...?",
+   "en": "Big Sis... May...?",
    "at": [
     "4DD8",
     "4DEE"
@@ -2204,7 +2204,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…そうよ、[n]ミュウお姉ちゃんよ！",
-   "en": "Yes, that's right. It's your Big Sis May!",
+   "en": "Yes, that's right. It's Big Sis May!",
    "at": [
     "4E70",
     "4E86"
@@ -2262,7 +2262,7 @@
    "speaker": "男の子",
    "box": "dialogue",
    "jp": "うん…、[n]どこも痛くないよ…。",
-   "en": "Uh-uh... Nothing hurts...",
+   "en": "No... Nothing hurts...",
    "at": [
     "4F4E",
     "4F62"
@@ -2468,7 +2468,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…悪い、セディ。[n]私は村娘たちを連れて、[n]一足先に帰るよ…。",
-   "en": "Sorry, Sedon. I'll take the village girls and go[n]on ahead...",
+   "en": "Sorry, Sedon. I'll take the village girls and head[n]back ahead of you...",
    "at": [
     "5420",
     "543C",
@@ -2761,7 +2761,7 @@
    "speaker": "男の子",
    "box": "dialogue",
    "jp": "…ボク、お姉ちゃんと[n]一緒にいられるんなら[n]どこにでも行くよ！",
-   "en": "If I can be with my Big Sis, I'll go anywhere!",
+   "en": "If I can be with Big Sis, I'll go anywhere!",
    "at": [
     "627D",
     "629D",
@@ -2877,7 +2877,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "それじゃ、[n]村に戻ろうか。",
-   "en": "Well, shall we go back to the village?",
+   "en": "Well, should we head back to the village?",
    "at": [
     "6558",
     "656E"

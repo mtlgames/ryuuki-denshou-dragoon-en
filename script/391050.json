@@ -635,7 +635,7 @@
    "speaker": "髪の長い少女",
    "box": "dialogue",
    "jp": "兄さんっ！！？[n]…やっぱり兄さんなのねっ！",
-   "en": "Brother!!? ...It is you,[n]Brother!",
+   "en": "Brother!? ...It really is you,[n]Brother!",
    "at": [
     "0E07",
     "0E21"
@@ -1235,7 +1235,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ああ、[n]もちろんそのつもりだ！",
-   "en": "Yeah, of course! That's just[n]what I mean to do!",
+   "en": "Yeah, of course! That's[n]the plan!",
    "at": [
     "1CFA",
     "1D0C"

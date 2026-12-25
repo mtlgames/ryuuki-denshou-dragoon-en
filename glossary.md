@@ -77,6 +77,7 @@ translated entries in `script/` (`minor_names`), puts the ones a batch needs in 
 | ベレト | Beretto | | arms maker of Hailad, M; ベレト＝チェザーレ -> Beretto Cesare | |
 | ベンディ | Bendy | | Dr. Bendy; ベン博士 -> Dr. Ben | |
 | ジェイン | Jayne | | townsman of Noverl, M, rough speech | Jane |
+| ジェーン | Jane | | little girl in Star Town, speaks of herself by name | Jayne |
 
 ## Places and groups
 | JP | EN | max | notes | Avoid |

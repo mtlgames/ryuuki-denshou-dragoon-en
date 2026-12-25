@@ -75,7 +75,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "…！！！！！？",
-   "en": "...!!!!!?",
+   "en": "...!!?",
    "at": [
     "0384"
    ],
@@ -891,7 +891,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "…まあまあ、[n]おふたりしゃん。",
-   "en": "Now, now, pleash, you two.",
+   "en": "Now, now, pleashe, you two.",
    "at": [
     "1ED1",
     "1EE9"
@@ -1388,7 +1388,7 @@
    "speaker": "神父ウラナス",
    "box": "dialogue",
    "jp": "…オホン…、[n]ところで私の話なのですが…",
-   "en": "*Ahem*... Now, as to my story...",
+   "en": "*Ahem*... Now, as to what I wanted to tell you...",
    "at": [
     "3003",
     "301B"
@@ -1707,7 +1707,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…わかった！",
-   "en": "I get it!",
+   "en": "I've got it!",
    "at": [
     "39A3"
    ],
@@ -2088,7 +2088,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "思わせてくれるでしゅ！",
-   "en": "He makesh you believe it!",
+   "en": "He makesh you believe you can!",
    "at": [
     "4202"
    ],
@@ -2746,7 +2746,7 @@
    "speaker": "初老の男",
    "box": "dialogue",
    "jp": "…しかし…、[n]…しかしマリア、…そしてミュウに、[n]私の業を背負う必要はない…",
-   "en": "But... But Maria... and May... They have no need[n]to bear the burden of my sins...",
+   "en": "But... But Maria... and May... They should not[n]have to bear the burden of my sins...",
    "at": [
     "58EA",
     "5902",
@@ -2835,7 +2835,7 @@
    "speaker": "初老の男",
    "box": "dialogue",
    "jp": "…それまでのわずかな時間…、[n]…野に咲く一輪の花のごとき彼女らに[n]ひとときの安らぎと小さな幸福を与えられん…",
-   "en": "For the short time until then... grant them, who[n]are like single flowers blooming in the field, a[n]moment's peace and a little happiness...",
+   "en": "For the short time until then... grant them, like[n]lone flowers blooming in the field, a moment's[n]peace and a little happiness...",
    "at": [
     "5B71",
     "5B99",

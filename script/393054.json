@@ -110,7 +110,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "……そして私は村長という立場にありながら、[n]彼女達の優しさに甘え、自分に娘がいるにも関わらず、[;][n]それを黙認してきた……。",
-   "en": "And I, their own Village Chief, leaned on their[n]kindness. Though I have a daughter myself,[;][n]I looked on and said nothing...",
+   "en": "And I, their own Village Chief, took[n]advantage of their kindness. Though I have[n]a daughter myself,[;][n]I looked on and said nothing...",
    "at": [
     "03D7",
     "040D",
@@ -448,7 +448,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "……わ、わかった！",
-   "en": "V-very well!",
+   "en": "A-all right!",
    "at": [
     "1001"
    ],
@@ -558,7 +558,7 @@
    "speaker": "村人",
    "box": "dialogue",
    "jp": "……ええ。[n]しかし、旅人と思われる２人の少女が……！！",
-   "en": "No, not her. But two girls—travelers, by the look[n]of them—...!!",
+   "en": "No, not her. But two girls, travelers by the[n]look of them...!!",
    "at": [
     "1654",
     "166A"

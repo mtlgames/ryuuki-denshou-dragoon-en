@@ -748,7 +748,7 @@
    "speaker": "謎の老人",
    "box": "dialogue",
    "jp": "少女よ、[n]この子を貰ってはくれんか？",
-   "en": "Young lady, would you take[n]this little one off my hands?",
+   "en": "Young lady, would you take[n]this little one in?",
    "at": [
     "0ED7",
     "0EEB"
@@ -1093,7 +1093,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "ありがとう、お爺さま！[n]大切に育てますわっ！",
-   "en": "Thank you, Grandfather! I will[n]take good care of it!",
+   "en": "Thank you, kind sir! I will take[n]good care of it!",
    "at": [
     "15E3",
     "1605"
@@ -1388,7 +1388,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "はい、お爺さま。",
-   "en": "I will, Grandfather.",
+   "en": "I will, kind sir.",
    "at": [
     "20F6"
    ],

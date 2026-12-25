@@ -129,7 +129,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "あんたねぇ！[n]もっとまともに[n]操縦できないの！",
-   "en": "Honestly! Can't you fly this[n]thing any better than that!",
+   "en": "Honestly! Can't you fly this[n]thing any better than that!?",
    "at": [
     "0A43",
     "0A5B",
@@ -490,7 +490,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "現在はラファールの法で、[n]この大陸に船を乗り入れては[n]ならないことになってるはず…",
-   "en": "By Rafale's law, no ship's[n]supposed to come near this[n]continent now...",
+   "en": "By Rafale's law, no ship's[n]supposed to put in at this[n]continent now...",
    "at": [
     "1819",
     "183D",
@@ -550,7 +550,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…その機械は[n]もう使えないのか？",
-   "en": "Can't that machine be used[n]anymore?",
+   "en": "Can't we use that machine[n]anymore?",
    "at": [
     "1965",
     "197D"

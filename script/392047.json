@@ -45,7 +45,7 @@
    "speaker": "デニス",
    "box": "dialogue",
    "jp": "なにしろ広い海域で帝国の飛行機械が巡回して[n]いて、うかつに航海できないのです。",
-   "en": "The Empire's flying machines are patrolling a[n]wide stretch of sea, you see, so we cannot sail[n]carelessly.",
+   "en": "The Empire's flying machines are patrolling a[n]wide stretch of sea, you see, so we cannot risk[n]setting sail.",
    "at": [
     "01F8",
     "022E"
@@ -131,7 +131,7 @@
    "speaker": "バギー",
    "box": "dialogue",
    "jp": "こんなご時世だからな、野菜ひとつとったって[n]決して安くはないのに、これだけ大量な物資を[n]買い付けられるなんて。",
-   "en": "Times being what they are, even a single[n]vegetable doesn't come cheap. And he can still[n]buy in this much stuff!",
+   "en": "Times being what they are, even a single[n]vegetable doesn't come cheap. And he can still[n]buy up this much stock!",
    "at": [
     "04A3",
     "04D9",
@@ -249,7 +249,7 @@
    "speaker": "タータ",
    "box": "dialogue",
    "jp": "だから早くタマゴが食べられるように、[n]そのテイコクってところに[n]早く戦いで勝って欲しいんだ！",
-   "en": "So I want us to hurry up and win the fight with[n]that Em-pire place, so I can eat eggs soon!",
+   "en": "So Tata wants them to hurry up and beat that[n]Em-pire place, so Tata can eat eggs soon!",
    "at": [
     "0839",
     "0869",
@@ -340,7 +340,7 @@
    "speaker": "エレン",
    "box": "dialogue",
    "jp": "このまま戦争が続けば、[n]私たちは戦わずして息絶えてしまいます…。",
-   "en": "If the war goes on like this, we'll all breathe[n]our last without ever fighting...",
+   "en": "If the war goes on like this, we'll all perish[n]without ever fighting...",
    "at": [
     "0B36",
     "0B58"
@@ -491,7 +491,7 @@
    "speaker": "エバーズ",
    "box": "dialogue",
    "jp": "今の我々はアークランドを信じるしかない。[n]奴がいつの日かこの大地を帝国から[n]取り戻してくれることをな……。",
-   "en": "All we can do now is trust Arkland, and that[n]he'll take this land back from the Empire[n]some day...",
+   "en": "All we can do now is trust Arkland, trust[n]that he'll take this land back from the[n]Empire some day...",
    "at": [
     "1081",
     "10B5",
@@ -729,7 +729,7 @@
    "speaker": "ガーナ",
    "box": "dialogue",
    "jp": "…権力者に従って生きていても、[n]それは本当の幸せではありません。",
-   "en": "\"...You may live by obeying those in power, but[n]that is no true happiness.",
+   "en": "\"You may live by obeying those in power, but[n]that is no true happiness.",
    "at": [
     "181D",
     "1847"
@@ -758,7 +758,7 @@
    "speaker": "ガーナ",
    "box": "dialogue",
    "jp": "仮にガルバード帝国に与し、平和を手に[n]入れたとしても、それは一時の幻にすぎない…。[n]……だから我々は、真の平和を手に入れるべく[n]戦うのだ。",
-   "en": "Say we did side with the Galbard Empire, and[n]gained peace that way. It would be no more than[n]a passing illusion... And so we fight, to win a[n]true peace.\"",
+   "en": "Even if we were to side with the Galbard[n]Empire and gain peace, it would be no more[n]than a passing illusion... And so we fight, to[n]win a true peace.\"",
    "at": [
     "18F8",
     "1928",
@@ -1131,7 +1131,7 @@
    "speaker": "解放軍兵士ジャムル",
    "box": "dialogue",
    "jp": "それに奴等には強力な機械兵器がある…。[n]今は大砲でしのいでいるが、[n]それもいつまで通用するか……",
-   "en": "On top of that, they have those powerful[n]machine weapons... We're getting by with cannons[n]for now, but how long will those keep working...?",
+   "en": "On top of that, they have those powerful[n]machine weapons... We're getting by with cannons[n]for now, but how long will those be enough...?",
    "at": [
     "261C",
     "264E",
@@ -1876,7 +1876,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "ああ、よく戻って来て[n]くれました…、[n]セディさん…。",
-   "en": "Oh, how good that you have[n]come back to us, Sedon-san...",
+   "en": "Oh, I'm so glad you have come[n]back to us, Sedon-san...",
    "at": [
     "3DBD",
     "3DDD",

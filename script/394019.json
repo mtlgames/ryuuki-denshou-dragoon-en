@@ -19,7 +19,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "…ついに、ついに世紀の大発明完成の時がきた！[n]地の民である我々に、大空への旅立ちを[n]約束してくれる機械の完成する日が！",
-   "en": "At last, at long last, the great invention of[n]the century is complete! The day of the machine[n]that promises us people of the earth a journey[n]into the skies!",
+   "en": "At last, at long last, the moment to complete[n]the great invention of the century is here! The[n]day we finish the machine that promises us[n]people of the earth a journey into the skies!",
    "at": [
     "01B2",
     "01EA",
@@ -50,7 +50,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "苦節１０年…[n]今まで幾度となく実験してきたにも関わらず、[n]その機体が宙を舞うことはなかった…。",
-   "en": "Ten long years of toil... Experiment after[n]experiment, and never once did my craft dance[n]in the air...",
+   "en": "Ten long years of toil... Experiment after[n]experiment, and never once did my craft take[n]to the air...",
    "at": [
     "02CD",
     "02E5",
@@ -236,7 +236,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "こらジェノア！魔法石ひとつ探すのに[n]いつまでかかっとるんじゃ！",
-   "en": "You there, Genoa! How long does it take you to[n]find one little magic stone!?",
+   "en": "Hey, Genoa! How long does it take you to find[n]one little magic stone!?",
    "at": [
     "0951",
     "097F"
@@ -845,7 +845,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "悪いけど、[n]暫く待っててくれるかな？",
-   "en": "I'm sorry, but could you wait[n]for a while?",
+   "en": "I hate to ask, but could you[n]wait for a while?",
    "at": [
     "1AC0",
     "1AD6"

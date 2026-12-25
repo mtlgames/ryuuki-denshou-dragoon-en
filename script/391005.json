@@ -45,7 +45,7 @@
    "speaker": "右の山賊",
    "box": "dialogue",
    "jp": "よう兄弟！[n]そろそろまたあの村に食い物でも奪いにいくか？",
-   "en": "Hey, brother! How about we go grab some more[n]food from that village?",
+   "en": "Hey, brother! How about we go raid that village[n]for some more food?",
    "at": [
     "030E",
     "0324"
@@ -131,7 +131,7 @@
    "speaker": "左の山賊",
    "box": "dialogue",
    "jp": "まったく、いいカモを見つけたもんだぜ。",
-   "en": "We sure found ourselves some nice fat pigeons.",
+   "en": "We sure found ourselves some easy marks.",
    "at": [
     "0583"
    ],

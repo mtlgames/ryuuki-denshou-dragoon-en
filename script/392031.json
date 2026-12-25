@@ -104,7 +104,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "それよりセディさんたちは、[n]私のことは気にしないで、[n]船の中を見ていらして。",
-   "en": "Please do not worry about me,[n]Sedon-san. Go and have a look[n]around the ship, all of you.",
+   "en": "Please do not worry about me,[n]Sedon-san. Go and have a look[n]around the ship, you two.",
    "at": [
     "0233",
     "0259",
@@ -135,7 +135,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…すみません、私疲れたので[n]少し休ませて頂きます…。",
-   "en": "I am sorry, I am tired, so I[n]will rest a little...",
+   "en": "I am sorry. I am tired, so I[n]will rest a little...",
    "at": [
     "0312",
     "0338"
@@ -490,7 +490,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…………ん？",
-   "en": "......Hm?",
+   "en": "...Hm?",
    "at": [
     "0EA5"
    ],
@@ -841,7 +841,7 @@
    "speaker": "スターム",
    "box": "dialogue",
    "jp": "こ、これから船旅を楽しもうって時に、[n]ふ、船酔いなんてしてられっかよぉ……",
-   "en": "Th-the voyage is just getting to the fun part.[n]N-no way am I getting s-seasick now...",
+   "en": "J-just when I'm all set to enjoy the voyage,[n]n-no way am I getting s-seasick...",
    "at": [
     "175C",
     "178C"
@@ -1342,7 +1342,7 @@
    "speaker": "船員バイン",
    "box": "dialogue",
    "jp": "船長の部屋？[n]ああ、それなら向かって一番左の部屋がそうだ。",
-   "en": "The captain's cabin? Sure, it's the one on the[n]far left as you face that way.",
+   "en": "The captain's cabin? Sure, it's the one on the[n]far left as you face the cabins.",
    "at": [
     "2680",
     "2698"
@@ -1484,7 +1484,7 @@
    "speaker": "船員マクシス",
    "box": "dialogue",
    "jp": "うんにゃ、俺は見てないぞ。",
-   "en": "Nuh-uh, I haven't seen him.",
+   "en": "Nope, I haven't seen him.",
    "at": [
     "2ACF"
    ],
@@ -1510,7 +1510,7 @@
    "speaker": "船員マッサ",
    "box": "dialogue",
    "jp": "軍の先頭をきって戦う騎士殿は、[n]自軍を守るため、そして己の騎士道を貫く[n]ためには自分の死をも顧みないと聞く。",
-   "en": "They say the knight who fights at the head of an[n]army gives no thought to his own death, so long[n]as he protects his men and holds to his[n]chivalry.",
+   "en": "They say the knight who fights at the head of an[n]army gives no thought to his own death, all to[n]protect his men and uphold his chivalry.",
    "at": [
     "2B89",
     "2BB3",

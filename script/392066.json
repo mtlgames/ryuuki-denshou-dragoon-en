@@ -85,7 +85,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "ディーン、お願いだ。[n]なにも聞かずここを通して[n]くれないか？",
-   "en": "Dean, I'm asking you. Could you[n]let us through here, no[n]questions asked?",
+   "en": "Please, Dean. Could you let us[n]through, no questions asked?",
    "at": [
     "06D9",
     "06F9",
@@ -116,7 +116,7 @@
    "speaker": "衛兵ディーン",
    "box": "dialogue",
    "jp": "……し、しかし王子、[n]そのようなことをすれば、[n]私は王妃様に……。",
-   "en": "...B-But, my prince, if I were to do such a thing,[n]what would I say to Her Majesty...?",
+   "en": "...B-but, my prince, if I did such a thing, I would[n]have to answer to Her Majesty...",
    "at": [
     "07C0",
     "07E0",
@@ -297,7 +297,7 @@
    "speaker": "衛兵ディーン",
    "box": "dialogue",
    "jp": "……わかったよ、レイン。[n]お前は昔から自ら面倒ごとに首を[n]突っ込みたがる奴だったからな。",
-   "en": "...All right, Layne. You always did love to stick[n]your neck into trouble.",
+   "en": "...All right, Layne. You always did love sticking[n]your nose into trouble.",
    "at": [
     "0BB0",
     "0BD4",
@@ -328,7 +328,7 @@
    "speaker": "衛兵ディーン",
    "box": "dialogue",
    "jp": "……さあ行きな、レイン。[n]オレの目になにも映っていない間に。",
-   "en": "...Now go, Layne. While my eyes aren't seeing[n]a thing.",
+   "en": "...Now go, Layne. While I'm not seeing a thing.",
    "at": [
     "0F06",
     "0F2A"

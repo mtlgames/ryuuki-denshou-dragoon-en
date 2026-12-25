@@ -373,7 +373,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "確かこのへんに、[n]埋めておいたはずだけど…。",
-   "en": "I'm pretty sure I buried it[n]somewhere around here...",
+   "en": "I'm pretty sure I buried them[n]somewhere around here...",
    "at": [
     "0EF5",
     "0F11"
@@ -415,7 +415,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…あっ、あったあった。",
-   "en": "Ah, there it is!",
+   "en": "Ah, there they are!",
    "at": [
     "1018"
    ],
@@ -679,7 +679,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "たしか、小屋の裏に…。",
-   "en": "I think it was behind the[n]cabin...",
+   "en": "I think they were behind the[n]cabin...",
    "at": [
     "1654"
    ],

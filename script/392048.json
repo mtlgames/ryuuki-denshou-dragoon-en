@@ -803,7 +803,7 @@
    "speaker": "キュイ",
    "box": "dialogue",
    "jp": "…うんっ！！",
-   "en": "...Yeah!!",
+   "en": "Yeah!!",
    "at": [
     "100E"
    ],
@@ -1060,7 +1060,7 @@
    "speaker": "解放軍兵士ズズ",
    "box": "dialogue",
    "jp": "…その姿はまるで戦場に舞い降りた天使のよう。[n]彼女は我々解放軍兵士達の憧れの的なのさ。",
-   "en": "...It's as if an angel had flown down onto the[n]battlefield. Every soldier in our Liberation[n]Army adores her.",
+   "en": "It's as if an angel had descended onto the[n]battlefield. Every soldier in our Liberation[n]Army adores her.",
    "at": [
     "1882",
     "18BA"
@@ -1217,7 +1217,7 @@
    "speaker": "解放軍兵士グリアティス",
    "box": "dialogue",
    "jp": "……い、いや、それはね……[n]……実は、地下通路の掃除をしているんだよ、[n]はっはっは！",
-   "en": "...W-well, you see... ...The truth is, I'm cleaning[n]the underground passage. Ha ha ha!",
+   "en": "...W-well, you see... The truth is, I'm cleaning the[n]underground passage. Ha ha ha!",
    "at": [
     "1E04",
     "1E2A",
@@ -1668,7 +1668,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "今はフェアルードを支配する[n]ランドールが率いる帝国軍が[n]動き出す気配はない。",
-   "en": "There is no sign so far[n]that Randall's Imperial[n]army, which rules Fairoud,[n]is about to move.",
+   "en": "There is no sign so far that[n]the Imperial army led by[n]Randall, who rules Fairoud, is[n]about to move.",
    "at": [
     "2824",
     "284A",
@@ -1699,7 +1699,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "……まあ、余計な戦いで戦力を[n]失いたくない我々としても、[n]今の状況は好都合。",
-   "en": "...Well, we do not want to lose[n]troops in needless battles[n]either, so this suits us well.",
+   "en": "Well, we do not want to[n]lose troops in needless[n]battles ourselves, so this[n]suits us well.",
    "at": [
     "28C7",
     "28EF",
@@ -2693,7 +2693,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…俺たちも行くよ！",
-   "en": "...We're going too!",
+   "en": "We're going too!",
    "at": [
     "3CAC"
    ],
@@ -3426,7 +3426,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うん、わかってるよ、[n]アークランドさん！",
-   "en": "Yeah, I know, Arkland-san!",
+   "en": "Yeah, you got it, Arkland-san!",
    "at": [
     "4A98",
     "4AB8"
@@ -3455,7 +3455,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "君達は不思議な力を[n]持っている。[n]誰もが君たちの一挙一動に[n]勇気づけられるのだ。",
-   "en": "You all have a mysterious[n]power. Your every little move[n]gives everyone courage.",
+   "en": "You all have a mysterious[n]power. Your every move gives[n]everyone courage.",
    "at": [
     "4B70",
     "4B8E",
@@ -3550,7 +3550,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…よかったですね、[n]アークランドさん！！",
-   "en": "...Isn't it wonderful,[n]Arkland-san!!",
+   "en": "Isn't it wonderful,[n]Arkland-san!!",
    "at": [
     "4DE0",
     "4DFE"

@@ -135,7 +135,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…よし、[n]逃げるぞみんな！",
-   "en": "...Okay, everyone, run for it!",
+   "en": "Okay, everyone, run for it!",
    "at": [
     "0EEC",
     "0F00"
@@ -191,7 +191,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…セディ、[n]兵士達が追って来たぜ！！",
-   "en": "...Sedon, the soldiers are[n]comin' after us!!",
+   "en": "Sedon, the soldiers are comin'[n]after us!!",
    "at": [
     "104A",
     "1060"

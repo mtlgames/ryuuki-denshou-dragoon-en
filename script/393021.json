@@ -785,7 +785,7 @@
    "speaker": "アブファルド",
    "box": "dialogue",
    "jp": "[!0]　…夢再現マクラ",
-   "en": "[!0]　...a dream pillow",
+   "en": "[!0]　...a dream-replay pillow",
    "at": [
     "1A24"
    ],
@@ -1061,7 +1061,7 @@
    "speaker": "銃器屋店主アブファルド",
    "box": "dialogue",
    "jp": "…よし、合格だ。[n]さあお兄さん、どれが欲しいんだい？",
-   "en": "...All right, you pass. Now then, my good man,[n]which one do you want?",
+   "en": "...All right, you pass. Now then, young man, which[n]one do you want?",
    "at": [
     "1EF0",
     "1F0C"
@@ -1090,7 +1090,7 @@
    "speaker": "銃器屋店主アブファルド",
    "box": "dialogue",
    "jp": "買いづらくてすまんな。[n]でもそれだけのことはあるだろう？[n]また来いや。",
-   "en": "Sorry to make it such a chore to buy from me.[n]But it was worth it, wasn't it? Come again.",
+   "en": "Sorry to make it such a chore to buy from me.[n]But it's worth it, isn't it? Come again.",
    "at": [
     "1FE4",
     "2006",
@@ -1149,7 +1149,7 @@
    "speaker": "カルロス",
    "box": "dialogue",
    "jp": "こいつをブッぱなしたら[n]さぞかし快感だろうねぇ！！",
-   "en": "Just think how good it'd feel to let one of these[n]babies rip!!",
+   "en": "Just think how good it'd feel to let this[n]baby rip!!",
    "at": [
     "21B2",
     "21D4"

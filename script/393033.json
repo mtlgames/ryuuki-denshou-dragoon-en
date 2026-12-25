@@ -48,7 +48,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "……………！！！！",
-   "en": "......!!!!",
+   "en": "......!!!",
    "at": [
     "01BB"
    ],
@@ -75,7 +75,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "…貴様たち、[n]生きておったのか。",
-   "en": "You... So you were still alive.",
+   "en": "You... So you survived.",
    "at": [
     "04CA",
     "04E2"
@@ -628,7 +628,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "……えっ！？",
-   "en": "......Huh!?",
+   "en": "...Huh!?",
    "at": [
     "159B"
    ],
@@ -1368,7 +1368,7 @@
    "speaker": "冒険家ガロック",
    "box": "dialogue",
    "jp": "このまま文明が進歩していけば、[n]いずれ天の国にも行けてしまうんじゃないか！？",
-   "en": "If civilization keeps on advancing like this,[n]someday we might even be able to reach the land[n]of heaven!",
+   "en": "If civilization keeps on advancing like this,[n]someday we might even be able to reach the land[n]of heaven!?",
    "at": [
     "2864",
     "288E"
@@ -1396,7 +1396,7 @@
    "speaker": "吟遊詩人ハムレット",
    "box": "dialogue",
    "jp": "ガーナの大釣り橋が真ん中から落ちちゃって、[n]ラファールに帰れなくなってしまった！",
-   "en": "The Great Bridge of Garna has fallen in, right[n]in the middle, and now I can't get back to Rafale!",
+   "en": "The Great Bridge of Garna has collapsed, right[n]in the middle, and now I can't get back to Rafale!",
    "at": [
     "295D",
     "2993"
@@ -2027,7 +2027,7 @@
    "speaker": "黒ずくめの男",
    "box": "dialogue",
    "jp": "…貴様は……",
-   "en": "...You are...",
+   "en": "...You...",
    "at": [
     "39E1"
    ],
@@ -2141,7 +2141,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "闇から闇を渡り、金で[n]人の命を売り買いする[n]殺し屋だ！",
-   "en": "He goes from darkness to[n]darkness, buying and selling[n]people's lives for money. He's[n]an assassin!",
+   "en": "He moves from shadow to[n]shadow, buying and selling[n]people's lives for money. He's[n]an assassin!",
    "at": [
     "3BC3",
     "3BE3",

@@ -18,7 +18,7 @@
    "speaker": "ジズ",
    "box": "dialogue",
    "jp": "…３年前、東の空が真っ赤に燃えたことがあった。[n]大空いっぱい、深紅の炎に包まれたことが…。",
-   "en": "...3 years ago, the eastern sky burned bright[n]red. The whole heavens were wrapped in crimson[n]flame...",
+   "en": "...Three years ago, the eastern sky burned[n]bright red. The whole heavens were wrapped in[n]crimson flame...",
    "at": [
     "00F4",
     "012E"
@@ -338,7 +338,7 @@
    "speaker": "ティリス",
    "box": "dialogue",
    "jp": "……私のささやかな夢が……、２０歳で結婚して、[n]２人の男の子と１人の女の子をつくって、[n]夫と５人で、暖かい家庭を築くというささやかな[n]夢が音をたてて崩れていく……。",
-   "en": "...My modest little dream... To marry at 20, have[n]2 boys and 1 girl, and make a warm home for the[n]5 of us with my husband... My modest little[n]dream is crashing down around me...",
+   "en": "...My modest little dream... To marry at twenty,[n]have two boys and one girl, and make a warm home[n]for the five of us with my husband... My modest[n]little dream is crashing down around me...",
    "at": [
     "0B23",
     "0B5D",
@@ -597,7 +597,7 @@
    "speaker": "男の声",
    "box": "dialogue",
    "jp": "おい、村長はいるかっ！！",
-   "en": "Hey, is the village chief here!!",
+   "en": "Hey, is the village chief here!?",
    "at": [
     "137C"
    ],
@@ -624,7 +624,7 @@
    "speaker": "帝国兵",
    "box": "dialogue",
    "jp": "村長、この村の若い男どもを[n]一刻も早くフェアルード国によこすよう[n]王からの伝令である！",
-   "en": "Village Chief, I bear a message from the King![n]Send the young men of this village to the[n]kingdom of Fairoud without delay!",
+   "en": "Village Chief, I bear a message from the King![n]Send the young men of this village to the[n]Kingdom of Fairoud without delay!",
    "at": [
     "167A",
     "16A0",
@@ -711,7 +711,7 @@
    "speaker": "村長ラウイッド",
    "box": "dialogue",
    "jp": "フェアルード国の兵士じゃ……。[n]奴らは、この村の若い者を軍の兵士にするために[n]国にこさせるよう、要求してきておるのだ。",
-   "en": "Soldiers from the kingdom of Fairoud... They've[n]been demanding that we send them our young[n]people, to make soldiers of them.",
+   "en": "Soldiers from the Kingdom of Fairoud... They've[n]been demanding that we send them our young[n]people, to make soldiers of them.",
    "at": [
     "1B43",
     "1B6D",
@@ -1026,7 +1026,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "……大丈夫、だって私たちに[n]とってこんなのいつもの[n]ことよ。",
-   "en": "...It's all right. For us, this is[n]just business as usual.",
+   "en": "It's all right. For us, this is[n]just another day.",
    "at": [
     "235E",
     "2384",
@@ -2366,7 +2366,7 @@
    "speaker": "村長ラウイッド",
    "box": "dialogue",
    "jp": "…今はシルバとバブレート君のおかげで、[n]奴らもうかつには手が出せん。[n]しかし、奴らだっていつまでも黙っては[n]おらんだろう。",
-   "en": "...For now, thanks to Silva and Bubbrett-kun,[n]even they can't lay a hand on us so easily. But[n]they won't sit quiet forever.",
+   "en": "For now, thanks to Silva and Bubbrett-kun,[n]they can't lay a hand on us so easily. But they[n]won't sit quiet forever.",
    "at": [
     "4844",
     "4876",
@@ -2823,7 +2823,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…なるほど！[n]元を叩けばこの村が襲われる[n]こともなくなるってわけか。",
-   "en": "...I see! Strike at the root,[n]and the attacks on the village[n]stop too.",
+   "en": "I see! Strike at the root, and[n]the attacks on the village[n]stop for good.",
    "at": [
     "54AB",
     "54C3",
@@ -2939,7 +2939,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…と言うわけなんだが[n]村長……。",
-   "en": "...So that's how things stand,[n]Village Chief...",
+   "en": "...So that's how things stand,[n]Chief...",
    "at": [
     "57FB",
     "581B"
@@ -2968,7 +2968,7 @@
    "speaker": "村長ラウイッド",
    "box": "dialogue",
    "jp": "不思議なものじゃ。君たちの瞳に見つめられると、[n]なぜか君たちなら我々を助けてくれるという気に[n]なってくる……。",
-   "en": "Strange, it is. When you young folk look at me[n]with those eyes, I somehow start to feel you[n]really will save us...",
+   "en": "A strange thing, this. When you young folk look[n]at me with those eyes, I somehow start to feel[n]you really will save us...",
    "at": [
     "58BE",
     "58F8",
@@ -2999,7 +2999,7 @@
    "speaker": "村長ラウイッド",
    "box": "dialogue",
    "jp": "……わかった、この村の未来は君たちに[n]託すことにする。[n]頼んだぞ、セディ君、シルバ、バブレート。",
-   "en": "...Very well. I shall place the future of this[n]village in your hands. We're counting on you,[n]Sedon-kun, Silva, Bubbrett.",
+   "en": "...Very well. I shall entrust the future of this[n]village to you. I'm counting on you, Sedon-kun,[n]Silva, Bubbrett.",
    "at": [
     "59D9",
     "5A09",
@@ -3030,7 +3030,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "ありがとう村長、[n]必ず山賊どもを倒してくるよ！",
-   "en": "Thank you, Village Chief.[n]We'll beat those bandits, no[n]matter what!",
+   "en": "Thank you, Chief. We'll beat[n]those bandits, no matter what!",
    "at": [
     "5A8A",
     "5AA6"

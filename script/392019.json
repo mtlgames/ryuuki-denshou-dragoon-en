@@ -19,7 +19,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…すみません、僕たち、[n]アークランドさんという方に[n]会いたいんですけど…。",
-   "en": "...Excuse me, sir. We'd like to[n]see somebody called[n]Arkland-san...",
+   "en": "...Excuse me, sir. We'd like to[n]see someone named[n]Arkland-san...",
    "at": [
     "00BF",
     "00E1",
@@ -175,7 +175,7 @@
    "speaker": "執事ガモン",
    "box": "dialogue",
    "jp": "それでこそ、私が見込んだ[n]男というものデスね……。",
-   "en": "That is the man I took you[n]for, YES...?",
+   "en": "That is the man I saw in[n]you, YES...",
    "at": [
     "0446",
     "046A"
@@ -262,7 +262,7 @@
    "speaker": "召使いラーミィ",
    "box": "dialogue",
    "jp": "ああ、忙しい、忙しい！[n]早く晩餐会の用意をしないと、[n]アークランド様が戻られてしまうわ！",
-   "en": "Oh, I'm so busy, so busy! I must get the banquet[n]ready quickly, or Arkland-sama will be back!",
+   "en": "Oh, I'm so busy, so busy! I must get the banquet[n]ready before Arkland-sama gets back!",
    "at": [
     "0741",
     "0763",
@@ -1713,7 +1713,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "お、お前たちは…！？",
-   "en": "Y-you people...!?",
+   "en": "Y-you...!?",
    "at": [
     "2BAE"
    ],
@@ -1860,7 +1860,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "また貴様らかっ！",
-   "en": "You people again!?",
+   "en": "You again!?",
    "at": [
     "2EE4"
    ],
@@ -2892,7 +2892,7 @@
    "speaker": "魔獣アークランド",
    "box": "dialogue",
    "jp": "ぐぎゃわわわわわーーっ！",
-   "en": "Gugyawawawawaaah!",
+   "en": "Graaaaawrgh!",
    "at": [
     "48B1"
    ],
@@ -3033,7 +3033,7 @@
    "speaker": "魔獣アークランド",
    "box": "dialogue",
    "jp": "ぐぎゃおおおおおぉーっ！",
-   "en": "Gugyaooooooh!",
+   "en": "Grooooaaargh!",
    "at": [
     "4BF5"
    ],
@@ -3085,7 +3085,7 @@
    "speaker": "警備兵２",
    "box": "dialogue",
    "jp": "[!4][#70]うわわわわぁ……、[n]逃げろっ！！",
-   "en": "[!4][#70]Uwawawawaaah... Run for it!!",
+   "en": "[!4][#70]Waaaah... Run for it!!",
    "at": [
     "4E33",
     "4E4E"
@@ -3143,7 +3143,7 @@
    "speaker": "警備兵",
    "box": "dialogue",
    "jp": "うわあああああぁっ！！！",
-   "en": "Uwaaaaaaah!!!",
+   "en": "Aaaaaagh!!!",
    "at": [
     "51C4"
    ],
@@ -3290,7 +3290,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "ぐぎゃああああっ……！！！",
-   "en": "Gugyaaaaaah...!!!",
+   "en": "Gyaaaaaargh...!!!",
    "at": [
     "566A"
    ],

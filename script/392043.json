@@ -418,7 +418,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…ねぇ、セディ。",
-   "en": "...Say, Sedon.",
+   "en": "Hey, Sedon.",
    "at": [
     "126E"
    ],
@@ -623,7 +623,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "・・・ねぇ、セディって私たちがこの広い世界でどうして出会えたのかって考えたことある？",
-   "en": "...Say, Sedon, have you ever wondered how the[n]two of us came to meet, in this whole wide world?",
+   "en": "Hey, Sedon, have you ever wondered how the two[n]of us came to meet, in this whole wide world?",
    "at": [
     "15AC"
    ],
@@ -762,7 +762,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "・・・ねぇ、セディ・・・。",
-   "en": "...Say, Sedon...",
+   "en": "...Hey, Sedon...",
    "at": [
     "17DF"
    ],
@@ -843,7 +843,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・なんだっ！！",
-   "en": "...What's that!!",
+   "en": "What's that!?",
    "at": [
     "18F5"
    ],
@@ -913,7 +913,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…あの地平線が燃えていた日に[n]南の方から飛んでいった[n]飛空船……。",
-   "en": "...It's the airship that came[n]flying from the south, on the[n]day the horizon was burning...",
+   "en": "...An airship like the ones that[n]came flying from the south, on[n]the day the horizon was[n]burning...",
    "at": [
     "1BF9",
     "1C21",
@@ -1520,7 +1520,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "………………っ！！",
-   "en": ".........!!",
+   "en": "...!!",
    "at": [
     "2A77"
    ],

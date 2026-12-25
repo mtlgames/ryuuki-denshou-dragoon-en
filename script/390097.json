@@ -610,7 +610,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]実行してもよろしいですか？",
-   "en": "[!0][#70]Carry it out?",
+   "en": "[!0][#70]Proceed with this?",
    "at": [
     "27A1"
    ],
@@ -885,7 +885,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[#60]マヒ　[;]",
-   "en": "[#60]Paralyzed　[;]",
+   "en": "[#60]Paralysis　[;]",
    "at": [
     "3124"
    ],
@@ -1314,7 +1314,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[#60]麻痺[;]",
-   "en": "[#60]Paralyzed [;]",
+   "en": "[#60]Paralysis [;]",
    "at": [
     "35A8"
    ],

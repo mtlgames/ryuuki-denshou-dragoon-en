@@ -425,7 +425,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "ぐぎゃおおおおおおーっ！！",
-   "en": "Gugyaoooooooh!!",
+   "en": "Grooooaaaaargh!!",
    "at": [
     "09A3"
    ],
@@ -653,7 +653,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "私は誰も傷つけたくない…[n]だからもう私を……[n]私を怒らせないで……！",
-   "en": "I do not want to hurt[n]anyone... So please, do not...[n]do not make me angry any[n]more...!",
+   "en": "I do not want to hurt[n]anyone... So please, do not...[n]do not make me angry...!",
    "at": [
     "114D",
     "1171",
@@ -746,7 +746,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "ぐぎゃあああああぁっ！！",
-   "en": "Gugyaaaaaaah!!",
+   "en": "Gyaaaaaaargh!!",
    "at": [
     "13A3"
    ],
@@ -889,7 +889,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "うぎゃあああああぁっ！",
-   "en": "Ugyaaaaaaah!",
+   "en": "Gyaaaaaaah!",
    "at": [
     "1F32"
    ],
@@ -1312,7 +1312,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "そういえばガモンの奴も[n]見あたらないな…。",
-   "en": "Come to think of it, I don't see[n]that Gamon anywhere, either...",
+   "en": "Come to think of it, I don't see[n]Gamon anywhere, either...",
    "at": [
     "2F95",
     "2FB7"
@@ -1912,7 +1912,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "あっ、……セディさん、[n]レインさん。[n]それにミレムさん達も…！",
-   "en": "Oh... Sedon-san, Layne-san.[n]And Mirem-san and the[n]others, too...!",
+   "en": "Oh... Sedon-san,[n]Layne-san. And Mirem-san[n]and Tapp, too...!",
    "at": [
     "3E14",
     "3E36",
@@ -1943,7 +1943,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "……みなさんご一緒だという[n]ことはミレムさん達を無事[n]助けられたのですね？",
-   "en": "If you are all here together,[n]then you were able to save[n]Mirem-san and the others?",
+   "en": "If you are all here together,[n]then you were able to save[n]Mirem-san and Tapp?",
    "at": [
     "3EA3",
     "3EC9",
@@ -2542,7 +2542,7 @@
    "speaker": "アークランド",
    "box": "dialogue",
    "jp": "……世の中そんなに[n]都合良くいくもんじゃない…。",
-   "en": "...The world is not so[n]convenient as that...",
+   "en": "...Life doesn't work out that[n]neatly...",
    "at": [
     "4C2B",
     "4C49"
@@ -2742,7 +2742,7 @@
    "speaker": "ミレム",
    "box": "dialogue",
    "jp": "もう一度前を向いて、[n]アーク……。",
-   "en": "Look ahead of you once[n]more, Ark...",
+   "en": "Look forward once more, Ark...",
    "at": [
     "5088",
     "50A8"
@@ -3082,7 +3082,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "だからここは俺が体を張って[n]奴等をくい止める。",
-   "en": "That's why I'm going to put my[n]body on the line and hold[n]them here.",
+   "en": "That's why I'm going to put[n]myself on the line and hold[n]them here.",
    "at": [
     "5D1A",
     "5D40"

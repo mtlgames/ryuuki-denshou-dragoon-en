@@ -47,7 +47,7 @@
    "speaker": "係官バーニャ",
    "box": "dialogue",
    "jp": "ご希望の方は書類に必要事項をお書きになって、[n]窓口まで提出してください。",
-   "en": "If you wish to travel, please fill in the[n]required items on the form and hand it in at[n]the window.",
+   "en": "If you wish to travel, please fill in the[n]required fields on the form and hand it in at[n]the window.",
    "at": [
     "021C",
     "0254"
@@ -189,7 +189,7 @@
    "speaker": "ガーディン",
    "box": "dialogue",
    "jp": "……私はまだ夢を捨てたくない！[n]どうしても機械技師になりたいんだ！",
-   "en": "...I'm not ready to give up my dream! I want to be[n]a machine engineer, no matter what!",
+   "en": "I'm not ready to give up my dream! I want to be a[n]mechanical engineer, no matter what!",
    "at": [
     "0694",
     "06BE"
@@ -1352,7 +1352,7 @@
    "speaker": "駐在兵隊長バーンウェイン",
    "box": "dialogue",
    "jp": "こっちも仕事があるでの。[n]そうそう君達のことばかり考えてもおれん。[n]もう少し時間をおいて来ておくれ。",
-   "en": "I've got my own work to do, you know. I can't[n]spend all my time thinking about you children.[n]Give it a little longer, then come back.",
+   "en": "I've got my own work to do, you know. I can't[n]spend all my time thinking about you kids. Give[n]it a little longer, then come back.",
    "at": [
     "2990",
     "29B4",
@@ -1534,7 +1534,7 @@
    "speaker": "駐在兵隊長バーンウェイン",
    "box": "dialogue",
    "jp": "……しかし、それ以上に問題なのは……",
-   "en": "...But there's an even bigger problem...",
+   "en": "...But the even bigger problem is...",
    "at": [
     "2FCE"
    ],
@@ -2371,7 +2371,7 @@
    "speaker": "エニー",
    "box": "dialogue",
    "jp": "お姉ちゃん、きっとエニーのこと嫌いなんだわ。[n]ぐすっ、ぐすっ……。",
-   "en": "I bet Big Sis hates Annie. Sniff, sniff...",
+   "en": "I bet Big Sis hates Annie. *Sniff, sniff*...",
    "at": [
     "4A86",
     "4ABE"
@@ -2400,7 +2400,7 @@
    "speaker": "エニー",
    "box": "dialogue",
    "jp": "ぐすっ……。[n]あのね、リンゴをくれないのは[n]ナーバお姉ちゃんじゃないよ……。",
-   "en": "*Sniff*... Um, it's not Big Sis Narva who won't[n]give me apples...",
+   "en": "Sniff... Um, it's not Big Sis Narva who won't give[n]me apples...",
    "at": [
     "4B6E",
     "4B86",
@@ -2431,7 +2431,7 @@
    "speaker": "エニー",
    "box": "dialogue",
    "jp": "お外にいる、バンダナを巻いたお姉ちゃんなの。[n]ぐすっ、ぐすっ……。",
-   "en": "It's the big girl outside, the one with the[n]bandana. *Sniff, sniff*...",
+   "en": "It's the big girl outside, the one with the[n]bandana. Sniff, sniff...",
    "at": [
     "4C5F",
     "4C97"
@@ -2460,7 +2460,7 @@
    "speaker": "エニー",
    "box": "dialogue",
    "jp": "ぐすん、ぐすん……。",
-   "en": "*Sob*... *sob*...",
+   "en": "Sob... sob...",
    "at": [
     "4D42"
    ],
@@ -2753,7 +2753,7 @@
    "speaker": "道具屋ナーバス",
    "box": "dialogue",
    "jp": "きっとうちで買っておいてよかったって思う時が[n]来るわよ。わたしが保証する。",
-   "en": "The time will come when you'll be glad you bought[n]it here. I guarantee it.",
+   "en": "The time will come when you'll be glad you shopped[n]here. I guarantee it.",
    "at": [
     "568F",
     "56C7"

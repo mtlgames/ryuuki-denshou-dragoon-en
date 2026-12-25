@@ -453,7 +453,7 @@
    "speaker": "バンデル",
    "box": "dialogue",
    "jp": "それがこうして再び宿屋として開業することが[n]できる日が来るとはなぁ。[n]ワシは嬉しくて、嬉しくて…。",
-   "en": "And now the day's come when I can open up as an[n]inn again. I'm so happy, I just... I just...",
+   "en": "I never thought I'd see the day we could open[n]this place as an inn again. I'm so happy, I just...[n]I just...",
    "at": [
     "0FC2",
     "0FF8",
@@ -1307,7 +1307,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "もっと肩の力を抜いて、[n]気を楽にしてくれればいい。",
-   "en": "Just relax your shoulders and[n]put yourself at ease.",
+   "en": "Just loosen up and put[n]yourself at ease.",
    "at": [
     "2EFA",
     "2F1C"
@@ -2170,7 +2170,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "安心しなさい、[n]きっと我々も協力できる。[n]そうすれば君の故郷も[n]すぐ見つかるだろう。",
-   "en": "Rest assured, I am sure we can[n]help you. Then your home will[n]soon be found.",
+   "en": "Rest assured, I am certain we[n]can help you. Then your home[n]will soon be found.",
    "at": [
     "4862",
     "487C",
@@ -2346,7 +2346,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "３階の奥の部屋を使ってください。[n]宿泊料は私が払っておきましたので[n]遠慮せずどうぞ。",
-   "en": "Please use the room at the far end of the third[n]floor. I have paid for your stay, so do not[n]hesitate.",
+   "en": "Please use the room at the far end of the third[n]floor. I have paid for your stay, so please make[n]yourselves at home.",
    "at": [
     "66BF",
     "66EB",
@@ -2982,7 +2982,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ミリィ、ミュウも[n]疲れてるみたいだし、[n]少し休もうか？",
-   "en": "Millie, May looks tired too.[n]Shall we rest a little?",
+   "en": "Millie, May looks tired too.[n]Should we rest for a bit?",
    "at": [
     "8055",
     "8071",
@@ -3220,7 +3220,7 @@
    "speaker": "秘書キートン",
    "box": "dialogue",
    "jp": "首相に御用がお有りなら[n]まず第一秘書のこの私を通してもらえますかな？",
-   "en": "If you have business with the Prime Minister,[n]you will go through me, his First Secretary,[n]first, hmm?",
+   "en": "If you have business with the Prime[n]Minister, you will go through me, his First[n]Secretary, hmm?",
    "at": [
     "890C",
     "892E"
@@ -3814,7 +3814,7 @@
    "speaker": "エリーナ",
    "box": "dialogue",
    "jp": "これからは、しっかりトキめくようにしなさいね。[n]お姉さんとのお・や・く・そ・くよ！",
-   "en": "From now on, you make sure that heart of yours[n]flutters. That's a pro-mise with your Big Sis!",
+   "en": "From now on, you make sure that heart of[n]yours flutters. That's a p-r-o-m-i-s-e with[n]your Big Sis!",
    "at": [
     "9993",
     "99CD"
@@ -3933,7 +3933,7 @@
    "speaker": "エリーナ",
    "box": "dialogue",
    "jp": "それほど人を愛するということは、[n]強大なエネルギーなのです。",
-   "en": "That's how mighty an energy it is to love[n]someone.",
+   "en": "Loving someone really is that mighty a force.",
    "at": [
     "9D1B",
     "9D47"
@@ -4134,7 +4134,7 @@
    "speaker": "テディ",
    "box": "dialogue",
    "jp": "大切なお客様にあんな奴らが使ったベッドで[n]お休み頂くことなんてできないわ！",
-   "en": "I can't have our precious guests sleeping in[n]beds that lot has used!",
+   "en": "I can't have our valued guests sleeping in beds[n]that lot has used!",
    "at": [
     "A315",
     "A349"
@@ -4349,7 +4349,7 @@
    "speaker": "冒険者ラーディ",
    "box": "dialogue",
    "jp": "そうか、まさかとは思ったが、[n]やはり君達のような女子供が旅人なわけないか…。",
-   "en": "I see. I did wonder, but of course a bunch of[n]women and children like you wouldn't be[n]travelers...",
+   "en": "I see. I did wonder, but of course women and[n]children like you wouldn't be travelers...",
    "at": [
     "AA61",
     "AA89"
@@ -4497,7 +4497,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…あっ、わかりました。",
-   "en": "...Oh, all right.",
+   "en": "...Oh, yes, sir.",
    "at": [
     "B182"
    ],
@@ -4610,7 +4610,7 @@
    "speaker": "兵士セデュン",
    "box": "dialogue",
    "jp": "…しかし限られた者が密室で政治を行うことで、[n]結果的に国は彼らの野望を叶えるための[n]道具となってしまった。",
-   "en": "...But with a select few doing politics behind[n]closed doors, the country ended up as a tool for[n]fulfilling their ambitions.",
+   "en": "...But with a select few conducting politics[n]behind closed doors, the country ended up as a[n]tool for fulfilling their ambitions.",
    "at": [
     "B570",
     "B5A8",
@@ -4817,7 +4817,7 @@
    "speaker": "兵士ベイン",
    "box": "dialogue",
    "jp": "奴はウェルディーンという名の魔導都市から[n]追放された魔導師で、世界の到るところで[n]詐欺を重ねては人の金や地位を奪っていた[n]大悪党だそうだ。",
-   "en": "They say he's a mage banished from a city of[n]magic called Weldeen, a real villain who went all[n]over the world swindling people out of their[n]money and rank.",
+   "en": "They say he's a mage banished from a city of[n]magic called Weldeen, a real villain who went all[n]over the world swindling people out of their[n]money and status.",
    "at": [
     "BC83",
     "BCB7",

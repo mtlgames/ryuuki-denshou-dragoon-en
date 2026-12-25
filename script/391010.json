@@ -268,7 +268,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……だれだっ！！？",
-   "en": "...Who's there!?",
+   "en": "Who's there!?",
    "at": [
     "0ACF"
    ],
@@ -294,7 +294,7 @@
    "speaker": "盗賊１",
    "box": "dialogue",
    "jp": "……おっ、こいつらガキのくせになかなかいい[n]ナリしてやがるな。",
-   "en": "...Oho, these brats are dressed up pretty fancy[n]for their age.",
+   "en": "Oho, they're dressed up pretty fancy for a[n]bunch of brats.",
    "at": [
     "0DB7",
     "0DED"
@@ -464,7 +464,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……うわっ、盗賊だっ！！[n]どうしよう、レイン、ミュウ！",
-   "en": "...Whoa, thieves!! What do we[n]do, Layne, May!?",
+   "en": "Whoa, thieves!! What do we do,[n]Layne, May!?",
    "at": [
     "135A",
     "137E"
@@ -633,7 +633,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "……私たちも、[n]助太刀してやるよ。",
-   "en": "...We'll back you up.",
+   "en": "We'll back you up.",
    "at": [
     "1C72",
     "1C8C"
@@ -688,7 +688,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "君たちは……",
-   "en": "You're the ones who...",
+   "en": "You two are...",
    "at": [
     "1D8E"
    ],
@@ -804,7 +804,7 @@
    "speaker": "気の強そうな娘",
    "box": "dialogue",
    "jp": "……んなことしねぇよ！！",
-   "en": "...We'd never do that!!",
+   "en": "We'd never do that!!",
    "at": [
     "1FC4"
    ],
@@ -862,7 +862,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……うん、お願いするよ、[n]お姉さんっ！！",
-   "en": "...Yes, please help us, miss!!",
+   "en": "Yes, please help us, miss!!",
    "at": [
     "20E4",
     "2108"
@@ -1094,7 +1094,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……助かったよ、[n]リリス、バブ！",
-   "en": "...You saved us, Lilith, Bubb!",
+   "en": "You saved us, Lilith, Bubb!",
    "at": [
     "2BD1",
     "2BED"
@@ -1867,7 +1867,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "……さあ行こうか、[n]王都ラファールに！",
-   "en": "...Now let's get going, to the[n]royal capital, Rafale!",
+   "en": "Now let's get going, to the[n]royal capital, Rafale!",
    "at": [
     "3B1F",
     "3B3D"
@@ -2095,7 +2095,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "……！！！！",
-   "en": "...!!!!",
+   "en": "...!!!",
    "at": [
     "3FA7"
    ],
@@ -2658,7 +2658,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "……。[n]別にあんたには関係ないだろ。",
-   "en": "... That's got nothing to do[n]with you.",
+   "en": "...That's got nothing to do[n]with you.",
    "at": [
     "5001",
     "5013"

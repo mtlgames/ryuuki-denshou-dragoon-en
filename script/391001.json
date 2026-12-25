@@ -589,7 +589,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "これでお兄ちゃん、百人力！[n]よかったねっ！！",
-   "en": "Now you've got the strength[n]of a hundred, Big Brother![n]Lucky you!!",
+   "en": "Now you've got the strength of[n]a hundred men, Big Brother![n]Lucky you!!",
    "at": [
     "151E",
     "1544"
@@ -763,7 +763,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "それよりも３人力を合わせて、[n]ミュウさんの故郷を探しに[n]レッツゴー！！",
-   "en": "Never mind that! The three of[n]us team up and find May-san's[n]home! Let's go!!",
+   "en": "Never mind that! The three of[n]us will team up and find[n]May-san's home! Let's go!!",
    "at": [
     "17D4",
     "17FC",
@@ -848,7 +848,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "・・・はぁ、[n]まさか、ミリィがいっしょに来ることになるなんてなぁ・・・[<]",
-   "en": "Haah... I can't believe Millie ended up coming[n]along with us...[<]",
+   "en": "*Sigh*... I can't believe Millie ended up coming[n]along with us...[<]",
    "at": [
     "1CA6",
     "1CBE"
@@ -876,7 +876,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "・・・ふふふっ。[<]",
-   "en": "Hee hee hee.[<]",
+   "en": "Hee hee.[<]",
    "at": [
     "1D32"
    ],

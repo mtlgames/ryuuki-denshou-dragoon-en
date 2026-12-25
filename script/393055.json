@@ -403,7 +403,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "ああ…、[n]残念ながら２人とも…。",
-   "en": "Yes... Both of them, I'm[n]afraid...",
+   "en": "Yes... Both of them,[n]unfortunately...",
    "at": [
     "091F",
     "0933"
@@ -1045,7 +1045,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……！！！！",
-   "en": "...!!!!",
+   "en": "...!!!",
    "at": [
     "18E4"
    ],
@@ -1186,7 +1186,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "恐怖と悲しみの日々が続き、[n]村人の心は荒んで[n]しまっている…。",
-   "en": "Day after day of fear and[n]grief has left the villagers'[n]hearts bitter and savage...",
+   "en": "Day after day of fear and[n]grief has left the villagers'[n]hearts bitter and hardened...",
    "at": [
     "1FE2",
     "2008",
@@ -1567,7 +1567,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "もし蒼い目の竜様の怒りにふれるような[n]ことがあれば、それこそ村そのものを[n]失うことになりかねない…！",
-   "en": "And should we anger the great Blue-Eyed[n]Dragon, we could well lose the very village[n]itself...!",
+   "en": "And should we anger the great Blue-Eyed[n]Dragon, we could well lose the village itself...!",
    "at": [
     "310E",
     "313E",
@@ -1961,7 +1961,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "…必ずシルバを止めてくれ。[n]この村の為にも、そして娘の為にも…。[n]頼んだぞ、旅の人…。",
-   "en": "Stop Silva, whatever it takes. For the sake of[n]this village, and for my daughter's sake... I am[n]counting on you, travelers...",
+   "en": "You must stop Silva. For the sake of this[n]village, and for my daughter's sake... I am[n]counting on you, travelers...",
    "at": [
     "39FD",
     "3A23",
@@ -2281,7 +2281,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "毎日城下町で社会勉強を[n]していた成果という奴かな。",
-   "en": "Guess it paid off, going down[n]to the castle town every day[n]to study society.",
+   "en": "Guess it paid off, going[n]down to the castle town[n]every day to learn how the[n]real world works.",
    "at": [
     "4024",
     "4046"

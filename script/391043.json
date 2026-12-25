@@ -73,7 +73,7 @@
    "speaker": "ディン",
    "box": "dialogue",
    "jp": "城の中に工場まであるとは、[n]この城はどこまで[n]バケモノなんだ！",
-   "en": "They've even got a factory[n]inside the castle? How big a[n]monster is this thing!?",
+   "en": "They've even got a factory[n]inside the castle? Just how[n]much of a damn monster is[n]this thing!?",
    "at": [
     "0362",
     "0388",
@@ -367,7 +367,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "ましてや、この世界を自分の[n]手中に収めようなど言語道断！",
-   "en": "And to seek to hold this world[n]in your own hands is[n]unforgivable!",
+   "en": "And to seek to claim this[n]world for yourself is[n]unforgivable!",
    "at": [
     "15C0",
     "15E6"
@@ -578,7 +578,7 @@
    "speaker": "メル",
    "box": "dialogue",
    "jp": "…地の民は我々と違い、[n]常にその存在、そして力を[n]大きく飛躍していく…。",
-   "en": "Unlike us, the people of the[n]earth are always leaping[n]ahead, in what they are and in[n]strength...",
+   "en": "Unlike us, the people of the[n]earth are always making great[n]leaps, in both their being and[n]their strength...",
    "at": [
     "201F",
     "2041",

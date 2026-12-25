@@ -990,7 +990,7 @@
    "speaker": "アートネル",
    "box": "dialogue",
    "jp": "たひかに私、恋人いないし、[n]結婚できるかどうかもわからないわよ……",
-   "en": "Shertainly, I've got no shweetheart, an' I dunno[n]if I'll ever get married at all...",
+   "en": "Shure, I've got no shweetheart, an' I dunno if[n]I'll ever get married at all...",
    "at": [
     "1E97",
     "1EBD"
@@ -1217,7 +1217,7 @@
    "speaker": "ビスタ",
    "box": "dialogue",
    "jp": "……卑劣な魔法使いどもめ！[n]私の視界に入ったが最後、３人まとめて[n]お縄をちょうだいしてくれるでござる！",
-   "en": "...Foul sorcerers! Once I lay eyes on them, I'll[n]clap all three in irons together, forsooth!",
+   "en": "...Foul sorcerers! Once I lay eyes on them, I[n]shall clap all three in irons at once, forsooth!",
    "at": [
     "24AF",
     "24D5",
@@ -1248,7 +1248,7 @@
    "speaker": "ビスタ",
    "box": "dialogue",
    "jp": "……そして賞金の３００００ジェルは[n]この正義の剣士、ビスタ様がもらうでござるよ！",
-   "en": "...And the reward of 30000 gel shall go to me,[n]Vista-sama, swordsman of justice, forsooth!",
+   "en": "...And the reward of 30,000 gel shall go to me,[n]Vista-sama, swordsman of justice, forsooth!",
    "at": [
     "25BA",
     "25E8"
@@ -1589,7 +1589,7 @@
    "speaker": "アーミィ",
    "box": "dialogue",
    "jp": "それにあまり美味しくはないけど食べる事も[n]できるし、昔の冒険者達は冒険の必需品として[n]白ドングリを持ち歩いていたほどなのよ。",
-   "en": "You can eat them too, though they don't taste[n]very nice. Adventurers of old always carried[n]white acorns as a must for the road.",
+   "en": "You can eat them too, though they don't taste[n]very nice. Adventurers of old never set out on[n]the road without white acorns.",
    "at": [
     "3227",
     "325B",

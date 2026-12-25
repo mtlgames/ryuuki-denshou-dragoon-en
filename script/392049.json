@@ -986,7 +986,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…お、美味ひい！！",
-   "en": "...D-delicioush!!",
+   "en": "D-delicioush!!",
    "at": [
     "1E68"
    ],
@@ -1042,7 +1042,7 @@
    "speaker": "酒場主人ジュエル",
    "box": "dialogue",
    "jp": "お兄さんみたいにカッコイイ戦士様なら[n]いつでも大歓迎よっ。",
-   "en": "A good-looking warrior like you is always more[n]than welcome, handsome.",
+   "en": "A handsome warrior like you is always more than[n]welcome.",
    "at": [
     "1FF6",
     "2026"
@@ -1251,7 +1251,7 @@
    "speaker": "アートネル",
    "box": "dialogue",
    "jp": "ソルフォルスの人達は、一生懸命戦ってくれて[n]いますけど、それでも帝国の容赦ない攻撃から[n]町を守るのが精一杯。[n]城を取り戻すなんて、夢のまた夢ですわ。",
-   "en": "The Solfors are fighting for all they are worth,[n]but it's all they can do to protect the towns[n]from the Empire's merciless attacks. Taking back[n]a castle is no more than a dream.",
+   "en": "The Solfors are fighting for all they are worth,[n]but it's all they can do to protect the towns[n]from the Empire's merciless attacks. Taking back[n]the castle is an impossible dream.",
    "at": [
     "26B5",
     "26EB",
@@ -1284,7 +1284,7 @@
    "speaker": "アートネル",
    "box": "dialogue",
    "jp": "…こんな時代の中では私達の未来なんか[n]ないも同然、明日、命があるかすらわかりません。",
-   "en": "...In times like these, we as good as have no[n]future. We cannot even be sure we'll be alive[n]tomorrow.",
+   "en": "In times like these, we might as well have no[n]future. We cannot even be sure we'll be alive[n]tomorrow.",
    "at": [
     "27FC",
     "282C"
@@ -1693,7 +1693,7 @@
    "speaker": "解放軍兵士エイル",
    "box": "dialogue",
    "jp": "解放軍の奴らはみんな心にそう誓い、[n]この辛い戦いに挑んでいるんだ…。",
-   "en": "Everyone in the Liberation Army has sworn that[n]in his heart, and that's how we face this bitter[n]fight...",
+   "en": "Everyone in the Liberation Army has sworn that[n]in their hearts, and that's how we face this[n]bitter fight...",
    "at": [
     "3546",
     "3574"
@@ -1898,7 +1898,7 @@
    "speaker": "ディディ",
    "box": "dialogue",
    "jp": "…いったいどこに行っちゃったんだろ……。",
-   "en": "...Where in the world did she go...?",
+   "en": "Where could she have gone...?",
    "at": [
     "3BBB"
    ],

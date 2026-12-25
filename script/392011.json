@@ -1667,7 +1667,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "いいからっ！[n]こんな、わからず屋に[n]頼んでも無駄だよ！",
-   "en": "It's fine! There's no use asking[n]somebody this pigheaded!",
+   "en": "Just come on! There's no use[n]asking somebody this[n]pigheaded!",
    "at": [
     "287F",
     "2897",
@@ -2286,7 +2286,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "朝食なら心配しなくても母さん[n]ちゃんと準備しておきますから[n]しっかり練習してらっしゃい。",
-   "en": "Don't worry about breakfast,[n]Mother will have it ready for[n]you. Now go and train hard.",
+   "en": "Don't worry about breakfast,[n]I'll have it ready for you. Now[n]go and train hard.",
    "at": [
     "37B6",
     "37DE",
@@ -2622,7 +2622,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "セディ、決してミュウさんに[n]悲しい思いをさせてはだめよ。",
-   "en": "Sedon, you must never let[n]May-san be sad.",
+   "en": "Sedon, you must never make[n]May-san sad.",
    "at": [
     "3EEC",
     "3F12"
@@ -2905,7 +2905,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "母さん、セディが立派に[n]成長して、この村に戻って[n]来る日を、いつまでも待ってる[n]からね。",
-   "en": "Mother will always be[n]waiting for the day you come[n]back to this village, all[n]grown up, Sedon.",
+   "en": "I'll always be waiting for the[n]day you come back to this[n]village, all grown up, Sedon.",
    "at": [
     "4491",
     "44B3",
@@ -2965,7 +2965,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "母さん、セディが立派に[n]成長してこの村に戻って[n]来る日を、いつまでも[n]待ってるからね。",
-   "en": "Mother will always be[n]waiting for the day you come[n]back to this village, all[n]grown up, Sedon.",
+   "en": "I'll always be waiting for the[n]day you come back to this[n]village, all grown up, Sedon.",
    "at": [
     "45D6",
     "45F8",
@@ -3274,7 +3274,7 @@
    "speaker": "グレック",
    "box": "dialogue",
    "jp": "…ま、まぁ[n]今後とも、よろしゅう頼むわ。",
-   "en": "W-well, uh... right pleased to make yer[n]acquaintance, miss.",
+   "en": "W-well, uh... right pleased to make your[n]acquaintance, miss.",
    "at": [
     "4D48",
     "4D5E"
@@ -3568,7 +3568,7 @@
    "speaker": "ジル村長",
    "box": "dialogue",
    "jp": "セディももう１５になるのか…。[n]…しかし今でも目を閉じれば、[n]お前さんの幼き頃の姿が浮かんでくるわい。",
-   "en": "So you'll be 15 already, Sedon... And yet, when[n]I close my eyes, I can still see you as a wee[n]little lad...",
+   "en": "So you're turning 15 already, Sedon... And yet,[n]when I close my eyes, I can still see you as a[n]little boy...",
    "at": [
     "546E",
     "5498",
@@ -4014,7 +4014,7 @@
    "speaker": "ジル村長",
    "box": "dialogue",
    "jp": "「やがてヒトは鉄の服をまとい大地を蹴る。",
-   "en": "\"Man shall don iron garb and kick off the earth,",
+   "en": "\"Man shall don iron garb and spurn the earth,",
    "at": [
     "6014"
    ],
@@ -4277,7 +4277,7 @@
    "speaker": "マッシュ",
    "box": "dialogue",
    "jp": "おや、セディ君、やっと帰ってきたか。[n]それにしてもお前さん、[n]なかなかやるじゃないか。",
-   "en": "Well now, Sedon-kun, home at last. I must say,[n]you're quite the fellow, aren't you!",
+   "en": "Well now, Sedon-kun, home at last. I must say,[n]you're quite something, aren't you!",
    "at": [
     "6793",
     "67C3",
@@ -4453,7 +4453,7 @@
    "speaker": "マッシュ",
    "box": "dialogue",
    "jp": "わしも若い頃にはよく、親に黙って冒険に出かけ、[n]帰ってきては大目玉をくらったものよ。",
-   "en": "When I was young, I often went off on adventures[n]without telling my folks, and caught it hot when[n]I came home.",
+   "en": "When I was young, I often went off on adventures[n]without telling my folks, and got a real earful[n]when I came home.",
    "at": [
     "6CC5",
     "6CFF"
@@ -4676,7 +4676,7 @@
    "speaker": "セルディオ",
    "box": "dialogue",
    "jp": "真面目だけが取り柄かと思ってたら、[n]たった一晩で、夜遊びと女遊びをいっぺんに[n]覚えてくるなんてな。",
-   "en": "Here I thought being serious was all you were[n]good for, and in one single night you go and[n]learn partying and womanizing both.",
+   "en": "Here I thought being serious was all you were[n]good for, and in one single night you go and[n]pick up staying out late and chasing girls.",
    "at": [
     "72A2",
     "72D0",
@@ -4833,7 +4833,7 @@
    "speaker": "コール",
    "box": "dialogue",
    "jp": "それにしても、ここはとても美しい村ですね。[n]広大で優美な自然に、それを覆う純白の雪景色。",
-   "en": "I must say, this is a truly beautiful village.[n]Such vast and graceful nature, all covered in[n]pure white snow.",
+   "en": "I must say, this is a truly beautiful village.[n]Such sweeping, graceful scenery, all covered in[n]pure white snow.",
    "at": [
     "773D",
     "7773"
@@ -5445,7 +5445,7 @@
    "speaker": "ビネル",
    "box": "dialogue",
    "jp": "…ふぅ、今日も寒いのぉ。[n]こりゃ、本格的な冬がくる前触れかのぉ。",
-   "en": "Phew, it's cold again today. This must be a sign[n]that the real winter's on its way, eh?",
+   "en": "Brrr, it's cold again today. This must be a sign[n]that the real winter's on its way, eh?",
    "at": [
     "8972",
     "8996"
@@ -6077,7 +6077,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…えっ…？[n]…ええ……。",
-   "en": "Huh...? Y-yes...",
+   "en": "Oh...? Y-yes...",
    "at": [
     "9F6A",
     "9F80"
@@ -6162,7 +6162,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "[>]わわわわっ！[<]",
-   "en": "[>]Waaaaah![<]",
+   "en": "[>]W-w-w-whoa![<]",
    "at": [
     "A808"
    ],

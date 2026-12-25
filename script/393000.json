@@ -729,7 +729,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "……諦めよう、セディ……。",
-   "en": "Let's give it up, Sedon...",
+   "en": "Let's forget it, Sedon...",
    "at": [
     "3EFC"
    ],
@@ -816,7 +816,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "これなら私らが、[n]敵の目を引きつける[n]必要もないみたいね。",
-   "en": "Looks like we won't even need[n]to draw the enemy's eyes.",
+   "en": "Looks like we won't even need[n]to draw the enemy's attention.",
    "at": [
     "4744",
     "4760",

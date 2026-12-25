@@ -19,7 +19,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…すごい森に入っちまったな。[n]昼間だってのに真っ暗だ。",
-   "en": "...This is some forest we've[n]walked into. It's the middle of[n]the day and it's pitch-dark.",
+   "en": "This is some forest we've[n]walked into. It's the middle of[n]the day and it's pitch-dark.",
    "at": [
     "05AC",
     "05D4"
@@ -79,7 +79,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ねぇレイン、リリス、[n]この森、空気が冷たくて、[n]気味が悪いよ。",
-   "en": "...Hey, Layne, Lilith, the[n]air's so cold in this[n]forest. It's creepy.",
+   "en": "Hey, Layne, Lilith, the[n]air's so cold in this[n]forest. It's creepy.",
    "at": [
     "0726",
     "0748",
@@ -110,7 +110,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…こんな所で止まってないで、[n]早く先に行こうよ…。",
-   "en": "...Let's not stop in a place[n]like this. Let's hurry on[n]ahead...",
+   "en": "Let's not stop in a place like[n]this. Let's hurry on ahead...",
    "at": [
     "07B7",
     "07DF"
@@ -139,7 +139,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…そうだな、先を急ごうか。",
-   "en": "...Good idea. Let's get going.",
+   "en": "Good idea. Let's get going.",
    "at": [
     "0862"
    ],
@@ -192,7 +192,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "うひゃっ！！！",
-   "en": "Eeyah!!!",
+   "en": "Yikes!!!",
    "at": [
     "09FF"
    ],
@@ -219,7 +219,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…オークの鳴き声！？",
-   "en": "...Was that an orc!?",
+   "en": "Was that an orc!?",
    "at": [
     "0A7C"
    ],
@@ -246,7 +246,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…オーク？[n]なんだ、そりゃ！？",
-   "en": "...An orc? What the heck[n]is that!?",
+   "en": "An orc? What the heck[n]is that!?",
    "at": [
     "0B49",
     "0B5F"
@@ -364,7 +364,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…まずいな。[n]もしここで襲われたら、[n]この人数で戦っても[n]勝てるかどうか…。",
-   "en": "...This is bad. If they attack[n]us here, I'm not sure we could[n]win with just the few of us...",
+   "en": "This is bad. If they attack us[n]here, I'm not sure we could win[n]with just the few of us...",
    "at": [
     "0D53",
     "0D6B",
@@ -484,7 +484,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…急ごう、みんな。[n]あんなのを相手にしてたら[n]命がいくつあっても足りない！",
-   "en": "...Let's hurry, everyone. Take[n]on something like that and[n]we'll need more than one[n]life apiece!",
+   "en": "Let's hurry, everyone. Take[n]on something like that and[n]we'll need more than one[n]life apiece!",
    "at": [
     "0FD3",
     "0FF1",
@@ -705,7 +705,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…リリスッ！[n]森の中に魔物がっ！！",
-   "en": "...Lilith! There are monsters in[n]the forest!!",
+   "en": "Lilith! There are monsters in[n]the forest!!",
    "at": [
     "1C51",
     "1C69"
@@ -821,7 +821,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…しまったっ！[n]ここはオークの巣[n]だったのか！",
-   "en": "...Damn it! We walked right into[n]an orc den!",
+   "en": "Damn it! We walked right into an[n]orc den!",
    "at": [
     "1FD4",
     "1FEE",
@@ -879,7 +879,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…どうする、リリスッ！",
-   "en": "...What do we do, Lilith!?",
+   "en": "What do we do, Lilith!?",
    "at": [
     "21C2"
    ],
@@ -906,7 +906,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…セディ、レイン、[n]魔物との戦闘経験は？",
-   "en": "...Sedon, Layne, you two ever[n]fought monsters before?",
+   "en": "Sedon, Layne, you two ever[n]fought monsters before?",
    "at": [
     "2215",
     "2233"
@@ -1022,7 +1022,7 @@
    "speaker": "女性の声",
    "box": "dialogue",
    "jp": "大丈夫か、君たち！！",
-   "en": "Are you all right, all of you!?",
+   "en": "Are you people all right!?",
    "at": [
     "2459"
    ],
@@ -1088,7 +1088,7 @@
    "speaker": "色黒の少女",
    "box": "dialogue",
    "jp": "・・・大丈夫かい、君たち！？",
-   "en": "...Are you all right, all of you!?",
+   "en": "...Are you people all right!?",
    "at": [
     "273D"
    ],
@@ -1115,7 +1115,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・君は！？",
-   "en": "...Who are you!?",
+   "en": "Who are you!?",
    "at": [
     "2793"
    ],
@@ -1341,7 +1341,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "・・・それより今そっちに行く。[n]ちょっと待っててくれ！",
-   "en": "...Never mind that, I'm coming over to you.[n]Wait there!",
+   "en": "Never mind that, I'm coming over to you.[n]Wait there!",
    "at": [
     "2B1D",
     "2B47"
@@ -1383,7 +1383,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…さすがにここら辺は[n]オークの数が多いな。",
-   "en": "...There really are a lot of[n]orcs around here.",
+   "en": "There really are a lot of orcs[n]around here.",
    "at": [
     "30B2",
     "30D2"
@@ -1441,7 +1441,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…誰があんたひとりに[n]任せるって言った？",
-   "en": "...Who said we'd leave it[n]all to you?",
+   "en": "Who said we'd leave it[n]all to you?",
    "at": [
     "31BE",
     "31DE"
@@ -1470,7 +1470,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…君たち戦えるのか？",
-   "en": "...Can you people fight?",
+   "en": "Can you people fight?",
    "at": [
     "32D0"
    ],
@@ -1524,7 +1524,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "こんな化け物くらい、[n]ランドールやアークの[n]おっさんに比べりゃ[n]赤子同然さ。",
-   "en": "Next to Randall or that old man[n]Ark, freaks like these are[n]just babies.",
+   "en": "Next to Randall or that old man[n]Ark, freaks like these are[n]helpless as babies.",
    "at": [
     "339E",
     "33BE",
@@ -1671,7 +1671,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "よし、わかった！[n]それじゃ一緒に戦おう！",
-   "en": "Good. Understood! Then we[n]fight together!",
+   "en": "All right, understood! Then we[n]fight together!",
    "at": [
     "363D",
     "3659"
@@ -1757,7 +1757,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…助かったよ、[n]シルバ。",
-   "en": "...You saved us, Silva.",
+   "en": "You saved us, Silva.",
    "at": [
     "3D2C",
     "3D46"
@@ -1815,7 +1815,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…別に礼なんていいさ。",
-   "en": "...No need to thank me.",
+   "en": "No need to thank me.",
    "at": [
     "3E30"
    ],
@@ -1842,7 +1842,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…それよりこれ以上、[n]この森に深入りしない[n]ほうがいい。",
-   "en": "...More important, you[n]shouldn't go any deeper into[n]this forest.",
+   "en": "More important, you[n]shouldn't go any deeper into[n]this forest.",
    "at": [
     "3EB5",
     "3ED5",
@@ -1873,7 +1873,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…悪いことは言わないから、[n]さっさと引き返しな…。",
-   "en": "...Take my advice. Turn back,[n]and be quick about it...",
+   "en": "Take my advice. Turn back, and[n]be quick about it...",
    "at": [
     "3F3E",
     "3F64"

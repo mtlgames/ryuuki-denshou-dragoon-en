@@ -447,7 +447,7 @@
    "speaker": "チンピラ１",
    "box": "dialogue",
    "jp": "その４６億年って言ったら、[n]まだこの地は誕生して……",
-   "en": "4.6 billion years ago, this land would've only[n]just been bo...",
+   "en": "4.6 billion years ago, this land would've only[n]just been born...",
    "at": [
     "1BFE",
     "1C24"
@@ -522,7 +522,7 @@
    "speaker": "ヨネーン",
    "box": "dialogue",
    "jp": "ここは城塞都市ハイラッド。[n]かつては産業都市と呼ばれたこの街も、[n]今では解放組織ソルフォルスの本部として、[n]都市一丸となって帝国と戦っているんだ。",
-   "en": "This is the fortress city of Hailad. They once[n]called it an industrial city, but now it's the[n]headquarters of the Solfors, and the whole city[n]is fighting the Empire as one.",
+   "en": "This is the fortress city of Hailad. Once called[n]an industrial city, it's now the headquarters of[n]the Solfors liberation movement, and the whole[n]city is fighting the Empire as one.",
    "at": [
     "2185",
     "21AB",
@@ -940,7 +940,7 @@
    "speaker": "ジューン",
    "box": "dialogue",
    "jp": "３年前に僕たちが研究し、そして開発したもの。[n]あれはやはりこの地上に争いをもたらす、[n]呪われた代物だった。",
-   "en": "The thing we researched and developed three[n]years ago... It was a cursed thing after all, one[n]that brings war to this earth.",
+   "en": "What we researched and developed three years[n]ago... It was a cursed thing after all, one that[n]brings war to this earth.",
    "at": [
     "2ED5",
     "2F0D",
@@ -1435,7 +1435,7 @@
    "speaker": "オウエン",
    "box": "dialogue",
    "jp": "……悲劇は起こった。[n]ラファール国家、建国１００周年記念祭の日に…。",
-   "en": "...Tragedy struck. On the very day of the[n]festival for the 100th anniversary of Rafale's[n]founding...",
+   "en": "...Tragedy struck. On the very day of Rafale's[n]100th Founding Festival...",
    "at": [
     "4007",
     "4027"
@@ -1493,7 +1493,7 @@
    "speaker": "オウエン",
    "box": "dialogue",
    "jp": "…こんなことが……！！[n]こんなことが許されていいのか！？…なあっ！！[n]若者よ、ワシに教えてはくれぬかっ！！",
-   "en": "...How can this...!! How can this be allowed to[n]happen!? ...Well!? You're young, won't you tell an[n]old man that!!",
+   "en": "...How can this...!! How can this be allowed to[n]happen!? ...Well!? You're young, lad, so tell this[n]old man!!",
    "at": [
     "41DD",
     "41FF",
@@ -1555,7 +1555,7 @@
    "speaker": "デイビア",
    "box": "dialogue",
    "jp": "街の外では、我が都市の落城を狙う[n]帝国の犬どもがつねに目を光らしている。",
-   "en": "Outside, the Empire's dogs are always on the[n]lookout, waiting for the day our city falls.",
+   "en": "Outside, the Empire's dogs are always on the[n]lookout, waiting to bring our city down.",
    "at": [
     "4411",
     "443D"
@@ -1970,7 +1970,7 @@
    "speaker": "解放軍兵士ガディアス",
    "box": "dialogue",
    "jp": "獅子身中の虫というわけではないが、[n]まず我々の心がひとつにならねば、[n]とうてい帝国に勝てなどしない。",
-   "en": "I won't go so far as to say we're nursing vipers[n]in our bosom, but unless our hearts are one[n]first, we can never hope to beat the Empire.",
+   "en": "I won't go so far as to say we're nursing vipers[n]in our bosom, but unless we first stand united,[n]we can never hope to beat the Empire.",
    "at": [
     "51B3",
     "51E1",
@@ -2060,7 +2060,7 @@
    "speaker": "解放軍兵士エディン",
    "box": "dialogue",
    "jp": "しかし、それは彼らが望んでしたことではない。[n]すべて己の私腹をこやすために国をも売った、[n]元ハイラッドテクニクス社長、ベレト個人の[n]責任なのだ。",
-   "en": "But it was never what they wanted. The blame is[n]Beretto's alone, the former president of Hailad[n]Technics, who sold out even his country to line[n]his own pockets.",
+   "en": "But it was never what they wanted. The blame[n]lies solely with Beretto, the former president[n]of Hailad Technics, who sold out even his[n]country to line his own pockets.",
    "at": [
     "54EA",
     "5522",
@@ -2121,7 +2121,7 @@
    "speaker": "ラビオン",
    "box": "dialogue",
    "jp": "ベンディ博士のおかげで思ったよりも早く、[n]本格的な飛行動力システムの開発が終わりそうだ。",
-   "en": "Thanks to Dr. Bendy, it looks like we'll finish[n]developing a full-scale flight power system[n]sooner than we thought.",
+   "en": "Thanks to Dr. Bendy, it looks like we'll finish[n]developing a full-scale flight propulsion system[n]sooner than we thought.",
    "at": [
     "5730",
     "5764"
@@ -2468,7 +2468,7 @@
    "speaker": "ミーナ",
    "box": "dialogue",
    "jp": "みんな朝から無精ひげぼーぼーだし、同じ服を[n]何日も着ている人はいるし、夜中や休日でも[n]なんだかいっぱい人がいるみたいだし……。",
-   "en": "They're all covered in stubble from the morning[n]on, some wear the same clothes for days, and[n]there always seem to be lots of them in there,[n]even at midnight and on days off...",
+   "en": "They're all covered in stubble first thing in[n]the morning, some wear the same clothes for[n]days, and there always seem to be lots of them[n]in there, even at midnight and on days off...",
    "at": [
     "6378",
     "63AE",
@@ -3197,7 +3197,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ああ、私たちにとって[n]こうして生きて再会[n]できたことが最高の[n]幸せだな。",
-   "en": "Yeah. For us, being alive to[n]meet again like this is the[n]greatest happiness there is.",
+   "en": "Yeah. For us, nothing beats[n]being alive to meet again[n]like this.",
    "at": [
     "7A31",
     "7A53",
@@ -3444,7 +3444,7 @@
    "speaker": "ハイラッドタイムズ　",
    "box": "dialogue",
    "jp": "[!0][#60]ベレト社長自殺！汚職事件の責任は誰に！？",
-   "en": "[!0][#60]President Beretto Kills Himself! Who Will Answer[n]for the Bribery Scandal!?",
+   "en": "[!0][#60]President Beretto Kills Himself! Who Will Answer[n]for the Corruption Scandal!?",
    "at": [
     "8A51"
    ],
@@ -3635,7 +3635,7 @@
    "speaker": "ハイラッドスキャンダル　",
    "box": "dialogue",
    "jp": "[!0]取材を通しての意見を述べさせてもらえば、",
-   "en": "[!0]If I may give my own view after this inquiry,",
+   "en": "[!0]If I may give my own view from my reporting,",
    "at": [
     "921F"
    ],

@@ -1003,7 +1003,7 @@
    "speaker": "船員バギー",
    "box": "dialogue",
    "jp": "ぶつ、ぶつ、ぶつ……[n]こちとら朝から荷の積み降ろしをしてるってのに、[n]アークランドさん、応援もよこしてくんねぇ。",
-   "en": "Grumble, grumble... Here I am unloadin' cargo[n]since mornin', and that Arkland-san won't even[n]send me a hand.",
+   "en": "Grumble, grumble... Here I've been loadin' and[n]unloadin' cargo since mornin', and Arkland-san[n]won't even send me a hand.",
    "at": [
     "1B4B",
     "1B6B",
@@ -1269,7 +1269,7 @@
    "speaker": "エレン",
    "box": "dialogue",
    "jp": "だってお金なんて所詮、欲深い人間の手によって[n]作られた価値観でしかないでしょ？",
-   "en": "After all, money is only a value made up by[n]greedy human hands, isn't it?",
+   "en": "After all, money is only a measure of worth made[n]up by greedy human hands, isn't it?",
    "at": [
     "240C",
     "2444"
@@ -1658,7 +1658,7 @@
    "speaker": "リーン",
    "box": "dialogue",
    "jp": "……せっせ、せっせ！[n]ひさしぶりのタマゴ料理ですものね、[n]腕によりをかけて、美味しいオムライスを[n]つくらなくっちゃ。",
-   "en": "...Busy, busy! It's been so long since we had[n]eggs. I'll have to pull out all the stops and make[n]a really tasty omelet rice.",
+   "en": "Busy, busy! It's been so long since we had eggs.[n]I'll have to pull out all the stops and make a[n]really tasty omelet rice.",
    "at": [
     "3111",
     "3131",
@@ -1869,7 +1869,7 @@
    "speaker": "ガーナ",
    "box": "dialogue",
    "jp": "毎日美味しいタマゴが食べられるのは、[n]アークランド様のおかげ。[n]これはアークランド様に永遠の忠誠を[n]誓った者だけに与えられた特権ですわ。",
-   "en": "We eat delicious eggs every day, all thanks to[n]Arkland-sama. It's a privilege for those who've[n]sworn him their eternal loyalty.",
+   "en": "We eat delicious eggs every day, all thanks to[n]Arkland-sama. It's a privilege granted only to[n]those who've sworn him their eternal loyalty.",
    "at": [
     "37FB",
     "382B",
@@ -2166,7 +2166,7 @@
    "speaker": "料理長カッポ",
    "box": "dialogue",
    "jp": "うう……考えただけでも冷や汗が出てくる……。[n]よし、今日は材料選びから気合いを[n]いれなくては！",
-   "en": "Urgh... Just thinking about it brings me out in a[n]cold sweat... Right! Today I go all out, starting[n]with the ingredients!",
+   "en": "Urgh... Just thinking about it makes me break out[n]in a cold sweat... Right! Today I go all out,[n]starting with the ingredients!",
    "at": [
     "41F8",
     "4230",
@@ -2989,7 +2989,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "ああ、[n]ミュウ、ミリィ！！",
-   "en": "Right. May, Millie!!",
+   "en": "Right. Thanks, May, Millie!!",
    "at": [
     "5A89",
     "5A9B"
@@ -3783,7 +3783,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "…ん……？[n]お兄ちゃんが[n]どうかしたの？",
-   "en": "Huh...? What about Big[n]Brother?",
+   "en": "Mm...? What about Big Brother?",
    "at": [
     "7480",
     "7496",

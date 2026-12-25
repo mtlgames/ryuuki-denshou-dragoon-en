@@ -62,7 +62,7 @@
    "speaker": "衛兵カチュアル",
    "box": "dialogue",
    "jp": "城下で暮らす民衆の中には、この平和な世の中に、[n]我々のような戦いをするための集団はいらないと[n]考えている者もいます。",
-   "en": "Some of the people in the town below think that,[n]in a world at peace, there's no need for a band[n]of fighters like us.",
+   "en": "Some of the people in the town below think that,[n]in a world at peace, there's no need for a[n]fighting force like us.",
    "at": [
     "0346",
     "0380",
@@ -532,7 +532,7 @@
    "speaker": "衛兵ディベット",
    "box": "dialogue",
    "jp": "これはこれはレイン王子ッ！[n]王妃様がお待ちであります、[n]どうぞお城の中へっ！",
-   "en": "Well, well, if it isn't Prince Layne! Her[n]Majesty the Queen is waiting for you.[n]Please, go right in!",
+   "en": "Why, Prince Layne! Her Majesty the Queen is[n]waiting for you. Please, go right in!",
    "at": [
     "1306",
     "132C",
@@ -704,7 +704,7 @@
    "speaker": "衛兵サントス",
    "box": "dialogue",
    "jp": "いや、実はね、水堀の点検をしている最中に、[n]母さんの形見のペンダントを堀の中に[n]落としちゃったんだ…。",
-   "en": "Well, you see, while I was inspecting the moat, I[n]dropped my mother's pendant into it, the one she[n]left me when she died...",
+   "en": "Well, you see, while I was inspecting the[n]moat, I dropped my late mother's keepsake[n]pendant into it...",
    "at": [
     "1808",
     "183E",
@@ -851,7 +851,7 @@
    "speaker": "ミリィ",
    "box": "dialogue",
    "jp": "でも、ミリィ達が来た[n]からにはもう大丈夫！",
-   "en": "But now that Millie and[n]friends are here, it's gonna[n]be okay!",
+   "en": "But now that Millie and the[n]others are here, it's gonna[n]be okay!",
    "at": [
     "1B7D",
     "1B9D"
@@ -2370,7 +2370,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……………。[n]……変なミリィ。",
-   "en": "...... ...You're acting[n]weird, Millie.",
+   "en": "...You're acting weird, Millie.",
    "at": [
     "4CD0",
     "4CE8"
@@ -2722,7 +2722,7 @@
    "speaker": "衛兵サントス",
    "box": "dialogue",
    "jp": "…私は３年前のあの夜、この場所で王子が[n]ランドールに与する一味に追われる少年達を助け[n]そしてこの国を出たあの日から信じていました。",
-   "en": "...I've believed it since that night three years[n]ago, when you saved those children here from[n]Randall's gang and left this country, my prince.",
+   "en": "...I have believed, ever since that night[n]three years ago when you saved those[n]children here from Randall's faction and left[n]this country, my prince.",
    "at": [
     "5E99",
     "5ECB",

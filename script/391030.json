@@ -48,7 +48,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "どうやらここを登らないと[n]どこにも行けないみたいだな。",
-   "en": "Looks like we can't get[n]anywhere without climbing[n]up here.",
+   "en": "Looks like we can't get[n]anywhere without climbing[n]this path.",
    "at": [
     "034E",
     "0372"
@@ -187,7 +187,7 @@
    "speaker": "謎の兵士２",
    "box": "dialogue",
    "jp": "我々の姿を見られた以上、生きては還すな！[n]確実にしとめるぞっ！",
-   "en": "They've seen us, so they can't be allowed to live![n]Make sure you finish them off!",
+   "en": "They've seen us, so don't let them leave alive![n]Make sure you finish them off!",
    "at": [
     "0BDF",
     "0C13"
@@ -540,7 +540,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "でもそれはおかしいよ！[n]だってガルバードは１０年前の[n]戦争で破れてすべての戦いを[n]放棄したんだろ？",
-   "en": "But that's strange! Galbard[n]lost the war 10 years ago and[n]gave up all fighting, right?",
+   "en": "But that's strange! Galbard[n]lost the war ten years ago and[n]gave up all fighting, right?",
    "at": [
     "1DDC",
     "1DFE",

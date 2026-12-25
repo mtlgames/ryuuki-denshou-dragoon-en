@@ -633,7 +633,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "くっくっく、[n]ここまで来るのに３年もの[n]月日をかけてしまったが、[n]それだけの価値はあった。",
-   "en": "Heh heh heh. It cost me 3 long[n]years to come this far, but it[n]was well worth it.",
+   "en": "Heh heh heh. It cost me three[n]long years to come this far,[n]but it was well worth it.",
    "at": [
     "274D",
     "2765",
@@ -666,7 +666,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "マーシュの奴が揃えたあの鉄の[n]兵団があれば、ラファールとい[n]えど、陥落は必至。",
-   "en": "With that iron legion that[n]fellow Marsh has[n]assembled, even Rafale is[n]certain to fall.",
+   "en": "With the iron legion Marsh has[n]assembled, even Rafale is[n]certain to fall.",
    "at": [
     "2806",
     "282E",
@@ -728,7 +728,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…ランドールッ！",
-   "en": "...Randall!",
+   "en": "Randall!",
    "at": [
     "2C02"
    ],
@@ -991,7 +991,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "…なんだって！",
-   "en": "...What!?",
+   "en": "What!?",
    "at": [
     "3155"
    ],
@@ -1437,7 +1437,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "…おっとっ！",
-   "en": "...Whoops!",
+   "en": "Whoops!",
    "at": [
     "3E25"
    ],
@@ -1607,7 +1607,7 @@
    "speaker": "ランドール",
    "box": "dialogue",
    "jp": "それじゃ私は失礼しますよ。[n]この後行われる殺戮ショーを[n]楽しみたいのでね。",
-   "en": "Now, if you will excuse me. I[n]wish to enjoy the slaughter[n]show that is about to begin.",
+   "en": "Now, if you will excuse me. I[n]wish to enjoy the spectacle[n]of slaughter that is about[n]to begin.",
    "at": [
     "467D",
     "46A3",
@@ -1667,7 +1667,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…待てっ、[n]ランドール！！",
-   "en": "...Wait, Randall!!",
+   "en": "Wait, Randall!!",
    "at": [
     "4B8E",
     "4BA4"

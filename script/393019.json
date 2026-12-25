@@ -179,7 +179,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "[!4]　　時として、その出逢いが悲しみを産むこともある・・・",
-   "en": "[!4]　　　At times, such a meeting may give birth to sorrow...",
+   "en": "[!4]　　　At times, a meeting may give birth to sorrow...",
    "at": [
     "061D"
    ],
@@ -1596,7 +1596,7 @@
    "speaker": "冒険者ヘイン",
    "box": "dialogue",
    "jp": "攻撃重視で先制攻撃をかければ、[n]無傷で戦闘に勝利できるかもしれないが、[n]もし失敗したら、それにともなう危険は大きい。",
-   "en": "If I focus on offense and strike first, I might[n]win the fight without a scratch. But if that[n]fails, the danger that comes with it is great.",
+   "en": "If I focus on offense and strike first, I might[n]win the fight without a scratch. But if that[n]fails, the risk is huge.",
    "at": [
     "3283",
     "32AD",
@@ -2461,7 +2461,7 @@
    "speaker": "老医バダック",
    "box": "dialogue",
    "jp": "…医者の仕事はメルに任せて、わしは趣味の[n]読書でもしながら余生を愉しむとするかのぉ…。",
-   "en": "Perhaps I'll leave the doctoring to Mel, and[n]enjoy the rest of my days with my hobby, a good[n]book, eh...?",
+   "en": "Perhaps I'll leave the doctoring to Mel,[n]and enjoy the rest of my days with a good[n]book, eh...?",
    "at": [
     "4992",
     "49C6"
@@ -3006,7 +3006,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…でも、セディのやつ、[n]なんで他人のためにあそこまで[n]真剣になれるんだろうな…？",
-   "en": "But that Sedon... How come he[n]gets so serious over some[n]stranger...?",
+   "en": "But man, Sedon... How come he[n]gets so serious over some[n]stranger...?",
    "at": [
     "6F49",
     "6F6B",
@@ -3268,7 +3268,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…そ、そんなこと、[n]あるわけないじゃない！！",
-   "en": "D-don't be silly, of course[n]I don't!!",
+   "en": "N-no way! Of course I don't!!",
    "at": [
     "739E",
     "73BC"

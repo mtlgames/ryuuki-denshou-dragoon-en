@@ -33,7 +33,21 @@ def offsets(job):
     fid, d, texts = job
     table = vm.entries(d)
     new = insert.rebuild(d, texts) if texts else d
-    old = [i.text[0] for _, i in sorted(vm.walk(d).items()) if i.text]
+    code = vm.walk(d)
+    texted = [(at, i.text[0]) for at, i in sorted(code.items()) if i.text]
+    at_of = {text: at for at, text in texted}
+    ats = {at_of[int(e["at"][0], 16)]: [int(a, 16) for a in e["at"]] for e, _ in texts}
+    # a box's English may have more or fewer rows and style strings than the Japanese
+    spans = insert.plan(d, code, texts)
+    kept = [(at, o) for at, o in texted if not any(a <= at < b for a, b, _ in spans)]
+    for a, _, items in spans:
+        row = 0
+        for _, text in items:
+            if text is None:
+                row += 1
+            else:
+                kept.append((a, ats[a][min(row, len(ats[a]) - 1)]))
+    old = [o for _, o in sorted(kept, key=lambda x: x[0])]  # stable: rows of one box keep their order
     built = [i.text[0] for _, i in sorted(vm.walk(new, table).items()) if i.text]
     assert len(old) == len(built), fid
     return fid, dict(zip(built, old)), windows.windows(d)
@@ -42,16 +56,22 @@ def offsets(job):
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--out", default="work/qa/boxes")
+    p.add_argument("--english", action="store_true", help="the tour ran build/dragoon_en.cue")
     a = p.parse_args()
-    built = (ROOT / "build/marker.json").stat().st_mtime  # older logs and shots are of another disc
+    disc_file = "build/dragoon_en.cue" if a.english else "build/marker.json"
+    built = (ROOT / disc_file).stat().st_mtime  # older logs and shots are of another disc
     logs = {f.parent.name: f.read_text(encoding="utf-8", errors="replace") for f in (ROOT / a.out).glob("*/log.txt")
             if f.stat().st_mtime > built}
     rows = [(scene, *map(int, (m[1],)), int(m[2], 16), *(int(m[k]) for k in range(3, 10)))
             for scene, log in logs.items() for m in TEXT.finditer(log)]
     fids = {file_id(r[1]) for r in rows}
     scripts, entries = extract.scripts(), {e["id"]: e for es in build.committed().values() for e in es}
-    texts = {n: [(entries[i], t) for i, t in rows]
-             for n, rows in json.loads((ROOT / "build/marker.json").read_text(encoding="utf-8")).items()}
+    if a.english:
+        texts = {n: [(e, build.fill(e["id"], t)) for e, t in rows]
+                 for n, rows in build.translated(build.committed()).items()}
+    else:
+        texts = {n: [(entries[i], t) for i, t in rows]
+                 for n, rows in json.loads((ROOT / "build/marker.json").read_text(encoding="utf-8")).items()}
     ids = {i: {int(at, 16) for at in e["at"]} for i, e in entries.items()}
     owner = {(i.split(":")[0], at): i for i, ats in ids.items() for at in ats}
     where = boxtext.boxes(build.committed())

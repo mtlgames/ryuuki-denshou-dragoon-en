@@ -361,7 +361,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…えっ、オレと一緒に[n]来ないかって？",
-   "en": "...What? Will I come with you?",
+   "en": "...What? You want me to come[n]with you?",
    "at": [
     "0899",
     "08B9"
@@ -762,7 +762,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…私、[n]何度か夢で見たことがあるの。",
-   "en": "...There's something I've seen[n]in my dreams, many times.",
+   "en": "...There's something I've seen[n]in my dreams a few times.",
    "at": [
     "10EE",
     "1100"
@@ -1050,7 +1050,7 @@
    "speaker": "マリア",
    "box": "dialogue",
    "jp": "…ねぇセディ、[n]外の丘にとっても綺麗な[n]お花が咲いてるのよ！",
-   "en": "...Listen, Sedon, there are[n]such pretty flowers blooming[n]on the hill outside!",
+   "en": "Hey, Sedon, there are such[n]pretty flowers blooming on the[n]hill outside!",
    "at": [
     "1A29",
     "1A43",

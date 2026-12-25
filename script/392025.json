@@ -847,7 +847,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "受け止め続けた私の身体は[n]寿命を終えた朽ち木のように[n]ただ……",
-   "en": "and my body was like a rotten[n]tree at the end of its life. It[n]was all I could do...",
+   "en": "and my body was like a[n]withered tree at the end of[n]its life. It was all I could do...",
    "at": [
     "165C",
     "1680",
@@ -907,7 +907,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "いつしか身体が動かなくなり、意識すらも遠のいていった。",
-   "en": "Before long, my body would no[n]longer move, and even my mind[n]began to slip away.",
+   "en": "Before long, my body would no[n]longer move, and even my[n]senses began to fade.",
    "at": [
     "176A"
    ],
@@ -1348,7 +1348,7 @@
    "speaker": "レイモンド",
    "box": "dialogue",
    "jp": "若さとは何にでも挑戦できる[n]無限の可能性を秘めた宝石に[n]他ならない。",
-   "en": "Youth is nothing less than a[n]jewel. It holds endless[n]possibilities, to take on any[n]challenge.",
+   "en": "Youth is nothing less than a[n]jewel holding endless[n]possibilities to take on any[n]challenge.",
    "at": [
     "2103",
     "2129",
