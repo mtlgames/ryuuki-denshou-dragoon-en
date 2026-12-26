@@ -1823,7 +1823,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "・・・どんなにあなたを好きになっても・・・",
-   "en": "No matter how deeply I come to love you...",
+   "en": "No matter how deeply I love you...",
    "at": [
     "5188"
    ],
@@ -2179,7 +2179,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "彼女を気持ちを・・・",
-   "en": "Her feelings...",
+   "en": "What she feels for you...",
    "at": [
     "60E6"
    ],
@@ -2192,7 +2192,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そして、彼女の言葉を受け止められるのは、[n]おまえしかいないんだぞっ！！",
-   "en": "And her words, too. You're the only one who can[n]accept them!!",
+   "en": "And what she told you. You're the only one who can[n]answer her!!",
    "at": [
     "610B",
     "613F"

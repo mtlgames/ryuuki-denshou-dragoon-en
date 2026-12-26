@@ -738,7 +738,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "…き、君っ！自分の過ちを棚に[n]あげて、ボクの非だけ追求しよ[n]うというのですか！？",
-   "en": "Y-you! You ignore your[n]own mistakes and go[n]after mine alone!?",
+   "en": "Y-you! You overlook your own[n]mistakes and pick mine apart!?",
    "at": [
     "19A9",
     "19D1",
@@ -800,7 +800,7 @@
    "speaker": "ジェノア",
    "box": "dialogue",
    "jp": "いいえっ！ボクは自分で[n]納得いかないことはトコトン[n]追求するタチなんです！",
-   "en": "No! When something doesn't[n]satisfy me, I'm the type who[n]pursues it to the bitter end!",
+   "en": "No! When something doesn't[n]make sense to me, I have[n]to pick it apart to the[n]bitter end!",
    "at": [
     "1B19",
     "1B3B",
@@ -2688,7 +2688,7 @@
    "speaker": "初老の男",
    "box": "dialogue",
    "jp": "…主よ、すべての天罰は[n]この私にお与えなさい。",
-   "en": "O Lord, let all of heaven's punishment fall[n]upon me.",
+   "en": "O Goddess, let all of heaven's punishment fall[n]upon me.",
    "at": [
     "5748",
     "576A"
@@ -2806,7 +2806,7 @@
    "speaker": "初老の男",
    "box": "dialogue",
    "jp": "…主よ、私は人の創りし力を[n]この時代で消滅させるつもりだ…",
-   "en": "O Lord, I mean to wipe out the power that man[n]created, here in this age...",
+   "en": "O Goddess, I mean to wipe out the power that man[n]created, here in this age...",
    "at": [
     "5AA0",
     "5AC6"

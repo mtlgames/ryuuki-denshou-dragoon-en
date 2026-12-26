@@ -447,7 +447,7 @@
    "speaker": "チンピラ１",
    "box": "dialogue",
    "jp": "その４６億年って言ったら、[n]まだこの地は誕生して……",
-   "en": "4.6 billion years ago, this land would've only[n]just been born...",
+   "en": "But 4.6 billion years ago, this land was only[n]just starting to—",
    "at": [
     "1BFE",
     "1C24"
@@ -3197,7 +3197,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…ああ、私たちにとって[n]こうして生きて再会[n]できたことが最高の[n]幸せだな。",
-   "en": "Yeah. For us, nothing beats[n]being alive to meet again[n]like this.",
+   "en": "Yeah. We're alive, and we're[n]together again. Couldn't ask[n]for more than that.",
    "at": [
     "7A31",
     "7A53",

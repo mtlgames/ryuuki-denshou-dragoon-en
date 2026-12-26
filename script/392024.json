@@ -511,7 +511,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "……それじゃ、君たちの出国許可証を[n]見せてもらえるかい。",
-   "en": "...Well then, would you show me your exit[n]permits?",
+   "en": "...Well then, would you show me your exit permit?",
    "at": [
     "1375",
     "13A3"
@@ -569,7 +569,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "……おや、出国許可証を持っておらんのか？[n]それでは船に乗せることはできないな。",
-   "en": "Oh? You've no exit permits, eh? Then I can't[n]take you aboard my ship, I'm afraid.",
+   "en": "Oh? You've no exit permit, eh? Then I can't take[n]you aboard my ship, I'm afraid.",
    "at": [
     "14F5",
     "1529"
@@ -805,7 +805,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "船の出航は明日の夕刻。[n]それまでに許可証をもらってくれば、[n]約束通り、エストリアまで乗せていってあげるよ。",
-   "en": "We sail tomorrow at dusk. Bring me your permits[n]by then, and I'll carry you to Estoria, just as I[n]promised.",
+   "en": "We sail tomorrow at dusk. Bring me your permit[n]by then, and I'll carry you to Estoria, just as I[n]promised.",
    "at": [
     "1BDD",
     "1BFF",
@@ -836,7 +836,7 @@
    "speaker": "船長パウエル",
    "box": "dialogue",
    "jp": "出国許可証は持ってきたかね？",
-   "en": "Have you brought your exit permits, eh?",
+   "en": "Have you brought your exit permit, eh?",
    "at": [
     "1DA6"
    ],

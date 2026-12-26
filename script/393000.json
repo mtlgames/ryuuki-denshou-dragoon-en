@@ -553,7 +553,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…ノベールの町が…！[n]ノベールの町が[n]なくなってるよ！",
-   "en": "The town of Nober...! The town[n]of Nober's gone!",
+   "en": "Nober...! There ain't a thing[n]left of Nober!",
    "at": [
     "3B20",
     "3B40",
@@ -729,7 +729,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "……諦めよう、セディ……。",
-   "en": "Let's forget it, Sedon...",
+   "en": "We'd better move on, Sedon...",
    "at": [
     "3EFC"
    ],

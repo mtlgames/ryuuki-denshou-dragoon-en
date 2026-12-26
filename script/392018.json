@@ -19,7 +19,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "すみません！[n]出国許可証ください！",
-   "en": "Excuse me! Exit[n]permits, please!",
+   "en": "Excuse me! An exit[n]permit, please!",
    "at": [
     "013C",
     "0154"
@@ -47,7 +47,7 @@
    "speaker": "係官デニス",
    "box": "dialogue",
    "jp": "出国許可証かい？",
-   "en": "Exit permits, is it?",
+   "en": "An exit permit, is it?",
    "at": [
     "01F7"
    ],
@@ -360,7 +360,7 @@
    "speaker": "係官デニス",
    "box": "dialogue",
    "jp": "そうかい…でもそれじゃあ、[n]出国許可証は発行できないなぁ。",
-   "en": "I see... But in that case, I can't issue you any[n]exit permits.",
+   "en": "I see... But in that case, I can't issue you an[n]exit permit.",
    "at": [
     "0931",
     "0957"

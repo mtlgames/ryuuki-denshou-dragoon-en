@@ -3006,7 +3006,7 @@
    "speaker": "バブレート",
    "box": "dialogue",
    "jp": "…でも、セディのやつ、[n]なんで他人のためにあそこまで[n]真剣になれるんだろうな…？",
-   "en": "But man, Sedon... How come he[n]gets so serious over some[n]stranger...?",
+   "en": "But man, how come Sedon'll go[n]that far for somebody else...?",
    "at": [
     "6F49",
     "6F6B",
@@ -3037,7 +3037,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…たにん？",
-   "en": "Some stranger?",
+   "en": "Somebody else?",
    "at": [
     "6FEF"
    ],

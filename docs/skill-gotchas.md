@@ -13,3 +13,4 @@ emulator-qa.md: `--var ROUTE` clashes with a driver global like KEYS does; pick 
 emulator-qa.md: with another repo's emulators running, emu.py waits for a slot; that wait counts against pool.py `run_cmd` timeouts, so a tour "times out" scene after scene. Give tours a long timeout.
 emulator-qa.md: a bulk text viewer that replaces a scene's script with a loop of the game's own bytecode (gallery.py) drew 21,105 of 21,171 strings in 27 boots, about 5 minutes.
 platform-ps1.md: Ryuuki Denshou's line-break op only flags the last queued glyph, so after an instant row it can be lost; Japanese rows that fill the window exactly hide it (build.py FILL). Tour the English build and compare row positions, not only WRAP lines.
+emulator-qa.md: PCSX-Redux savestate made mid-box (play.py, one per step) can lose an uploaded glyph, so a resumed shot shows a letter missing; confirm with one continuous emu.py --route-str run from the chapter state before filing it.

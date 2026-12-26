@@ -337,7 +337,7 @@
    "speaker": "男の子",
    "box": "dialogue",
    "jp": "きゃははははっ！！[n]楽しいね、[n]お姉ちゃんたちっ！",
-   "en": "Ahahahaha!! This is fun, isn't[n]it, you two!",
+   "en": "Ahahahaha!! Playing with you[n]big sisters is so much fun!",
    "at": [
     "0BF2",
     "0C10",
@@ -1029,7 +1029,7 @@
    "speaker": "男の子",
    "box": "dialogue",
    "jp": "せっかくお姉ちゃん達と友達になったのに・・・",
-   "en": "I only just made friends with everybody...",
+   "en": "I only just made friends with my big sisters...",
    "at": [
     "1D41"
    ],
@@ -1702,7 +1702,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…それにお前もこいつに[n]捕まって、ひどい目に[n]あったんだろ？",
-   "en": "He carried you off, too. Didn't he do cruel[n]things to you?",
+   "en": "He carried you off, too. Didn't he hurt you?",
    "at": [
     "415E",
     "4180",
@@ -1733,7 +1733,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "…ひどい目になんか[n]あっていません！！[n]私も、他の娘達も…！",
-   "en": "Nobody did anything cruel to[n]us!! Not to me, and not to the[n]other girls...!",
+   "en": "He never hurt any of us!! Not[n]me, and not the other girls...!",
    "at": [
     "41F0",
     "420E",

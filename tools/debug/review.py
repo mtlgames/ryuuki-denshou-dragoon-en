@@ -1,4 +1,4 @@
-"""Run the review agent (docs/decisions.md D8) over translation batches or story chapters, several at a time.
+"""Run the review agent (docs/decisions.md D18)over translation batches or story chapters, several at a time.
 
     python -X utf8 tools/debug/review.py b050 b051 ...     work/review/<batch>.txt (pairs) -> work/review/<batch>.md
     python -X utf8 tools/debug/review.py --story [c01 ..]  work/qa/story/chapters/<chapter>.txt -> work/qa/story/<chapter>.md
@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools"))
 from skill import SKILL  # noqa: E402
 
-AGENT = "antigravity:gemini-4-neon-high"
+AGENT = "codex"
 
 
 def read(path):

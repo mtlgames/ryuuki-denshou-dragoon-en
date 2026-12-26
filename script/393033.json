@@ -363,7 +363,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…遂に、遂に貴様を[n]倒す時が来た！！",
-   "en": "At last... At last the time has[n]come to bring you down!!",
+   "en": "At last... At last I can make[n]you pay!!",
    "at": [
     "0FCB",
     "0FE9"
@@ -423,7 +423,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "…貴様を[n]倒す為だけになっ！！",
-   "en": "Just so I could bring[n]you down!!",
+   "en": "Just so I could have my[n]revenge!!",
    "at": [
     "10D5",
     "10E9"
@@ -2602,7 +2602,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "貴様は知っているはずだ。[n]その程度の力では私に[n]勝てないことを！！",
-   "en": "You must know it. With power[n]such as that, you cannot[n]defeat me!!",
+   "en": "You know perfectly well you[n]cannot defeat me with such[n]feeble strength!",
    "at": [
     "5324",
     "5348",
@@ -2633,7 +2633,7 @@
    "speaker": "バシュア",
    "box": "dialogue",
    "jp": "この私に両親を殺された[n]貴様ならなっ！！",
-   "en": "You of all people, whose[n]parents I killed!!",
+   "en": "You of all people should know.[n]I killed your parents!!",
    "at": [
     "53B9",
     "53DB"

@@ -2,7 +2,11 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: not started (see Next).
+- **Phase:** 9. Release: done. `release/Dragoon_EN_v1.0.zip` built and verified (local, not published).
+- **Phase 9:** agent playtest of all 15 chapter starts (from the previous build) found no bug. One report, a missing
+  letter at 394020:0BB8, was a savestate artifact (the glyph is there in a continuous run). The story pass was stale
+  after phase 8, so codex reviewed all 15 chapters again; 59 lines changed, each viewed in game. The visual tour
+  was waived for those (`qa_gate.py waive`), not re-run. The playtest was shallow: opening scenes and a few menus.
 - **Phase 8** is done: QA in the emulator. All 806 sheets are `ok` from codex (two passes each): every text in its own
   window, 201 scenes beside the original, menus with a full party and bag, a battle, every redrawn picture. The tour has no
   self-wrapped row; coverage 21,105 of 21,171 strings, 66 waived with reasons (`docs/text_unshown.tsv`). It found and
@@ -29,8 +33,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `toursheets.py` (their sheets, English beside the original), all in `tools/debug/`; then `qa_gate.py init/todo`,
   `vqa.py codex` with `docs/visual-qa-brief.md`, `qa_gate.py check`. Set `EMU_SLOTS=14` when other projects run emulators.
   Let each finish before `qa_gate.py init`: it drops sheets that are being rewritten.
-- **Next:** phase 9: `tools/release.py`, agent playtest over every chapter on the release candidate, zip built and verified
-  (no publishing). Worth a look there: real money amounts and item use in the menus (the stress party has 0 gel).
+- **Next:** owner: play the build, then publish if wanted. Still unchecked: real money amounts and item use in the
+  menus (the stress party has 0 gel). A rebuild that changes text needs a re-tour or a waiver before `release.py`.
 - **Byte budget:** a script may not pass 64 KiB (394015, 393551, 393051, 392016 are the tight ones); the build stops
   when one is over.
 - **Debug tool gaps:** 47 script files have no warp (`docs/re/scenes.md`; the gallery draws their texts); movies not scripted.

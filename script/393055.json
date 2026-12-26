@@ -2132,7 +2132,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "お前の思ってることくらい、[n]わかっているつもりさ。",
-   "en": "I like to think I know that much[n]about what's on your mind.",
+   "en": "I know you that well,[n]at least.",
    "at": [
     "3DBB",
     "3DE1"
@@ -2250,7 +2250,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "俺は王子だったが、[n]まったく世間を[n]知らないわけじゃない。",
-   "en": "I may have been a prince, but[n]I'm not completely ignorant of[n]the world.",
+   "en": "I was a prince, sure, but I[n]know a thing or two about[n]the world.",
    "at": [
     "3F99",
     "3FB7",
@@ -2281,7 +2281,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "毎日城下町で社会勉強を[n]していた成果という奴かな。",
-   "en": "Guess it paid off, going[n]down to the castle town[n]every day to learn how the[n]real world works.",
+   "en": "Guess those daily lessons down[n]in the castle town paid off!",
    "at": [
     "4024",
     "4046"
@@ -2399,7 +2399,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "…そう、２人はまだ[n]死んだと決まった[n]わけじゃない！",
-   "en": "Right. We don't know for sure[n]that those two are dead yet!",
+   "en": "Right! For all we know, they[n]could both still be alive!",
    "at": [
     "4214",
     "4232",

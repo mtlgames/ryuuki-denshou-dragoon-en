@@ -582,7 +582,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "そして決して負けやしない！[n]すべての地の民が平和に暮らす[n]この大地を守る為に！！",
-   "en": "And we will never lose! We'll[n]protect this land, where all[n]the people of the earth live[n]in peace!!",
+   "en": "And we will never lose! We'll[n]protect this land so all the[n]people of the earth can live[n]in peace!!",
    "at": [
     "1BCB",
     "1BF1",
@@ -1811,7 +1811,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "さあアルファよっ！！[n]私に代わりこの世界を滅ぼせええええっ！！！",
-   "en": "Now, Alpha!! Destroy this world for meeeee!!!",
+   "en": "Now, Alpha!! Destroy this world in my place!!!",
    "at": [
     "5635",
     "5655"
@@ -1840,7 +1840,7 @@
    "speaker": "マーシュ＝ギアハザード",
    "box": "dialogue",
    "jp": "世界の存在そのものを消し去るのだああっ！！",
-   "en": "Erase the very existence of this woooorld!!",
+   "en": "Wipe it out of existence!!!",
    "at": [
     "56C9"
    ],

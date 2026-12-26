@@ -1399,7 +1399,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "……そこの女王様なら、[n]ミュウの力になってくれる[n]かもしれないから……。",
-   "en": "...The queen there might be[n]able to help May...",
+   "en": "...The next queen of Rafale[n]might be able to help May...",
    "at": [
     "31FB",
     "321D",
@@ -1517,7 +1517,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "ああ、私たちなら構わないぜ。[n]どうせ私らも行く当てのない[n]身だしな。",
-   "en": "Sure, we don't mind. It's not[n]like we've got anywhere to[n]go anyway.",
+   "en": "Sure, we don't mind. It's not[n]like we've got anywhere we[n]have to be.",
    "at": [
     "33D5",
     "33FD",

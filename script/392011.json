@@ -1528,7 +1528,7 @@
    "speaker": "セディ",
    "box": "dialogue",
    "jp": "なんだよ、僕の気持ちも[n]知らないで！",
-   "en": "What do you know! You don't[n]care how I feel!",
+   "en": "What do you know!? You don't[n]understand how I feel at all!",
    "at": [
     "23A5",
     "23C7"
@@ -4014,7 +4014,7 @@
    "speaker": "ジル村長",
    "box": "dialogue",
    "jp": "「やがてヒトは鉄の服をまとい大地を蹴る。",
-   "en": "\"Man shall don iron garb and spurn the earth,",
+   "en": "\"Man shall don iron garb and leap from[n]the earth,",
    "at": [
     "6014"
    ],
