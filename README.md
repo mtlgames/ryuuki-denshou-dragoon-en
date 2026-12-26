@@ -13,13 +13,13 @@ helps most.
 
 | Part | Status |
 |---|---|
-| <Dialogue / story> | <Translated> |
-| <Menus, items, skills, system messages> | <Translated> |
-| <Title screen, logos, graphics with text> | <Translated / Left in Japanese> |
-| <Name entry> | <Translated / Japanese kana only> |
-| <Songs, voiced lines, credits roll> | <Left in Japanese> |
+| Dialogue and story | Translated |
+| Menus, items, skills, system messages | Translated |
+| Pictures with text, staff credits | Translated (some staff name readings are guesses) |
+| Title logo | Left in Japanese (it already reads DRAGOON) |
+| Opening movie and song | Left as is |
 
-Known issues: <none known / see [Issues](../../issues)>.
+Tested in the PCSX-Redux emulator, not on real hardware. Known issues: see [Issues](../../issues).
 
 ## What's here
 
