@@ -2,7 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: done. `release/Dragoon_EN_v1.0.zip` built and verified (local, not published).
+- **Phase:** 9. Release: done. v1.0 published 2026-12-27 (tag `v1.0`, repo public); the download matches `release/Dragoon_EN_v1.0.zip`.
+  `tools/clean.py --yes` ran after it: before any work, run `build.py` and fetch the emulator again (AGENTS.md, Paths).
 - **Phase 9:** agent playtest of all 15 chapter starts (from the previous build) found no bug. One report, a missing
   letter at 394020:0BB8, was a savestate artifact (the glyph is there in a continuous run). The story pass was stale
   after phase 8, so codex reviewed all 15 chapters again; 59 lines changed, each viewed in game. The visual tour
@@ -33,7 +34,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `toursheets.py` (their sheets, English beside the original), all in `tools/debug/`; then `qa_gate.py init/todo`,
   `vqa.py codex` with `docs/visual-qa-brief.md`, `qa_gate.py check`. Set `EMU_SLOTS=14` when other projects run emulators.
   Let each finish before `qa_gate.py init`: it drops sheets that are being rewritten.
-- **Next:** owner: play the build, then publish if wanted. Still unchecked: real money amounts and item use in the
+- **Next:** player bug reports (GitHub issues). Still unchecked: real money amounts and item use in the
   menus (the stress party has 0 gel). A rebuild that changes text needs a re-tour or a waiver before `release.py`.
 - **Byte budget:** a script may not pass 64 KiB (394015, 393551, 393051, 392016 are the tight ones); the build stops
   when one is over.
