@@ -23,9 +23,11 @@ triangle on the hub `m2012_0`). Proof: the script-id byte at `0x80131556`, latch
   picture (7500-7543), 300.. the item ids it sells, ended by 0 (`gfx.shops()` pairs them); `.down` moves the cursor.
 - Staff roll: `s1051_2`. Radio call and air raid: `s2040_0`.
 - Battle animations, the movies: not scripted yet.
-- Battle menus, by hand from the party select of `m1002_0` (`--var ADVANCE=100`, frame 5900, `--state-out`): start
-  begins the battle; in the unit menu hold a direction and press circle (left skills, down items, up move, right
-  attack); cross frees the cursor, circle then shows the tile's terrain or a unit's status; triangle is the options menu.
+- `tools/debug/menus.py`: every menu with the stress party, save and load, the battle menus (`tools/routes/battle.txt`) and
+  every redrawn picture, as sheets for the visual-QA gate (about 5 minutes).
+- Battle: start leaves the party select, circle closes the conditions; in the unit menu hold a direction and press circle
+  (left skills, down items, up move, right attack); cross frees the cursor, circle then shows the tile's terrain or a
+  unit's status; triangle is the options menu.
 - Menus and system events that stay black from a cold warp (scripts 390093-390099): `tools/debug/call.lua` runs them over
   a visible field (`CALL='98_7'`); `CALL='@E0'` with `SCENE='e1000_0'` plays a battle's victory banner.
 - Stress "saves": `tools/debug/stress.lua` pokes the party in RAM instead of a save editor: 13 members, longest class,

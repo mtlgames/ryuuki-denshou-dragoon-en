@@ -346,7 +346,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#40][I240][#70]は使用できません！",
-   "en": "[!0][#70]Can't use [#40][I240][#70]!",
+   "en": "[!0][#70]Can't use [#40][I240][#70]",
    "at": [
     "1DBB"
    ],
@@ -636,7 +636,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]この場所を攻撃してよろしいですか？",
-   "en": "[!0][#70]　　　　Attack this spot?",
+   "en": "[!0][#70]　　　　  Attack this spot?",
    "at": [
     "286C"
    ],
@@ -649,7 +649,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#40][M251][#70]を使用しますか？",
-   "en": "[!0][#70]Use [#40][M251][#70]?",
+   "en": "[!0][#70]Use [#40][M251][#70]",
    "at": [
     "28AF"
    ],
@@ -662,7 +662,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#40][I251][#70]を使用しますか？",
-   "en": "[!0][#70]Use [#40][I251][#70]?",
+   "en": "[!0][#70]Use [#40][I251][#70]",
    "at": [
     "28E7"
    ],
@@ -675,7 +675,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#40][I251][#70]を装備しますか？",
-   "en": "[!0][#70]Equip [#40][I251][#70]?",
+   "en": "[!0][#70]Equip [#40][I251][#70]",
    "at": [
     "291F"
    ],
@@ -688,7 +688,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#40][I251][#70]を解除しますか？",
-   "en": "[!0][#70]Remove [#40][I251][#70]?",
+   "en": "[!0][#70]Remove [#40][I251][#70]",
    "at": [
     "2957"
    ],
@@ -701,7 +701,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#40][I251][#70]を渡しますか？",
-   "en": "[!0][#70]Hand over [#40][I251][#70]?",
+   "en": "[!0][#70]Hand over [#40][I251][#70]",
    "at": [
     "298F"
    ],
@@ -1917,7 +1917,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　　　毒から回復した！　　　",
-   "en": "[!0][#70]　　　Cured of poison!",
+   "en": "[!0][#70]　　　 Cured of poison!",
    "at": [
     "441E"
    ],
@@ -1943,7 +1943,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　　麻痺から回復した！！　　",
-   "en": "[!0][#70]　　Cured of paralysis!",
+   "en": "[!0][#70]　　  Cured of paralysis!",
    "at": [
     "4468"
    ],
@@ -1956,7 +1956,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　打撃防御の効果が切れた！　",
-   "en": "[!0][#70]　　Hitproof wore off!",
+   "en": "[!0][#70]　　　Hitproof wore off!",
    "at": [
     "448D"
    ],
@@ -1969,7 +1969,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　魔法防御の効果が切れた！　",
-   "en": "[!0][#70]　　Spellproof wore off!",
+   "en": "[!0][#70]　　  Spellproof wore off!",
    "at": [
     "44B2"
    ],
@@ -1982,7 +1982,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　　浮遊の効果が切れた！　　",
-   "en": "[!0][#70]　　　Float wore off!",
+   "en": "[!0][#70]　　　  Float wore off!",
    "at": [
     "44D7"
    ],
@@ -1995,7 +1995,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　ドラゴンの姿から戻った！　",
-   "en": "[!0][#70]　　Dragon form ended!",
+   "en": "[!0][#70]　　  Dragon form ended!",
    "at": [
     "44FC"
    ],
@@ -2047,7 +2047,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　　　攻撃をよけた！！　　　",
-   "en": "[!0][#70]　　Dodged the attack!",
+   "en": "[!0][#70]　　  Dodged the attack!",
    "at": [
     "4637"
    ],
@@ -2073,7 +2073,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　　　毒に冒された！！　　　",
-   "en": "[!0][#70]　　　　Poisoned!!",
+   "en": "[!0][#70]　　　　　Poisoned!!",
    "at": [
     "4691"
    ],
@@ -2086,7 +2086,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　　深い眠りに落ちた！！　　",
-   "en": "[!0][#70]　　Fell into deep sleep!!",
+   "en": "[!0][#70]　　 Fell into deep sleep!!",
    "at": [
     "46B6"
    ],
@@ -2099,7 +2099,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　　　　麻痺した！！　　　　",
-   "en": "[!0][#70]　　　　Paralyzed!!",
+   "en": "[!0][#70]　　　　  Paralyzed!!",
    "at": [
     "46DB"
    ],
@@ -2112,7 +2112,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　　戦闘不能になった！！　　",
-   "en": "[!0][#70]　　Can't fight anymore!!",
+   "en": "[!0][#70]　　  Can't fight anymore!!",
    "at": [
     "4700"
    ],
@@ -2207,7 +2207,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　　　ＡＰが上がった！　　　",
-   "en": "[!0][#70]　　　　AP went up!",
+   "en": "[!0][#70]　　　　  AP went up!",
    "at": [
     "48A7"
    ],
@@ -2259,7 +2259,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　打撃が効かなくなった！！　",
-   "en": "[!0][#70]　　Now immune to blows!!",
+   "en": "[!0][#70]　　  Now immune to blows!!",
    "at": [
     "493B"
    ],
@@ -2272,7 +2272,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　魔法が効かなくなった！！　",
-   "en": "[!0][#70]　　Now immune to magic!!",
+   "en": "[!0][#70]　　  Now immune to magic!!",
    "at": [
     "4960"
    ],
@@ -2285,7 +2285,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　　　　浮遊した！！　　　　",
-   "en": "[!0][#70]　　Floating in the air!!",
+   "en": "[!0][#70]　　  Floating in the air!!",
    "at": [
     "4985"
    ],
@@ -2337,7 +2337,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]移動できる場所がありません！",
-   "en": "[!0][#70]　　There's nowhere to move!",
+   "en": "[!0][#70]　  There's nowhere to move!",
    "at": [
     "4C35"
    ],
@@ -2363,7 +2363,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　　　装備しました！！",
-   "en": "[!0][#70]　　　　Equipped!!",
+   "en": "[!0][#70]　　　　　Equipped!!",
    "at": [
     "4D39"
    ],
@@ -2402,7 +2402,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　　　使用できません！",
-   "en": "[!0][#70]　　　Can't use that!",
+   "en": "[!0][#70]　　　  Can't use that!",
    "at": [
     "4EAF"
    ],
@@ -2428,7 +2428,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　　　収納しました！！",
-   "en": "[!0][#70]　　　　Put away!!",
+   "en": "[!0][#70]　　　　　Put away!!",
    "at": [
     "4FA5"
    ],

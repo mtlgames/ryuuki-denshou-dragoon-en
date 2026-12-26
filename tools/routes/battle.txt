@@ -1,0 +1,30 @@
+# battle menus, from a state at the party select of m1002_0 (docs/re/scenes.md): conditions, skills, items, attack,
+# free cursor and status, options. In the unit menu a direction is held while circle is pressed.
+60 -
+6 start
+500 -
+6 circle
+500 -
+40 left
+12 left+circle
+200 -
+6 cross
+150 -
+40 down
+12 down+circle
+200 -
+6 cross
+150 -
+40 right
+12 right+circle
+200 -
+6 cross
+150 -
+6 cross
+100 -
+6 circle
+200 -
+6 cross
+100 -
+6 triangle
+300 -

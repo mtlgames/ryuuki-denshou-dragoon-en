@@ -12,7 +12,8 @@ Script RAM 0x801129A8, PC in `gp+0x190`.
   script offset, `D` u16 offset of a halfword table (F7). Forms per opcode: the tables in `vm.py` (verified: all 224
   scripts walk, every byte is an instruction or a table some F7 names, no overlap, no Japanese outside the strings).
 - **Entry table:** u16 offsets from byte 0 up to the first instruction.
-- **Data in code:** colour tables after 0x96, record lists (0x98, 0x9D), jump tables (0xB3, 0xB4, choices 0xD8),
+- **Data in code:** cursor menus (0x96: 8 arguments, then one jump per cell, columns x rows), record lists (0x98, 0x9D),
+  jump tables (0xB3, 0xB4, choices 0xD8),
   F7's number tables after `return` (0x68). Code is found by following control flow.
 - **Strings:** `95 <u16 end> <text>` and `A1 <E> <u16 end> <text>` (titles).
 - **Offsets fixed when a string grows** (`tools/insert.py`): every `A` and `D` operand, each string's `end`, the entry table.
@@ -38,6 +39,10 @@ pieces (`[;]`) is only checked piece by piece: re-tour the English build and rea
 J, Q, X, Z, j, q, x, z and most symbols take a code of their own (`font.encode`), so a full-width space after such a row lands
 one column later: `DEX:` takes one full-width space where `MAG:` takes two. The code `[m<var>]` (skill school name) exists in the
 engine but no script uses it, so those 65 names never show (`docs/text_unshown.tsv`).
+
+Inserted names (`[I..]`, `[N..]`, `[c..]`, `[M..]`) are padded to 20 bytes: the menu lists need it for their columns. Put the name
+last in a row, with no "!" after it (`Can't use [I282]`). A text ends its row by itself only when its last code is a letter or
+a space; one that ends in a control code runs on into the next text (390098:04B7 ends in a full-width space for that).
 
 ## EXE strings (`tools/extract.py` EXE_RECORDS / EXE_AREAS)
 NUL-terminated cp932. Fixed records: party names 0x6AF3D (stride 76), enemy names 0x6BC4C (stride 76, byte 0 is a

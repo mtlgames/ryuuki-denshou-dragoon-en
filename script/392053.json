@@ -394,7 +394,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "[!0]　　むしゃ、むしゃ、むしゃ…！　",
-   "en": "[!0]　　Munch, munch, munch...!",
+   "en": "[!0]　　　Munch, munch, munch...!",
    "at": [
     "0CFE"
    ],
@@ -407,7 +407,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "[!0]　　　もぐ、もぐ、もぐ…！　　　",
-   "en": "[!0]　　Chomp, chomp, chomp...!",
+   "en": "[!0]　　　Chomp, chomp, chomp...!",
    "at": [
     "0DC7"
    ],
@@ -420,7 +420,7 @@
    "speaker": "テセラ",
    "box": "dialogue",
    "jp": "[!0]　　　はぐ、はぐ、はぐ…！！　　",
-   "en": "[!0]　　Gobble, gobble, gobble...!!",
+   "en": "[!0]　　  Gobble, gobble, gobble...!!",
    "at": [
     "0E90"
    ],

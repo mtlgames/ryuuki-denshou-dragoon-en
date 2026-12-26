@@ -94,7 +94,7 @@
    "speaker": "ベンディ博士",
    "box": "dialogue",
    "jp": "[!4]　　　　　　　ひとりひとりの明日に向かって・・・",
-   "en": "[!4]　　　Toward a tomorrow for each and every one of us...",
+   "en": "[!4]　　　　Toward a tomorrow for each and every one of us...",
    "at": [
     "06EF"
    ],
@@ -749,7 +749,7 @@
    "speaker": "ミュウ",
    "box": "dialogue",
    "jp": "[#66]いやああああっ！！",
-   "en": "[#66]Noooooooooo!!",
+   "en": "[#60]Noooooooooo!!",
    "at": [
     "1AF0"
    ],

@@ -21,4 +21,7 @@ L.on_frame(function(n)
     for i, id in ipairs(ITEMS) do u16(r + 0x3A + 2 * i, id) end
     if k < 13 then u16(VARS_AT + 2 * (190 + k), 0) end
   end
+  for i = 0, 133 do -- the bag, 0x8001FFEC: item id * 256 + how many
+    u16(VARS_AT + 2 * (600 + i), i < #ITEMS and ITEMS[i + 1] * 256 + 99 or (i + 1) * 256 + 99)
+  end
 end)

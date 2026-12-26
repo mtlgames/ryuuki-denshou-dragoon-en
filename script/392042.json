@@ -415,7 +415,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0]あれから僕はどれくらい眠ったのだろうか？",
-   "en": "[!0]How long did I sleep after that, I wonder?",
+   "en": "[!0]  How long did I sleep after that, I wonder?",
    "at": [
     "14FE"
    ],
@@ -584,7 +584,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0]女性の名前はマリアと言った。",
-   "en": "[!0]The woman's name was Maria.",
+   "en": "[!0]　The woman's name was Maria.",
    "at": [
     "1D06"
    ],
@@ -740,7 +740,7 @@
    "speaker": "少女",
    "box": "dialogue",
    "jp": "[!0]そして・・・",
-   "en": "[!0]And then...",
+   "en": "[!0]　　And then...",
    "at": [
     "23E9"
    ],

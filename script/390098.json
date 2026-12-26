@@ -99,7 +99,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　だれのステータスを見ますか？",
-   "en": "[!0][#70]　Whose status will you check?",
+   "en": "[!0][#70]　  Whose status will you check?",
    "at": [
     "036A"
    ],
@@ -112,7 +112,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]だれがクラスチェンジしますか？",
-   "en": "[!0][#70]　　　Who will change class?",
+   "en": "[!0][#70]　　  Who will change class?",
    "at": [
     "03E2"
    ],
@@ -125,7 +125,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　　　　クラスチェンジ",
-   "en": "[!0][#70]　　　　Class Change",
+   "en": "[!0][#70]　　　　  Class Change",
    "at": [
     "044A"
    ],
@@ -138,7 +138,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#50][c283][#70]にクラスチェンジします！",
-   "en": "[!0][#70]Changing class to [#50][c283][#70]!",
+   "en": "[!0][#70]Changing class to [#50][c283][#70]　",
    "at": [
     "04B7"
    ],
@@ -321,7 +321,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70][N281]に使用するアイテムを選んでください！",
-   "en": "[!0][#70]Choose an item to use on [N281]!",
+   "en": "[!0][#70]Choose an item to use on [N281]",
    "at": [
     "0AEE"
    ],
@@ -374,7 +374,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#40][I282][#70]を廃棄します！",
-   "en": "[!0][#70]Discard [#40][I282][#70]?",
+   "en": "[!0][#70]Discard [#40][I282][#70]",
    "at": [
     "0DEF"
    ],
@@ -400,7 +400,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#40][I282][#70]は廃棄できません！",
-   "en": "[!0][#70]Can't discard [#40][I282][#70]!",
+   "en": "[!0][#70]Can't discard [#40][I282][#70]",
    "at": [
     "0ED7"
    ],
@@ -439,7 +439,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　　　個人アイテム一覧表",
-   "en": "[!0][#70]　　　Personal Item List",
+   "en": "[!0][#70]　　　 Personal Item List",
    "at": [
     "106E"
    ],
@@ -1820,7 +1820,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70][N281]に[#40][I282][#70]を使用します！",
-   "en": "[!0][#70]Use [#40][I282][#70] on [N281]?",
+   "en": "[!0][#70]Use: [#40][I282][#70] On: [N281]",
    "at": [
     "3E58"
    ],
@@ -1847,7 +1847,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　　　ＨＰが完全に回復！",
-   "en": "[!0][#70]　　　HP fully restored!",
+   "en": "[!0][#70]　　　 HP fully restored!",
    "at": [
     "3F7A"
    ],
@@ -1873,7 +1873,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#40][I282][#70]は使用できません！",
-   "en": "[!0][#70]Can't use [#40][I282][#70]!",
+   "en": "[!0][#70]Can't use [#40][I282][#70]",
    "at": [
     "4004"
    ],
@@ -2141,7 +2141,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#40]メモリーカードがさされていません！",
-   "en": "[!0][#40]　　No memory card is inserted!",
+   "en": "[!0][#40]　　 No memory card is inserted!",
    "at": [
     "4689"
    ],
@@ -2194,7 +2194,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　しばらく　お待ちください",
-   "en": "[!0][#70]　Please wait a moment",
+   "en": "[!0][#70]　　 Please wait a moment",
    "at": [
     "4812"
    ],

@@ -76,9 +76,9 @@ def decode(d, at, targets=()):
             raise ValueError(f"bad string end {end:#x} at {at:#x}")
         ins.text = (p + 2, end)
         p = end
-    elif op == 0x96:  # 8 args, then a colour table of arg7 x arg8 halfwords
+    elif op == 0x96:  # cursor menu: 8 args, then a jump target for each of the arg7 x arg8 cells
         args("E" * 8)
-        p += 2 * u16(d, p - 8) * u16(d, p - 4)
+        args("A" * (u16(d, p - 8) * u16(d, p - 4)))
     elif op == 0xD8:  # choice: 4 args, then a table of jump targets up to the u16 end
         args("EEEE")
         end = u16(d, p)

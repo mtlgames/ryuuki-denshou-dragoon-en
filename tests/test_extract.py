@@ -55,6 +55,15 @@ class Extract(unittest.TestCase):
             self.assertEqual(self.exe[at:at + len(raw) + 1], raw + b"\0", e["id"])
             self.assertLessEqual(len(raw), e["max"], e["id"])
 
+    def test_cursor_menu_jumps(self):
+        """Op 0x96 ends in one jump per cell. Unmoved, they crashed the English Equip Gear menu (390098:08A3)."""
+        d = self.scripts[390098]
+        code = vm.walk(d)
+        menu = code[0x8A3]
+        self.assertEqual(menu.op, 0x96)
+        self.assertEqual(len(menu.refs), 4)
+        self.assertTrue(all(vm.u16(d, r) in code for r in menu.refs))
+
     def test_scripts_are_covered(self):
         for fid, d in self.scripts.items():
             strings = {i.text[0]: i.text[1] for i in vm.walk(d).values() if i.text}
