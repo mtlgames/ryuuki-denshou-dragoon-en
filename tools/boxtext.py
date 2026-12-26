@@ -24,9 +24,9 @@ CELL = 12
 PICTURE = 552  # windows this wide are on 640 px screens: their text is double size, with or without a [>]
 FIELDS = {"title": 144}  # 24 bytes, so 144 px at most
 DIALOGUE = (168, 264)  # px beside a portrait, and without one
-# Window widths seen in game with a shot (docs/boxes.tsv). The nine other widths (60, 84, 120, 132, 156, 180, 228,
+# Window widths seen in game with a shot (docs/boxes.tsv). The eight other widths (60, 84, 120, 156, 180, 228,
 # 252, 300) are in no toured scene, so their texts get the next measured width down.
-MEASURED = (48, 72, 96, 108, 144, 168, 192, 204, 216, 240, 264, 276, 288, 360, 552, 576)
+MEASURED = (48, 72, 96, 108, 132, 144, 168, 192, 204, 216, 240, 264, 276, 288, 360, 552, 576)
 
 
 NAMES = {"C": ("title",), "L": ("terrain",), "M": ("spell",), "N": ("party", "enemy"), "I": ("class-item",), "c": ("class-item",)}

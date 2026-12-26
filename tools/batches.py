@@ -381,7 +381,11 @@ def problems(entry, en, terms):
         out.append("run of spaces inside the English (padding to force a wrap? use the line-break code)")
     # not to be copied: [;] before a line break (it loses the break) and a stray digit (392049:2F12: the engine halts)
     codes = re.sub(r"\[;\](?=\[n\])|\[\d\]", "", jp)
-    flat = lambda t: re.sub(r"\[#(\w)\1\]", r"[#\g<1>0]", t)  # noqa: E731  a shadow in the ink's colour clogs our letters
+    # a shadow in the ink's colour clogs our letters; a wider number field moves a number into its column
+    flat = lambda t: re.sub(r"\[%-\d(H\d{3}\])", r"[\1", re.sub(r"\[#(\w)\1\]", r"[#\g<1>0]", t))  # noqa: E731
+    fields = lambda t: {m[2]: int(m[1] or 0) for m in re.finditer(r"\[(?:%-(\d))?(H\d{3})\]", t)}  # noqa: E731
+    if any(fields(en).get(h, 9) < size for h, size in fields(jp).items()):
+        out.append("a number field is narrower than in the JP")
     want = Counter(t.lower() for t in TOKEN.findall(flat(codes)) if not free(t))  # [color 0f] == [color 0F]
     have = Counter(t.lower() for t in TOKEN.findall(flat(en)) if not free(t))
     if want != have:

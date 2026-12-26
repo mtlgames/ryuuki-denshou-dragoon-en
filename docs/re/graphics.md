@@ -14,7 +14,7 @@ contact sheets; opening movie frames from a cold boot. Ids are `<file id>`, all 
 | 408000-408006 | narration cards, handwritten style | no script loads them: unused |
 | 409852 | time-passed captions (392015) | yes (`m2015_10`) |
 | 409853 | win/lose conditions | yes (battle of `m1002_0`) |
-| 409854 | victory banner | phase 8 |
+| 409854 | victory banner | yes (`e1000_0` with `CALL='@E0'`) |
 | 409855 | item categories, shop signs, "Power", effect lines | yes (`s94_0`) |
 | 409971-409977 | staff roll (names: Hepburn, some readings are guesses) | yes (`s1051_2`) |
 | 409995 | radio call in brush lettering (392040) | yes (`s2040_0`) |

@@ -87,7 +87,7 @@
    "speaker": "移動処理暫定版",
    "box": "dialogue",
    "jp": "[!0]どこに移動しますか？[n][!0]　[n][!0]　静寂の森[n][!0]　フェアルード城下[n][!0]　レムルベリー[n][!0]　どこにも行かない",
-   "en": "[!0]Go where?[n][!0]　[n][!0]　Forest of[n]Silence[n][!0]　Fairoud Town[n][!0]　Lemurberry[n][!0]　Stay here",
+   "en": "[!0]Go where?[n][!0]　[n][!0]　Forest of Silence[n][!0]　Fairoud Town[n][!0]　Lemurberry[n][!0]　Stay here",
    "at": [
     "06B6",
     "06D8",

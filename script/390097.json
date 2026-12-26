@@ -1668,7 +1668,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[#70]あと　[%-2H241]人　参加できます！",
-   "en": "[#70][%-2H241] more can join!",
+   "en": "[#70]　　  [%-2H241] more can join!",
    "at": [
     "397B"
    ],
@@ -2298,7 +2298,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　　レベルが下がった！！　　",
-   "en": "[!0][#70]　　　Level went down!!",
+   "en": "[!0][#70]　　　 Level went down!!",
    "at": [
     "49AA"
    ],
@@ -2376,7 +2376,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　　　装備できません！",
-   "en": "[!0][#70]　　　Can't equip that!",
+   "en": "[!0][#70]　　　 Can't equip that!",
    "at": [
     "4DB5"
    ],

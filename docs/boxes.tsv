@@ -3,7 +3,8 @@
 w48	px	48	docs/re/boxes/w48.png	yes/no
 w72	px	72	docs/re/boxes/w72.png	small choices, menu titles; also the texts of the 84 px windows
 w96	px	96	docs/re/boxes/w96.png	menu titles
-w108	px	108	docs/re/boxes/w108.png	menu titles; also the texts of the 120 and 132 px windows
+w108	px	108	docs/re/boxes/w108.png	menu titles; also the texts of the 120 px windows
+w132	px	132	docs/re/boxes/w132.png	place menu of 392023 (shot: gallery of the English build)
 w144	px	144	docs/re/boxes/w144.png	status column, side windows; also the texts of the 156 px windows
 w168	px	168	docs/re/boxes/w168.png	dialogue beside a portrait, item lists; also the 180 px windows
 w192	px	192	docs/re/boxes/w192.png	menu titles, notices

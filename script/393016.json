@@ -48,7 +48,7 @@
    "speaker": "民宿の女主人リリアン",
    "box": "dialogue",
    "jp": "[!0][#70]　はい[@]　いいえ",
-   "en": "[!0][#70]　Yes[@]　No",
+   "en": "[!0][#70]　 Yes[@]　 No",
    "at": [
     "0260"
    ],
@@ -2289,7 +2289,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "[#70][!0]　　　　[!4]我々プリアティーズの大地の民は、[n][!0]　[n][#70][!0]　[!4]遥か昔に星々の神フィルソレイナ様のお力により[n][!0]　[n][#70][!0]　[!4]大空に輝くあまたの星達が地上に振り下ろされ、[n][!0]　[n][#70][!0]　　　[!4]その命が大地に育まれ、生まれた民……。",
-   "en": "[#70][!0]　[!4]Long ago, Filsoreina-sama, goddess of the stars,[n][!0]　[n][#70][!0]　　[!4]cast countless stars of heaven to the ground.[n][!0]　[n][#70][!0]　　　[!4]There the land nurtured them to life, and so[n][!0]　[n][#70][!0]　　　　[!4]we were born, the people of Priaties...",
+   "en": "[#70][!0]　[!4]Long ago, Filsoreina-sama, goddess of the stars,[n][!0]　[n][#70][!0]　  [!4]cast countless stars of heaven to the ground.[n][!0]　[n][#70][!0]　　[!4]There the land nurtured them to life, and so[n][!0]　[n][#70][!0]　　　 [!4]we were born, the people of Priaties...",
    "at": [
     "4671",
     "46AC",
@@ -2352,7 +2352,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "[#70][!0]　　　　　[!4]最初はささいな物欲だったが、[n][!0]　[n][#70][!0][!4]それが独占欲、さらには支配欲へと変化していくのに[n][!0]　[n][#70][!0]　　　　[!4]さほど時間はかからなかった……。",
-   "en": "[#70][!0]　　　[!4]At first it was a petty greed for things,[n][!0]　[n][#70][!0]　　[!4]but little time had passed before it grew to[n][!0]　[n][#70][!0]　　　[!4]a lust to possess, and then a lust to rule...",
+   "en": "[#70][!0]　　  [!4]At first it was a petty greed for things,[n][!0]　[n][#70][!0]　　[!4]but little time had passed before it grew to[n][!0]　[n][#70][!0]　　 [!4]a lust to possess, and then a lust to rule...",
    "at": [
     "4987",
     "49C0",
@@ -2398,7 +2398,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "[#70][!0]　[!4]……それを見かねた星々の神フィルソレイナは、[n][!0]　[n][#70][!0]　　　[!4]その忌まわしい戦いを終わらせようと、[n][!0]　[n][#70][!0][!4]大空で最も蒼く、大きな星をこの地に落とした……。",
-   "en": "[#70][!0]　　[!4]Filsoreina, goddess of the stars, could bear it[n][!0]　[n][#70][!0]　　[!4]no more. To end that hateful war, she let fall[n][!0]　[n][#70][!0]　　[!4]the bluest, greatest star in all the heavens...",
+   "en": "[#70][!0]　 [!4]Filsoreina, goddess of the stars, could bear it[n][!0]　[n][#70][!0]　  [!4]no more. To end that hateful war, she let fall[n][!0]　[n][#70][!0]　  [!4]the bluest, greatest star in all the heavens...",
    "at": [
     "4BD8",
     "4C19",
@@ -2419,7 +2419,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "[#70][!0]　[!4]蒼き星は大地にてその姿を巨大な竜とした……。[n][!0]　[n][#70][!0][!4]……しかし、地の民はその竜の姿にたじろぐどころか[n][!0]　[n][#70][!0]　　　　[!4]逆に魅了されていくのだった……。",
-   "en": "[#70][!0]　　[!4]On land, the blue star became a mighty dragon...[n][!0]　[n][#70][!0]　　[!4]Yet the people of the earth did not shrink from[n][!0]　[n][#70][!0]　　　[!4]the sight of it, but fell under its spell...",
+   "en": "[#70][!0]　 [!4]On land, the blue star became a mighty dragon...[n][!0]　[n][#70][!0]　 [!4]Yet the people of the earth did not shrink from[n][!0]　[n][#70][!0]　　  [!4]the sight of it, but fell under its spell...",
    "at": [
     "4CE6",
     "4D27",
@@ -2440,7 +2440,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "[#70][!0]　　　　　　[!4]……しかしそれもそのはず、[n][!0]　[n][#70][!0]　[!4]二枚の見事な翼、そしてなによりもその蒼く輝く[n][!0]　[n][#70][!0]　　　[!4]澄んだ瞳はこの世のものとは思えない[n][!0]　[n][#70][!0]　　　　　　[!4]美しさだったのだから……。",
-   "en": "[#70][!0]　　[!4]And little wonder, for its two splendid wings,[n][!0]　[n][#70][!0]　　　[!4]and above all its clear eyes, shining blue,[n][!0]　[n][#70][!0]　　　　　　　　　[!4]were of a beauty[n][!0]　[n][#70][!0]　　　　　[!4]that seemed not of this world...",
+   "en": "[#70][!0]　　[!4]And little wonder, for its two splendid wings,[n][!0]　[n][#70][!0]　　  [!4]and above all its clear eyes, shining blue,[n][!0]　[n][#70][!0]　　　　　　　　 [!4]were of a beauty[n][!0]　[n][#70][!0]　　　　　[!4]that seemed not of this world...",
    "at": [
     "4DF2",
     "4E2B",
@@ -2503,7 +2503,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "[#70][!0][!4]……地の民の殆どは蒼い目の竜の語りかけるがままに[n][!0]　[n][#70][!0]　　　　　[!4]竜の前に集まっていった……。[n][!0]　[n][#70][!0]　　[!4]その美しく透明な蒼色の瞳に魅了されて……。",
-   "en": "[#70][!0]　　　[!4]Most of the people of the earth did as the[n][!0]　[n][#70][!0]　　[!4]Blue-Eyed Dragon bade, and gathered before it,[n][!0]　[n][#70][!0]　[!4]spellbound by those clear and lovely blue eyes...",
+   "en": "[#70][!0]　　 [!4]Most of the people of the earth did as the[n][!0]　[n][#70][!0]　 [!4]Blue-Eyed Dragon bade, and gathered before it,[n][!0]　[n][#70][!0]　 [!4]spellbound by those clear and lovely blue eyes...",
    "at": [
     "50E8",
     "512B",
@@ -2541,7 +2541,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "[#70][!0][!4]炎にかこまれた民は、しかしその場を逃げようとせず、[n][!0]　[n][#70][!0]　[!4]蒼き目の竜を見つめ、そしてその姿を消してゆく。",
-   "en": "[#70][!0]　　[!4]Yet the people made no move to flee the flames.[n][!0]　[n][#70][!0]　　[!4]Gazing at the Blue-Eyed Dragon, they vanished.",
+   "en": "[#70][!0]　 [!4]Yet the people made no move to flee the flames.[n][!0]　[n][#70][!0]　 [!4]Gazing at the Blue-Eyed Dragon, they vanished.",
    "at": [
     "52A9",
     "52EE",
@@ -2558,7 +2558,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "[#70][!0][!4]……炎は３日３晩燃え続け、４日目の朝、昨日までの[n][!0]　[n][#70][!0]　[!4]業火が嘘のように消えてしまった後には、美しい[n][!0]　[n][#70][!0]　　　　[!4]湖が辺り一面に広がっていた……。",
-   "en": "[#70][!0]　　[!4]For three days and nights the fires raged. On[n][!0]　[n][#70][!0]　[!4]the fourth morning they were gone like a dream,[n][!0]　[n][#70][!0]　　[!4]and a beautiful lake lay where they had been...",
+   "en": "[#70][!0]　  [!4]For three days and nights the fires raged. On[n][!0]　[n][#70][!0]　 [!4]the fourth morning they were gone like a dream,[n][!0]　[n][#70][!0]　  [!4]and a beautiful lake lay where they had been...",
    "at": [
     "536E",
     "53B1",
@@ -2600,7 +2600,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "[#70][!0]　[!4]いつしか、再び地の民が過ちを犯さんとするとき、[n][!0]　[n][#70][!0]　　　[!4]再び自分の役目を果たす時まで……。",
-   "en": "[#70][!0]　　[!4]...until the day it must fulfill its duty again,[n][!0]　[n][#70][!0]　　[!4]should the people of the earth sin once more...",
+   "en": "[#70][!0]　　[!4]...until the day it must fulfill its duty again,[n][!0]　[n][#70][!0]　  [!4]should the people of the earth sin once more...",
    "at": [
     "557A",
     "55BD",

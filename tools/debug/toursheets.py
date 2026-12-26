@@ -1,9 +1,11 @@
-"""Contact sheets of a scene tour (boxtour.py) for the visual-QA gate: the English frame and, at the same tile, the
-original's frame of the same string.
+"""Contact sheets of a scene tour (boxtour.py) for the visual-QA gate: full frames at a size a reviewer can read, with the
+original's frame of the same string beside the English one.
 
     python -X utf8 tools/debug/toursheets.py [--en work/qa/tour_en] [--jp work/qa/tour_jp_raw] [SCENE..]
-Writes work/qa/gallery/tour/<scene>_sheet.png and work/qa/gallery_jp/tour/<scene>_sheet.png: up to TILES full frames a
-scene, spread over the strings it showed. Prints the scenes without a frame.
+Writes work/qa/gallery/tour/<scene>_*sheet*.png, up to TILES frames a scene, spread over the strings it showed:
+  <scene>_sheet     left English, right original      <scene>_en_sheet    English only (the original's tour lacks the frame)
+  <scene>_wide...   the same for 640-pixel frames (captions)
+Prints the scenes without a frame.
 """
 import argparse
 import subprocess
@@ -20,6 +22,7 @@ import gfx  # noqa: E402
 from skill import SKILL  # noqa: E402
 
 TILES = 12
+SHEETS = ROOT / "work/qa/gallery/tour"
 
 
 def spread(rows, n):
@@ -45,6 +48,22 @@ def pairs(scene, en, jp, back):
     return picked
 
 
+def wide(png):
+    return int.from_bytes(png.read_bytes()[16:20], "big") > 320
+
+
+def groups(picked):
+    """{sheet suffix: (frames, sheet.py layout)}; a sheet stays under 2000 px a side, or readers shrink it."""
+    out = {}
+    for shot, twin in picked:
+        big = wide(shot) or bool(twin) and wide(twin)
+        name = ("" if twin else "_en") + ("_wide" if big else "")
+        cols = "2" if twin or big else "3"
+        out.setdefault(name, ([], ["--div" if big else "--zoom", "1" if big else "2", "--cols", cols, "--max", "8" if twin or big else "12"]))
+        out[name][0].extend([shot, twin] if twin else [shot])
+    return out
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("scenes", nargs="*")
@@ -60,21 +79,20 @@ def main():
         jobs = [(f, gfx.patch(f, raw[f]), texts.get(str(f), [])) for f in fids if f in raw]
         back = {f: m for f, m, _ in pool.map(boxreport.offsets, jobs)}
     empty, cmds = [], []
+    SHEETS.mkdir(parents=True, exist_ok=True)
     for scene in scenes:
+        for suffix in ("", "_en", "_wide", "_en_wide"):
+            for old in SHEETS.glob(f"{scene}{suffix}_sheet*.png"):
+                old.unlink()
         picked = pairs(scene, en, jp, back)
         if not picked:
             empty.append(scene)
-            continue
-        paired = [t for _, t in picked if t]
-        for folder, shots in (("gallery", [s for s, _ in picked]), ("gallery_jp", paired)):
-            if shots:
-                out = ROOT / "work/qa" / folder / "tour" / f"{scene}_sheet.png"
-                out.parent.mkdir(parents=True, exist_ok=True)
-                cmds.append([sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts" / "sheet.py"), *map(str, shots), "--cols",
-                             "4", "--div", "1", "--max", str(TILES), "--out", str(out)])
+        for suffix, (shots, layout) in groups(picked).items():
+            cmds.append([sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts" / "sheet.py"), *map(str, shots), *layout,
+                         "--out", str(SHEETS / f"{scene}{suffix}_sheet.png")])
     with ProcessPoolExecutor(6) as pool:
         codes = list(pool.map(run, cmds))
-    print(f"{len(scenes)} scenes, {len(cmds)} sheets, {sum(map(bool, codes))} failed; no frame: {' '.join(empty) or 'none'}")
+    print(f"{len(scenes)} scenes, {len(cmds)} sheet sets, {sum(map(bool, codes))} failed; no frame: {' '.join(empty) or 'none'}")
     return int(any(codes))
 
 

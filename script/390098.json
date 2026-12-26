@@ -151,7 +151,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#40]　　（装備アイテムはすべて外されます）",
-   "en": "[!0][#40]　　(All equipment will be removed)",
+   "en": "[!0][#40]　　　  (All equipment will be removed)",
    "at": [
     "04DE"
    ],
@@ -634,7 +634,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　[@]　[@]　チェンジできるクラスがありません！！",
-   "en": "[!0][#70]　[@]　[@]　There's no class to change to!!",
+   "en": "[!0][#70]　[@]　[@]　      There's no class to change to!!",
    "at": [
     "22C5"
    ],
@@ -1167,7 +1167,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[#70]ＬＶ：　[%-2H211]　　ＨＰ：[#70][%-3H229]　　ＡＰ：[H220]",
-   "en": "[#70]LV:　　[%-2H211]　　HP:　[#70][%-3H229]　　AP:　[H220]",
+   "en": "[#70]LV:　　[%-2H211]　　HP:　[#70][%-4H229]　AP:　[%-4H220]",
    "at": [
     "2CF6"
    ],
@@ -2089,7 +2089,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[-1][!0][#40]　－－－－－－－－－－－－　ＬＶ",
-   "en": "[-1][!0][#40]　----------------------　LV",
+   "en": "[-1][!0][#40]　----------------------　　LV",
    "at": [
     "44CF"
    ],
@@ -2154,7 +2154,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　データのセーブ　",
-   "en": "[!0][#70]　　Save Data",
+   "en": "[!0][#70]　　 Save Data",
    "at": [
     "4732"
    ],
@@ -2167,7 +2167,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　データのロード　",
-   "en": "[!0][#70]　　Load Data",
+   "en": "[!0][#70]　　 Load Data",
    "at": [
     "476A"
    ],
@@ -2262,7 +2262,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#40]　セーブできませんでした！　",
-   "en": "[!0][#40]　　　　Could not save!",
+   "en": "[!0][#40]　　　  Could not save!",
    "at": [
     "4ACD"
    ],
@@ -2419,7 +2419,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#60]　　　　セーブに失敗しました！！　　　　",
-   "en": "[!0][#60]　　　　　　Saving failed!!",
+   "en": "[!0][#60]　　　　　　　Saving failed!!",
    "at": [
     "4DC8"
    ],
@@ -2432,7 +2432,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#60]　　　　ロードに失敗しました！！　　　　",
-   "en": "[!0][#60]　　　　　　Loading failed!!",
+   "en": "[!0][#60]　　　　　　  Loading failed!!",
    "at": [
     "4DF9"
    ],
@@ -2484,7 +2484,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　　メモリーカードを初期化しています！！　　",
-   "en": "[!0][#70]Formatting the memory card!!",
+   "en": "[!0][#70]　　　　  Formatting the memory card!!",
    "at": [
     "4F6E"
    ],
@@ -2510,7 +2510,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　メモリーカードの初期化が完了しました！　",
-   "en": "[!0][#70]　　The memory card has been formatted!",
+   "en": "[!0][#70]　　 The memory card has been formatted!",
    "at": [
     "503B"
    ],

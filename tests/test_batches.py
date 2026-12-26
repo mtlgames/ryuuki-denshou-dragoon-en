@@ -35,6 +35,10 @@ class Check(unittest.TestCase):
     def test_good(self):
         self.assertEqual(self.bad("セディ、行こう！", "Let's go, Sedon!"), [])
         self.assertEqual(self.bad("[!0]　はい[@]　いいえ", "[!0]　Yes[@]　No"), [])
+        self.assertEqual(self.bad("ＨＰ：[%-2H229]", "HP:[%-3H229]"), [])
+
+    def test_number_field_is_not_narrower(self):
+        self.assertIn("a number field is narrower than in the JP", self.bad("ＨＰ：[%-3H229]", "HP:[%-2H229]"))
 
     def test_problems(self):
         for jp, en, want in (

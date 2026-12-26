@@ -2235,7 +2235,7 @@
    "speaker": "マール",
    "box": "dialogue",
    "jp": "[!0]　　　　[#40]パーティー所有アイテム[#70]を　　　　[n][!0]　　　[#50]マール　[#70]が持つことになった！　　　",
-   "en": "[!0]　　　　　[#50]Marl[#70] will now carry[n][!0]　　　　all of the [#40]party's items[#70]!",
+   "en": "[!0]　　　　　　[#50]Marl[#70] will now carry[n][!0]　　　　  all of the [#40]party's items[#70]!",
    "at": [
     "53BC",
     "53F8"
