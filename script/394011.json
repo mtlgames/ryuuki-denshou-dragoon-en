@@ -1373,7 +1373,7 @@
    "speaker": "リリス",
    "box": "dialogue",
    "jp": "[!0][#50]　　リリス[#70]は千年樹の切り取られた跡に　　[n][!0][#40]　　　希望のきのみ[#70]をそっと植えた…　　　",
-   "en": "[!0]　[#50]Lilith[#70] gently planted the [#40]Seed of Hope[#70][n][!0]where the Thousand-Year Tree had stood...",
+   "en": "[!0]　[#50]Lilith[#70] gently planted the [#40]Seed of Hope[n][!0][#70]where the Thousand-Year Tree had stood...",
    "at": [
     "2EE7",
     "2F23"

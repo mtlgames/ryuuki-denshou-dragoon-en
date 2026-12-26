@@ -124,12 +124,11 @@ def relocated(job):
 @unittest.skipUnless(disc.CUE.is_file(), "needs rom/")
 class Game(unittest.TestCase):
     def test_every_script_keeps_its_code(self):
-        """With the marker texts, and as built: English, patched operands, filled rows. rebuild() holds the 64 KiB."""
+        """With the marker texts, and as built: English, patched operands. rebuild() holds the 64 KiB."""
         entries, scripts = build.committed(), extract.scripts()
         marked, english = marker.texts(entries), build.translated(entries)
         jobs = [(f, d, marked[str(f)]) for f, d in scripts.items() if marked.get(str(f))]
-        jobs += [(f, gfx.patch(f, d), [(e, build.fill(e["id"], en)) for e, en in english[str(f)]])
-                 for f, d in scripts.items() if english.get(str(f))]
+        jobs += [(f, gfx.patch(f, d), english[str(f)]) for f, d in scripts.items() if english.get(str(f))]
         jobs.sort(key=lambda job: -len(job[1]))  # the longest first, so no worker ends alone
         with ProcessPoolExecutor(min(12, max(2, (os.cpu_count() or 4) - 4))) as pool:
             self.assertEqual([f for f, ok in pool.map(relocated, jobs) if not ok], [])

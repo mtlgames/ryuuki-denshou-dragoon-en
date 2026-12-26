@@ -9,4 +9,7 @@ graphics.md: a redrawn image that still shows Japanese in game: the archive had 
 graphics.md: sprites cut one glyph (a currency letter) out of a list picture; after moving a column, look for other draws with the old u.
 translation.md: rows of two texts that share one box need a joint row check, not one per text.
 translation.md: a name + title check (殿 -> -dono) must skip 殿下.
+emulator-qa.md: `--var ROUTE` clashes with a driver global like KEYS does; pick project-prefixed names.
+emulator-qa.md: with another repo's emulators running, emu.py waits for a slot; that wait counts against pool.py `run_cmd` timeouts, so a tour "times out" scene after scene. Give tours a long timeout.
+emulator-qa.md: a bulk text viewer that replaces a scene's script with a loop of the game's own bytecode (gallery.py) drew 21,105 of 21,171 strings in 27 boots, about 5 minutes.
 platform-ps1.md: Ryuuki Denshou's line-break op only flags the last queued glyph, so after an instant row it can be lost; Japanese rows that fill the window exactly hide it (build.py FILL). Tour the English build and compare row positions, not only WRAP lines.

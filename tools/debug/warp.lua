@@ -49,6 +49,9 @@ L.on_frame(function(n)
     local cur = ram[0x131556] + 256 * ram[0x131557]
     if patched and n > 2700 and cur == id + (kind == "e" and 10000 or 0) then
       warped, warped_at = true, n
+      setword(SITE, ORIG[1]) -- op 65 (call another script) runs through the same code
+      setword(SITE + 4, ORIG[2])
+      setword(EVENT_SITE, EVENT_ORIG)
       L.log("WARP " .. SCENE .. " frame " .. n)
     end
   end

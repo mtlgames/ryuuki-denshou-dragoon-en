@@ -95,7 +95,7 @@ def main():
                "--var", f"SCENE='{scene}'", "--frames", str(a.frames)]
         if "+" not in scene:  # a menu route presses its own keys
             cmd += ["--var", "ADVANCE=100"]
-        return run_cmd(cmd, d / "run.log", timeout=180)
+        return run_cmd(cmd, d / "run.log", timeout=1200)  # emu.py may wait for a free slot first
 
     key = hashlib.sha1((disc_hash + str(a.frames) + (ROOT / "tools/debug/boxlog.lua").read_text(encoding="utf-8")
                         + (ROOT / "tools/debug/warp.lua").read_text(encoding="utf-8")).encode()).hexdigest()

@@ -5,7 +5,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!4]　　　空に開いた大きな歪みより、地上に降り立つ一筋の光。[n][!0]　[n][!4]　　　　私にはそれがなんなのか、ひとめでわかりました。",
-   "en": "[!4]　A ray of light came to earth from a great rift in the sky.[n][!0]　[n][!4]　　　　　　　I knew at a glance what it was.",
+   "en": "[!4]　　　Light came to earth from a great rift in the sky.[n][!0]　[n][!4]　　　　　　　I knew at a glance what it was.",
    "at": [
     "022B",
     "0271",
@@ -22,7 +22,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!4]　　砕かれた大地を癒し、消えゆく緑に命を吹き込む微笑み。[n][!0]　[n][!4]　　　　　　闇に呑まれた世界を明るく照らす太陽。",
-   "en": "[!4]　A smile to heal the torn land and give life to fading green.[n][!0]　[n][!4]　　A sun to brightly light a world swallowed by darkness.",
+   "en": "[!4]　　A smile to heal torn lands and give life to fading green.[n][!0]　[n][!4]　　A sun to brightly light a world swallowed by darkness.",
    "at": [
     "034C",
     "0392",
@@ -39,7 +39,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!4]　　　　己の贖罪に嘆き苦しむ者へ希望を与える輝き。",
-   "en": "[!4]　A radiance of hope for all who grieve and suffer to atone.",
+   "en": "[!4]　　A radiance of hope for all who grieve, longing to atone.",
    "at": [
     "046C"
    ],
@@ -52,7 +52,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!4]　　　そしてその光は、私たちに等しく与えられる未来を、[n][!0]　[n][!4]　　　　　きっと幸せなものにしてくれるって・・・",
-   "en": "[!4]　And that light would make our future, given to all alike,[n][!0]　[n][!4]　　　　　　　　　surely a happy one...",
+   "en": "[!4]　　And that light would make our future, given to all alike,[n][!0]　[n][!4]　　　　　　　　　surely a happy one...",
    "at": [
     "0538",
     "057C",

@@ -72,6 +72,7 @@ translated entries in `script/` (`minor_names`), puts the ones a batch needs in 
 | バブリード / バブリート | Bublied | | Rafale's old minister, one man | |
 | アークランド | Arkland | | merchant lord of Booid, M; アーク -> Ark | |
 | ミレム | Mirem | | widow, F | |
+| ミレン | Miren | | neighbour in Norston (392010), F; not Mirem | |
 | カッシュ | Cash | | her late husband | |
 | フィルソレイナ | Filsoreina | | goddess of the stars; also a title handed down | Philsoreina |
 | ベレト | Beretto | | arms maker of Hailad, M; ベレト＝チェザーレ -> Beretto Cesare | |

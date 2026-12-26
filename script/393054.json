@@ -110,7 +110,7 @@
    "speaker": "村長バウディ",
    "box": "dialogue",
    "jp": "……そして私は村長という立場にありながら、[n]彼女達の優しさに甘え、自分に娘がいるにも関わらず、[;][n]それを黙認してきた……。",
-   "en": "And I, their own Village Chief, took[n]advantage of their kindness. Though I have[n]a daughter myself,[;][n]I looked on and said nothing...",
+   "en": "And I, their own Village Chief, took[n]advantage of their kindness. Though I have[n]a daughter myself, I looked on and said[n]nothing...",
    "at": [
     "03D7",
     "040D",
@@ -756,7 +756,7 @@
    "speaker": "レイン",
    "box": "dialogue",
    "jp": "……セディ、バブ、[;][n]俺達も村はずれの湖畔に急ごう！",
-   "en": "Sedon, Bubb, [;][n]let's hurry to the[n]lakeshore too!",
+   "en": "Sedon, Bubb,[n]let's hurry to the[n]lakeshore too!",
    "at": [
     "1D1E",
     "1D3D"

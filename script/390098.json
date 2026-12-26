@@ -112,7 +112,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]だれがクラスチェンジしますか？",
-   "en": "[!0][#70]Who will change class?",
+   "en": "[!0][#70]　　　Who will change class?",
    "at": [
     "03E2"
    ],
@@ -216,7 +216,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]誰がアイテムを装備しますか？",
-   "en": "[!0][#70]Who will equip an item?",
+   "en": "[!0][#70]　　Who will equip an item?",
    "at": [
     "074D"
    ],
@@ -242,7 +242,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]アイテムの装備／解除",
-   "en": "[!0][#70]Equip / Remove",
+   "en": "[!0][#70]　　Equip / Remove",
    "at": [
     "07DD"
    ],
@@ -255,7 +255,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]ＳＴＲ：[%-2H221]　　ＤＥＦ：[H223]　　ＴＥＣ：[H228][@][#70]ＭＡＧ：[H222]　　ＤＥＸ：[H224]　　ＩＮＴ：[H225][@][#70]ＳＰＥ：[H227]　　ＬＣＫ：[H226][%00]",
-   "en": "[!0][#70]STR:　　[%-2H221]　　DEF:　　[H223]　　TEC:　　[H228][@][#70]MAG:　　[H222]　　DEX:　　[H224]　　INT:　　[H225][@][#70]SPE:　　[H227]　　LCK:　　[H226][%00]",
+   "en": "[!0][#70]STR:　　[%-2H221]　　DEF:　　[H223]　　TEC:　　[H228][@][#70]MAG:　　[H222]　　DEX:　[H224]　　INT:　　[H225][@][#70]SPE:　　[H227]　　LCK:　　[H226][%00]",
    "at": [
     "0818"
    ],
@@ -281,7 +281,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]装備できないアイテムです！",
-   "en": "[!0][#70]That item can't be equipped!",
+   "en": "[!0][#70]　That can't be equipped!",
    "at": [
     "09C6"
    ],
@@ -334,7 +334,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]誰がアイテムを交換しますか？",
-   "en": "[!0][#70]Who will trade items?",
+   "en": "[!0][#70]　　Who will trade items?",
    "at": [
     "0B83"
    ],
@@ -361,7 +361,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]廃棄するアイテムを選んでください！",
-   "en": "[!0][#70]Choose an item to discard!",
+   "en": "[!0][#70]　　　Choose an item to discard!",
    "at": [
     "0D56"
    ],
@@ -426,7 +426,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　　　全体アイテム一覧表",
-   "en": "[!0][#70]　　　Party Item List",
+   "en": "[!0][#70]　　　　Party Item List",
    "at": [
     "0FF5"
    ],
@@ -439,7 +439,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　　　個人アイテム一覧表",
-   "en": "[!0][#70]　　Personal Item List",
+   "en": "[!0][#70]　　　Personal Item List",
    "at": [
     "106E"
    ],
@@ -729,7 +729,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[#50]技能：[#70]まだ覚えてない[@]　[@]　[@]　[@]",
-   "en": "[#50]Skill:[#70]None yet[@]　[@]　[@]　[@]",
+   "en": "[#50]Skill:  [#70]None yet[@]　[@]　[@]　[@]",
    "at": [
     "25D3"
    ],
@@ -1581,7 +1581,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[#70]ＤＥＸ：[H224][#80]▲[#70]　[;]",
-   "en": "[#70]DEX:　　[H224][#80]▲[#70]　[;]",
+   "en": "[#70]DEX:　[H224][#80]▲[#70]　[;]",
    "at": [
     "33E9"
    ],
@@ -1594,7 +1594,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[#70]ＤＥＸ：[H224][#90]▼[#70]　[;]",
-   "en": "[#70]DEX:　　[H224][#90]▼[#70]　[;]",
+   "en": "[#70]DEX:　[H224][#90]▼[#70]　[;]",
    "at": [
     "3409"
    ],
@@ -1607,7 +1607,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[#70]ＤＥＸ：[H224]　　[;]",
-   "en": "[#70]DEX:　　[H224]　　[;]",
+   "en": "[#70]DEX:　[H224]　　[;]",
    "at": [
     "3429"
    ],
@@ -2141,7 +2141,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#40]メモリーカードがさされていません！",
-   "en": "[!0][#40]No memory card is inserted!",
+   "en": "[!0][#40]　　No memory card is inserted!",
    "at": [
     "4689"
    ],
@@ -2154,7 +2154,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　データのセーブ　",
-   "en": "[!0][#70]　Save Data",
+   "en": "[!0][#70]　　Save Data",
    "at": [
     "4732"
    ],
@@ -2167,7 +2167,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　データのロード　",
-   "en": "[!0][#70]　Load Data",
+   "en": "[!0][#70]　　Load Data",
    "at": [
     "476A"
    ],
@@ -2262,7 +2262,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#40]　セーブできませんでした！　",
-   "en": "[!0][#40]　Could not save!",
+   "en": "[!0][#40]　　　　Could not save!",
    "at": [
     "4ACD"
    ],
@@ -2275,7 +2275,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#40]　ロードできませんでした！　",
-   "en": "[!0][#40]　Could not load!",
+   "en": "[!0][#40]　　　　Could not load!",
    "at": [
     "4B2F"
    ],
@@ -2510,7 +2510,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　メモリーカードの初期化が完了しました！　",
-   "en": "[!0][#70]The memory card has been formatted!",
+   "en": "[!0][#70]　　The memory card has been formatted!",
    "at": [
     "503B"
    ],
@@ -2551,7 +2551,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#40]メモリーカードの初期化に失敗しました！",
-   "en": "[!0][#40]Could not format the memory card!",
+   "en": "[!0][#40]　　Could not format the memory card!",
    "at": [
     "5119"
    ],

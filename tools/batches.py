@@ -379,7 +379,9 @@ def problems(entry, en, terms):
     # beet: descs padded with spaces to a measured wrap of 36 split words in a box that wraps at 38
     if re.search(r" {3,}", plain.strip(BLANK)) and not re.search(f"[{BLANK}]{{2,}}", jp):
         out.append("run of spaces inside the English (padding to force a wrap? use the line-break code)")
-    want = Counter(t.lower() for t in TOKEN.findall(jp) if not free(t))  # [color 0f] == [color 0F]
+    # not to be copied: [;] before a line break (it loses the break) and a stray digit (392049:2F12: the engine halts)
+    codes = re.sub(r"\[;\](?=\[n\])|\[\d\]", "", jp)
+    want = Counter(t.lower() for t in TOKEN.findall(codes) if not free(t))  # [color 0f] == [color 0F]
     have = Counter(t.lower() for t in TOKEN.findall(en) if not free(t))
     if want != have:
         out.append(f"control codes differ: JP {dict(want)} EN {dict(have)}")

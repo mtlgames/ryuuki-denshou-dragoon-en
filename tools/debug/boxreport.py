@@ -67,8 +67,7 @@ def main():
     fids = {file_id(r[1]) for r in rows}
     scripts, entries = extract.scripts(), {e["id"]: e for es in build.committed().values() for e in es}
     if a.english:
-        texts = {n: [(e, build.fill(e["id"], t)) for e, t in rows]
-                 for n, rows in build.translated(build.committed()).items()}
+        texts = build.translated(build.committed())
     else:
         texts = {n: [(entries[i], t) for i, t in rows]
                  for n, rows in json.loads((ROOT / "build/marker.json").read_text(encoding="utf-8")).items()}

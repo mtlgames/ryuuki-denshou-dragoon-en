@@ -359,7 +359,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]交換するアイテムを選んでください！",
-   "en": "[!0][#70]Choose an item to trade!",
+   "en": "[!0][#70]　　　Choose an item to trade!",
    "at": [
     "1E22"
    ],
@@ -584,7 +584,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　ここで待機してよろしいですか？",
-   "en": "[!0][#70]　Wait here?",
+   "en": "[!0][#70]　　　　　　Wait here?",
    "at": [
     "264C"
    ],
@@ -610,7 +610,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]実行してもよろしいですか？",
-   "en": "[!0][#70]Proceed with this?",
+   "en": "[!0][#70]　　Proceed with this?",
    "at": [
     "27A1"
    ],
@@ -623,7 +623,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]この場所に移動してよろしいですか？",
-   "en": "[!0][#70]Move to this spot?",
+   "en": "[!0][#70]　　　　Move to this spot?",
    "at": [
     "27DC"
    ],
@@ -636,7 +636,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]この場所を攻撃してよろしいですか？",
-   "en": "[!0][#70]Attack this spot?",
+   "en": "[!0][#70]　　　　Attack this spot?",
    "at": [
     "286C"
    ],
@@ -714,7 +714,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]持ち物を交換してもよろしいですか？",
-   "en": "[!0][#70]Trade these items?",
+   "en": "[!0][#70]　　　　Trade these items?",
    "at": [
     "29C5"
    ],
@@ -753,7 +753,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[#50]技能：[#70][M412][@]",
-   "en": "[#50]Skill:[#70][M412][@]",
+   "en": "[#50]Skill:  [#70][M412][@]",
    "at": [
     "2FBE"
    ],
@@ -805,7 +805,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[#50]技能：[#70]まだ覚えてない",
-   "en": "[#50]Skill:[#70]None yet",
+   "en": "[#50]Skill:  [#70]None yet",
    "at": [
     "3044"
    ],
@@ -1018,7 +1018,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[#70]ＭＡＧ：[H222]　　ＤＥＸ：[H224]　　ＩＮＴ：[H225][@]",
-   "en": "[#70]MAG:　　[H222]　　DEX:　　[H224]　　INT:　　[H225][@]",
+   "en": "[#70]MAG:　　[H222]　　DEX:　[H224]　　INT:　　[H225][@]",
    "at": [
     "32CA"
    ],
@@ -2324,7 +2324,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]行動ポイントが足りません！！",
-   "en": "[!0][#70]Not enough action points!!",
+   "en": "[!0][#70]　Not enough action points!!",
    "at": [
     "4BB3"
    ],
@@ -2337,7 +2337,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]移動できる場所がありません！",
-   "en": "[!0][#70]There's nowhere to move!",
+   "en": "[!0][#70]　　There's nowhere to move!",
    "at": [
     "4C35"
    ],
@@ -2350,7 +2350,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]修得している技能はありません",
-   "en": "[!0][#70]No skills learned yet",
+   "en": "[!0][#70]　　No skills learned yet",
    "at": [
     "4CB7"
    ],
@@ -2454,7 +2454,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "[!0][#70]　その装備は外せません！！",
-   "en": "[!0][#70]That can't be removed!!",
+   "en": "[!0][#70]　　That can't be removed!!",
    "at": [
     "509D"
    ],

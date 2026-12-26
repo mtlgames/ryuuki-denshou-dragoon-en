@@ -98,4 +98,7 @@ def windows(d):
     empty = (None, (), ())
     for r in vm.entries(d):
         run(vm.u16(d, r), empty)
+    for at in sorted(code):  # code no entry reaches (native code or another script enters it)
+        if at not in seen:
+            run(at, empty)
     return {i.text[0]: out.get(i.text[0], {None}) for i in code.values() if i.text}

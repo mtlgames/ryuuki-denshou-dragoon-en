@@ -26,7 +26,11 @@ triangle on the hub `m2012_0`). Proof: the script-id byte at `0x80131556`, latch
 - Battle menus, by hand from the party select of `m1002_0` (`--var ADVANCE=100`, frame 5900, `--state-out`): start
   begins the battle; in the unit menu hold a direction and press circle (left skills, down items, up move, right
   attack); cross frees the cursor, circle then shows the tile's terrain or a unit's status; triangle is the options menu.
-- No save editor yet (needed for phase-8 stress saves).
+- Menus and system events that stay black from a cold warp (scripts 390093-390099): `tools/debug/call.lua` runs them over
+  a visible field (`CALL='98_7'`); `CALL='@E0'` with `SCENE='e1000_0'` plays a battle's victory banner.
+- Stress "saves": `tools/debug/stress.lua` pokes the party in RAM instead of a save editor: 13 members, longest class,
+  level 99, highest stats, long items. Party record and variables 190.. (0 = joined, 128 = not) are in its head.
+- Every text in its own window: `tools/debug/gallery.py` (all script and name texts, widest values, coverage log).
 
 ## String viewer
 `python -X utf8 tools/debug/view.py 392000:0CB9 [more ids]`: each dialogue box the carrier scene opens shows the

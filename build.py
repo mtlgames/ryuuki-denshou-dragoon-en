@@ -13,7 +13,6 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "tools"))
-import boxtext  # noqa: E402
 import check_rom  # noqa: E402
 import codec  # noqa: E402
 import disc  # noqa: E402
@@ -53,21 +52,6 @@ def committed():
     return {p.stem: json.loads(p.read_text(encoding="utf-8"))["entries"] for p in sorted(extract.SCRIPT.glob("*.json"))}
 
 
-# Narration boxes whose Japanese first row fills the window (px). The newline after a row flags its last queued letter
-# and is lost when that is already drawn, so the game's own wrap has to move the second row down.
-FILL = {"394011:2EE7": 240, "395014:6C47": 228, "395014:82EB": 228, "396013:01C7": 144}
-
-
-def fill(i, english):
-    """The English with its first row padded to the window's edge, for the ids in FILL."""
-    if i not in FILL:
-        return english
-    row, rest = english.split("[n]", 1)
-    while boxtext.fits(row + " ", FILL[i]):
-        row += " "
-    return f"{row}[n]{rest}"
-
-
 def translated(entries_by_file):
     """{file stem: [(entry, English)]}; an entry with `same` takes the English of the one it repeats."""
     english = {e["id"]: e["en"] for es in entries_by_file.values() for e in es}
@@ -104,8 +88,7 @@ def write_tree(texts, tree):
     write_exe(slps, texts.get("exe", []))
     archive = (disc.TREE / "RYUKI.BIN").read_bytes()
     raw = dict(disc.entries(archive))
-    jobs = [(int(name), raw[int(name)], [(e, fill(e["id"], en)) for e, en in t])
-            for name, t in texts.items() if name != "exe" and t]
+    jobs = [(int(name), raw[int(name)], t) for name, t in texts.items() if name != "exe" and t]
     with ProcessPoolExecutor(6) as pool:
         changed = dict(pool.map(packed_script, jobs, chunksize=4))
         changed |= zip(pictures := gfx.pictures(), pool.map(gfx.Picture.raw, pictures.values()))

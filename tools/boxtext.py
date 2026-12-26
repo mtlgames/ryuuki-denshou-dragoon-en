@@ -30,6 +30,7 @@ MEASURED = (48, 72, 96, 108, 144, 168, 192, 204, 216, 240, 264, 276, 288, 360, 5
 
 
 NAMES = {"C": ("title",), "L": ("terrain",), "M": ("spell",), "N": ("party", "enemy"), "I": ("class-item",), "c": ("class-item",)}
+STATS = {f"{n}" for n in range(221, 229)}  # STR .. SPE: two digits, or the Japanese rows would not fit either
 FIRST_ITEM = "exe:075B10"  # Copper Sword
 CLEARS = {0x90, 0x91, 0x92, 0x94}  # ops that open, define, empty or close a window
 
@@ -43,14 +44,27 @@ def widest(kind):
     return max(names, key=font.width) if all(names) else "W" * 20
 
 
+def inserted(token):
+    """What a control code draws: a number's digits, a name at its longest, else nothing."""
+    if n := re.fullmatch(r"(?:%-?(\d))?H(\d+)", token):
+        return "0" * int(n[1] or (2 if n[2] in STATS else 3))
+    kind = re.match(r"([ILMNcC])\d", token)
+    return widest(kind[1]) if kind else ""
+
+
 def plain(line):
-    """The line as drawn: a number as its digits, an inserted name at its longest."""
-    def token(m):
-        if n := re.fullmatch(r"(?:%-?(\d))?H\d+", m[1]):
-            return "0" * int(n[1] or 3)
-        kind = re.match(r"([ILMNcC])\d", m[1])
-        return widest(kind[1]) if kind else ""
-    return codec.TOKEN.sub(token, line)
+    """The line as drawn."""
+    return codec.TOKEN.sub(lambda m: inserted(m[1]), line)
+
+
+def cells(line):
+    """The 2-byte codes the line is drawn with. A control code ends a letter pair, and each digit is its own cell."""
+    out = b""
+    for i, part in enumerate(codec.TOKEN.split(line)):
+        text = inserted(part) if i % 2 else part
+        for run in text if i % 2 and text.isdigit() else [text]:
+            out += codec.encode(run, english=True)
+    return out
 
 
 def rows(text, px=0):
@@ -76,10 +90,11 @@ def width(entry, sizes):
 
 
 def fits(row, px, scale=1):
-    """The game wraps when the next letter pair would start past px - 12; double-size text also at the row's end."""
-    xs = [x * scale for x in font.layout(codec.encode(plain(row), english=True))]
+    """After each letter pair the game wraps when the next one would start past px - 12. Only the pair that ends a string
+    is exempt: it breaks the line instead. A string that ends in a control code has none (docs/re/text.md)."""
+    xs = [x * scale for x in font.layout(cells(row))]
     last = px - CELL * scale
-    return xs[-1] <= (px if scale == 1 else last) and all(x <= last for x in xs[:-1])
+    return xs[-1] <= (px if scale == 1 and not row.endswith("]") else last) and all(x <= last for x in xs[:-1])
 
 
 def wrap(text, px):
@@ -217,8 +232,8 @@ def problems(texts, where):
             if size > e["max"]:
                 yield f"{e['id']}: {size} bytes, {group} takes {e['max']}: {english}"
             continue
-        if "[<][n]" in english:  # 392030:11D8 runs on into the next row in the original too
-            yield f"{e['id']}: the game drops a line break right after [<]: write [<][@][n]"
+        if m := re.search(r"(\[(?!@)[^\]]+\])\[n\]", english):  # the original loses some too: 392030:11D8, 311046:06F7
+            yield f"{e['id']}: the line break is lost after {m[1]}: end the row with a letter, or write {m[1]}[@][n]"
         for row, scale in rows(english, px):
             if not fits(row, px, scale):
                 yield f"{e['id']}: {scale * font.width(plain(row))} px, {group} takes {px}: {row}"

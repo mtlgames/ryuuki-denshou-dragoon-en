@@ -35,6 +35,10 @@ pieces (`[;]`) is only checked piece by piece: re-tour the English build and rea
 336 px, rows centred with full-width spaces (12 px each). A line break right after `[<]` is dropped by the game: write
 `[<][@][n]`. Class names over 18 letters wrap the level in the party list (390098:1D0C). Yes/no boxes are 48 px: 4 letters after the cursor's tab.
 
+J, Q, X, Z, j, q, x, z and most symbols take a code of their own (`font.encode`), so a full-width space after such a row lands
+one column later: `DEX:` takes one full-width space where `MAG:` takes two. The code `[m<var>]` (skill school name) exists in the
+engine but no script uses it, so those 65 names never show (`docs/text_unshown.tsv`).
+
 ## EXE strings (`tools/extract.py` EXE_RECORDS / EXE_AREAS)
 NUL-terminated cp932. Fixed records: party names 0x6AF3D (stride 76), enemy names 0x6BC4C (stride 76, byte 0 is a
 letter flag), terrain 0x78D88 (stride 38). Scanned areas: classes/items/ships 0x74210, spells 0x77CF8, save title

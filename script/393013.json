@@ -3880,7 +3880,7 @@
    "speaker": "賭場店員ルレット",
    "box": "dialogue",
    "jp": "[!0]　　[#50]セディ達[#70]は　[#40]賞金[#70]　を受け取った！　　",
-   "en": "[!0]　　[#50]Sedon and friends[#70] won the [#40]prize money[#70]!",
+   "en": "[!0]　[#50]Sedon and friends[#70] won the [#40]prize money[#70]!",
    "at": [
     "8072"
    ],

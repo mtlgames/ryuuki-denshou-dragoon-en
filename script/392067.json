@@ -692,7 +692,7 @@
    "speaker": "大臣クエール",
    "box": "dialogue",
    "jp": "１つめはお主らやワシ達の住む、[#40]レムリア大陸[#70]。[n]レムリアは、別名『冬の国』と呼ばれておる。[n]その名の通り、寒い季節の長い北方の大陸じゃ。",
-   "en": "The first is [#40]the continent of Lemuria[#70], where you[n]and I live. It is also called the 'Land of Winter':[n]a northern continent with long cold seasons,[n]true to its name.",
+   "en": "The first is [#40]the continent of Lemuria[#70], where[n]you and I live. It is also called the[n]'Land of Winter': a northern continent with[n]long cold seasons, true to its name.",
    "at": [
     "14EE",
     "152C",
@@ -874,7 +874,7 @@
    "speaker": "大臣クエール",
    "box": "dialogue",
    "jp": "そして３つ目は南方の小さな大陸、[n][#40]アザンドラ大陸[#70]じゃ。",
-   "en": "And the third is a small one to the south, [#40]the[n]continent of Azandra[#70].",
+   "en": "And the third is a small one to the south, the[n][#40]continent of Azandra[#70].",
    "at": [
     "1B0A",
     "1B36"

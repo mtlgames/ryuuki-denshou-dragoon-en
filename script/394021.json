@@ -3470,7 +3470,7 @@
    "speaker": "ハイラッドタイムズ　",
    "box": "dialogue",
    "jp": "[!0]銃器開発の第一人者でもあるベレト社長が[n][!0]先日服役中の地下牢の中で自殺しました。",
-   "en": "[!0]foremost pioneer of firearms, Beretto,[n]took his own[n][!0]life the other day in the dungeon where he[n]was held.",
+   "en": "[!0]foremost pioneer of firearms, Beretto, took[n][!0]his own life in the dungeon the other day.",
    "at": [
     "8B2A",
     "8B5E"
@@ -3528,7 +3528,7 @@
    "speaker": "ハイラッドタイムズ　",
    "box": "dialogue",
    "jp": "[!0]無期懲役の実刑に耐えきれず、自殺したのでは[n][!0]という見方をしています。",
-   "en": "[!0]believe that he could not bear his life[n]sentence,[n][!0]and so chose to end his own life.",
+   "en": "[!0]believe he could not bear his life sentence[n][!0]and so chose to end his own life.",
    "at": [
     "8D66",
     "8D9E"

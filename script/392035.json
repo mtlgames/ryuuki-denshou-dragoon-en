@@ -1268,7 +1268,7 @@
    "speaker": "シルバ",
    "box": "dialogue",
    "jp": "…どうにかして村長を、[n]そしてこの村を[@]助けてあげたい…。",
-   "en": "I want to help the chief[n]somehow,[@]and this village too...",
+   "en": "Somehow, I want to help the[n]chief, and save this[@]village too...",
    "at": [
     "29FF",
     "2A21"
