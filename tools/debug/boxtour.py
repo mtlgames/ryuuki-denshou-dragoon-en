@@ -90,6 +90,8 @@ def main():
     def job(scene):
         d = out / scene
         d.mkdir(parents=True, exist_ok=True)
+        for old in d.glob("*.png"):  # named by text offset: one from an earlier build passes for this one's
+            old.unlink()
         cmd = [sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts" / "emu.py"), a.rom, "--out", str(d),
                "--debugger", "--script", "tools/debug/warp.lua", "--script", "tools/debug/boxlog.lua",
                "--var", f"SCENE='{scene}'", "--frames", str(a.frames)]

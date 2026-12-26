@@ -2,10 +2,15 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: in progress. Phase 7 is done (`docs/polish.md` ticked, 82+ rejections noted
-  there; `tools/romcheck.py`; 200-scene tour of the English build, report by `boxreport.py --english`). The phase 7
-  review's findings are fixed; `tools/check.py` now runs lint, the width gate and the ROM check too (~1.5 min), and
-  all 15 chapters are `ok` again (that round's Minor findings, not applied: `docs/story-minors.md`). Phase 6 is done: whole script (21,628 entries) and all surveyed
+- **Phase:** 9. Release: not started (see Next).
+- **Phase 8** is done: QA in the emulator. All 806 sheets are `ok` from codex (two passes each): every text in its own
+  window, 201 scenes beside the original, menus with a full party and bag, a battle, every redrawn picture. The tour has no
+  self-wrapped row; coverage 21,105 of 21,171 strings, 66 waived with reasons (`docs/text_unshown.tsv`). It found and
+  fixed a crash: Equip Gear jumped into text because op 0x96's jumps were not moved (`docs/re/text.md`).
+  Text changed in phase 8 (spacing, about 50 small rewordings) had the visual review, not a new story review.
+- **Phase 7** is done (`docs/polish.md` ticked, 82+ rejections noted there; `tools/romcheck.py`). `tools/check.py` runs lint,
+  the width gate and the ROM check too (~1.5 min); all 15 chapters are `ok` (Minor findings not applied:
+  `docs/story-minors.md`). Phase 6 is done: whole script (21,628 entries) and all surveyed
   pictures in English; 71 batches and 15 story chapters reviewed, Critical/Important findings settled
   (`docs/decisions.md` D14, D16); after a failed phase review its findings were fixed and every chapter was reviewed
   again (all `ok`; a chapter whose text changes needs `review.py --story --again NAME` and a new verdict). The build carries all of it and boots.
@@ -24,14 +29,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `toursheets.py` (their sheets, English beside the original), all in `tools/debug/`; then `qa_gate.py init/todo`,
   `vqa.py codex` with `docs/visual-qa-brief.md`, `qa_gate.py check`. Set `EMU_SLOTS=14` when other projects run emulators.
   Let each finish before `qa_gate.py init`: it drops sheets that are being rewritten.
+- **Next:** phase 9: `tools/release.py`, agent playtest over every chapter on the release candidate, zip built and verified
+  (no publishing). Worth a look there: real money amounts and item use in the menus (the stress party has 0 gel).
 - **Byte budget:** a script may not pass 64 KiB (394015, 393551, 393051, 392016 are the tight ones); the build stops
   when one is over.
 - **Debug tool gaps:** 47 script files have no warp (`docs/re/scenes.md`; the gallery draws their texts); movies not scripted.
   Stress "saves" are RAM writes (`stress.lua`), no save editor.
 - **Plate slips of the original, kept:** 391010:4EB2 (Lilith under Layne's plate), 393015:6B12 (Sedon under Layne's).
 - **Movies:** `RYUKI.STR` is the opening only; its audio not checked by ear for speech.
-- **Not checked:** keyboard input in the PCSX-Redux window (headless input is verified); nine rare window widths (about 100
-  texts) seen in no scene, budgeted as the next smaller measured one; the save title on the console's card screen;
+- **Not checked:** keyboard input in the PCSX-Redux window (headless input is verified); eight rare window widths seen in no
+  scene (the gallery draws their texts), budgeted as the next smaller measured one; the save title on the console's card screen;
   readings of staff names in the credits (Hepburn guesses).
 - **Harness:** runs checks with an invalid stdin handle. A `subprocess` call that redirects any stream must also
   pass `stdin` (`DEVNULL` or `input=`), else WinError 6.
