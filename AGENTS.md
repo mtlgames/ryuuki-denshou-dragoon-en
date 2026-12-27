@@ -12,7 +12,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Warp:     `emu.py build/dragoon_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='m1001_0'" --frames 5000` (names: `docs/re/scenes.md`; list: `tools/debug/scenes.tsv`, made by `tools/debug/scenes.py`). Never ask the user to play to a scene.
 - Any string: `python -X utf8 tools/debug/view.py <file id>:<hex offset>..` (or `--text "..."`) shows it in the game's dialogue box.
 - Release:  `python -X utf8 tools/release.py --version X.Y` (added in phase 9; patch + verify; never publish without the user)
-- Clean:    `python -X utf8 tools/clean.py` (lists rebuildable/downloadable files; `--yes` deletes)
+- Clean:    `python -X utf8 "$(python tools/skill.py)/scripts/clean.py"` (lists rebuildable/downloadable files; `--yes` deletes)
 
 After a fresh clone: `git config core.hooksPath tools/hooks`.
 
